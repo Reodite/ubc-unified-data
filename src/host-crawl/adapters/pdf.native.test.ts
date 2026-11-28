@@ -4,7 +4,7 @@ import { access, chmod, lstat, mkdir, mkdtemp, readdir, rm, writeFile } from "no
 import { join } from "node:path";
 import { createInterface } from "node:readline";
 import MarkdownIt from "markdown-it";
-import { afterAll, afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import {
   capturePdfProfile,
@@ -29,16 +29,19 @@ vi.mock("../pdf-profile.ts", async (original) => {
 
 const native = await vi.importActual<typeof import("../pdf-profile.ts")>("../pdf-profile.ts");
 const testRoot = join(DEFAULT_EXTERNAL_ROOT, "test-pdf-native");
-await mkdir(testRoot, { recursive: true, mode: 0o700 });
-const workspace = await mkdtemp(join(testRoot, ".suite-"));
-// Dependency hashing is fixture readiness, outside ordinary test/hook deadlines and never per document.
-const readinessStart = performance.now();
-const profile = await capturePdfProfile(workspace);
-console.info(
-  `PDF native fixture readiness: ${((performance.now() - readinessStart) / 1000).toFixed(3)}s; ${profile.manifest.resources.length} resources`,
-);
+let workspace: string;
+let profile: Awaited<ReturnType<typeof capturePdfProfile>>;
 
 let failed = false;
+beforeAll(async () => {
+  await mkdir(testRoot, { recursive: true, mode: 0o700 });
+  workspace = await mkdtemp(join(testRoot, ".suite-"));
+  const readinessStart = performance.now();
+  profile = await capturePdfProfile(workspace);
+  console.info(
+    `PDF native fixture readiness: ${((performance.now() - readinessStart) / 1000).toFixed(3)}s; ${profile.manifest.resources.length} resources`,
+  );
+}, 0);
 afterEach((context) => {
   if (context.task.result?.state === "fail") failed = true;
 });
