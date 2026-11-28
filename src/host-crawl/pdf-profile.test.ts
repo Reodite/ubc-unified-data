@@ -1,4 +1,4 @@
-import { spawn } from "node:child_process";
+import { spawn, type ChildProcess } from "node:child_process";
 import { EventEmitter } from "node:events";
 import { open, rm, writeFile } from "node:fs/promises";
 import { PassThrough } from "node:stream";
@@ -175,6 +175,35 @@ describe("PDF dependency profile", () => {
     expect(() => requirePdfProfile(profile)).not.toThrow();
     expect(open).toHaveBeenCalled();
     expect(rm).toHaveBeenCalledWith(`${workspace}/.pdf-private`, { recursive: true, force: true });
+  });
+
+  it("accepts the loader executable reported by name", async () => {
+    const originalSpawn = vi.mocked(spawn).getMockImplementation()!;
+    vi.mocked(spawn).mockImplementation((executable, args, options) => {
+      if (!args.includes("--list")) return originalSpawn(executable, args, options);
+      const child = Object.assign(new EventEmitter(), {
+        stdout: new PassThrough(),
+        stderr: new PassThrough(),
+        kill: vi.fn(() => true),
+      });
+      queueMicrotask(() => {
+        child.stdout.emit(
+          "data",
+          Buffer.from(
+            "linux-vdso.so.1 (0x123)\nlibnative.so.1 => /usr/lib/libnative.so.1 (0x234)\n/lib64/ld-linux-x86-64.so.2 => ld.so (0x345)\n",
+          ),
+        );
+        child.emit("close", 0, null);
+      });
+      return child as unknown as ChildProcess;
+    });
+
+    try {
+      const profile = await capturePdfProfile(workspace);
+      expect(profile.manifest.linkedLibraries[PDF_EXECUTABLES.info]).toContain("/lib64/ld-linux-x86-64.so.2");
+    } finally {
+      vi.mocked(spawn).mockImplementation(originalSpawn);
+    }
   });
 
   it.each([true, false])(

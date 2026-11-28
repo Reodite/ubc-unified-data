@@ -413,8 +413,12 @@ function linkedPaths(output: Buffer): string[] {
     .filter(Boolean)) {
     if (/^linux-vdso\.so\.\d+ \(0x[\da-f]+\)$/.test(line)) continue;
     const match = line.match(/^(?:\S+ => )?(\/\S+) \(0x[\da-f]+\)$/);
-    if (!match?.[1]) throw new Error("Unresolved or unrecognized PDF linked library");
-    result.add(match[1]);
+    if (match?.[1]) result.add(match[1]);
+    else {
+      const loader = line.match(/^(\/\S+) => ld\.so \(0x[\da-f]+\)$/);
+      if (!loader?.[1]) throw new Error("Unresolved or unrecognized PDF linked library");
+      result.add(loader[1]);
+    }
   }
   if (!result.size) throw new Error("PDF linked library inventory is empty");
   return [...result].sort();
