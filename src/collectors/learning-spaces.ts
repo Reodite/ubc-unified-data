@@ -242,17 +242,23 @@ export function enrichRoom(room: AnyJson): void {
 }
 
 export function attachRooms(buildings: Array<AnyJson>, rooms: Array<AnyJson>): Array<AnyJson> {
-  const byCode = new Map<string, AnyJson[]>();
+  const byBuilding = new Map<string, AnyJson[]>();
+  const slugByCode = new Map<string, string>();
   for (const room of rooms) {
     const code = room["Building Code"];
-    if (code === undefined || code === null || code === "") continue;
-    const list = byCode.get(String(code)) ?? [];
+    const slug = room["Building Slug"];
+    if (code && slug) slugByCode.set(String(code), String(slug));
+    const key = slug || code;
+    if (key === undefined || key === null || key === "") continue;
+    const list = byBuilding.get(String(key)) ?? [];
     list.push(room);
-    byCode.set(String(code), list);
+    byBuilding.set(String(key), list);
   }
 
   for (const building of buildings) {
-    const held = [...(byCode.get(String(building["Building Code"])) ?? [])].sort(
+    const code = building["Building Code"];
+    const key = slugByCode.get(String(code)) || code;
+    const held = [...(byBuilding.get(String(key)) ?? [])].sort(
       (a, b) =>
         (a["floor"] === null || a["floor"] === undefined ? 1 : 0) -
           (b["floor"] === null || b["floor"] === undefined ? 1 : 0) ||

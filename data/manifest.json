@@ -1,7 +1,7 @@
 {
   "name": "UBC open data",
   "description": "Public institutional data about UBC, gathered from official sources.",
-  "generated_at": "2026-09-10T23:22:43Z",
+  "generated_at": "2026-11-29T01:33:14Z",
   "campus": "vancouver",
   "groups": {
     "geospatial": {
@@ -13,10 +13,10 @@
       ],
       "folder": "geospatial",
       "status": "ok",
-      "updated_at": "2026-08-11T07:53:58Z",
-      "duration_seconds": 4,
+      "updated_at": "2026-11-29T01:33:14Z",
+      "duration_seconds": 29,
       "records": 104,
-      "bytes": 31741506,
+      "bytes": 31741696,
       "removed_stale": [],
       "datasets": [
         {
@@ -265,7 +265,7 @@
         {
           "path": "geospatial/ubcv/locations/geojson/ubcv_buildings.geojson",
           "records": null,
-          "bytes": 1030631,
+          "bytes": 1030634,
           "source": "https://github.com/UBCGeodata/ubc-geospatial-opendata/blob/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/locations/geojson/ubcv_buildings.geojson",
           "grain": null,
           "columns": null,
@@ -454,8 +454,8 @@
         {
           "path": "geospatial/ubcv/parking/csv/ubcv_parking_facilities.csv",
           "records": null,
-          "bytes": 60392,
-          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/345c5736efecec476f804913d14691da8f801ccb/csv/ubcv_parking_facilities.csv",
+          "bytes": 60456,
+          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/b24a0bdc27a04981371110aa55be7276da755c47/csv/ubcv_parking_facilities.csv",
           "grain": null,
           "columns": null,
           "joins": null
@@ -463,8 +463,8 @@
         {
           "path": "geospatial/ubcv/parking/geojson/ubcv_parking_www.geojson",
           "records": null,
-          "bytes": 47080,
-          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/345c5736efecec476f804913d14691da8f801ccb/geojson/ubcv_parking_www.geojson",
+          "bytes": 47140,
+          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/b24a0bdc27a04981371110aa55be7276da755c47/geojson/ubcv_parking_www.geojson",
           "grain": null,
           "columns": null,
           "joins": null
@@ -472,8 +472,8 @@
         {
           "path": "geospatial/ubcv/parking/geojson/ubcv_parking_www_poly.geojson",
           "records": null,
-          "bytes": 80591,
-          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/345c5736efecec476f804913d14691da8f801ccb/geojson/ubcv_parking_www_poly.geojson",
+          "bytes": 80654,
+          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/b24a0bdc27a04981371110aa55be7276da755c47/geojson/ubcv_parking_www_poly.geojson",
           "grain": null,
           "columns": null,
           "joins": null
@@ -482,7 +482,7 @@
           "path": "geospatial/ubcv/parking/metadata/ubcv_parking_www.csv",
           "records": null,
           "bytes": 1132,
-          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/345c5736efecec476f804913d14691da8f801ccb/metadata/ubcv_parking_www.csv",
+          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/b24a0bdc27a04981371110aa55be7276da755c47/metadata/ubcv_parking_www.csv",
           "grain": null,
           "columns": null,
           "joins": null
@@ -525,16 +525,16 @@
       ],
       "folder": "learning-spaces",
       "status": "ok",
-      "updated_at": "2026-08-11T08:33:32Z",
-      "duration_seconds": 83,
-      "records": 924,
-      "bytes": 6557997,
+      "updated_at": "2026-11-29T00:58:40Z",
+      "duration_seconds": 55,
+      "records": 922,
+      "bytes": 6607617,
       "removed_stale": [],
       "datasets": [
         {
           "path": "learning-spaces/rooms.json",
-          "records": 411,
-          "bytes": 3284458,
+          "records": 410,
+          "bytes": 3310379,
           "source": "https://learningspaces.ubc.ca/find-a-space/",
           "grain": "one bookable classroom or informal study space",
           "columns": {
@@ -567,8 +567,8 @@
         },
         {
           "path": "learning-spaces/rooms.csv",
-          "records": 411,
-          "bytes": 2678085,
+          "records": 410,
+          "bytes": 2701389,
           "source": "https://learningspaces.ubc.ca/find-a-space/",
           "grain": "one bookable classroom or informal study space",
           "columns": {
@@ -602,7 +602,7 @@
         {
           "path": "learning-spaces/buildings.json",
           "records": 50,
-          "bytes": 293542,
+          "bytes": 293597,
           "source": "https://learningspaces.ubc.ca/find-a-space/",
           "grain": "one building with teaching or study space, and the rooms in it",
           "columns": {
@@ -631,7 +631,7 @@
         {
           "path": "learning-spaces/buildings.csv",
           "records": 50,
-          "bytes": 247815,
+          "bytes": 247918,
           "source": "https://learningspaces.ubc.ca/find-a-space/",
           "grain": "one building with teaching or study space, and the rooms in it",
           "columns": {
@@ -660,7 +660,7 @@
         {
           "path": "learning-spaces/filters.json",
           "records": null,
-          "bytes": 53984,
+          "bytes": 54221,
           "source": "https://learningspaces.ubc.ca/find-a-space/",
           "grain": null,
           "columns": null,

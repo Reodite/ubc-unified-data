@@ -1,6 +1,6 @@
 {
   "name": "UBC open data",
-  "generated_at": "2026-09-10T23:22:43Z",
+  "generated_at": "2026-11-29T01:33:14Z",
   "campus": "vancouver",
   "how_to_read": "Index of every table in this dataset. One entry per table, not per file: `json` and `csv` hold the same rows, the JSON keeping nested values intact and the CSV encoding them into the cell. `grain` says what a single row is, `columns` describes the ones worth knowing about (not always all of them), and `joins` names the other tables a row can be linked to and on which column. Start here rather than guessing from filenames. manifest.json has the same information plus per-file sizes, sources and run status.",
   "groups": {
@@ -9,7 +9,7 @@
       "description": "Buildings, building entrances, sub-buildings, complexes, addresses, points of interest, parking facilities with rates and permits, trees, hard/soft landscape, water features, roads, routes, bollards, land use, neighbourhoods and legal boundaries for UBC Vancouver, UBC Okanagan and off-campus UBC locations.",
       "folder": "geospatial",
       "status": "ok",
-      "updated_at": "2026-08-11T07:53:58Z",
+      "updated_at": "2026-11-29T01:33:14Z",
       "sources": [
         "https://github.com/UBCGeodata/ubc-geospatial-opendata",
         "https://github.com/UBCGeodata/ubcv-parking"
@@ -278,28 +278,28 @@
           "path": "geospatial/ubcv/parking/csv/ubcv_parking_facilities",
           "records": null,
           "csv": "geospatial/ubcv/parking/csv/ubcv_parking_facilities.csv",
-          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/345c5736efecec476f804913d14691da8f801ccb/csv/ubcv_parking_facilities.csv"
+          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/b24a0bdc27a04981371110aa55be7276da755c47/csv/ubcv_parking_facilities.csv"
         },
         {
           "name": "ubcv_parking_www_poly.geojson",
           "path": "geospatial/ubcv/parking/geojson/ubcv_parking_www_poly.geojson",
           "records": null,
           "file": "geospatial/ubcv/parking/geojson/ubcv_parking_www_poly.geojson",
-          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/345c5736efecec476f804913d14691da8f801ccb/geojson/ubcv_parking_www_poly.geojson"
+          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/b24a0bdc27a04981371110aa55be7276da755c47/geojson/ubcv_parking_www_poly.geojson"
         },
         {
           "name": "ubcv_parking_www.geojson",
           "path": "geospatial/ubcv/parking/geojson/ubcv_parking_www.geojson",
           "records": null,
           "file": "geospatial/ubcv/parking/geojson/ubcv_parking_www.geojson",
-          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/345c5736efecec476f804913d14691da8f801ccb/geojson/ubcv_parking_www.geojson"
+          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/b24a0bdc27a04981371110aa55be7276da755c47/geojson/ubcv_parking_www.geojson"
         },
         {
           "name": "ubcv_parking_www",
           "path": "geospatial/ubcv/parking/metadata/ubcv_parking_www",
           "records": null,
           "csv": "geospatial/ubcv/parking/metadata/ubcv_parking_www.csv",
-          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/345c5736efecec476f804913d14691da8f801ccb/metadata/ubcv_parking_www.csv"
+          "source": "https://github.com/UBCGeodata/ubcv-parking/blob/b24a0bdc27a04981371110aa55be7276da755c47/metadata/ubcv_parking_www.csv"
         },
         {
           "name": "ubcv_landuse",
@@ -399,7 +399,7 @@
       "description": "Bookable classrooms and informal study spaces with capacity, building code, room number, photos and links, the per-building formal/informal room counts, and the full filter vocabulary UBC records for a space (A/V, accessibility, furniture style, room features).",
       "folder": "learning-spaces",
       "status": "ok",
-      "updated_at": "2026-08-11T08:33:32Z",
+      "updated_at": "2026-11-29T00:58:40Z",
       "sources": [
         "https://learningspaces.ubc.ca/find-a-space/",
         "https://learningspaces.ubc.ca/find-a-space-informal/"
@@ -453,7 +453,7 @@
         {
           "name": "rooms",
           "path": "learning-spaces/rooms",
-          "records": 411,
+          "records": 410,
           "json": "learning-spaces/rooms.json",
           "grain": "one bookable classroom or informal study space",
           "columns": {

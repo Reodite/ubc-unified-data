@@ -25,6 +25,18 @@ export const SKIP_PREFIXES = [".github/"];
 
 export const CAMPUS_DIRS: Record<string, string> = { ubcv: "vancouver", ubco: "okanagan" };
 
+export const BUILDING_NAME_MIGRATIONS: Record<
+  string,
+  { name: string; code: string; shortName: string; aliases: string[] }
+> = {
+  VBL10442: {
+    name: "MacIsaac Health Building",
+    code: "MIHB",
+    shortName: "MacIsaac Health",
+    aliases: ["Gateway Health Building", "GWHB", "Gateway Health"],
+  },
+};
+
 export const COORDINATE_COLUMNS = ["LAT", "LONG"];
 export const COORDINATE_SAMPLE = 400;
 

@@ -2,7 +2,7 @@
  * Record each group's failure without stopping the remaining collectors.
  */
 
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import * as path from "node:path";
 import { parseArgs } from "node:util";
 import "./collectors/index.ts";
@@ -11,6 +11,7 @@ import { Http } from "./core/http.ts";
 import { DATA_DIR, Output } from "./core/output.ts";
 import { REGISTRY } from "./core/registry.ts";
 import { utcnow } from "./core/utils.ts";
+import { applyBuildingNameMigrationsToFiles } from "./derive-building-migrations.ts";
 
 const MANIFEST = path.join(DATA_DIR, "manifest.json");
 const CATALOG = path.join(DATA_DIR, "catalog.json");
@@ -114,6 +115,21 @@ async function loadManifest(): Promise<Manifest> {
   } catch {
     return {};
   }
+}
+
+export async function applyPostCollectionMigrations(
+  name: string,
+  datasets: Array<{ path: string; bytes: number }>,
+  migrate: () => Promise<boolean> = applyBuildingNameMigrationsToFiles,
+  dataDir: string = DATA_DIR,
+): Promise<void> {
+  if (name !== "geospatial") return;
+  const changed = await migrate();
+  if (!changed) return;
+
+  const geojson = path.join(dataDir, "geospatial/ubcv/locations/geojson/ubcv_buildings.geojson");
+  const dataset = datasets.find((item) => item.path === "geospatial/ubcv/locations/geojson/ubcv_buildings.geojson");
+  if (dataset) dataset.bytes = (await stat(geojson)).size;
 }
 
 interface CliOptions {
@@ -239,6 +255,7 @@ async function main(argv: string[]): Promise<number> {
     const ticker = setInterval(drawProgress, 1000);
     try {
       await collector.collect(http, out);
+      await applyPostCollectionMigrations(name, out.datasets);
     } catch (error) {
       failures += 1;
       const elapsed = (Date.now() - started) / 1000;
