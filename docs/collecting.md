@@ -183,18 +183,17 @@ declared `engine` (`wordpress` or `drupal-faq`). Shared normalizers live in
 `src/host-scrapers/normalizers/`; shared extractors live in
 `src/host-scrapers/engines/`.
 
-Use wrappers from `src/host-crawl/scraper.ts`.
-`defineWordpressHost` requires selectors and `officialHomepage`, checks exact-host
-identity, discovers pages/posts and excludes recognized post indexes. Require
-substantive homepage evidence beyond branding. Missing selectors must fail rather
-than fall back to chrome. `defineHtmlHost` supports HTML-link discovery and
-`excludePage`, `validateSnapshot`, `extractPage`, `normalizeArticle` hooks.
+Shared engines use `defineWordpressHost` and `defineHtmlHost` from
+`src/host-crawl/scraper.ts`. A declaration selects an engine and supplies the
+host's selectors, scope and branding. Extend a shared engine or normalizer when a
+group of hosts needs new behavior; do not add a module for one host.
 Preserve claims/links under the [text contract](hosts.md#text-and-provenance).
 Use `pageUrlPolicy`/`urlExclusion` from `src/host-crawl/urls.ts`; `excludeUrl` returns
 `null` or `{ code, reason }`. Branch on stable codes, not diagnostic text.
 
-1. Register once in `src/host-crawl/registry.ts`; omit specialized hosts from the
-   generic list. Do not duplicate the registry in the batch publisher.
+1. Add the host to `src/host-scrapers/hosts.json` for a specialized declaration, or
+   to `generic-hosts.json` for generic extraction. The registry loads both lists;
+   do not edit the registry or duplicate it in the batch publisher.
 2. Review official identity, public article scope, campus restrictions, rejections
    and access controls. Save authority, rationale and source evidence in
    `src/host-scrapers/routing/`. Registration grants no admission; missing policy
