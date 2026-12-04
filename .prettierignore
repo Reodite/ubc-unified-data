@@ -6,4 +6,4 @@ data
 test/fixtures/host-scrapers/**
 test/fixtures/cogs-modules.html
 # Routing policies use canonical serialization bound to document provenance hashes.
-src/host-scrapers/routing/*.json
+src/host-scrapers/routing/**/*.json
