@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { load } from "cheerio";
 import type { Observation } from "../../host-crawl/contracts.ts";
 import { hostUrl, normalizeHost } from "../../host-crawl/urls.ts";
@@ -14,35 +15,9 @@ export interface ReviewedUnavailableLink {
   labelClass: string;
 }
 
-const reviewedUnavailableLinks: readonly ReviewedUnavailableLink[] = [
-  {
-    hostname: "www.math.ubc.ca",
-    sourceUrl: "https://www.math.ubc.ca/events/apr-29-2025-organization-plant-cortical-microtubules",
-    sourceSnapshotSha256: "5e6c436e53fc8db6a2b625e15eb1c7741ccecef0da9db79b22ee8c5df0bbaaf6",
-    targetUrl: "https://www.math.ubc.ca/profiles/tim-tian",
-    anchorText: "https://www.math.ubc.ca/profiles/tim-tian",
-    labelText: "Speaker Link:",
-    labelClass: "label-inline",
-  },
-  {
-    hostname: "www.math.ubc.ca",
-    sourceUrl: "https://www.math.ubc.ca/events/sep-17-2023-local-global-principle-higher-moments-natural-density",
-    sourceSnapshotSha256: "801ef23b91ebcdf0b840e44925742924eb3561bee40ddf67147e089e85000f77",
-    targetUrl: "https://www.math.ubc.ca/profiles/severin-schraven",
-    anchorText: "https://www.math.ubc.ca/profiles/severin-schraven",
-    labelText: "Speaker Link:",
-    labelClass: "label-inline",
-  },
-  {
-    hostname: "www.math.ubc.ca",
-    sourceUrl: "https://www.math.ubc.ca/topic/number-theory?page=49",
-    sourceSnapshotSha256: "c409edb003c79961dc59c3c2b4acee1dd02c4a5da77c971ea5ff57a9d72bffdf",
-    targetUrl: "https://www.math.ubc.ca/profiles/severin-schraven",
-    anchorText: "https://www.math.ubc.ca/profiles/severin-schraven",
-    labelText: "Speaker Link:",
-    labelClass: "label-inline",
-  },
-];
+const reviewedUnavailableLinks: readonly ReviewedUnavailableLink[] = Object.freeze(
+  JSON.parse(readFileSync(new URL("./reviewed-unavailable-links.json", import.meta.url), "utf8")),
+);
 
 const snapshotDigest = (observation: Observation) =>
   createHash("sha256").update(JSON.stringify(observation.snapshot)).digest("hex");
