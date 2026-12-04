@@ -1,6 +1,9 @@
 import type { CheerioAPI } from "cheerio";
+import { declaredHosts } from "./declared-hosts.ts";
 
-/** Recognize The Events Calendar controls using the caller's strict machine-link candidate validation. */
+const REVIEWED = declaredHosts(new URL("./reviewed-calendars.json", import.meta.url), "theEventsCalendar");
+
+/** Recognize The Events Calendar controls on reviewed hosts using the caller's strict machine-link candidate validation. */
 export function reviewedCalendarLinks(
   $: CheerioAPI,
   hostname: string,
@@ -8,12 +11,19 @@ export function reviewedCalendarLinks(
   candidate: (value: string | undefined) => string | null,
 ): Set<string> {
   const result = new Set<string>();
-  if (source.origin === `https://${hostname}` && !source.search && !source.hash) {
+  if (REVIEWED.has(hostname) && source.origin === `https://${hostname}` && !source.search && !source.hash) {
     $("a[href]").each((_, node) => {
       const link = $(node);
       const url = candidate(link.attr("href"));
       if (!url) return;
-      const path = new URL(url).pathname;
+      const target = new URL(url);
+      if (
+        target.hostname !== hostname &&
+        target.hostname !== hostname.replace(/^www\./, "") &&
+        target.hostname !== `www.${hostname}`
+      )
+        return;
+      const path = target.pathname;
       if (!path.startsWith("/events-calendar/")) return;
       const classes = (link.attr("class") ?? "").split(/\s+/);
       const calendarView = link.attr("data-js") === "tribe-events-view-link";

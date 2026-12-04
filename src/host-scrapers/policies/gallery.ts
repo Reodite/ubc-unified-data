@@ -1,21 +1,13 @@
-import { readFileSync } from "node:fs";
 import { load } from "cheerio";
 import type { Observation } from "../../host-crawl/contracts.ts";
 import { htmlBaseUrl } from "../../host-crawl/html-base.ts";
-import { inventoryUrl, normalizeHost } from "../../host-crawl/urls.ts";
+import { inventoryUrl } from "../../host-crawl/urls.ts";
+import { declaredHosts } from "./declared-hosts.ts";
 
-function declaredHosts(key: string): ReadonlySet<string> {
-  const raw: unknown = JSON.parse(readFileSync(new URL("./reviewed-galleries.json", import.meta.url), "utf8"));
-  if (!raw || typeof raw !== "object" || Array.isArray(raw)) throw new Error("Invalid gallery declarations");
-  const values = (raw as Record<string, unknown>)[key];
-  if (!Array.isArray(values) || values.some((value) => typeof value !== "string" || normalizeHost(value) !== value))
-    throw new Error(`Invalid gallery declaration: ${key}`);
-  return new Set(values as string[]);
-}
-
-const WORDPRESS_ATTACHMENT = declaredHosts("wordpressAttachment");
-const DEFINITION_LIST = declaredHosts("definitionList");
-const ATTACHMENT_NAVIGATION = declaredHosts("attachmentNavigation");
+const declarations = new URL("./reviewed-galleries.json", import.meta.url);
+const WORDPRESS_ATTACHMENT = declaredHosts(declarations, "wordpressAttachment");
+const DEFINITION_LIST = declaredHosts(declarations, "definitionList");
+const ATTACHMENT_NAVIGATION = declaredHosts(declarations, "attachmentNavigation");
 
 export function reviewedGalleryAttachments(observation: Observation, hostname: string): Set<string> {
   const links = new Set<string>();
