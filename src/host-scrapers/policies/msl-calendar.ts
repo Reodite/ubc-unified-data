@@ -1,14 +1,14 @@
 import type { CheerioAPI } from "cheerio";
 
-/** Recognize MSL calendar controls using the caller's strict machine-link candidate validation. */
-export function reviewedMslCalendarLinks(
+/** Recognize The Events Calendar controls using the caller's strict machine-link candidate validation. */
+export function reviewedCalendarLinks(
   $: CheerioAPI,
   hostname: string,
   source: URL,
   candidate: (value: string | undefined) => string | null,
 ): Set<string> {
   const result = new Set<string>();
-  if (hostname === "www.msl.ubc.ca" && source.origin === `https://${hostname}` && !source.search && !source.hash) {
+  if (source.origin === `https://${hostname}` && !source.search && !source.hash) {
     $("a[href]").each((_, node) => {
       const link = $(node);
       const url = candidate(link.attr("href"));

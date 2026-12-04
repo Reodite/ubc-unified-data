@@ -1,5 +1,5 @@
 import { load } from "cheerio";
-import { reviewedMslCalendarLinks } from "../host-scrapers/policies/msl-calendar.ts";
+import { reviewedCalendarLinks } from "../host-scrapers/policies/msl-calendar.ts";
 import { htmlBaseUrl } from "./html-base.ts";
 import { inventoryUrl, pageExclusion } from "./urls.ts";
 
@@ -127,7 +127,7 @@ export function discoverMachineLinks(html: string, hostname: string, sourceUrl: 
     if (pathname === `${prefix}${endpoint}` && candidate(form.attr("data-action")) === source.href) result.add(url);
   });
   const source = new URL(sourceUrl);
-  for (const url of reviewedMslCalendarLinks($, hostname, source, candidate)) result.add(url);
+  for (const url of reviewedCalendarLinks($, hostname, source, candidate)) result.add(url);
   const user = /^\/Special:Contributions\/([A-Za-z0-9_]+(?:[.-][A-Za-z0-9_]+)*)$/.exec(source.pathname)?.[1];
   if (source.origin === `https://${hostname}` && !source.search && !source.hash && user) {
     const target = `/index.php?title=Special:Log/block&page=User%3A${user}`;

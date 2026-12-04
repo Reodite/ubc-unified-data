@@ -6,7 +6,6 @@ import { normalizedText as text } from "../../scraping/html.ts";
 export function isReviewedEmptyImageAttachment($: CheerioAPI, hostname: string, snapshot: Snapshot): boolean {
   const photo = $(".entry-content p.attachment-image img[src]");
   return Boolean(
-    hostname === "smp.med.ubc.ca" &&
     snapshot.requested_url === snapshot.url &&
     $("body").is(".singular-attachment.attachment-image") &&
     $(".entry-content").length === 1 &&
