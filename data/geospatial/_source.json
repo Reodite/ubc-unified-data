@@ -11,12 +11,27 @@
     {
       "repository": "https://github.com/UBCGeodata/ubcv-parking",
       "branch": "master",
-      "commit": "345c5736efecec476f804913d14691da8f801ccb",
-      "commit_date": "2026-08-04T23:34:24Z",
+      "commit": "b24a0bdc27a04981371110aa55be7276da755c47",
+      "commit_date": "2026-10-19T18:43:44Z",
       "mounted_at": "ubcv/parking",
       "files": 4
     }
   ],
-  "retrieved_at": "2026-08-11T07:53:58Z",
-  "corrections": {}
+  "retrieved_at": "2026-11-29T01:33:14Z",
+  "corrections": {},
+  "building_name_migrations": {
+    "source_commit": "885732d332a20a59143f655c83fb15e1367ebe4d",
+    "values": {
+      "VBL10442": {
+        "name": "MacIsaac Health Building",
+        "code": "MIHB",
+        "shortName": "MacIsaac Health",
+        "aliases": [
+          "Gateway Health Building",
+          "GWHB",
+          "Gateway Health"
+        ]
+      }
+    }
+  }
 }

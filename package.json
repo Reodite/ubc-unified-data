@@ -9,6 +9,7 @@
   },
   "scripts": {
     "update": "tsx src/update.ts",
+    "derive:building-migrations": "tsx src/derive-building-migrations.ts",
     "collect:prose": "tsx src/collect-prose.ts",
     "collect:host": "tsx src/collect-host.ts",
     "migrate:host": "tsx src/migrate-host.ts",
