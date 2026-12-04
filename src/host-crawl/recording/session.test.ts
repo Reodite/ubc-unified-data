@@ -2,8 +2,8 @@ import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import type { ProducerContext } from "../contracts.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { HostRecording } from "./session.ts";
 
 const producer: ProducerContext = {

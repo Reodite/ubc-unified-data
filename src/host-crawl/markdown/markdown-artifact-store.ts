@@ -18,8 +18,8 @@ import { createRequire } from "node:module";
 import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual, TextDecoder } from "node:util";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import type { ProducerContext } from "../contracts.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { assertSameProducer, captureProducer } from "../publication/provenance.ts";
 import { inspectMarkdownElf, type MarkdownElf } from "./markdown-elf.ts";
 import {

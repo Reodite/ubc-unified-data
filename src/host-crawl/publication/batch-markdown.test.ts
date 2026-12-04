@@ -3,10 +3,10 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { deriveCollectionInputDigest } from "../collection/inputs.ts";
-import { DEFAULT_EXTERNAL_ROOT, EXTERNAL_BOUNDARY } from "../collection/paths.ts";
 import type { Observation, ProducerContext, SavedUrl } from "../contracts.ts";
 import { sha256 } from "../document-format.ts";
 import { createGenericScraper } from "../hosts/generic.ts";
+import { DEFAULT_EXTERNAL_ROOT, EXTERNAL_BOUNDARY } from "../paths.ts";
 import { HostBatch } from "./batch.ts";
 
 const hostname = "manufacturing.engineering.ubc.ca";

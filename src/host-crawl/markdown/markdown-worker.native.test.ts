@@ -759,7 +759,7 @@ await runMarkdownWorker();
 
   it("refuses a caught load failure even after a valid response was written", async () => {
     const f = await fixture("late-load-failure", {
-      "/app/markdown-worker.mjs": `${worker}try { await import("../leaf.json"); } catch {}\n`,
+      "/app/markdown-worker.mjs": `${worker}try { await import("./leaf.json"); } catch {}\n`,
       "/app/leaf.json": "{}",
     });
     const result = await run(f, wire());
@@ -785,7 +785,7 @@ await runMarkdownWorker();
 
   it("allows CJS and ESM same-package imports and repeated cache hits", async () => {
     const f = await fixture("cache-success", {
-      "/app/markdown-worker.mjs": `${noFetch}${worker}const a = await import("../leaf.cjs"); const b = await import("../leaf.cjs"); const c = await import("../leaf.mjs"); const d = await import("../leaf.mjs"); const json = await import("../leaf.json", { with: { type: 'json' } }); if (a !== b || c !== d || a.default !== 7 || c.default !== 9 || json.default.value !== 11) throw new Error('fixture');\n`,
+      "/app/markdown-worker.mjs": `${noFetch}${worker}const a = await import("./leaf.cjs"); const b = await import("./leaf.cjs"); const c = await import("./leaf.mjs"); const d = await import("./leaf.mjs"); const json = await import("./leaf.json", { with: { type: 'json' } }); if (a !== b || c !== d || a.default !== 7 || c.default !== 9 || json.default.value !== 11) throw new Error('fixture');\n`,
       "/app/leaf.cjs": "module.exports = require('./value.cjs') + require('./value.cjs');\n",
       "/app/value.cjs": "module.exports = 3.5;\n",
       "/app/leaf.mjs": "export default 9;\n",
@@ -798,7 +798,7 @@ await runMarkdownWorker();
     "keeps caught CommonJS refusal sticky: %s",
     async (operation) => {
       const f = await fixture("caught-cjs", {
-        "/app/markdown-worker.mjs": `${worker}await import("../caught.cjs");\n`,
+        "/app/markdown-worker.mjs": `${worker}await import("./caught.cjs");\n`,
         "/app/caught.cjs": `try { ${operation}; } catch {} module.exports = 1;\n`,
       });
       const result = await run(f, wire());

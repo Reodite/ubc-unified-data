@@ -6,7 +6,7 @@ import { DatabaseSync } from "node:sqlite";
 import { pathToFileURL } from "node:url";
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { ROOT } from "../../core/output.ts";
-import { DEFAULT_EXTERNAL_ROOT } from "./paths.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import type { HostWorkClaim, HostWorkQueue } from "./work-queue.ts";
 
 let root: string;
@@ -30,7 +30,7 @@ beforeAll(async () => {
     "core/response.ts",
     "core/serialization.ts",
     "prose/client.ts",
-    "host-crawl/collection/paths.ts",
+    "host-crawl/paths.ts",
     "host-crawl/urls.ts",
     "host-crawl/collection/work-queue.ts",
   ]) {

@@ -2,7 +2,7 @@ import { mkdtemp, readdir, rm, stat } from "node:fs/promises";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { ROOT } from "../core/output.ts";
-import { EXTERNAL_BOUNDARY } from "../host-crawl/collection/paths.ts";
+import { EXTERNAL_BOUNDARY } from "../host-crawl/paths.ts";
 import { ProseClient, publicUbcUrl } from "./client.ts";
 
 const temporary: string[] = [];

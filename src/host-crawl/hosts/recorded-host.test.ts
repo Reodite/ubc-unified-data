@@ -3,9 +3,9 @@ import { join } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { deriveCollectionInputDigest } from "../collection/inputs.ts";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import type { ProducerContext } from "../contracts.ts";
 import { sha256 } from "../document-format.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { createGenericScraper } from "./generic.ts";
 import { collectRecordedSession, openRecordedHost } from "./recorded-host.ts";
 

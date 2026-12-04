@@ -2,7 +2,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { ROOT } from "../core/output.ts";
-import { DEFAULT_EXTERNAL_ROOT } from "../host-crawl/collection/paths.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../host-crawl/paths.ts";
 import { migratePublishedHost } from "../host-crawl/publication/migration.ts";
 import { registeredHostnames } from "../host-crawl/registry.ts";
 

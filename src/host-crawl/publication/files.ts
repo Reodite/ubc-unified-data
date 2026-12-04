@@ -2,8 +2,8 @@ import { constants } from "node:fs";
 import { mkdir, open, readdir, rename } from "node:fs/promises";
 import { dirname, isAbsolute, join, relative, resolve } from "node:path";
 import { DatabaseSync } from "node:sqlite";
-import { EXTERNAL_BOUNDARY } from "../collection/paths.ts";
 import { sha256 } from "../document-format.ts";
+import { EXTERNAL_BOUNDARY } from "../paths.ts";
 import { assertNoSymlinkPath, maybeLstat, readRegularFile, requireDirectory } from "../validation/public-validation.ts";
 import type { DirectoryReceipt, FileReceipt } from "./journal.ts";
 

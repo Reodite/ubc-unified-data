@@ -6,15 +6,15 @@ import { DatabaseSync } from "node:sqlite";
 import { USER_AGENT } from "../../core/http.ts";
 import { readResponseBytes, RETRYABLE_HTTP_STATUSES as retryable } from "../../core/response.ts";
 import { publicUbcUrl } from "../../prose/client.ts";
-import { assertExternalPath } from "../collection/paths.ts";
-import { decodeRecordedText } from "../collection/text-decoding.ts";
 import { DocumentPolicyError, NonTextMediaError, type Observation, type Snapshot } from "../contracts.ts";
 import { RecordingError, savedRequestFailure } from "../errors.ts";
+import { assertExternalPath } from "../paths.ts";
 import { hostUrl, normalizeHost } from "../urls.ts";
 import { readRegularFile } from "../validation/public-validation.ts";
 import type { AcquisitionBudgetGrant, RecordingOptions } from "./model.ts";
 import { durableObject, RecordedObjects } from "./objects.ts";
 import { matchesTransportFailure, RecordingRecovery, transientTransportFailure } from "./recovery.ts";
+import { decodeRecordedText } from "./text-decoding.ts";
 
 const parser = createRequire(import.meta.url)("robots-parser") as (
   url: string,

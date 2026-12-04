@@ -2,8 +2,8 @@ import { randomUUID } from "node:crypto";
 import { chmodSync, closeSync, lstatSync, mkdirSync, openSync } from "node:fs";
 import { dirname } from "node:path";
 import { DatabaseSync } from "node:sqlite";
+import { assertExternalPath } from "../paths.ts";
 import { normalizeHost } from "../urls.ts";
-import { assertExternalPath } from "./paths.ts";
 
 export const HOST_WORKERS = ["w1", "w2", "w3", "w4", "w5"] as const;
 export type HostWorker = (typeof HOST_WORKERS)[number];

@@ -1,9 +1,9 @@
 import { mkdir, mkdtemp, readFile, rename, rm, symlink, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { EXTERNAL_BOUNDARY } from "../collection/paths.ts";
 import type { CompletedHost, SearchDocument } from "../contracts.ts";
 import { documentFilename, formatDocument, parseDocument, sha256 } from "../document-format.ts";
+import { EXTERNAL_BOUNDARY } from "../paths.ts";
 import { formatHostList, hostDocumentRoots, validatePublishedHosts } from "../validation/public-validation.ts";
 import {
   assertAdmittedHostname,

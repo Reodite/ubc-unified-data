@@ -2,7 +2,6 @@ import { execFileSync } from "node:child_process";
 import { writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { DOCUMENT_CATEGORIES } from "../categories.ts";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import type { HostWorkQueue, HostWorkRecord } from "../collection/work-queue.ts";
 import { documentFilename, sha256 } from "../document-format.ts";
 import {
@@ -16,6 +15,7 @@ import {
   saveFirstRoutingPolicy,
   type HostRoutingPolicy,
 } from "../hosts/category-routing.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { declaredHostnames, parseGenericHostnames } from "../registry.ts";
 import { assertSingleHostChange, type ChangedFile } from "../validation/change-validation.ts";
 import { hostDocumentRoots, readRegularFile } from "../validation/public-validation.ts";

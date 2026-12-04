@@ -19,7 +19,7 @@ import { dirname, join } from "node:path";
 import { PassThrough } from "node:stream";
 import { fileURLToPath } from "node:url";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT, EXTERNAL_BOUNDARY } from "../collection/paths.ts";
+import { DEFAULT_EXTERNAL_ROOT, EXTERNAL_BOUNDARY } from "../paths.ts";
 import { loadCachedPdfProfile } from "./pdf-profile-cache.ts";
 import { PDF_EXECUTABLES, requirePdfProfile } from "./pdf-profile.ts";
 

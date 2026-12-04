@@ -1,9 +1,9 @@
 import { mkdir, mkdtemp, readFile, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import type { ProducerContext } from "../contracts.ts";
 import { createGenericScraper } from "../hosts/generic.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { HostRecording } from "./session.ts";
 
 const host = "ccli.ubc.ca";

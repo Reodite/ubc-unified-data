@@ -4,7 +4,7 @@ import { link, lstat, mkdir, open, readdir, readlink, realpath, stat, unlink } f
 import { isAbsolute, join, relative, resolve } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { setTimeout as delay } from "node:timers/promises";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { assertNoSymlinkPath } from "../validation/public-validation.ts";
 import type { PdfProfile, PdfResource } from "./pdf-profile.ts";
 

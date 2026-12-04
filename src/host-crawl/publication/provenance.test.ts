@@ -2,7 +2,7 @@ import { execFileSync } from "node:child_process";
 import { mkdir, mkdtemp, open, readdir, readFile, rm, symlink, utimes, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { assertExternalPath, EXTERNAL_BOUNDARY } from "../collection/paths.ts";
+import { assertExternalPath, EXTERNAL_BOUNDARY } from "../paths.ts";
 import { assertSameProducer, captureProducer } from "./provenance.ts";
 
 vi.mock("node:fs/promises", async (original) => {

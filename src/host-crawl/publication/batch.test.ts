@@ -4,11 +4,11 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 import { deriveCollectionInputDigest } from "../collection/inputs.ts";
-import { DEFAULT_EXTERNAL_ROOT, EXTERNAL_BOUNDARY } from "../collection/paths.ts";
 import type { CompletedHost, ProducerContext, SearchDocument } from "../contracts.ts";
 import { sha256 } from "../document-format.ts";
 import { formatRoutingPolicy, routingPolicyRelativePath, type HostRoutingPolicy } from "../hosts/category-routing.ts";
 import { verifyReadyHost } from "../hosts/ready-host.ts";
+import { DEFAULT_EXTERNAL_ROOT, EXTERNAL_BOUNDARY } from "../paths.ts";
 import { HostBatch } from "./batch.ts";
 
 const mocks = vi.hoisted(() => ({ git: vi.fn(), producer: vi.fn(), seal: vi.fn(), historical: vi.fn() }));

@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { constants, type Stats } from "node:fs";
 import { lstat, mkdir, mkdtemp, open, readdir, readlink, realpath, rm, stat, writeFile } from "node:fs/promises";
 import { isAbsolute, join, relative, resolve } from "node:path";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { assertNoSymlinkPath } from "../validation/public-validation.ts";
 
 export const PDF_EXECUTABLES = Object.freeze({

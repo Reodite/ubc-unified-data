@@ -2,7 +2,6 @@ import { mkdir } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { load } from "cheerio";
 import { ROOT } from "../../core/output.ts";
-import { assertExternalPath } from "../collection/paths.ts";
 import { HostWorkQueue, type HostWorkRecord } from "../collection/work-queue.ts";
 import { sha256 } from "../document-format.ts";
 import {
@@ -15,6 +14,7 @@ import { cheapGuardCompletedHost, createGenericScraper } from "../hosts/generic.
 import { currentUnavailableHosts } from "../hosts/host-dispositions.ts";
 import { verifyReadyHost } from "../hosts/ready-host.ts";
 import { collectRecordedSession, openRecordedHost } from "../hosts/recorded-host.ts";
+import { assertExternalPath } from "../paths.ts";
 import { normalizeHost } from "../urls.ts";
 import type { HostBatchConfig, ReadyHostV1 } from "./batch-model.ts";
 import { BatchPublisher } from "./batch-publication.ts";

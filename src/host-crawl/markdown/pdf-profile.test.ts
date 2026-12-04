@@ -3,7 +3,7 @@ import { EventEmitter } from "node:events";
 import { open, rm, writeFile } from "node:fs/promises";
 import { PassThrough } from "node:stream";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import {
   assertPdfProfile,
   capturePdfProfile,

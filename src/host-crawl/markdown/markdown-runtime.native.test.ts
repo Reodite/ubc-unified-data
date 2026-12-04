@@ -2,7 +2,7 @@ import { spawn } from "node:child_process";
 import { chmodSync, constants } from "node:fs";
 import { mkdir, open, readdir, readlink, rm, writeFile } from "node:fs/promises";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import {
   captureMarkdownArtifactCandidate,
   disposeMarkdownArtifactCandidate,

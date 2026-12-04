@@ -5,7 +5,7 @@ import { mkdir, mkdtemp, readFile, rm, symlink, truncate, writeFile, type FileHa
 import { join } from "node:path";
 import { promisify } from "node:util";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import {
   captureStageTopology,
   cleanupState,

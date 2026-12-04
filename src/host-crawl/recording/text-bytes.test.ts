@@ -3,8 +3,8 @@ import { link, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from "node:fs/
 import { join } from "node:path";
 import { DatabaseSync, type SQLInputValue } from "node:sqlite";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import type { ProducerContext, Snapshot } from "../contracts.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { HostRecording, type RecordingOptions } from "./session.ts";
 
 const root = DEFAULT_EXTERNAL_ROOT;

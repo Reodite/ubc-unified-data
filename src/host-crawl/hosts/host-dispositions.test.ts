@@ -3,8 +3,8 @@ import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import { HostWorkQueue } from "../collection/work-queue.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { currentUnavailableHosts, HostDispositionLedger } from "./host-dispositions.ts";
 
 let root: string;

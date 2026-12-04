@@ -1,10 +1,10 @@
 import { join } from "node:path";
 import { assertCollectedInput, deriveCollectionInputDigest } from "../collection/inputs.ts";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import type { HostWorkRecord } from "../collection/work-queue.ts";
 import { digest, exactObject, sha256 } from "../document-format.ts";
 import { withMarkdownCollectionRuntime } from "../markdown/markdown-collection-runtime.ts";
 import { loadCachedPdfProfile } from "../markdown/pdf-profile-cache.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import type { HostBatchConfig, ReadyHost } from "../publication/batch-model.ts";
 import { verifyHistoricalReady } from "../publication/historical-output.ts";
 import { LARGE_PRIVATE_FILE } from "../publication/private-files.ts";

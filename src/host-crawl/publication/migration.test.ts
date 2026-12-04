@@ -1,10 +1,10 @@
 import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { EXTERNAL_BOUNDARY } from "../collection/paths.ts";
 import type { SearchDocument, VettedHost } from "../contracts.ts";
 import { documentFilename, formatDocument, parseDocument, sha256 } from "../document-format.ts";
 import { saveFirstRoutingPolicy, type HostRoutingPolicy } from "../hosts/category-routing.ts";
+import { EXTERNAL_BOUNDARY } from "../paths.ts";
 import { formatHostList, hostDocumentRoots, validatePublishedHosts } from "../validation/public-validation.ts";
 import { migratePublishedHost } from "./migration.ts";
 

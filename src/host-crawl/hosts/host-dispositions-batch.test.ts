@@ -2,7 +2,7 @@ import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 import { ROOT } from "../../core/output.ts";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { HostBatch } from "../publication/batch.ts";
 
 vi.mock("./host-dispositions.ts", () => ({ currentUnavailableHosts: () => new Set(["unavailable.ubc.ca"]) }));

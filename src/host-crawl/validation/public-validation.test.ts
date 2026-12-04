@@ -3,9 +3,9 @@ import { once } from "node:events";
 import { lstat, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { afterAll, afterEach, beforeAll, describe, expect, it } from "vitest";
-import { assertExternalPath, EXTERNAL_BOUNDARY } from "../collection/paths.ts";
 import type { SearchDocument, VettedHost } from "../contracts.ts";
 import { documentFilename, formatDocument, sha256 } from "../document-format.ts";
+import { assertExternalPath, EXTERNAL_BOUNDARY } from "../paths.ts";
 import { formatHostList, validatePublishedHosts } from "./public-validation.ts";
 
 const roots: string[] = [];

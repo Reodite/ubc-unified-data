@@ -1,9 +1,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, relative } from "node:path";
-import { assertExternalPath } from "../collection/paths.ts";
 import type { CompletedHost, SearchDocument } from "../contracts.ts";
 import { documentFilename, formatDocument, parseDocument, sha256 } from "../document-format.ts";
 import { loadRoutingPolicy, REJECTED_HOSTS, routeCompletedHost, routingPolicyPath } from "../hosts/category-routing.ts";
+import { assertExternalPath } from "../paths.ts";
 import { hostDocumentRoots, readRegularFile, validatePublishedHosts } from "../validation/public-validation.ts";
 import { assertSameProducer, captureProducer } from "./provenance.ts";
 import { publishCompletedHost, withdrawPublishedHost } from "./publication.ts";

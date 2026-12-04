@@ -19,9 +19,9 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { DOCUMENT_CATEGORIES, type DocumentCategory } from "../categories.ts";
-import { assertExternalPath, EXTERNAL_BOUNDARY } from "../collection/paths.ts";
 import type { CompletedHost, SearchDocument } from "../contracts.ts";
 import { documentFilename, formatDocument, parseDocument, sha256 } from "../document-format.ts";
+import { assertExternalPath, EXTERNAL_BOUNDARY } from "../paths.ts";
 import { formatHostList, hostDocumentRoots, validatePublishedHosts } from "../validation/public-validation.ts";
 import {
   publishCompletedHost,

@@ -3,8 +3,8 @@ import { chmodSync, closeSync, constants, lstatSync, mkdirSync, openSync, realpa
 import { open, rename, unlink } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { DatabaseSync } from "node:sqlite";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import { exactObject, sha256 } from "../document-format.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { normalizeHost } from "../urls.ts";
 import { readRegularFile } from "../validation/public-validation.ts";
 

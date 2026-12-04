@@ -2,10 +2,10 @@ import { chmod, lstat, mkdir, mkdtemp, readdir, readFile, rm, symlink, writeFile
 import { join } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { afterAll, afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
 import type { CompletedHost, Observation, SearchDocument } from "../contracts.ts";
 import { formatDocument, sha256 } from "../document-format.ts";
 import { verifyReadyHost, type ReadyHostContext } from "../hosts/ready-host.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { HostRecording } from "../recording/session.ts";
 import type { HostBatchConfig } from "./batch-model.ts";
 import { verifyHistoricalReady, type VerifyHistoricalReadyOptions } from "./historical-output.ts";

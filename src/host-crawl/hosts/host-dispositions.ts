@@ -4,7 +4,7 @@ import { createRequire } from "node:module";
 import { join, relative } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { ROOT } from "../../core/output.ts";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import { normalizeHost } from "../urls.ts";
 
 const parser = createRequire(import.meta.url)("robots-parser") as (

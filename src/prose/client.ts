@@ -4,7 +4,7 @@ import { createRequire } from "node:module";
 import path from "node:path";
 import { USER_AGENT } from "../core/http.ts";
 import { readResponseBytes, RETRYABLE_HTTP_STATUSES } from "../core/response.ts";
-import { assertExternalPath } from "../host-crawl/collection/paths.ts";
+import { assertExternalPath } from "../host-crawl/paths.ts";
 
 interface RobotsRules {
   isDisallowed(url: string, agent: string): boolean | undefined;

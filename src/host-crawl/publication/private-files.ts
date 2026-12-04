@@ -1,5 +1,5 @@
 import { rename, writeFile } from "node:fs/promises";
-import { assertExternalPath } from "../collection/paths.ts";
+import { assertExternalPath } from "../paths.ts";
 import { readRegularFile } from "../validation/public-validation.ts";
 
 export const LARGE_PRIVATE_FILE = 256 * 1024 * 1024;

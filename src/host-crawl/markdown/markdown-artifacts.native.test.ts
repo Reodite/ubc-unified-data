@@ -3,7 +3,7 @@ import { chmodSync, closeSync, fstatSync } from "node:fs";
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../collection/paths.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import {
   captureMarkdownArtifactCandidate,
   disposeMarkdownArtifactCandidate,
