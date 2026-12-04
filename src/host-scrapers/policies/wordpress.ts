@@ -31,6 +31,8 @@ interface TypeExpectation {
   hasArchive: string | boolean;
   /** Defaults to the type key; WordPress core pages expose "pages". */
   restBase?: string;
+  /** Whether the CMS advertises a public GET route for this type. */
+  route?: "required" | "forbidden";
 }
 
 interface RecordDeclaration {
@@ -46,6 +48,7 @@ interface OmitDeclaration {
   type: string;
   url: string;
   title: string;
+  modified: string;
   requires: number;
 }
 
@@ -58,7 +61,10 @@ interface HostPolicy {
 
 interface PolicyFile {
   hosts: Record<string, HostPolicy>;
-  recurringEvents?: { hosts: string[]; type: { name: string; slug: string; hasArchive: string } };
+  recurringEvents?: {
+    hosts: string[];
+    type: { name: string; slug: string; hasArchive: string; restBase: string };
+  };
 }
 
 interface PolicyEvidence {
@@ -111,6 +117,13 @@ function expectations(value: unknown): Record<string, TypeExpectation> {
       name: text(entry.name, `type expectation ${key} name`),
       hasArchive: entry.hasArchive,
       ...(entry.restBase === undefined ? {} : { restBase: text(entry.restBase, `type expectation ${key} rest base`) }),
+      ...(entry.route === undefined
+        ? {}
+        : entry.route === "required" || entry.route === "forbidden"
+          ? { route: entry.route }
+          : (() => {
+              throw new Error(`Invalid type expectation ${key} route`);
+            })()),
     };
   }
   return result;
@@ -152,6 +165,7 @@ function omissions(value: unknown): OmitDeclaration[] {
       type: text(entry.type, "omission type"),
       url: text(entry.url, "omission URL"),
       title: text(entry.title, "omission title"),
+      modified: text(entry.modified, "omission modification"),
       requires,
     };
   });
@@ -183,6 +197,7 @@ export function loadWordpressPolicyFile(bytes: Uint8Array): PolicyFile {
         name: text(type.name, "recurring event name"),
         slug: text(type.slug, "recurring event slug"),
         hasArchive: text(type.hasArchive, "recurring event archive"),
+        restBase: text(type.restBase, "recurring event rest base"),
       },
     };
   }
@@ -229,17 +244,21 @@ export function createWordpressDiscoveryPolicy(
   { types, routes, object, link, routeUrl }: PolicyEvidence,
 ): WordpressDiscoveryPolicy {
   const declared = POLICY.hosts[hostname] ?? {};
+  // Witnesses span every type collection so an omit prerequisite can come from another type.
   const observed = new Set<number>();
 
   return {
     isNonDocumentType(key) {
       if (NON_DOCUMENT_TYPES.has(key)) return true;
       const expected = declared.nonDocumentTypes?.[key];
-      if (!expected || Object.hasOwn(routes, `/wp/v2/${key}`) === false) return false;
+      if (!expected) return false;
+      const hasRoute = Object.hasOwn(routes, `/wp/v2/${key}`);
+      if (expected.route === "forbidden" ? hasRoute : !hasRoute) return false;
       const definition = object(types[key]);
       assertTypeExpectation(key, definition, expected);
       const endpoint = `https://${hostname}/wp-json/wp/v2/${key}`;
-      if (link(definition, "wp:items") !== endpoint || routeUrl(`/wp/v2/${key}`) !== endpoint)
+      if (link(definition, "wp:items") !== endpoint) throw new Error(`Reviewed CMS type links changed: ${key}`);
+      if (expected.route === "required" && routeUrl(`/wp/v2/${key}`) !== endpoint)
         throw new Error(`Reviewed CMS type links changed: ${key}`);
       return true;
     },
@@ -260,8 +279,8 @@ export function createWordpressDiscoveryPolicy(
         definition.name === recurring.type.name &&
         definition.has_archive === recurring.type.hasArchive &&
         namespace === "wp/v2" &&
-        restBase === type &&
-        collection === `https://${hostname}/wp-json/wp/v2/${type}`,
+        restBase === recurring.type.restBase &&
+        collection === `https://${hostname}/wp-json/wp/v2/${recurring.type.restBase}`,
       );
       return {
         allowIdenticalRecurrences,
@@ -271,6 +290,7 @@ export function createWordpressDiscoveryPolicy(
               omission.id === id &&
               omission.type === type &&
               row.link === omission.url &&
+              row.modified_gmt === omission.modified &&
               object(row.title).rendered === omission.title &&
               observed.has(omission.requires)
             )

@@ -2,17 +2,17 @@
   "hosts": {
     "www.bioteach.ubc.ca": {
       "nonDocumentTypes": {
-        "jp_pay_order": { "name": "Order", "hasArchive": false }
+        "jp_pay_order": { "name": "Order", "hasArchive": false, "route": "required" }
       }
     },
     "ires.ubc.ca": {
       "nonDocumentTypes": {
-        "wpa-helper": { "name": "WordPress Archives Blocks", "hasArchive": false }
+        "wpa-helper": { "name": "WordPress Archives Blocks", "hasArchive": false, "route": "forbidden" }
       }
     },
     "korean.arts.ubc.ca": {
       "nonDocumentTypes": {
-        "ubcvrpress": { "name": "Tours", "hasArchive": false }
+        "ubcvrpress": { "name": "Tours", "hasArchive": false, "route": "forbidden" }
       }
     },
     "www.advancinghealth.ubc.ca": {
@@ -109,6 +109,7 @@
           "type": "post",
           "url": "https://orthopaedics.med.ubc.ca/",
           "title": "",
+          "modified": "-0001-11-30T07:00:00",
           "requires": 133
         }
       ]
@@ -125,6 +126,6 @@
       "sppga.ubc.ca",
       "theatrefilm.ubc.ca"
     ],
-    "type": { "name": "Events", "slug": "event", "hasArchive": "events/event" }
+    "type": { "name": "Events", "slug": "event", "hasArchive": "events/event", "restBase": "events" }
   }
 }
