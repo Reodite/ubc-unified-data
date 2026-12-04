@@ -7,7 +7,7 @@ import { deriveCollectionInputDigest } from "../collection/inputs.ts";
 import { DEFAULT_EXTERNAL_ROOT, EXTERNAL_BOUNDARY } from "../collection/paths.ts";
 import type { CompletedHost, ProducerContext, SearchDocument } from "../contracts.ts";
 import { sha256 } from "../document-format.ts";
-import { formatRoutingPolicy, type HostRoutingPolicy } from "../hosts/category-routing.ts";
+import { formatRoutingPolicy, routingPolicyRelativePath, type HostRoutingPolicy } from "../hosts/category-routing.ts";
 import { verifyReadyHost } from "../hosts/ready-host.ts";
 import { HostBatch } from "./batch.ts";
 
@@ -38,9 +38,9 @@ async function fixture() {
   const main = "b".repeat(40);
   const hostname = `batch-${id}.ubc.ca`;
   await mkdir(join(directory, "state"), { recursive: true });
-  await mkdir(join(repositoryRoot, "src/host-scrapers"), { recursive: true });
+  await mkdir(join(repositoryRoot, "src/host-scrapers/declarations"), { recursive: true });
   await mkdir(join(repositoryRoot, ".git"), { recursive: true });
-  await writeFile(join(repositoryRoot, "src/host-scrapers/generic-hosts.json"), "[]\n");
+  await writeFile(join(repositoryRoot, "src/host-scrapers/declarations/generic-hosts.json"), "[]\n");
   await writeFile(
     join(directory, "config.json"),
     JSON.stringify({ repositoryRoot, producerRoot, producer, baseline, main, bootstrapFiles: {} }),
@@ -298,9 +298,9 @@ describe("five-worker batch handoff", () => {
         if (args[0] === "ls-files" || args[0] === "status") return Buffer.alloc(0);
         if (args[0] === "add") {
           staged = [
-            "src/host-scrapers/generic-hosts.json",
+            "src/host-scrapers/declarations/generic-hosts.json",
             "data/official-hosts.json",
-            ...(mode === "legacy" ? [] : [`src/host-scrapers/routing/${hostname}.json`]),
+            ...(mode === "legacy" ? [] : [routingPolicyRelativePath(hostname)]),
             ...readdirSync(join(repositoryRoot, documentRoot)).map((name) => `${documentRoot}/${name}`),
           ];
           return Buffer.alloc(0);
@@ -309,7 +309,7 @@ describe("five-worker batch handoff", () => {
           return Buffer.from(
             staged.map((path) => `${path.endsWith("generic-hosts.json") ? "M" : "A"}\0${path}\0`).join(""),
           );
-        if (call === `show ${baseline}:src/host-scrapers/generic-hosts.json`) return Buffer.from("[]\n");
+        if (call === `show ${baseline}:src/host-scrapers/declarations/generic-hosts.json`) return Buffer.from("[]\n");
         if (args[0] === "show" && args[1]!.startsWith(`${tree}:`))
           return readFileSync(join(repositoryRoot, args[1]!.slice(tree.length + 1)));
         if (args[0] === "write-tree") return Buffer.from(tree);

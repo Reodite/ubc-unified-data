@@ -1,6 +1,6 @@
 /** HTML5 named character references: each name (with and without the closing
  * semicolon, as the spec defines them) maps to its replacement character.
- * Used by `htmldoc` to decode entities in page text.
+ * Used by the HTML parser to decode entities in page text.
  */
 const HTML5_ENTITIES: Record<string, string> = {
   AElig: "Æ",

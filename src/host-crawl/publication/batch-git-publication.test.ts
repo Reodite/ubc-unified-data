@@ -74,7 +74,7 @@ function completed(hostname: string): CompletedHost {
 async function fixture() {
   const root = join(EXTERNAL_BOUNDARY, `batch-git-test-${randomUUID()}`);
   const repositoryRoot = join(root, "repository");
-  await mkdir(join(repositoryRoot, "src/host-scrapers"), { recursive: true });
+  await mkdir(join(repositoryRoot, "src/host-scrapers/declarations"), { recursive: true });
   cleanups.push(() => rm(root, { recursive: true, force: true }));
   const git = (args: string[]) => {
     if (["push", "ls-remote", "fetch", "clone"].includes(args[0]!)) throw new Error("External Git forbidden");
@@ -86,7 +86,7 @@ async function fixture() {
   };
   git(["init", "--template=", "-b", "main"]);
   git(["config", "commit.gpgsign", "false"]);
-  await writeFile(join(repositoryRoot, "src/host-scrapers/generic-hosts.json"), "[]\n");
+  await writeFile(join(repositoryRoot, "src/host-scrapers/declarations/generic-hosts.json"), "[]\n");
   git(["add", "."]);
   git(["commit", "-m", "fixture baseline"]);
   const baseline = git(["rev-parse", "HEAD"]).toString().trim();

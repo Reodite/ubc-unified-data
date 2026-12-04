@@ -15,7 +15,7 @@ describe("explicit hostname dispatch", () => {
   it("dispatches declared modules and explicitly declared generic hostnames", () => {
     const declared = declaredHostnames();
     const generic = parseGenericHostnames(
-      readFileSync(new URL("../host-scrapers/generic-hosts.json", import.meta.url)),
+      readFileSync(new URL("../host-scrapers/declarations/generic-hosts.json", import.meta.url)),
     );
     expect(declared).toEqual(["bmlscpathology.med.ubc.ca", "bullyingandharassment.ubc.ca", "coop.ubc.ca"]);
     expect([...declared, ...generic].sort()).toEqual(registeredHostnames());

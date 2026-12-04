@@ -12,6 +12,7 @@ import {
   loadSavedClassifications,
   parseRoutingPolicy,
   routeCompletedHost,
+  routingPolicyRelativePath,
   saveFirstRoutingPolicy,
   type HostRoutingPolicy,
 } from "../hosts/category-routing.ts";
@@ -23,7 +24,7 @@ import { lockGitPublication, saveGitPublication } from "./git-publication-lock.t
 import { isAbsent as absent, readPrivateJson as json, LARGE_PRIVATE_FILE } from "./private-files.ts";
 import { publishCompletedHost } from "./publication.ts";
 
-const GENERIC_LIST = "src/host-scrapers/generic-hosts.json";
+const GENERIC_LIST = "src/host-scrapers/declarations/generic-hosts.json";
 const DECLARED = declaredHostnames();
 
 interface GitReceipt {
@@ -141,7 +142,7 @@ export class BatchPublisher {
       if (!receipt.commit) {
         if (head !== receipt.parent) throw new Error("Publication parent changed");
         const initial = head === config.baseline;
-        const routingPath = `src/host-scrapers/routing/${hostname}.json`;
+        const routingPath = routingPolicyRelativePath(hostname);
         const ownsDocument = (path: string) =>
           [hostname, ...DOCUMENT_CATEGORIES.map((category) => `${category}/${hostname}`)].some((owner) =>
             path.startsWith(`data/documents/${owner}/`),

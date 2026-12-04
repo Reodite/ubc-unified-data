@@ -1,10 +1,7 @@
 import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
-import {
-  discoverReviewedCitationLinks,
-  type CitationWitness,
-} from "../host-scrapers/policies/unavailable-citations.ts";
-import type { Observation, Snapshot } from "./contracts.ts";
+import type { Observation, Snapshot } from "../../host-crawl/contracts.ts";
+import { discoverReviewedCitationLinks, type CitationWitness } from "./unavailable-citations.ts";
 
 const hostname = "www.msl.ubc.ca";
 const sourceUrl = `https://${hostname}/story/`;

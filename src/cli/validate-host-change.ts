@@ -37,7 +37,7 @@ try {
       throw new Error(`Staged/working bytes differ: ${path}`);
     let previousBytes: Buffer | null | undefined;
     if (
-      path === "src/host-scrapers/generic-hosts.json" ||
+      path === "src/host-scrapers/declarations/generic-hosts.json" ||
       path === "data/official-hosts.json" ||
       path.startsWith("data/documents/") ||
       path.startsWith("src/host-scrapers/routing/")
@@ -52,7 +52,7 @@ try {
     registeredHosts: registeredHostnames(),
     ...(mode === "withdraw"
       ? { documentHostnames: [] }
-      : mode === "migrate" || files.some((file) => file.path === "src/host-scrapers/generic-hosts.json")
+      : mode === "migrate" || files.some((file) => file.path === "src/host-scrapers/declarations/generic-hosts.json")
         ? { documentHostnames: [hostname] }
         : {}),
   });

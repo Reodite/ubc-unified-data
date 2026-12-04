@@ -69,7 +69,9 @@ function parseDeclarations(bytes: Uint8Array): Declaration[] {
   });
 }
 
-const declarations = parseDeclarations(readFileSync(new URL("../host-scrapers/hosts.json", import.meta.url)));
+const declarations = parseDeclarations(
+  readFileSync(new URL("../host-scrapers/declarations/hosts.json", import.meta.url)),
+);
 
 function branding(declaration: Declaration): Branding & { homepage: string } {
   return { homepage: `https://${declaration.hostname}/`, ...declaration.branding };
@@ -134,7 +136,7 @@ export function parseGenericHostnames(bytes: Uint8Array): string[] {
   return names as string[];
 }
 const genericHostnames = parseGenericHostnames(
-  readFileSync(new URL("../host-scrapers/generic-hosts.json", import.meta.url)),
+  readFileSync(new URL("../host-scrapers/declarations/generic-hosts.json", import.meta.url)),
 );
 const declared = createRegistry(declarations.map(declaredScraper));
 const registry = createRegistry([...declared.values(), ...genericHostnames.map(createGenericScraper)]);

@@ -23,7 +23,7 @@ function mineSections(html: string): Array<[number, string, string, string[]]> {
   return sections(html).map((section) => [section.level, section.heading, section.text, section.items]);
 }
 
-describe("htmldoc block, section and text extraction", () => {
+describe("HTML document block, section and text extraction", () => {
   for (const [index, input] of fixture.entries()) {
     it(`case ${index}: ${input.input.slice(0, 70)}`, () => {
       expect(mineBlocks(input.input)).toEqual(input.blocks);

@@ -26,7 +26,7 @@ interface CitationDeclarations {
 }
 
 const DECLARATIONS: CitationDeclarations = JSON.parse(
-  readFileSync(new URL("./reviewed-citations.json", import.meta.url), "utf8"),
+  readFileSync(new URL("./declarations/reviewed-citations.json", import.meta.url), "utf8"),
 );
 
 const digest = (observation: Observation) =>

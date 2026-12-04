@@ -1,7 +1,7 @@
 import type { CheerioAPI } from "cheerio";
 import { declaredHosts } from "./declared-hosts.ts";
 
-const REVIEWED = declaredHosts(new URL("./reviewed-calendars.json", import.meta.url), "theEventsCalendar");
+const REVIEWED = declaredHosts(new URL("./declarations/reviewed-calendars.json", import.meta.url), "theEventsCalendar");
 
 /** Recognize The Events Calendar controls on reviewed hosts using the caller's strict machine-link candidate validation. */
 export function reviewedCalendarLinks(

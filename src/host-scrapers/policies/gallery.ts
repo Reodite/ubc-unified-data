@@ -4,7 +4,7 @@ import type { Observation } from "../../host-crawl/contracts.ts";
 import { inventoryUrl } from "../../host-crawl/urls.ts";
 import { declaredHosts } from "./declared-hosts.ts";
 
-const declarations = new URL("./reviewed-galleries.json", import.meta.url);
+const declarations = new URL("./declarations/reviewed-galleries.json", import.meta.url);
 const WORDPRESS_ATTACHMENT = declaredHosts(declarations, "wordpressAttachment");
 const DEFINITION_LIST = declaredHosts(declarations, "definitionList");
 const ATTACHMENT_NAVIGATION = declaredHosts(declarations, "attachmentNavigation");

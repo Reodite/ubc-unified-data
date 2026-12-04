@@ -18,7 +18,7 @@ interface SitemapDeclarations {
 }
 
 const DECLARATIONS: SitemapDeclarations = JSON.parse(
-  readFileSync(new URL("./reviewed-sitemaps.json", import.meta.url), "utf8"),
+  readFileSync(new URL("./declarations/reviewed-sitemaps.json", import.meta.url), "utf8"),
 );
 
 function reviewedMdruSitemapKind(hostname: string, url: string, exactHost: boolean): "index" | "pages" | null {

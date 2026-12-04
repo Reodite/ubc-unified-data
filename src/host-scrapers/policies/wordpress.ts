@@ -204,7 +204,7 @@ export function loadWordpressPolicyFile(bytes: Uint8Array): PolicyFile {
   return { hosts, ...(recurringEvents ? { recurringEvents } : {}) };
 }
 
-const POLICY = loadWordpressPolicyFile(readFileSync(new URL("./wordpress-records.json", import.meta.url)));
+const POLICY = loadWordpressPolicyFile(readFileSync(new URL("./declarations/wordpress-records.json", import.meta.url)));
 
 function assertTypeExpectation(key: string, definition: Record<string, unknown>, expected: TypeExpectation): void {
   if (

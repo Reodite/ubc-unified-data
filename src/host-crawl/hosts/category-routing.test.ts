@@ -13,6 +13,7 @@ import {
   parseRoutingPolicy,
   routeCompletedHost,
   routeSearchDocument,
+  routingPolicyPath,
   saveFirstRoutingPolicy,
   type HostRoutingPolicy,
 } from "./category-routing.ts";
@@ -147,7 +148,7 @@ describe("saved first category decisions", () => {
   it("reuses authoritative first classification without a model or network dependency", async () => {
     const { root } = await fixture();
     await saveFirstRoutingPolicy(policy(), root);
-    const savedBytes = await readFile(join(root, "src/host-scrapers/routing/example.ubc.ca.json"));
+    const savedBytes = await readFile(routingPolicyPath("example.ubc.ca", root));
     vi.stubGlobal(
       "fetch",
       vi.fn(() => {
@@ -159,7 +160,7 @@ describe("saved first category decisions", () => {
     expect(first.category).toBe("opportunities");
     expect(routeSearchDocument(first, await loadRoutingPolicy("example.ubc.ca", root))).toEqual(first);
     expect(routeSearchDocument(document("/jobs/new-opening"), saved).category).toBe("opportunities");
-    expect(await readFile(join(root, "src/host-scrapers/routing/example.ubc.ca.json"))).toEqual(savedBytes);
+    expect(await readFile(routingPolicyPath("example.ubc.ca", root))).toEqual(savedBytes);
     expect(fetch).not.toHaveBeenCalled();
     await saveFirstRoutingPolicy(saved, root);
     const changed = { ...saved, fallback: { ...saved.fallback, category: "research" as const } };

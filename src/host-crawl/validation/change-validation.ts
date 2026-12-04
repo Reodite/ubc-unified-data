@@ -2,7 +2,7 @@ import { isDeepStrictEqual } from "node:util";
 import { assertDocumentCategory, type DocumentCategory } from "../categories.ts";
 import type { VettedHost } from "../contracts.ts";
 import { formatDocument, parseDocument } from "../document-format.ts";
-import { parseRoutingPolicy, routeSearchDocument } from "../hosts/category-routing.ts";
+import { parseRoutingPolicy, routeSearchDocument, routingPolicyRelativePath } from "../hosts/category-routing.ts";
 import { normalizeHost } from "../urls.ts";
 import { formatHostList, HOST_LIST_PATH, hostDocumentRoots } from "./public-validation.ts";
 
@@ -25,7 +25,7 @@ interface ChangedDocument {
   root: string;
 }
 
-const GENERIC_REGISTRY = "src/host-scrapers/generic-hosts.json";
+const GENERIC_REGISTRY = "src/host-scrapers/declarations/generic-hosts.json";
 
 function documentPath(file: ChangedFile): ChangedDocument | undefined {
   const legacy = /^data\/documents\/([^/]+)\/([a-f0-9]{64}\.md)$/.exec(file.path);
@@ -194,8 +194,9 @@ export function assertSingleHostChange(files: readonly ChangedFile[], options: H
       throw new Error(`Only final host text/index may change under data/: ${path}`);
     const owner =
       document?.hostname ??
-      /^src\/host-scrapers\/routing\/([^/]+)\.json$/.exec(path)?.[1] ??
-      /^(?:src\/host-scrapers|test\/fixtures\/host-scrapers)\/([^/]+)\//.exec(path)?.[1];
+      /^src\/host-scrapers\/routing\/[^/]+\/([^/]+)\.json$/.exec(path)?.[1] ??
+      /^test\/fixtures\/host-scrapers\/([^/]+)\//.exec(path)?.[1] ??
+      /^src\/host-scrapers\/(?!declarations\/|engines\/|normalizers\/|policies\/|routing\/)([^/]+)\//.exec(path)?.[1];
     if (owner) {
       if (normalizeHost(owner) !== owner) throw new Error("Unnormalized hostname path");
       hosts.add(owner);
@@ -233,7 +234,7 @@ export function assertSingleHostChange(files: readonly ChangedFile[], options: H
     if (!paths.has(path) || files.find((file) => file.path === path)?.bytes === null)
       throw new Error(`Missing hostname commit component: ${path}`);
   if (!documents.length) throw new Error("Hostname commit has no final documents");
-  const routing = files.find((file) => file.path === `src/host-scrapers/routing/${host}.json`);
+  const routing = files.find((file) => file.path === routingPolicyRelativePath(host));
   if (mode === "withdraw" && routing?.bytes != null) throw new Error("Withdrawal cannot add or replace routing policy");
   if (mode !== "withdraw" && documents.some((document) => document.category)) {
     if (!routing?.bytes) throw new Error("Category publication requires the saved hostname routing policy");

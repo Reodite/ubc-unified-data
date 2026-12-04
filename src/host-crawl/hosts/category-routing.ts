@@ -176,9 +176,21 @@ export function parseRoutingPolicy(bytes: Uint8Array): HostRoutingPolicy {
   return policy;
 }
 
-export function routingPolicyPath(hostname: string, repositoryRoot = ROOT): string {
+const ROUTING_ROOT = "src/host-scrapers/routing";
+
+/** One-character directory shard, ignoring a leading www., so routing files do not share one directory. */
+export function routingShard(hostname: string): string {
   assertAdmittedHostname(hostname);
-  return join(repositoryRoot, "src/host-scrapers/routing", `${hostname}.json`);
+  const name = hostname.startsWith("www.") ? hostname.slice(4) : hostname;
+  return /^[a-z0-9]/.test(name) ? name[0]! : "_";
+}
+
+export function routingPolicyRelativePath(hostname: string): string {
+  return `${ROUTING_ROOT}/${routingShard(hostname)}/${hostname}.json`;
+}
+
+export function routingPolicyPath(hostname: string, repositoryRoot = ROOT): string {
+  return join(repositoryRoot, routingPolicyRelativePath(hostname));
 }
 
 export async function loadRoutingPolicy(hostname: string, repositoryRoot = ROOT): Promise<HostRoutingPolicy> {

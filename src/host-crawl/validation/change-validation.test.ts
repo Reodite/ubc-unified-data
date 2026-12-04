@@ -2,7 +2,12 @@ import { describe, expect, it, vi } from "vitest";
 import { DOCUMENT_CATEGORIES, type DocumentCategory } from "../categories.ts";
 import type { SearchDocument, VettedHost } from "../contracts.ts";
 import { documentFilename, formatDocument, parseDocument, sha256 } from "../document-format.ts";
-import { formatRoutingPolicy, routeSearchDocument, type HostRoutingPolicy } from "../hosts/category-routing.ts";
+import {
+  formatRoutingPolicy,
+  routeSearchDocument,
+  routingPolicyRelativePath,
+  type HostRoutingPolicy,
+} from "../hosts/category-routing.ts";
 import { assertSingleHostChange, type ChangedFile, type HostChangeOptions } from "./change-validation.ts";
 import { formatHostList } from "./public-validation.ts";
 
@@ -57,7 +62,7 @@ describe("one-host staged publication boundary", () => {
   it("accepts one generic declaration without bespoke files", () => {
     const files: ChangedFile[] = [
       {
-        path: "src/host-scrapers/generic-hosts.json",
+        path: "src/host-scrapers/declarations/generic-hosts.json",
         previousBytes: Buffer.from("[]\n"),
         bytes: Buffer.from(JSON.stringify([host])),
       },
@@ -90,8 +95,8 @@ describe("one-host staged publication boundary", () => {
 
 const otherHost = "other.ubc.ca";
 const indexPath = "data/official-hosts.json";
-const registryPath = "src/host-scrapers/generic-hosts.json";
-const routingPath = `src/host-scrapers/routing/${host}.json`;
+const registryPath = "src/host-scrapers/declarations/generic-hosts.json";
+const routingPath = routingPolicyRelativePath(host);
 const modes = ["publish", "migrate", "withdraw"] as const;
 
 function sourceDocument(route = "/student"): SearchDocument {
@@ -292,7 +297,7 @@ describe("category-first atomic changes", () => {
   it.each(modes)("rejects another host's documents and routing policy during %s", (mode) => {
     for (const path of [
       `data/documents/support/${otherHost}/${"b".repeat(64)}.md`,
-      `src/host-scrapers/routing/${otherHost}.json`,
+      routingPolicyRelativePath(otherHost),
       `src/host-scrapers/${otherHost}/index.ts`,
       `test/fixtures/host-scrapers/${otherHost}/home.html`,
     ])

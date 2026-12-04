@@ -21,7 +21,7 @@ export interface MarkdownWitness {
 const DECLARATIONS: readonly MarkdownSourceDeclaration[] = Object.freeze(
   (
     JSON.parse(
-      readFileSync(new URL("./reviewed-markdown-sources.json", import.meta.url), "utf8"),
+      readFileSync(new URL("./declarations/reviewed-markdown-sources.json", import.meta.url), "utf8"),
     ) as MarkdownSourceDeclaration[]
   ).map((entry) => Object.freeze(entry)),
 );

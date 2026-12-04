@@ -16,7 +16,7 @@ export interface ReviewedUnavailableLink {
 }
 
 const reviewedUnavailableLinks: readonly ReviewedUnavailableLink[] = Object.freeze(
-  JSON.parse(readFileSync(new URL("./reviewed-unavailable-links.json", import.meta.url), "utf8")),
+  JSON.parse(readFileSync(new URL("./declarations/reviewed-unavailable-links.json", import.meta.url), "utf8")),
 );
 
 const snapshotDigest = (observation: Observation) =>

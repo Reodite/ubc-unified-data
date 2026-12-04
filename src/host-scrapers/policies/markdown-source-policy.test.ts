@@ -1,12 +1,12 @@
 import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
+import type { Observation, Snapshot } from "../../host-crawl/contracts.ts";
 import {
   assertMarkdownIdentity,
   discoverMarkdownAlternates,
   markdownSources,
   type MarkdownSourceDeclaration,
-} from "../host-scrapers/policies/markdown-source-policy.ts";
-import type { Observation, Snapshot } from "./contracts.ts";
+} from "./markdown-source-policy.ts";
 
 const pairs = [
   ["manufacturing.engineering.ubc.ca", "1"],

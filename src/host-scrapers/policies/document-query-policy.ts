@@ -6,7 +6,7 @@ import { publicUbcUrl } from "../../prose/client.ts";
 const DECLARATIONS: readonly RequiredDocumentQuery[] = Object.freeze(
   (
     JSON.parse(
-      readFileSync(new URL("./required-document-queries.json", import.meta.url), "utf8"),
+      readFileSync(new URL("./declarations/required-document-queries.json", import.meta.url), "utf8"),
     ) as RequiredDocumentQuery[]
   ).map((entry) => Object.freeze(entry)),
 );
