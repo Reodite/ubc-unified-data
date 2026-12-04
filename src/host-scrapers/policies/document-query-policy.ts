@@ -1,18 +1,23 @@
+import { readFileSync } from "node:fs";
 import type { RequiredDocumentQuery, Snapshot } from "../../host-crawl/contracts.ts";
 import { hostUrl, normalizeHost } from "../../host-crawl/urls.ts";
 import { publicUbcUrl } from "../../prose/client.ts";
 
-const CCLI_QUERY: RequiredDocumentQuery = Object.freeze({
-  hostname: "ccli.ubc.ca",
-  url: "https://ccli.ubc.ca/?post_type=team-member&p=3962",
-  sitemap: "https://ccli.ubc.ca/team-member-sitemap.xml",
-});
-const CCLI_QUERIES = Object.freeze([CCLI_QUERY]);
+const DECLARATIONS: readonly RequiredDocumentQuery[] = Object.freeze(
+  (
+    JSON.parse(
+      readFileSync(new URL("./required-document-queries.json", import.meta.url), "utf8"),
+    ) as RequiredDocumentQuery[]
+  ).map((entry) => Object.freeze(entry)),
+);
+const BY_HOST = new Map<string, readonly RequiredDocumentQuery[]>(
+  DECLARATIONS.map((entry) => [entry.hostname, Object.freeze([entry])]),
+);
 const NO_QUERIES: readonly RequiredDocumentQuery[] = Object.freeze([]);
 
 /** Return the immutable namespace policy; CMS membership cannot add or remove identities. */
 export function requiredDocumentQueries(hostname: string): readonly RequiredDocumentQuery[] {
-  return hostname === CCLI_QUERY.hostname ? CCLI_QUERIES : NO_QUERIES;
+  return BY_HOST.get(hostname) ?? NO_QUERIES;
 }
 
 /** Reject undeclared identities and declarations copied across hostname boundaries. */
