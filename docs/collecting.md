@@ -166,7 +166,7 @@ Implement a `CollectorDescriptor` class in `src/collectors/`, call `register` fr
 `src/core/registry.ts`, and import the module once in `src/collectors/index.ts`.
 Use `collect(http, out)` with `Http` and `Output` from `src/core/`.
 Import shared mechanics from `src/core/`, CMS/DOM helpers from `src/scraping/`,
-and document shaping from `src/source-documents.ts`; importing another collector
+and document shaping from `src/documents/source.ts`; importing another collector
 can register unrelated sources. Use `scraping/javascript.ts` for inline datasets
 without executing publisher scripts.
 
@@ -176,27 +176,27 @@ exports. Preserve source fields beside derivations; require evidence for joins.
 
 ### Declared host scrapers
 
-Use `src/host-scrapers/generic-hosts.json` for hosts without special extraction;
+Use `src/host-scrapers/declarations/generic-hosts.json` for hosts without special extraction;
 keep it sorted and unique. For distinct boundaries, normalization or evidence,
-add an entry to `src/host-scrapers/hosts.json`. The registry builds it from the
+add an entry to `src/host-scrapers/declarations/hosts.json`. The registry builds it from the
 declared `engine` (`wordpress` or `drupal-faq`). Shared normalizers live in
 `src/host-scrapers/normalizers/`; shared extractors live in
 `src/host-scrapers/engines/`.
 
 Shared engines use `defineWordpressHost` and `defineHtmlHost` from
-`src/host-crawl/scraper.ts`. A declaration selects an engine and supplies the
+`src/host-crawl/hosts/scraper.ts`. A declaration selects an engine and supplies the
 host's selectors, scope and branding. Extend a shared engine or normalizer when a
 group of hosts needs new behavior; do not add a module for one host.
 Preserve claims/links under the [text contract](hosts.md#text-and-provenance).
 Use `pageUrlPolicy`/`urlExclusion` from `src/host-crawl/urls.ts`; `excludeUrl` returns
 `null` or `{ code, reason }`. Branch on stable codes, not diagnostic text.
 
-1. Add the host to `src/host-scrapers/hosts.json` for a specialized declaration, or
+1. Add the host to `src/host-scrapers/declarations/hosts.json` for a specialized declaration, or
    to `generic-hosts.json` for generic extraction. The registry loads both lists;
    do not edit the registry or duplicate it in the batch publisher.
 2. Review official identity, public article scope, campus restrictions, rejections
    and access controls. Save authority, rationale and source evidence in
-   `src/host-scrapers/routing/`. Registration grants no admission; missing policy
+   `src/host-scrapers/routing/<prefix>/`. Registration grants no admission; missing policy
    blocks publication. Keep source discovery/exclusion evidence in
    `src/host-scrapers/policies/`.
 3. Test content boundaries, homepage evidence, exclusions and transformations.
