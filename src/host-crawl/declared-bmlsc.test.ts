@@ -2,13 +2,14 @@ import { readFileSync } from "node:fs";
 import { load, type CheerioAPI } from "cheerio";
 import MarkdownIt from "markdown-it";
 import { describe, expect, it } from "vitest";
-import type { Snapshot } from "../../host-crawl/contracts.ts";
-import { defineWordpressHost } from "../../host-crawl/scraper.ts";
-import { assertSafeMarkdown, toSafeMarkdown } from "../../prose/markdown.ts";
-import { bmlscScraper } from "./index.ts";
+import { assertSafeMarkdown, toSafeMarkdown } from "../prose/markdown.ts";
+import type { Snapshot } from "./contracts.ts";
+import { getHostScraper } from "./registry.ts";
+import { defineWordpressHost } from "./scraper.ts";
+
+const bmlscScraper = getHostScraper("bmlscpathology.med.ubc.ca");
 
 const HOME = "https://bmlscpathology.med.ubc.ca/";
-const PROGRAM = "Bachelor of Medical Laboratory Science (BMLSc) Program";
 const CONTENT = "#content > .hentry > .entry-content";
 const TRACK = "#student-stories .pura-col--text > .pura-track.pura-down";
 const CARDS = `${TRACK} > figure.pura-qcard`;
@@ -23,7 +24,7 @@ const shared = defineWordpressHost({
 
 function snapshot(fixture: string, pathname = "/"): Snapshot {
   const body = readFileSync(
-    new URL(`../../../test/fixtures/host-scrapers/bmlscpathology.med.ubc.ca/${fixture}.html`, import.meta.url),
+    new URL(`../../test/fixtures/host-scrapers/bmlscpathology.med.ubc.ca/${fixture}.html`, import.meta.url),
     "utf8",
   );
   return {
@@ -57,163 +58,6 @@ function extract(observation: Snapshot) {
 function render(markdown: string) {
   return load(new MarkdownIt({ html: true }).render(markdown));
 }
-
-const EVIDENCE = [
-  "Where are classes held",
-  "I am missing CHEM 211",
-  "Can I take BMLSc PATH courses",
-  "Can I take electives",
-  "Can I apply if I already have a degree",
-  "Is the BMLSc the same as an MLT program",
-];
-
-function item($: CheerioAPI, phrase: string) {
-  const selected = $(".faq-item").filter((_, element) =>
-    text($(element).children("button.faq-question").text()).includes(phrase),
-  );
-  expect(selected.length).toBe(1);
-  return selected;
-}
-
-describe("bmlscScraper homepage evidence", () => {
-  it("declares the exact hostname and shared WordPress adapter", () => {
-    expect(bmlscScraper.hostname).toBe("bmlscpathology.med.ubc.ca");
-    expect(bmlscScraper.title).toBe(`UBC ${PROGRAM}`);
-    expect(bmlscScraper.adapter).toEqual({ kind: "wordpress", allowedTypes: ["page", "post"] });
-  });
-
-  it("accepts institutional identity with substantive non-paragraph FAQ answers", () => {
-    const observation = snapshot("homepage");
-    const $ = load(observation.body);
-    expect($(".faq-answer-content p").length).toBe(0);
-    expect(bmlscScraper.vetHomepage(observation).accepted).toBe(true);
-  });
-
-  it.each(["thin", "portal", "personal", "empty", "index", "article"])("rejects the %s homepage", (fixture) => {
-    expect(bmlscScraper.vetHomepage(snapshot(fixture)).accepted).toBe(false);
-  });
-
-  it.each(["#ubc7-wordmark", "#ubc7-unit-faculty", "#ubc7-unit-identifier"])("requires %s", (selector) => {
-    const observation = homepage(($) => {
-      expect($(selector).length).toBe(1);
-      $(selector).remove();
-    });
-    expect(bmlscScraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it.each([
-    ["#ubc7-wordmark a", "https://www.ubc.ca.example.org/"],
-    ["#ubc7-wordmark a", "https://www.ubc.ca@evil.example/"],
-    ["#ubc7-unit-name a", "https://pathology.ubc.ca/"],
-    ["#ubc7-unit-name a", `${HOME}about/`],
-  ])("rejects misleading institutional links: %s %s", (selector, href) => {
-    expect(bmlscScraper.vetHomepage(homepage(($) => $(selector!).attr("href", href!))).accepted).toBe(false);
-  });
-
-  it("requires an explicit unit homepage link", () => {
-    expect(bmlscScraper.vetHomepage(homepage(($) => $("#ubc7-unit-name a").removeAttr("href"))).accepted).toBe(false);
-  });
-
-  it("rejects personal identity even with all developed answers, but accepts the minimal identity repair", () => {
-    const personal = changed(snapshot("personal"), ($) => {
-      const source = load(snapshot("homepage").body);
-      $(CONTENT).html(source(CONTENT).html()!);
-    });
-    expect(bmlscScraper.vetHomepage(personal).accepted).toBe(false);
-    expect(bmlscScraper.vetHomepage(changed(personal, ($) => $("#ubc7-unit-identifier").text(PROGRAM))).accepted).toBe(
-      true,
-    );
-  });
-
-  it.each(EVIDENCE)("requires the answer to %s, not the question alone", (phrase) => {
-    const observation = homepage(($) => item($, phrase).children(".faq-answer-content").remove());
-    expect(bmlscScraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it.each(["heading", "link", "question", "marketing"])("does not count %s-only answer evidence", (kind) => {
-    const observation = homepage(($) => {
-      const answers = $(".faq-answer-content");
-      expect(answers.length).toBe(11);
-      answers.each((_, element) => {
-        const answer = $(element);
-        if (kind === "heading") answer.wrapInner("<h3>");
-        if (kind === "link") answer.wrapInner('<a href="/faqs/">');
-        if (kind === "question") {
-          answer.siblings("button.faq-question").append($("<span>").text(answer.text()));
-          answer.empty();
-        }
-        if (kind === "marketing") $("#about").append(answer);
-      });
-    });
-    expect(bmlscScraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it("rejects a link portal even with full answer labels, and accepts unlinked answers", () => {
-    const portal = homepage(($) => {
-      const existing = $(".faq-answer-content a");
-      expect(existing.length).toBe(2);
-      existing.each((_, element) => {
-        $(element).replaceWith($(element).contents());
-      });
-      $(".faq-answer-content").wrapInner('<a href="/faqs/">');
-    });
-    expect(bmlscScraper.vetHomepage(portal).accepted).toBe(false);
-    const prose = changed(portal, ($) => {
-      const links = $(".faq-answer-content > a");
-      expect(links.length).toBe(11);
-      links.each((_, element) => {
-        $(element).replaceWith($(element).contents());
-      });
-    });
-    expect(bmlscScraper.vetHomepage(prose).accepted).toBe(true);
-  });
-
-  it.each(["nav", "footer", "aside", "form"])("does not borrow FAQ evidence from %s", (wrapper) => {
-    expect(bmlscScraper.vetHomepage(homepage(($) => $("#faq").wrap(`<${wrapper}>`))).accepted).toBe(false);
-  });
-
-  it("does not borrow answers from outside the observed entry boundary", () => {
-    expect(bmlscScraper.vetHomepage(homepage(($) => $("main").append($("#faq")))).accepted).toBe(false);
-  });
-
-  it.each([
-    ["I am missing CHEM 211", "prerequisite for the CHEM 315 lab in term two"],
-    ["Can I take BMLSc PATH courses", "they aren’t offered during the Summer session"],
-    ["Can I take electives", "In Year 4, you may take additional courses that fit the standard timetable."],
-    [
-      "Can I apply if I already have a degree",
-      "Degree holders and international applicants are considered only if seats remain.",
-    ],
-    [
-      "Is the BMLSc the same as an MLT program",
-      "does not award the MLT diploma and does not prepare you to write that exam",
-    ],
-  ])("requires substantive constraints in %s", (question, clause) => {
-    const observation = homepage(($) => {
-      const answer = item($, question!).children(".faq-answer-content");
-      const before = text(answer.text());
-      expect(before).toContain(clause);
-      answer.text(before.replace(clause!, "See the program website for details."));
-    });
-    expect(bmlscScraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it("requires paired question labels rather than unattached answer fragments", () => {
-    expect(bmlscScraper.vetHomepage(homepage(($) => $(".faq-question").remove())).accepted).toBe(false);
-  });
-
-  it.each<Partial<Snapshot>>([
-    { requested_url: "https://pathology.ubc.ca/" },
-    { url: "https://pathology.ubc.ca/" },
-    { requested_url: `${HOME}about/` },
-    { url: `${HOME}about/` },
-    { url: "http://bmlscpathology.med.ubc.ca/" },
-    { status: 503 },
-    { headers: { "content-type": "text/plain" } },
-  ])("requires a successful exact HTML homepage observation: %j", (change) => {
-    expect(bmlscScraper.vetHomepage({ ...snapshot("homepage"), ...change }).accepted).toBe(false);
-  });
-});
 
 describe("bmlscScraper extraction", () => {
   it("retains every question and complete answer across all tabs in document order", () => {

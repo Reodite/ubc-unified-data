@@ -3,10 +3,14 @@ import { load, type CheerioAPI } from "cheerio";
 import MarkdownIt from "markdown-it";
 import { describe, expect, it } from "vitest";
 import { wordpressRecordInput } from "../../host-crawl/adapters/wordpress-content.ts";
+import { getHostScraper } from "../../host-crawl/registry.ts";
 import { assertSafeMarkdown, toSafeMarkdown } from "../../prose/markdown.ts";
 import type { ArticleInput } from "../../prose/model.ts";
-import { bmlscScraper } from "./index.ts";
-import { normalizeArticle } from "./normalize.ts";
+import { normalizePuraArticle } from "./pura.ts";
+
+const bmlscScraper = getHostScraper("bmlscpathology.med.ubc.ca");
+
+const normalizeArticle = normalizePuraArticle;
 
 const HOME = "https://bmlscpathology.med.ubc.ca/";
 const FIXTURES = ["curriculum-grid", "entrance-grid", "gpa-grid", "coop-grid", "student-widgets"];

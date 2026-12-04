@@ -261,9 +261,12 @@ function widgets($: CheerioAPI): boolean {
 }
 
 /** Give declared CSS widgets semantic structure before the shared safe Markdown renderer. */
-export function normalizeArticle(input: ArticleInput): ArticleInput {
+export function normalizePuraWidgets($: CheerioAPI): boolean {
+  return [curriculum($), grids($), schedules($), widgets($)].some(Boolean);
+}
+
+export function normalizePuraArticle(input: ArticleInput): ArticleInput {
   if (!input.html) return input;
   const $ = load(input.html, {}, false);
-  const changed = [curriculum($), grids($), schedules($), widgets($)].some(Boolean);
-  return changed ? { ...input, html: $.root().html() ?? "" } : input;
+  return normalizePuraWidgets($) ? { ...input, html: $.root().html() ?? "" } : input;
 }

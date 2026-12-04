@@ -3,8 +3,10 @@ import { load, type CheerioAPI } from "cheerio";
 import MarkdownIt from "markdown-it";
 import { describe, expect, it } from "vitest";
 import type { Snapshot } from "../../host-crawl/contracts.ts";
+import { getHostScraper } from "../../host-crawl/registry.ts";
 import { assertSafeMarkdown, toSafeMarkdown } from "../../prose/markdown.ts";
-import { coopScraper } from "./index.ts";
+
+const coopScraper = getHostScraper("coop.ubc.ca");
 
 const HOME = "https://coop.ubc.ca/";
 const text = (value: string) => value.replace(/\s+/g, " ").trim();

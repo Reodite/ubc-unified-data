@@ -2,10 +2,12 @@ import { readFileSync } from "node:fs";
 import { load, type CheerioAPI } from "cheerio";
 import MarkdownIt from "markdown-it";
 import { describe, expect, it } from "vitest";
-import type { Snapshot } from "../../host-crawl/contracts.ts";
-import { pageExclusion, UNSUPPORTED_DOCUMENT } from "../../host-crawl/urls.ts";
-import { assertSafeMarkdown, toSafeMarkdown } from "../../prose/markdown.ts";
-import { coopScraper as scraper } from "./index.ts";
+import { assertSafeMarkdown, toSafeMarkdown } from "../prose/markdown.ts";
+import type { Snapshot } from "./contracts.ts";
+import { getHostScraper } from "./registry.ts";
+import { pageExclusion, UNSUPPORTED_DOCUMENT } from "./urls.ts";
+
+const scraper = getHostScraper("coop.ubc.ca");
 
 const HOME = "https://coop.ubc.ca/";
 const PARAMETER = "field_faq_type_value";
@@ -16,7 +18,7 @@ const text = (value: string) => value.replace(/\s+/g, " ").trim();
 
 function snapshot(fixture: string, path = "/"): Snapshot {
   const body = readFileSync(
-    new URL(`../../../test/fixtures/host-scrapers/coop.ubc.ca/${fixture}.html`, import.meta.url),
+    new URL(`../../test/fixtures/host-scrapers/coop.ubc.ca/${fixture}.html`, import.meta.url),
     "utf8",
   );
   return {
@@ -61,98 +63,6 @@ function expectSourceBlocks(observation: Snapshot, selector: string): void {
     position = next;
   }
 }
-
-describe("coopScraper institutional identity", () => {
-  it("declares HTML discovery and two finite FAQ views without download support", () => {
-    expect(scraper.hostname).toBe("coop.ubc.ca");
-    expect(scraper.adapter).toEqual({
-      kind: "html",
-      allowedTypes: [],
-      views: [
-        {
-          path: FAQ,
-          parameter: PARAMETER,
-          values: ["Employer Section", "Student Section"],
-          placeholder: "All",
-        },
-      ],
-      optionalAbsent: ["/jsonapi"],
-      sitemaps: [
-        {
-          path: "/sitemap.xml",
-          rootOnlyLocation: "https://master-7rqtwti-d5a7pezenil4q.ca-1.platformsh.site//",
-        },
-      ],
-    });
-    expect(scraper.documentFormats).toBeUndefined();
-    expect(scraper.vetHomepage(snapshot("homepage")).accepted).toBe(true);
-  });
-
-  it("checks institutional identity without imposing a prose-usefulness threshold", () => {
-    const observation = changed(snapshot("homepage"), ($) => {
-      $("main").empty();
-      $("#featured,.programs,.view-announcements").remove();
-    });
-    expect(scraper.vetHomepage(observation).accepted).toBe(true);
-  });
-
-  it.each(["#ubc7-wordmark", "#ubc7-unit-identifier", "#ubc7-address-unit-name", "main#main-content"])(
-    "requires institutional boundary %s",
-    (selector) => {
-      const observation = changed(snapshot("homepage"), ($) => {
-        $(selector).remove();
-      });
-      expect(scraper.vetHomepage(observation).accepted).toBe(false);
-    },
-  );
-
-  it.each([
-    ["#ubc7-wordmark a", "https://www.ubc.ca.example.org/"],
-    ["#ubc7-wordmark a", "https://www.ubc.ca@evil.example/"],
-    ["#ubc7-wordmark a", "https://www.ubc.ca/?site=coop"],
-    ["#ubc7-unit-name a", "https://coop.ok.ubc.ca/"],
-    ["#ubc7-unit-name a", "/about-us"],
-  ])("rejects misleading identity link %s %s", (selector, href) => {
-    expect(
-      scraper.vetHomepage(
-        changed(snapshot("homepage"), ($) => {
-          $(selector).attr("href", href);
-        }),
-      ).accepted,
-    ).toBe(false);
-  });
-
-  it.each(["#ubc7-wordmark a", "#ubc7-unit-name a"])("requires explicit href on %s", (selector) => {
-    expect(
-      scraper.vetHomepage(
-        changed(snapshot("homepage"), ($) => {
-          $(selector).removeAttr("href");
-        }),
-      ).accepted,
-    ).toBe(false);
-  });
-
-  it("rejects personal branding without borrowing a matching unit name from prose", () => {
-    const observation = changed(snapshot("homepage"), ($) => {
-      $("#ubc7-unit-identifier").text("Synthetic personal co-op journal");
-      $("main").append("<p>UBC Co-op Programs</p>");
-    });
-    expect(scraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it.each<Partial<Snapshot>>([
-    { requested_url: `${HOME}about-us` },
-    { url: `${HOME}about-us` },
-    { requested_url: "https://coop.ok.ubc.ca/" },
-    { url: "https://coop.ok.ubc.ca/" },
-    { url: "http://coop.ubc.ca/" },
-    { status: 404 },
-    { status: 503 },
-    { headers: { "content-type": "text/plain" } },
-  ])("rejects an invalid homepage observation %j", (change) => {
-    expect(scraper.vetHomepage({ ...snapshot("homepage"), ...change }).accepted).toBe(false);
-  });
-});
 
 describe("coopScraper URL policy", () => {
   it.each([

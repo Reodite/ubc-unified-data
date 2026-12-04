@@ -160,12 +160,14 @@ Write through `Output.table`, `.json`, `.csv` or `.raw` for manifest accounting.
 Call `out.describe(stem, { grain, columns, joins })` with the table's stem for both
 exports. Preserve source fields beside derivations; require evidence for joins.
 
-### Specialized HTML host
+### Declared host scrapers
 
 Use `src/host-scrapers/generic-hosts.json` for hosts without special extraction;
 keep it sorted and unique. For distinct boundaries, normalization or evidence,
-add `src/host-scrapers/<hostname>/index.ts`; use the
-[BMLSc definition](../src/host-scrapers/bmlscpathology.med.ubc.ca/index.ts) as a model.
+add an entry to `src/host-scrapers/hosts.json`. The registry builds it from the
+declared `engine` (`wordpress` or `drupal-faq`). Shared normalizers live in
+`src/host-scrapers/normalizers/`; shared extractors live in
+`src/host-scrapers/engines/`.
 
 Use wrappers from `src/host-crawl/scraper.ts`.
 `defineWordpressHost` requires selectors and `officialHomepage`, checks exact-host

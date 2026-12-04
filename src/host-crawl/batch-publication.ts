@@ -20,11 +20,11 @@ import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "./paths.ts";
 import { isAbsent as absent, readPrivateJson as json, LARGE_PRIVATE_FILE } from "./private-files.ts";
 import { hostDocumentRoots, readRegularFile } from "./public-validation.ts";
 import { publishCompletedHost } from "./publication.ts";
-import { parseGenericHostnames, specializedHostnames } from "./registry.ts";
+import { declaredHostnames, parseGenericHostnames } from "./registry.ts";
 import type { HostWorkQueue, HostWorkRecord } from "./work-queue.ts";
 
 const GENERIC_LIST = "src/host-scrapers/generic-hosts.json";
-const SPECIALIZED = specializedHostnames();
+const DECLARED = declaredHostnames();
 
 interface GitReceipt {
   hostname: string;
@@ -205,7 +205,7 @@ export class BatchPublisher {
             completed,
             repositoryRoot: config.repositoryRoot,
             externalRoot: DEFAULT_EXTERNAL_ROOT,
-            registeredHosts: [...SPECIALIZED, ...names],
+            registeredHosts: [...DECLARED, ...names],
             verifyInputs,
             incremental: true,
           });

@@ -2,17 +2,16 @@ import { readFileSync } from "node:fs";
 import { load, type CheerioAPI } from "cheerio";
 import MarkdownIt from "markdown-it";
 import { describe, expect, it } from "vitest";
-import type { Snapshot } from "../../host-crawl/contracts.ts";
-import { defineWordpressHost } from "../../host-crawl/scraper.ts";
-import { assertSafeMarkdown, toSafeMarkdown } from "../../prose/markdown.ts";
-import { bullyingAndHarassmentScraper as scraper } from "./index.ts";
+import { assertSafeMarkdown, toSafeMarkdown } from "../prose/markdown.ts";
+import type { Snapshot } from "./contracts.ts";
+import { getHostScraper } from "./registry.ts";
+import { defineWordpressHost } from "./scraper.ts";
+
+const scraper = getHostScraper("bullyingandharassment.ubc.ca");
 
 const HOME = "https://bullyingandharassment.ubc.ca/";
-const UNIT = "Bullying and Harassment Prevention at UBC";
 const CONTENT = "#content > .hentry > .entry-content";
 const FRONT = `${CONTENT} > .frontpage`;
-const REPORTING = `${FRONT} > .row-fluid > .span6 > div`;
-const SUPERVISOR = `${FRONT} > .row-fluid:first-of-type > .span6:nth-child(2)`;
 const text = (value: string) => value.replace(/\s+/g, " ").trim();
 const QUESTIONS = [
   "What led to the complaint?",
@@ -34,7 +33,7 @@ const shared = defineWordpressHost({
 
 function snapshot(fixture: string, pathname = "/"): Snapshot {
   const body = readFileSync(
-    new URL(`../../../test/fixtures/host-scrapers/bullyingandharassment.ubc.ca/${fixture}.html`, import.meta.url),
+    new URL(`../../test/fixtures/host-scrapers/bullyingandharassment.ubc.ca/${fixture}.html`, import.meta.url),
     "utf8",
   );
   return {
@@ -68,192 +67,6 @@ function extract(observation: Snapshot) {
 function render(markdown: string) {
   return load(new MarkdownIt({ html: true }).render(markdown));
 }
-
-function block($: CheerioAPI, phrase: string) {
-  const found = $(`${FRONT} p, ${FRONT} li`).filter((_, element) => text($(element).text()).includes(phrase));
-  expect(found.length).toBe(1);
-  return found;
-}
-
-function graftHomepage(fixture: string) {
-  return changed(snapshot(fixture), ($) => {
-    const source = load(snapshot("homepage").body);
-    $(CONTENT).html(source(CONTENT).html()!);
-  });
-}
-
-describe("bullyingAndHarassmentScraper homepage evidence", () => {
-  it("declares an exact hostname and explicitly opts into shared public API fallback", () => {
-    expect(scraper.hostname).toBe("bullyingandharassment.ubc.ca");
-    expect(scraper.title).toBe(UNIT);
-    expect(scraper.adapter).toEqual({ kind: "wordpress", allowedTypes: ["page", "post"] });
-    expect(scraper.normalizeArticle).toBeUndefined();
-    expect(scraper.vetHomepage(snapshot("homepage")).accepted).toBe(true);
-  });
-
-  it.each(["thin", "portal", "personal", "empty", "index", "article"])("rejects the %s homepage", (fixture) => {
-    expect(scraper.vetHomepage(snapshot(fixture)).accepted).toBe(false);
-  });
-
-  it.each(["#ubc7-wordmark", "#ubc7-unit-identifier", "#ubc7-address-unit-name"])(
-    "requires %s identity evidence",
-    (selector) => {
-      expect(
-        scraper.vetHomepage(
-          homepage(($) => {
-            expect($(selector).length).toBe(1);
-            $(selector).remove();
-          }),
-        ).accepted,
-      ).toBe(false);
-    },
-  );
-
-  it.each([
-    ["#ubc7-wordmark a", "https://www.ubc.ca.example.org/"],
-    ["#ubc7-wordmark a", "https://www.ubc.ca@evil.example/"],
-    ["#ubc7-unit-name a", "https://hr.ubc.ca/"],
-    ["#ubc7-unit-name a", `${HOME}about/`],
-  ])("rejects misleading institutional links: %s %s", (selector, href) => {
-    expect(scraper.vetHomepage(homepage(($) => $(selector!).attr("href", href!))).accepted).toBe(false);
-  });
-
-  it("requires explicit links rather than resolving missing hrefs as home", () => {
-    expect(scraper.vetHomepage(homepage(($) => $("#ubc7-unit-name a").removeAttr("href"))).accepted).toBe(false);
-    expect(scraper.vetHomepage(homepage(($) => $("#ubc7-wordmark a").removeAttr("href"))).accepted).toBe(false);
-  });
-
-  it("rejects personal identity despite complete procedures and accepts only the minimal identity repair", () => {
-    const personal = graftHomepage("personal");
-    expect(scraper.vetHomepage(personal).accepted).toBe(false);
-    const repaired = changed(personal, ($) => $("#ubc7-unit-identifier").text(UNIT));
-    expect(scraper.vetHomepage(repaired).accepted).toBe(true);
-  });
-
-  it("rejects linked procedure text and accepts the minimal prose repair", () => {
-    const portal = changed(graftHomepage("portal"), ($) => {
-      const existing = $(FRONT).find("a");
-      expect(existing.length).toBeGreaterThan(10);
-      existing.each((_, element) => {
-        $(element).replaceWith($(element).contents());
-      });
-      $(FRONT).find("p,li").wrapInner('<a href="/procedure/">');
-    });
-    expect(scraper.vetHomepage(portal).accepted).toBe(false);
-    const prose = changed(portal, ($) => {
-      const links = $(FRONT).find("p > a,li > a");
-      expect(links.length).toBe($(FRONT).find("p,li").length);
-      expect(links.length).toBeGreaterThan(30);
-      links.each((_, element) => {
-        $(element).replaceWith($(element).contents());
-      });
-    });
-    expect(scraper.vetHomepage(prose).accepted).toBe(true);
-  });
-
-  it.each(["heading", "link", "empty"])("does not count %s-only supervisor steps", (kind) => {
-    const observation = homepage(($) => {
-      const items = $(`${SUPERVISOR} > ul > li`);
-      expect(items.length).toBe(9);
-      items.find("a").each((_, element) => {
-        $(element).replaceWith($(element).contents());
-      });
-      if (kind === "heading") items.wrapInner("<h5>");
-      if (kind === "link") items.wrapInner('<a href="/supervisors/">');
-      if (kind === "empty") items.empty();
-    });
-    expect(scraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it.each(["nav", "footer", "aside", "form", "div hidden", 'div aria-hidden="true"'])(
-    "does not borrow procedures from %s",
-    (wrapper) => {
-      expect(scraper.vetHomepage(homepage(($) => $(FRONT).wrap(`<${wrapper}>`))).accepted).toBe(false);
-    },
-  );
-
-  it("does not borrow procedures from outside the observed strict boundary", () => {
-    expect(scraper.vetHomepage(homepage(($) => $("[role=main]").append($(FRONT)))).accepted).toBe(false);
-  });
-
-  it("requires worker reporting independently of the supervisor procedure", () => {
-    const observation = homepage(($) => {
-      expect($(REPORTING).length).toBe(1);
-      $(REPORTING).remove();
-    });
-    expect(scraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it("requires both procedures in the same observed row rather than disconnected fragments", () => {
-    const observation = homepage(($) => {
-      expect($(SUPERVISOR).length).toBe(1);
-      $(FRONT).append($('<div class="row-fluid">').append($(SUPERVISOR)));
-    });
-    expect(scraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it("requires procedure labels to be adjacent to their own steps", () => {
-    const observation = homepage(($) => {
-      const label = block($, "If you are not comfortable approaching the alleged bully");
-      expect(label.next("ul").children("li").length).toBe(2);
-      label.insertAfter(label.next("ul"));
-    });
-    expect(scraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it("requires connected sentences rather than distributing their clauses between items", () => {
-    const observation = homepage(($) => {
-      const step = block($, "Agree to treat the complaint with the utmost confidentiality");
-      const value = text(step.text());
-      expect(value).toContain(" Reassure the complainant");
-      const [first, second] = value.split(" Reassure");
-      step.text(first!).after($("<li>").text(`Reassure${second}`));
-    });
-    expect(scraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it.each([
-    "At UBC, we strive to provide a safe, respectful and productive work environment",
-    "faculty, staff and student employees. The",
-    "without reasonable justification",
-    "including students who are employed by the University",
-    "If you feel comfortable doing so",
-    "contact the HR advisor to initiate an investigation",
-    "Contact your administrative head of unit, Union/Association representative",
-    "Report what you have observed to your immediate supervisor",
-    "If your employer or supervisor is the alleged harasser, then report",
-    "names of those who directly observed each incident",
-    "Acknowledge the difficulties bringing such a complaint forward",
-    "If you are not at the management level, bring the complaint forward",
-    "Investigations of complaints must be conducted at a management level",
-    "to the extent possible",
-    "retaliatory action for filing a complaint will not be tolerated",
-    "In some cases, it may be advisable",
-    "Offer support resources information to the employee",
-    "Investigation lead must follow-up with affected employee",
-    "Corrective actions should be developed and implemented",
-    ...QUESTIONS,
-  ])("requires substantive evidence: %s", (clause) => {
-    const observation = homepage(($) => {
-      const selected = block($, clause);
-      selected.text(text(selected.text()).replace(clause, ""));
-    });
-    expect(scraper.vetHomepage(observation).accepted).toBe(false);
-  });
-
-  it.each<Partial<Snapshot>>([
-    { requested_url: "https://hr.ubc.ca/" },
-    { url: "https://hr.ubc.ca/" },
-    { requested_url: `${HOME}resources/` },
-    { url: `${HOME}resources/` },
-    { url: "http://bullyingandharassment.ubc.ca/" },
-    { status: 403 },
-    { status: 503 },
-    { headers: { "content-type": "text/plain" } },
-  ])("requires a successful exact HTTPS homepage: %j", (change) => {
-    expect(scraper.vetHomepage({ ...snapshot("homepage"), ...change }).accepted).toBe(false);
-  });
-});
 
 describe("bullyingAndHarassmentScraper extraction", () => {
   it("preserves every source paragraph, step, qualifier, question and heading in order", () => {

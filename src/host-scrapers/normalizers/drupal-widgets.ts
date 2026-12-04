@@ -1,11 +1,8 @@
 import type { CheerioAPI } from "cheerio";
 import { normalizedText as text } from "../../scraping/html.ts";
 
-const MAIN = "main#main-content";
-const CONTACTS = "#unit-content #sidebar-second .view-program-views";
-
-function labelSpotlightCampuses($: CheerioAPI): void {
-  $(`${MAIN} .view-program-spotlight`).each((_, view) => {
+function labelSpotlightCampuses($: CheerioAPI, main: string): void {
+  $(`${main} .view-program-spotlight`).each((_, view) => {
     const legend = $(view).closest("#block-views-block-program-spotlight-block-1").find(".campus-legend");
     const labels = ["vancouver", "okanagan"] as const;
     const prefix = legend.clone();
@@ -76,7 +73,7 @@ function labelSpotlightCampuses($: CheerioAPI): void {
   });
 }
 
-function normalizeHomepage($: CheerioAPI): void {
+function normalizeHomepage($: CheerioAPI, main: string): void {
   if (!$("body.page-node-type-homepage").length) return;
   const captions = new Set<string>();
   $("#featured .view-homepage-carousel figcaption").each((_, node) => {
@@ -110,7 +107,7 @@ function normalizeHomepage($: CheerioAPI): void {
   });
 
   const destinations = new Set<string>();
-  const cards = $(`${MAIN} a.card--default[href]`);
+  const cards = $(`${main} a.card--default[href]`);
   cards.each((_, node) => {
     const card = $(node);
     const href = card.attr("href")!;
@@ -162,9 +159,9 @@ function normalizeHomepage($: CheerioAPI): void {
 }
 
 /** Retain source relationships that depend on this host's presentation markup. */
-export function normalizeCoopStructure($: CheerioAPI): void {
-  labelSpotlightCampuses($);
-  normalizeHomepage($);
+export function normalizeDrupalWidgets($: CheerioAPI, main: string, contacts: readonly string[]): void {
+  labelSpotlightCampuses($, main);
+  normalizeHomepage($, main);
   $(".view-testimonials blockquote + div > div > strong").each((_, node) => {
     let next = node.nextSibling;
     while (next?.type === "tag" && next.name === "strong") {
@@ -174,11 +171,12 @@ export function normalizeCoopStructure($: CheerioAPI): void {
       next = following;
     }
   });
-  $(`${CONTACTS} .address > .administrative-area,${CONTACTS} .address > .postal-code`).each((_, node) => {
+  const contactRoots = contacts.join(",");
+  $(`${contactRoots} .address > .administrative-area,${contactRoots} .address > .postal-code`).each((_, node) => {
     const previous = node.previousSibling;
     if (previous?.type === "tag" && $(previous).is(".locality,.administrative-area")) $(node).before(" ");
   });
-  $(`${MAIN} .node--type-announcements .field--name-body > p:first-child > img.align-right`).each((_, node) => {
+  $(`${main} .node--type-announcements .field--name-body > p:first-child > img.align-right`).each((_, node) => {
     const paragraph = $(node).parent();
     const first = paragraph
       .contents()
