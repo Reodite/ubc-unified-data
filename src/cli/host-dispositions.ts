@@ -1,14 +1,14 @@
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
+import { assertExternalPath } from "../host-crawl/collection/paths.ts";
 import {
   currentUnavailableHosts,
   HostDispositionLedger,
   inspectUnavailableCandidates,
   type UnavailableCandidate,
-} from "../host-crawl/host-dispositions.ts";
-import { assertExternalPath } from "../host-crawl/paths.ts";
-import { readRegularFile } from "../host-crawl/public-validation.ts";
+} from "../host-crawl/hosts/host-dispositions.ts";
+import { readRegularFile } from "../host-crawl/validation/public-validation.ts";
 
 export async function runHostDispositions(args: string[]): Promise<unknown> {
   const { values } = parseArgs({

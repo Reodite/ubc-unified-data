@@ -4,8 +4,8 @@ import { discoverReviewedUnavailableLinks } from "../../host-scrapers/policies/u
 import { publicViewUrl } from "../adapters/html-discovery.ts";
 import type { HostArchive, HostScraper, Observation } from "../contracts.ts";
 import { pageLinks } from "../discovery/links.ts";
-import { discoverMachineLinks } from "../machine-links.ts";
 import { hostUrl, inventoryUrl, nonDocumentInventoryUrl, pageUrlPolicy } from "../urls.ts";
+import { discoverMachineLinks } from "./machine-links.ts";
 
 export const isPdfUrl = (value: string) => /\.pdf$/i.test(decodeURIComponent(new URL(value).pathname));
 

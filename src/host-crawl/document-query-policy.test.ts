@@ -6,7 +6,7 @@ import {
 } from "../host-scrapers/policies/document-query-policy.ts";
 import type { CompletedHost, RequiredDocumentQuery, Snapshot } from "./contracts.ts";
 import { sha256 } from "./document-format.ts";
-import { cheapGuardCompletedHost, createGenericScraper } from "./generic.ts";
+import { cheapGuardCompletedHost, createGenericScraper } from "./hosts/generic.ts";
 
 const host = "ccli.ubc.ca";
 const home = `https://${host}/`;

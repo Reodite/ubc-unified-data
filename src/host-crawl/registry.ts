@@ -3,10 +3,10 @@ import type { CheerioAPI } from "cheerio";
 import { defineDrupalFaqHost } from "../host-scrapers/engines/drupal-faq.ts";
 import { normalizePuraArticle } from "../host-scrapers/normalizers/pura.ts";
 import { hasUbcBranding } from "../scraping/ubc.ts";
-import { assertAdmittedHostname } from "./category-routing.ts";
 import type { HostScraper, PublicGetView, Snapshot } from "./contracts.ts";
-import { createGenericScraper } from "./generic.ts";
-import { defineWordpressHost } from "./scraper.ts";
+import { assertAdmittedHostname } from "./hosts/category-routing.ts";
+import { createGenericScraper } from "./hosts/generic.ts";
+import { defineWordpressHost } from "./hosts/scraper.ts";
 import { hostUrl, normalizeHost } from "./urls.ts";
 
 interface Branding {

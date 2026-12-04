@@ -1,6 +1,6 @@
 import { load } from "cheerio";
+import { htmlBaseUrl } from "../../host-crawl/collection/html-base.ts";
 import type { Observation } from "../../host-crawl/contracts.ts";
-import { htmlBaseUrl } from "../../host-crawl/html-base.ts";
 import { inventoryUrl } from "../../host-crawl/urls.ts";
 import { declaredHosts } from "./declared-hosts.ts";
 

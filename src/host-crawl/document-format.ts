@@ -3,7 +3,7 @@ import { basename } from "node:path";
 import { assertSafeMarkdown } from "../prose/markdown.ts";
 import { assertDocumentCategory, type DocumentCategory } from "./categories.ts";
 import type { MarkdownDocumentExtraction, PdfDocumentExtraction, SearchDocument } from "./contracts.ts";
-import { MARKDOWN_INSPECTION_LIMITS } from "./markdown-contract.mjs";
+import { MARKDOWN_INSPECTION_LIMITS } from "./markdown/markdown-contract.mjs";
 import { hostUrl, normalizeHost } from "./urls.ts";
 
 export const DOCUMENT_FORMAT_VERSION = 1;

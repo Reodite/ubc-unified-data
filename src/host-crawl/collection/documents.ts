@@ -16,7 +16,7 @@ import type {
   SearchDocument,
 } from "../contracts.ts";
 import { validateSearchDocument } from "../document-format.ts";
-import type { MarkdownInspection } from "../markdown-contract.mjs";
+import type { MarkdownInspection } from "../markdown/markdown-contract.mjs";
 import { hostUrl } from "../urls.ts";
 
 const sha256 = (value: string | Uint8Array) => createHash("sha256").update(value).digest("hex");

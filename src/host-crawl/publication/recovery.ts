@@ -7,7 +7,7 @@ import {
   requireDirectory,
   validatePublishedHosts,
   type RegisteredHosts,
-} from "../public-validation.ts";
+} from "../validation/public-validation.ts";
 import {
   assertReceipt,
   atomicRename,

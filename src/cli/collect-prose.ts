@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import { DATA_DIR } from "../core/output.ts";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../host-crawl/paths.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../host-crawl/collection/paths.ts";
 import { proseSources } from "../prose/catalog.ts";
 import { ProseClient } from "../prose/client.ts";
 import { collectLiveSource } from "../prose/collect.ts";

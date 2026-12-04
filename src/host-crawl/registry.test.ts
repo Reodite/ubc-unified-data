@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { REJECTED_HOSTS } from "./category-routing.ts";
+import { REJECTED_HOSTS } from "./hosts/category-routing.ts";
 import {
   createRegistry,
   declaredHostnames,

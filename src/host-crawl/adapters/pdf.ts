@@ -10,7 +10,7 @@ import {
   runPdfNative,
   writePdfEvidenceJson,
   type PdfProfile,
-} from "../pdf-profile.ts";
+} from "../markdown/pdf-profile.ts";
 
 export interface ExtractPdfOptions {
   bytes: Uint8Array;

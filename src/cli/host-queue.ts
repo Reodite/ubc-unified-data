@@ -2,11 +2,11 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { HostBatch } from "../host-crawl/batch.ts";
-import { parseRoutingPolicy } from "../host-crawl/category-routing.ts";
-import { assertExternalPath } from "../host-crawl/paths.ts";
-import { readRegularFile } from "../host-crawl/public-validation.ts";
-import type { HostWorkSeed } from "../host-crawl/work-queue.ts";
+import { assertExternalPath } from "../host-crawl/collection/paths.ts";
+import type { HostWorkSeed } from "../host-crawl/collection/work-queue.ts";
+import { parseRoutingPolicy } from "../host-crawl/hosts/category-routing.ts";
+import { HostBatch } from "../host-crawl/publication/batch.ts";
+import { readRegularFile } from "../host-crawl/validation/public-validation.ts";
 
 export async function runHostQueue(args: string[]): Promise<unknown> {
   const { values } = parseArgs({

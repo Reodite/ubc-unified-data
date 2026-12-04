@@ -1,8 +1,8 @@
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { load } from "cheerio";
+import { htmlBaseUrl } from "../../host-crawl/collection/html-base.ts";
 import type { Observation, Snapshot } from "../../host-crawl/contracts.ts";
-import { htmlBaseUrl } from "../../host-crawl/html-base.ts";
 
 export interface MarkdownSourceDeclaration {
   readonly hostname: string;

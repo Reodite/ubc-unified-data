@@ -1,6 +1,6 @@
 import { load } from "cheerio";
+import { htmlBaseUrl } from "../collection/html-base.ts";
 import type { Observation } from "../contracts.ts";
-import { htmlBaseUrl } from "../html-base.ts";
 import { hostUrl, inventoryUrl } from "../urls.ts";
 
 export function pageLinks(

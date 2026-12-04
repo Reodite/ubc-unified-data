@@ -1,7 +1,7 @@
 import { load, type CheerioAPI } from "cheerio";
 import { discoverPublicViews } from "../../host-crawl/adapters/html-discovery.ts";
 import type { HostScraper, PublicGetView, Snapshot } from "../../host-crawl/contracts.ts";
-import { defineHtmlHost } from "../../host-crawl/scraper.ts";
+import { defineHtmlHost } from "../../host-crawl/hosts/scraper.ts";
 import { hostUrl, pageUrlPolicy, urlExclusion, type UrlExclusion } from "../../host-crawl/urls.ts";
 import { extractArticleFromDom } from "../../prose/html.ts";
 import { toSafeMarkdown } from "../../prose/markdown.ts";

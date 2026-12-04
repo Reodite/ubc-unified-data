@@ -7,8 +7,8 @@ import {
   reviewedUserArchiveSitemap,
 } from "../../host-scrapers/policies/sitemaps.ts";
 import type { HostScraper, Observation } from "../contracts.ts";
-import { parseSitemap } from "../sitemap.ts";
 import { hostUrl, inventoryUrl } from "../urls.ts";
+import { parseSitemap } from "./sitemap.ts";
 
 export async function sitemapPages(
   starts: readonly string[],

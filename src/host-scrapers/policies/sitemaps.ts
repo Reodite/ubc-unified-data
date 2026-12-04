@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import type { Observation } from "../../host-crawl/contracts.ts";
-import type { parseSitemap } from "../../host-crawl/sitemap.ts";
+import type { parseSitemap } from "../../host-crawl/discovery/sitemap.ts";
 
 interface SitemapDeclarations {
   mdru: { hostname: string; index: string; children: string[] };

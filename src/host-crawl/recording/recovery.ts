@@ -1,11 +1,11 @@
 import { createHash } from "node:crypto";
 import { join } from "node:path";
 import type { DatabaseSync } from "node:sqlite";
+import { assertExternalPath } from "../collection/paths.ts";
+import { decodeRecordedText } from "../collection/text-decoding.ts";
 import { RecordingError } from "../errors.ts";
-import { assertExternalPath } from "../paths.ts";
-import { readRegularFile } from "../public-validation.ts";
-import { decodeRecordedText } from "../text-decoding.ts";
-import type { AcquisitionBudgetGrant, RecordingOptions } from "./contracts.ts";
+import { readRegularFile } from "../validation/public-validation.ts";
+import type { AcquisitionBudgetGrant, RecordingOptions } from "./model.ts";
 
 const hash = (bytes: string | Uint8Array) => createHash("sha256").update(bytes).digest("hex");
 export const transientTransportFailure = (error: string): boolean =>
