@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { plainText } from "../source-documents.ts";
+import { plainText } from "../documents/source.ts";
 import { publicUbcUrl } from "./client.ts";
 import { toSafeMarkdown } from "./markdown.ts";
 import type { ProseAudience } from "./scope.ts";

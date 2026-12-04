@@ -3,8 +3,8 @@
  * source pages, then derive kind, level, faculty, program and course references.
  */
 
-import { plainText } from "./coursetext.ts";
-import { blocks, headings } from "./htmldoc.ts";
+import { plainText } from "./course-text.ts";
+import { blocks, headings } from "./html.ts";
 
 export const FACULTIES_SECTION = "faculties-colleges-and-schools";
 

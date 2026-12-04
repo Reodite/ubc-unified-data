@@ -1,6 +1,6 @@
+import { plainText } from "../../documents/source.ts";
 import { needsRenderedHtml } from "../../prose/html.ts";
 import type { ArticleInput } from "../../prose/model.ts";
-import { plainText } from "../../source-documents.ts";
 import type { Observation } from "../contracts.ts";
 import { hostUrl } from "../urls.ts";
 import type { DiscoveredPage } from "./wordpress-discovery.ts";

@@ -1,10 +1,10 @@
 import { execFileSync } from "node:child_process";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
-import { ROOT } from "./core/output.ts";
-import { assertSingleHostChange, type ChangedFile } from "./host-crawl/change-validation.ts";
-import { readRegularFile, validatePublishedHosts } from "./host-crawl/public-validation.ts";
-import { registeredHostnames } from "./host-crawl/registry.ts";
+import { ROOT } from "../core/output.ts";
+import { assertSingleHostChange, type ChangedFile } from "../host-crawl/change-validation.ts";
+import { readRegularFile, validatePublishedHosts } from "../host-crawl/public-validation.ts";
+import { registeredHostnames } from "../host-crawl/registry.ts";
 
 const git = (args: string[]) => execFileSync("git", ["--no-optional-locks", ...args], { cwd: ROOT });
 try {

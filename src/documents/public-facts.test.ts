@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { assertPublicFacts, factsHash, publicFacts } from "./public-facts.ts";
-import { document } from "./source-documents.ts";
+import { document } from "./source.ts";
 
 const page = document({
   sourceId: "housing_residence",

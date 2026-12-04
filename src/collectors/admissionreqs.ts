@@ -28,7 +28,7 @@
 import { wants } from "../core/campus.ts";
 import { errorMessage, errorName, type Http } from "../core/http.ts";
 import type { Output } from "../core/output.ts";
-import { clean, text as htmldocText, items, sections } from "../htmldoc.ts";
+import { clean, text as htmldocText, items, sections } from "../documents/html.ts";
 
 export const HOST = "you.ubc.ca";
 export const ENDPOINT = `https://${HOST}/wp-admin/admin-ajax.php`;

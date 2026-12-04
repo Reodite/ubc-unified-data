@@ -1,6 +1,6 @@
 import fc from "fast-check";
 import { describe, expect, it } from "vitest";
-import { enrich, parseCourseText, plainText } from "./coursetext.ts";
+import { enrich, parseCourseText, plainText } from "./course-text.ts";
 
 describe("parseCourseText", () => {
   it("splits description from prereq/coreq/vector", () => {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { courseCodes, datesPages, enrich, parseDates } from "./calendarpages.ts";
+import { courseCodes, datesPages, enrich, parseDates } from "./calendars.ts";
 
 function page(overrides: Record<string, unknown> = {}): Record<string, unknown> {
   return {

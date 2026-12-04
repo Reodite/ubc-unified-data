@@ -1,9 +1,9 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
-import { DATA_DIR } from "./core/output.ts";
-import { stringifyCsv } from "./core/serialization.ts";
-import { assertPublicFacts, PUBLIC_FIELDS, type PublicTable } from "./public-facts.ts";
-import { object, type Row } from "./source-documents.ts";
+import { DATA_DIR } from "../core/output.ts";
+import { stringifyCsv } from "../core/serialization.ts";
+import { assertPublicFacts, PUBLIC_FIELDS, type PublicTable } from "../documents/public-facts.ts";
+import { object, type Row } from "../documents/source.ts";
 
 export const UNDERGRAD_GROUPS = ["support", "policies", "housing", "libraries"];
 

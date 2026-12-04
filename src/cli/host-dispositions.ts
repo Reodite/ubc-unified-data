@@ -6,9 +6,9 @@ import {
   HostDispositionLedger,
   inspectUnavailableCandidates,
   type UnavailableCandidate,
-} from "./host-crawl/host-dispositions.ts";
-import { assertExternalPath } from "./host-crawl/paths.ts";
-import { readRegularFile } from "./host-crawl/public-validation.ts";
+} from "../host-crawl/host-dispositions.ts";
+import { assertExternalPath } from "../host-crawl/paths.ts";
+import { readRegularFile } from "../host-crawl/public-validation.ts";
 
 export async function runHostDispositions(args: string[]): Promise<unknown> {
   const { values } = parseArgs({

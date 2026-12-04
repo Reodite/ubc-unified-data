@@ -1,11 +1,11 @@
 import { load } from "cheerio";
+import { object, string, webUrl } from "../documents/source.ts";
 import {
   isUnvisitedCollectionPage,
   nextLink,
   pageTotalsAgree,
   sequentialNumberedPages,
 } from "../scraping/pagination.ts";
-import { object, string, webUrl } from "../source-documents.ts";
 import { ProseFetchError, publicUbcUrl, type ProseClient } from "./client.ts";
 import { mergeDiscovery, type DiscoveryEntry, type ProseSource } from "./model.ts";
 import { normalizedHref, secureUbcLink } from "./urls.ts";

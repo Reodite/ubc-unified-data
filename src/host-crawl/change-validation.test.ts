@@ -671,7 +671,7 @@ async function runCommand(files: ChangedFile[], args: string[], publishedHosts?:
   try {
     process.argv = [process.execPath, "/fixture/src/validate-host-change.ts", ...args];
     process.exitCode = undefined;
-    await import("../validate-host-change.ts");
+    await import("../cli/validate-host-change.ts");
     return {
       calls,
       exitCode: process.exitCode,

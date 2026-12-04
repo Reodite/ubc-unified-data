@@ -1,15 +1,15 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { parseArgs } from "node:util";
-import { DATA_DIR } from "./core/output.ts";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "./host-crawl/paths.ts";
-import { proseSources } from "./prose/catalog.ts";
-import { ProseClient } from "./prose/client.ts";
-import { collectLiveSource } from "./prose/collect.ts";
-import { assertPublishedHosts, type PublishedHost } from "./prose/faculty.ts";
-import { collectMirroredSource, MIRROR_PROSE_SOURCES } from "./prose/mirrors.ts";
-import type { CollectionResult } from "./prose/model.ts";
-import { writeProseCategory, writeProseIndex, type ProseCategorySummary } from "./prose/output.ts";
+import { DATA_DIR } from "../core/output.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../host-crawl/paths.ts";
+import { proseSources } from "../prose/catalog.ts";
+import { ProseClient } from "../prose/client.ts";
+import { collectLiveSource } from "../prose/collect.ts";
+import { assertPublishedHosts, type PublishedHost } from "../prose/faculty.ts";
+import { collectMirroredSource, MIRROR_PROSE_SOURCES } from "../prose/mirrors.ts";
+import type { CollectionResult } from "../prose/model.ts";
+import { writeProseCategory, writeProseIndex, type ProseCategorySummary } from "../prose/output.ts";
 
 /** Published faculty hosts extend the curated corpus; an uncollected registry is an empty extension. */
 async function readPublishedHosts(): Promise<PublishedHost[]> {

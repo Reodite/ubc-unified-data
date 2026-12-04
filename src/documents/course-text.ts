@@ -3,7 +3,7 @@
  * description alongside these derived values.
  */
 
-import { unescapeHtml as htmlUnescape } from "./htmldoc.ts";
+import { unescapeHtml as htmlUnescape } from "./html.ts";
 
 // "Prerequisite:" / "Pre-requisites:" / "Corequisite:" / "Equivalency:"
 const LABEL_RE = /(?<![A-Za-z-])(?<label>pre-?requisite[s]?|co-?requisite[s]?|equivalency|equivalent)\s*:/gi;

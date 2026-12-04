@@ -4,8 +4,8 @@ import { InvalidValueError, type Http } from "../core/http.ts";
 import type { Output } from "../core/output.ts";
 import { register } from "../core/registry.ts";
 import { utcnow } from "../core/utils.ts";
-import { FACT_COLUMNS, publishFacts } from "../public-facts.ts";
-import { contentLinks, document, plainText, uniqueRows, type Row, type SourceDocument } from "../source-documents.ts";
+import { FACT_COLUMNS, publishFacts } from "../documents/public-facts.ts";
+import { contentLinks, document, plainText, uniqueRows, type Row, type SourceDocument } from "../documents/source.ts";
 
 export const LIBRARY_HOURS = "https://hours.library.ubc.ca/";
 export const CALENDAR_ENDPOINT = `${LIBRARY_HOURS}includes/calendar.inc.php`;

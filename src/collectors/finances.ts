@@ -33,7 +33,7 @@ import { wants } from "../core/campus.ts";
 import type { Http } from "../core/http.ts";
 import type { Output } from "../core/output.ts";
 import { register } from "../core/registry.ts";
-import * as htmldoc from "../htmldoc.ts";
+import * as htmldoc from "../documents/html.ts";
 import { jsonapiCollection } from "../scraping/drupal.ts";
 import { jsLiteral } from "../scraping/javascript.ts";
 import { campusIds, onCampus, programFinderDatasets } from "./admissions.ts";

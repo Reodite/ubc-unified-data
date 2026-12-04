@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { document } from "../source-documents.ts";
+import { document } from "../documents/source.ts";
 import { hoursInterval, hoursSelector, libraryBranches, monthlyHours, type LibraryBranch } from "./libraries.ts";
 
 const AT = "2026-09-10T00:00:00Z";

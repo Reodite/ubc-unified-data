@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { DATA_DIR } from "../core/output.ts";
 import { compareStrings } from "../core/utils.ts";
-import { object, plainText, string, webUrl, type Row } from "../source-documents.ts";
+import { object, plainText, string, webUrl, type Row } from "../documents/source.ts";
 import { fetchDisposition, ProseFetchError, type ProseClient } from "./client.ts";
 import { extractArticle, needsRenderedHtml, NonArticleError } from "./html.ts";
 import { makeArticle, urlKey, type CollectionResult, type InventoryEntry, type ProseSource } from "./model.ts";

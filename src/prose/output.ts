@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { DATA_DIR, Output, type DatasetInfo } from "../core/output.ts";
 import { utcnow } from "../core/utils.ts";
-import { object, string } from "../source-documents.ts";
+import { object, string } from "../documents/source.ts";
 import { urlKey, type CollectionResult, type InventoryStatus, type ProseSource } from "./model.ts";
 
 export interface ProseCategorySummary extends Record<string, unknown> {

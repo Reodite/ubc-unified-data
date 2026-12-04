@@ -1,6 +1,6 @@
 import { load, type CheerioAPI } from "cheerio";
+import { plainText, webUrl } from "../documents/source.ts";
 import { contentRoots } from "../scraping/html.ts";
-import { plainText, webUrl } from "../source-documents.ts";
 import { publicUbcUrl, type ProseResponse } from "./client.ts";
 import type { ArticleInput, ProseSource } from "./model.ts";
 import { normalizedHref, secureUbcLink } from "./urls.ts";

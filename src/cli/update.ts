@@ -5,12 +5,12 @@
 import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import * as path from "node:path";
 import { parseArgs } from "node:util";
-import "./collectors/index.ts";
-import { CAMPUS_CHOICES, setCampus } from "./core/campus.ts";
-import { Http } from "./core/http.ts";
-import { DATA_DIR, Output } from "./core/output.ts";
-import { REGISTRY } from "./core/registry.ts";
-import { utcnow } from "./core/utils.ts";
+import "../collectors/index.ts";
+import { CAMPUS_CHOICES, setCampus } from "../core/campus.ts";
+import { Http } from "../core/http.ts";
+import { DATA_DIR, Output } from "../core/output.ts";
+import { REGISTRY } from "../core/registry.ts";
+import { utcnow } from "../core/utils.ts";
 import { applyBuildingNameMigrationsToFiles } from "./derive-building-migrations.ts";
 
 const MANIFEST = path.join(DATA_DIR, "manifest.json");

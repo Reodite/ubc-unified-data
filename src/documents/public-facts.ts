@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
-import { InvalidValueError } from "./core/http.ts";
-import type { Output } from "./core/output.ts";
-import type { Row } from "./source-documents.ts";
+import { InvalidValueError } from "../core/http.ts";
+import type { Output } from "../core/output.ts";
+import type { Row } from "./source.ts";
 
 const METADATA = ["id", "source_id", "source_url", "api_url", "campus", "title", "source_modified_at", "retrieved_at"];
 const TAXONOMY = ["name", "type", "parent_ids"];

@@ -1,8 +1,8 @@
 import { parseArgs } from "node:util";
-import { ROOT } from "./core/output.ts";
-import { loadRoutingPolicy, loadSavedClassifications, routeCompletedHost } from "./host-crawl/category-routing.ts";
-import { validatePublishedHosts } from "./host-crawl/public-validation.ts";
-import { registeredHostnames } from "./host-crawl/registry.ts";
+import { ROOT } from "../core/output.ts";
+import { loadRoutingPolicy, loadSavedClassifications, routeCompletedHost } from "../host-crawl/category-routing.ts";
+import { validatePublishedHosts } from "../host-crawl/public-validation.ts";
+import { registeredHostnames } from "../host-crawl/registry.ts";
 
 try {
   const { values } = parseArgs({

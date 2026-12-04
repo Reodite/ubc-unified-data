@@ -1,12 +1,12 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
-import { DATA_DIR } from "./core/output.ts";
-import { stringifyCsv } from "./core/serialization.ts";
-import { ProseFetchError, publicUbcUrl } from "./prose/client.ts";
-import { markdownLinks } from "./prose/markdown.ts";
-import { contentHash, type InventoryStatus } from "./prose/model.ts";
-import { PROSE_AUDIENCES, type ProseAudience } from "./prose/scope.ts";
-import { object, string, type Row } from "./source-documents.ts";
+import { DATA_DIR } from "../core/output.ts";
+import { stringifyCsv } from "../core/serialization.ts";
+import { object, string, type Row } from "../documents/source.ts";
+import { ProseFetchError, publicUbcUrl } from "../prose/client.ts";
+import { markdownLinks } from "../prose/markdown.ts";
+import { contentHash, type InventoryStatus } from "../prose/model.ts";
+import { PROSE_AUDIENCES, type ProseAudience } from "../prose/scope.ts";
 
 function check(condition: unknown, message: string): asserts condition {
   if (!condition) throw new Error(message);

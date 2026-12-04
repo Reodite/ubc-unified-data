@@ -2,10 +2,10 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { blocks, items, sections, text, unescapeHtml } from "./htmldoc.ts";
+import { blocks, items, sections, text, unescapeHtml } from "./html.ts";
 
 const fixture = JSON.parse(
-  readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "test/fixtures/htmldoc.json"), "utf8"),
+  readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), "../..", "test/fixtures/htmldoc.json"), "utf8"),
 ) as Array<{
   input: string;
   blocks: Array<["Heading" | "Table", ...unknown[]]>;

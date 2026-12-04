@@ -1,8 +1,8 @@
 import { createHash } from "node:crypto";
 import { load } from "cheerio";
-import { InvalidValueError } from "./core/http.ts";
-import { compareStrings } from "./core/utils.ts";
-import { clean, headings, tables } from "./htmldoc.ts";
+import { InvalidValueError } from "../core/http.ts";
+import { compareStrings } from "../core/utils.ts";
+import { clean, headings, tables } from "./html.ts";
 
 export type Row = Record<string, unknown>;
 

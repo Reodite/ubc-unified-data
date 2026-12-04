@@ -7,7 +7,7 @@
  */
 
 import type { Http } from "../core/http.ts";
-import { blocks, type Heading, type Table } from "../htmldoc.ts";
+import { blocks, type Heading, type Table } from "../documents/html.ts";
 
 export const URL = "https://cogsys.ubc.ca/module-courses/";
 

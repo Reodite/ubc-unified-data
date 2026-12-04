@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { plainText } from "../../documents/source.ts";
 import {
   assertMarkdownIdentity,
   discoverMarkdownAlternates,
@@ -6,7 +7,6 @@ import {
   type MarkdownSourceDeclaration,
   type MarkdownWitness,
 } from "../../host-scrapers/policies/markdown-source-policy.ts";
-import { plainText } from "../../source-documents.ts";
 import type {
   HostArchive,
   HostScraper,

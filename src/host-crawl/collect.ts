@@ -1,5 +1,6 @@
 import { createRequire } from "node:module";
 import { load } from "cheerio";
+import { plainText } from "../documents/source.ts";
 import { REVIEWED_EMPTY_ARCHIVE_CLASSES } from "../host-scrapers/policies/archives.ts";
 import {
   assertRequiredQueryIdentity,
@@ -7,7 +8,6 @@ import {
 } from "../host-scrapers/policies/document-query-policy.ts";
 import { toSafeMarkdown } from "../prose/markdown.ts";
 import type { ArticleInput } from "../prose/model.ts";
-import { plainText } from "../source-documents.ts";
 import { assertPublicViewIdentity, discoverPublicViews, verifyHtmlDiscovery } from "./adapters/html-discovery.ts";
 import { wordpressRecordInput } from "./adapters/wordpress-content.ts";
 import { advertisedWordpressRoots, discoverWordpress } from "./adapters/wordpress-discovery.ts";

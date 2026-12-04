@@ -1,9 +1,9 @@
 import { readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { BUILDING_NAME_MIGRATIONS } from "./collectors/geospatial.ts";
+import { BUILDING_NAME_MIGRATIONS } from "../collectors/geospatial.ts";
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const SOURCE = path.join(ROOT, "data/geospatial/ubcv/locations/geojson/ubcv_buildings.geojson");
 const SOURCE_MANIFEST = path.join(ROOT, "data/geospatial/_source.json");
 

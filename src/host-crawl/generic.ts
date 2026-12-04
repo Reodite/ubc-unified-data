@@ -1,5 +1,6 @@
 import type { CheerioAPI } from "cheerio";
 import { compareStrings as compare } from "../core/utils.ts";
+import { plainText } from "../documents/source.ts";
 import {
   assertRequiredQueryIdentity,
   requiredDocumentQueries,
@@ -8,7 +9,6 @@ import { isEmptyImageAttachment } from "../host-scrapers/policies/image-attachme
 import { markdownSources } from "../host-scrapers/policies/markdown-source-policy.ts";
 import { publicUbcUrl } from "../prose/client.ts";
 import { contentRoots, normalizedText as text } from "../scraping/html.ts";
-import { plainText } from "../source-documents.ts";
 import type { CompletedHost, HostScraper, SearchDocument, Snapshot } from "./contracts.ts";
 import { digest, formatDocument, safeText, timestamp } from "./document-format.ts";
 import { htmlBaseUrl } from "./html-base.ts";

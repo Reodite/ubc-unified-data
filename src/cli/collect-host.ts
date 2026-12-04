@@ -3,14 +3,14 @@ import { cp, mkdir } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { ROOT } from "./core/output.ts";
-import { loadRoutingPolicy, loadSavedClassifications, routeCompletedHost } from "./host-crawl/category-routing.ts";
-import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "./host-crawl/paths.ts";
-import { writeImmutable } from "./host-crawl/private-files.ts";
-import { assertSameProducer, captureProducer } from "./host-crawl/provenance.ts";
-import { publishCompletedHost } from "./host-crawl/publication.ts";
-import { collectRecordedSession, openRecordedHost } from "./host-crawl/recorded-host.ts";
-import { getHostScraper, registeredHostnames } from "./host-crawl/registry.ts";
+import { ROOT } from "../core/output.ts";
+import { loadRoutingPolicy, loadSavedClassifications, routeCompletedHost } from "../host-crawl/category-routing.ts";
+import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../host-crawl/paths.ts";
+import { writeImmutable } from "../host-crawl/private-files.ts";
+import { assertSameProducer, captureProducer } from "../host-crawl/provenance.ts";
+import { publishCompletedHost } from "../host-crawl/publication.ts";
+import { collectRecordedSession, openRecordedHost } from "../host-crawl/recorded-host.ts";
+import { getHostScraper, registeredHostnames } from "../host-crawl/registry.ts";
 
 const digest = (value: Uint8Array) => createHash("sha256").update(value).digest("hex");
 
