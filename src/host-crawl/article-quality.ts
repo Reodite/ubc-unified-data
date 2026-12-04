@@ -90,17 +90,6 @@ const NOTICE_PLACEHOLDERS = new Set(
   ].map(comparisonBody),
 );
 
-const LATIN_FILLER =
-  /(?:lorem ipsum|dolor sit amet|consectetur adipiscing|sed do eiusmod|ut labore et dolore|sed ut perspiciatis|accusantium doloremque)/i;
-
-/** Reject draft pages whose prose is Latin filler; blockquoted examples remain publishable. */
-function hasFillerParagraph(markdown: string): boolean {
-  return markdown
-    .split(/\n\s*\n/)
-    .filter((paragraph) => !/^\s*>/.test(paragraph))
-    .some((paragraph) => LATIN_FILLER.test(paragraph));
-}
-
 /** Reject observed placeholder-only bodies, not articles that quote or discuss them. */
 export function assertPublishableArticle(
   document: Readonly<Pick<SearchDocument, "content_markdown" | "source_url">>,
@@ -108,8 +97,7 @@ export function assertPublishableArticle(
   const body = comparisonBody(document.content_markdown);
   const placeholder =
     PLACEHOLDER_BODIES.get(body) ??
-    (NOTICE_PLACEHOLDERS.has(body) ? "unfinished source or access-denial notice" : undefined) ??
-    (hasFillerParagraph(document.content_markdown) ? "Latin filler draft text" : undefined);
+    (NOTICE_PLACEHOLDERS.has(body) ? "unfinished source or access-denial notice" : undefined);
   if (placeholder)
     throw new Error(`Article body contains only a known placeholder (${placeholder}): ${document.source_url}`);
 }
