@@ -3,7 +3,7 @@ import type { Snapshot } from "../../host-crawl/contracts.ts";
 import { normalizedText as text } from "../../scraping/html.ts";
 
 /** Recognize an image-only attachment after generic page furniture removal. */
-export function isReviewedEmptyImageAttachment($: CheerioAPI, hostname: string, snapshot: Snapshot): boolean {
+export function isEmptyImageAttachment($: CheerioAPI, hostname: string, snapshot: Snapshot): boolean {
   const photo = $(".entry-content p.attachment-image img[src]");
   return Boolean(
     snapshot.requested_url === snapshot.url &&

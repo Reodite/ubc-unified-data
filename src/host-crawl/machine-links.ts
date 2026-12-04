@@ -1,5 +1,5 @@
 import { load } from "cheerio";
-import { reviewedCalendarLinks } from "../host-scrapers/policies/msl-calendar.ts";
+import { reviewedCalendarLinks } from "../host-scrapers/policies/calendar-links.ts";
 import { htmlBaseUrl } from "./html-base.ts";
 import { inventoryUrl, pageExclusion } from "./urls.ts";
 

@@ -4,8 +4,8 @@ import {
   assertRequiredQueryIdentity,
   requiredDocumentQueries,
 } from "../host-scrapers/policies/document-query-policy.ts";
+import { isEmptyImageAttachment } from "../host-scrapers/policies/image-attachments.ts";
 import { markdownSources } from "../host-scrapers/policies/markdown-source-policy.ts";
-import { isReviewedEmptyImageAttachment } from "../host-scrapers/policies/smp-med.ts";
 import { publicUbcUrl } from "../prose/client.ts";
 import { contentRoots, normalizedText as text } from "../scraping/html.ts";
 import { plainText } from "../source-documents.ts";
@@ -156,7 +156,7 @@ export function createGenericScraper(value: string): HostScraper {
       if (/just a moment|access denied|captcha|sign in.*cwl|cwl.*login|page not found|404 not found/i.test(pageTitle))
         throw new Error("Access interstitial instead of public prose");
       if (
-        isReviewedEmptyImageAttachment($, hostname, snapshot) ||
+        isEmptyImageAttachment($, hostname, snapshot) ||
         (!title && $("body").is(".attachment") && !text($(".entry-content").text()))
       )
         return {
