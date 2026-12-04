@@ -5,6 +5,7 @@ import { stringifyCsv } from "./core/serialization.ts";
 import { ProseFetchError, publicUbcUrl } from "./prose/client.ts";
 import { markdownLinks } from "./prose/markdown.ts";
 import { contentHash, type InventoryStatus } from "./prose/model.ts";
+import { PROSE_AUDIENCES, type ProseAudience } from "./prose/scope.ts";
 import { object, string, type Row } from "./source-documents.ts";
 
 function check(condition: unknown, message: string): asserts condition {
@@ -33,7 +34,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
   const referenceCache = new Map<string, Set<unknown>>();
   const results: Row[] = [];
   for (const key of keys) {
-    check(/^[a-z0-9-]+$/.test(key), `Invalid subcategory: ${key}`);
+    check(/^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/.test(key) && !key.includes(".."), `Invalid subcategory: ${key}`);
     const summary = object(subcategories[key]);
     check(
       ["complete", "complete_with_unavailable"].includes(String(summary.status)),
@@ -90,7 +91,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       urls.add(url);
       if (article.api_url) publicUbcUrl(String(article.api_url));
       check(["vancouver", null].includes(article.campus as string | null), `Unexpected prose campus: ${id}`);
-      check(article.audience === "undergraduate_and_shared", `Unexpected prose audience: ${id}`);
+      check(PROSE_AUDIENCES.includes(article.audience as ProseAudience), `Unexpected prose audience: ${id}`);
       check(Number.isFinite(Date.parse(string(article.retrieved_at))), `Invalid article retrieval time: ${id}`);
       check(
         article.source_modified_at === null || Number.isFinite(Date.parse(string(article.source_modified_at))),

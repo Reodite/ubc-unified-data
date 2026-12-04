@@ -14,6 +14,13 @@ import {
   type ProseSource,
 } from "./model.ts";
 
+/** Absent optional CMS APIs are normal on static hosts, not discovery failures. */
+function optionalDiscovery(source: ProseSource, error: unknown): string | null {
+  if (source.strategy !== "auto" || !(error instanceof ProseFetchError)) return null;
+  const absent = error.kind === "invalid" || [403, 404, 410].includes(error.status ?? 0);
+  return absent ? `Optional discovery endpoint unavailable: ${error.message}` : null;
+}
+
 export async function collectLiveSource(
   source: ProseSource,
   client: ProseClient,
@@ -32,7 +39,9 @@ export async function collectLiveSource(
       ? [discoverWordpress, discoverSitemaps]
       : source.strategy === "drupal"
         ? [discoverDrupal, discoverSitemaps]
-        : [discoverSitemaps];
+        : source.strategy === "auto"
+          ? [discoverSitemaps, discoverWordpress, discoverDrupal]
+          : [discoverSitemaps];
   for (const discover of strategies) {
     try {
       const found = await discover(source, client);
@@ -40,7 +49,9 @@ export async function collectLiveSource(
       result.discoveryErrors.push(...found.errors);
       result.discoveryNotes.push(...found.notes, ...found.inventories.map((url) => `Inventory: ${url}`));
     } catch (error) {
-      result.discoveryErrors.push(String(error));
+      const optional = optionalDiscovery(source, error);
+      if (optional) result.discoveryNotes.push(optional);
+      else result.discoveryErrors.push(String(error));
     }
   }
   discovered.push(

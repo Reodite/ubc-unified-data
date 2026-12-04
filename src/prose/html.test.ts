@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { articleLinks, extractArticle, needsRenderedHtml } from "./html.ts";
 import { makeArticle } from "./model.ts";
-import { commonExclusion, LIVE_PROSE_SOURCES } from "./sources.ts";
+import { publicProseScope } from "./scope.ts";
+import { LIVE_PROSE_SOURCES } from "./sources.ts";
 
 const source = LIVE_PROSE_SOURCES.find((item) => item.key === "science-coop")!;
 function response(body: string) {
@@ -128,35 +129,21 @@ describe("whole article extraction", () => {
   });
 });
 
-describe("undergraduate source scope", () => {
-  it("retains graduation instructions and shared eligibility", () => {
+describe("public prose scope", () => {
+  it("retains faculty, graduate and cross-campus public prose", () => {
     expect(
-      commonExclusion("https://workday.students.ubc.ca/degree-planning/applying-to-graduate/", "Applying to graduate"),
+      publicProseScope("https://workday.students.ubc.ca/degree-planning/applying-to-graduate/", "Applying to graduate"),
     ).toBeNull();
-    expect(
-      commonExclusion(
-        "https://science.ubc.ca/graduate-courses/undergraduate-eligibility",
-        "Undergraduate eligibility for graduate courses",
-      ),
-    ).toBeNull();
-    expect(
-      commonExclusion("https://students.ubc.ca/post-graduation-work-permit", "Post-graduation work permit"),
-    ).toBeNull();
+    expect(publicProseScope("https://science.ubc.ca/graduate-students/awards", "Graduate students")).toBeNull();
+    expect(publicProseScope("https://goglobal.ubc.ca/go-global/faculty-staff-resources/help")).toBeNull();
+    expect(publicProseScope("https://you.ubc.ca/programs/biology-okanagan/")).toBeNull();
   });
 
-  it("excludes explicit graduate-only, staff-only and other-campus material", () => {
-    expect(commonExclusion("https://science.ubc.ca/graduate-students/awards", "Graduate students")).toContain(
-      "Graduate-only",
-    );
-    expect(commonExclusion("https://goglobal.ubc.ca/go-global/faculty-staff-resources/help")).toContain("Faculty");
-    expect(commonExclusion("https://you.ubc.ca/programs/biology-okanagan/")).toContain("Okanagan");
-  });
-
-  it("retains unaliased Science student resources and exceptional co-op routes", () => {
-    const science = LIVE_PROSE_SOURCES.find((item) => item.key === "science-advising")!;
-    expect(science.scope("https://science.ubc.ca/node/17757", "Peer support", "student_resource")).toBeNull();
-    expect(source.scope("https://sciencecoop.ubc.ca/Entrepreneurial-Co-op")).toBeNull();
-    expect(source.scope("https://sciencecoop.ubc.ca/effective-resume-design")).toBeNull();
-    expect(source.scope("https://sciencecoop.ubc.ca/prospective/apply/prodigy")).toContain("graduate-only");
+  it("excludes access routes, record pages, attachments and interstitials", () => {
+    expect(publicProseScope("https://science.ubc.ca/user/login")).toContain("Authentication");
+    expect(publicProseScope("https://science.ubc.ca/search?q=awards")).toContain("Authentication");
+    expect(publicProseScope("https://science.ubc.ca/events/seminar/")).toContain("Individual profile");
+    expect(publicProseScope("https://science.ubc.ca/files/guide.pdf")).toContain("attachment");
+    expect(publicProseScope("https://science.ubc.ca/guide/", "Page not found")).toContain("interstitial");
   });
 });

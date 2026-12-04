@@ -123,6 +123,18 @@ Defaults: `--workers 3` (allowed: 1–8), `--timeout 30` seconds,
 Allow ten seconds for myBCom; do not run simultaneous crawlers against one host.
 Limits: 25 MB per response, ten visited URLs per redirect chain. Violations fail.
 
+Curated sources cover student and shared-service hosts from their declared
+WordPress, Drupal or sitemap inventories. Every host in
+`data/official-hosts.json` also contributes one derived source, so collecting a
+faculty host publishes its prose without another source definition. Derived
+sources use the `auto` strategy: they exhaust sitemap, WordPress and Drupal
+discovery and record absent optional CMS APIs as notes rather than failures.
+
+`publicProseScope` in `src/prose/scope.ts` is the only content policy: it excludes
+attachments, authentication/administration/search/taxonomy routes, individual
+profile and event records, and navigation interstitials. Do not add per-host path
+rules; when a route category is wrong for every host, change the scope.
+
 Keep private caches at `$UBC_TMP_ROOT/ubc-unified-data/state/source-prose/cache/`.
 Use an absolute external parent without symlinks; the default parent is
 `$HOME/Projects/ubc-tmp`. Reuse lasts 24 hours and retains retrieval timestamps;
@@ -130,9 +142,11 @@ Use an absolute external parent without symlinks; the default parent is
 Missing mirror bodies can use public pages unless `--no-fill-missing`; preserve
 structured tables and original snapshot dates.
 
-Collect Vancouver/shared undergraduate guidance, including graduation and shared
-eligibility. Exclude profiles, student records, graduate/staff-only pages, auth
-endpoints and binaries. Retain source dates; apply no article-count or date cutoff.
+Retain public article prose across campuses. Exclude profiles, student records,
+auth endpoints and binaries. Retain source dates; apply no article-count or date
+cutoff. Audience is declared per source: curated student sources publish
+`undergraduate_and_shared`, derived faculty sources publish
+`public_institutional`. Campus stays `null` unless the source declares it.
 
 Validate WordPress totals, JSON:API cursors/identities and sitemaps. Prose Drupal
 pagination follows advancing cursors through short/empty permission-filtered

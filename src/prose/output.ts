@@ -50,11 +50,12 @@ export async function writeProseCategory(
   }
   const out = new Output(`prose/${source.key}`, root);
   out.describe("articles", {
-    grain: "one canonical public undergraduate/shared prose article, stored as sanitized Markdown",
+    grain: "one canonical public UBC prose article, stored as sanitized Markdown",
     columns: {
       id: "Stable source-prefixed publisher identity, or canonical URL hash when none is exposed",
       category: "Always prose; structured datasets remain in their existing groups",
-      subcategory: "Source/topic subdivision within prose",
+      subcategory: "Source subdivision within prose; curated keys or faculty hostnames",
+      audience: "Declared source audience: curated student sources or public institutional sites",
       source_url: "Official public page to cite; content remains subject to publisher terms",
       content_markdown: "Sanitized explanatory prose, without raw HTML tokens or remote image embeddings",
       content_sha256: "SHA-256 of title plus newline plus content_markdown",
@@ -154,7 +155,7 @@ export async function writeProseIndex(
     category: "prose",
     generated_at: at,
     format: "markdown",
-    campus_scope: "Vancouver and shared undergraduate resources",
+    campus_scope: "Public UBC sites across campuses and shared sources",
     subcategories,
   });
   await out.json("_catalog.json", {
