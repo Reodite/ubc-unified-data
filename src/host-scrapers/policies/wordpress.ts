@@ -1,6 +1,7 @@
+import { readFileSync } from "node:fs";
 import { load } from "cheerio";
 import type { Observation } from "../../host-crawl/contracts.ts";
-import { hostUrl } from "../../host-crawl/urls.ts";
+import { hostUrl, normalizeHost } from "../../host-crawl/urls.ts";
 
 const NON_DOCUMENT_TYPES = new Set([
   "attachment",
@@ -21,35 +22,46 @@ const NON_DOCUMENT_TYPES = new Set([
   "wpcf7_contact_form",
 ]);
 
-const RECURRING_EVENT_HOSTS = new Set([
-  "ischool.ubc.ca",
-  "mediastudies.arts.ubc.ca",
-  "migration.ubc.ca",
-  "music.ubc.ca",
-  "politics.ubc.ca",
-  "psych.ubc.ca",
-  "sppga.ubc.ca",
-  "theatrefilm.ubc.ca",
-]);
+const DECISIONS = ["non-document", "search-control", "missing-location", "corroborate"] as const;
 
-const VISIT_MISSING_LOCATION = "https://visit.ubc.ca/eat-drink-and-stay/accommodation/standard-suites/";
-const VISIT_MISSING_RESTAURANT =
-  "https://visit.ubc.ca/eat-drink-and-stay/restaurants/restaurants-lounges-and-pubs/biercraft/";
-const VISIT_MISSING_LOCATION_RECORDS = new Map<number, readonly [string, string, string]>([
-  [303, [VISIT_MISSING_RESTAURANT, "Sports Illustrated Clubhouse", "2025-01-14T22:32:49Z"]],
-  [323, [VISIT_MISSING_LOCATION, "Gage Suites", "2024-06-17T17:33:55Z"]],
-  [810, [VISIT_MISSING_LOCATION, "Standard Suites (Ponderosa Commons)", "2019-05-03T23:20:28Z"]],
-]);
-const ADVANCING_HEALTH_ORGANIZER_ROOT = "https://www.advancinghealth.ubc.ca/organizer/";
-const ADVANCING_HEALTH_ORGANIZER_ROOT_RECORDS = new Map([
-  [11041, ["VCH Research Institute", "2023-10-12T17:36:12Z"]],
-  [13325, ["Clinical Trials BC", "2025-06-05T22:37:45Z"]],
-  [13956, ["Providence Health", "2025-09-29T22:01:55Z"]],
-  [14109, ["Clinical Trials British Columbia", "2026-01-13T18:11:12Z"]],
-  [14140, ["UBC Centre for Health Services and Policy Research (CHSPR)", "2026-02-03T23:14:14Z"]],
-]);
+type RecordDecision = (typeof DECISIONS)[number];
 
-interface WordpressPolicyEvidence {
+interface TypeExpectation {
+  name: string;
+  hasArchive: string | boolean;
+  /** Defaults to the type key; WordPress core pages expose "pages". */
+  restBase?: string;
+}
+
+interface RecordDeclaration {
+  id: number;
+  type: string;
+  url: string;
+  title: string;
+  decision: RecordDecision;
+}
+
+interface OmitDeclaration {
+  id: number;
+  type: string;
+  url: string;
+  title: string;
+  requires: number;
+}
+
+interface HostPolicy {
+  nonDocumentTypes?: Record<string, TypeExpectation>;
+  types?: Record<string, TypeExpectation>;
+  records?: RecordDeclaration[];
+  omit?: OmitDeclaration[];
+}
+
+interface PolicyFile {
+  hosts: Record<string, HostPolicy>;
+  recurringEvents?: { hosts: string[]; type: { name: string; slug: string; hasArchive: string } };
+}
+
+interface PolicyEvidence {
   types: Record<string, unknown>;
   routes: Record<string, unknown>;
   object(value: unknown): Record<string, unknown>;
@@ -57,7 +69,7 @@ interface WordpressPolicyEvidence {
   routeUrl(key: string): string;
 }
 
-interface WordpressTypeEvidence {
+export interface WordpressTypeEvidence {
   type: string;
   definition: Record<string, unknown>;
   namespace: string;
@@ -69,9 +81,8 @@ export type WordpressRowDecision = "document" | "non-document" | "search-control
 
 export interface WordpressCollectionPolicy {
   readonly allowIdenticalRecurrences: boolean;
-  assertPage(count: number, pageCount: number, rowCount: number): void;
   beforeNormalizeRow(row: Record<string, unknown>, id: number): "normalize" | "omit";
-  row(row: Record<string, unknown>, id: number, url: string, sourceModified: string | null): WordpressRowDecision;
+  row(row: Record<string, unknown>, id: number, url: string): WordpressRowDecision;
   complete(): void;
 }
 
@@ -80,192 +91,213 @@ export interface WordpressDiscoveryPolicy {
   collection(evidence: WordpressTypeEvidence): WordpressCollectionPolicy;
 }
 
-/** Keep reviewed evidence local to one discovery; the adapter owns ordinary identity, route and total checks. */
+function record(value: unknown, context: string): Record<string, unknown> {
+  if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error(`Invalid ${context}`);
+  return value as Record<string, unknown>;
+}
+
+function text(value: unknown, context: string): string {
+  if (typeof value !== "string") throw new Error(`Invalid ${context}`);
+  return value;
+}
+
+function expectations(value: unknown): Record<string, TypeExpectation> {
+  const result: Record<string, TypeExpectation> = {};
+  for (const [key, raw] of Object.entries(record(value, "type expectations"))) {
+    const entry = record(raw, `type expectation ${key}`);
+    if (typeof entry.hasArchive !== "string" && typeof entry.hasArchive !== "boolean")
+      throw new Error(`Invalid type expectation ${key}`);
+    result[key] = {
+      name: text(entry.name, `type expectation ${key} name`),
+      hasArchive: entry.hasArchive,
+      ...(entry.restBase === undefined ? {} : { restBase: text(entry.restBase, `type expectation ${key} rest base`) }),
+    };
+  }
+  return result;
+}
+
+function records(value: unknown): RecordDeclaration[] {
+  if (!Array.isArray(value)) throw new Error("Invalid record declarations");
+  const seen = new Set<string>();
+  return value.map((raw) => {
+    const entry = record(raw, "record declaration");
+    const id = entry.id;
+    if (typeof id !== "number" || !Number.isSafeInteger(id) || id <= 0) throw new Error("Invalid record id");
+    if (!DECISIONS.includes(entry.decision as RecordDecision)) throw new Error("Invalid record decision");
+    const declaration: RecordDeclaration = {
+      id,
+      type: text(entry.type, "record type"),
+      url: text(entry.url, "record URL"),
+      title: text(entry.title, "record title"),
+      decision: entry.decision as RecordDecision,
+    };
+    const key = `${declaration.type}:${declaration.id}`;
+    if (seen.has(key)) throw new Error(`Duplicate record declaration: ${key}`);
+    seen.add(key);
+    return declaration;
+  });
+}
+
+function omissions(value: unknown): OmitDeclaration[] {
+  if (!Array.isArray(value)) throw new Error("Invalid omission declarations");
+  return value.map((raw) => {
+    const entry = record(raw, "omission declaration");
+    const id = entry.id;
+    const requires = entry.requires;
+    if (typeof id !== "number" || !Number.isSafeInteger(id) || id <= 0) throw new Error("Invalid omission id");
+    if (typeof requires !== "number" || !Number.isSafeInteger(requires) || requires <= 0)
+      throw new Error("Invalid omission prerequisite");
+    return {
+      id,
+      type: text(entry.type, "omission type"),
+      url: text(entry.url, "omission URL"),
+      title: text(entry.title, "omission title"),
+      requires,
+    };
+  });
+}
+
+/** Load reviewed type and record decisions once; malformed data fails at module load. */
+export function loadWordpressPolicyFile(bytes: Uint8Array): PolicyFile {
+  const root = record(JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes)), "policy file");
+  const hosts: Record<string, HostPolicy> = {};
+  for (const [hostname, raw] of Object.entries(record(root.hosts, "policy hosts"))) {
+    if (normalizeHost(hostname) !== hostname) throw new Error(`Invalid policy hostname: ${hostname}`);
+    const entry = record(raw, `policy host ${hostname}`);
+    const policy: HostPolicy = {};
+    if (entry.nonDocumentTypes) policy.nonDocumentTypes = expectations(entry.nonDocumentTypes);
+    if (entry.types) policy.types = expectations(entry.types);
+    if (entry.records) policy.records = records(entry.records);
+    if (entry.omit) policy.omit = omissions(entry.omit);
+    hosts[hostname] = policy;
+  }
+  let recurringEvents: PolicyFile["recurringEvents"];
+  if (root.recurringEvents !== undefined) {
+    const value = record(root.recurringEvents, "recurring events");
+    const type = record(value.type, "recurring event type");
+    if (!Array.isArray(value.hosts) || value.hosts.some((host) => typeof host !== "string"))
+      throw new Error("Invalid recurring event hosts");
+    recurringEvents = {
+      hosts: value.hosts as string[],
+      type: {
+        name: text(type.name, "recurring event name"),
+        slug: text(type.slug, "recurring event slug"),
+        hasArchive: text(type.hasArchive, "recurring event archive"),
+      },
+    };
+  }
+  return { hosts, ...(recurringEvents ? { recurringEvents } : {}) };
+}
+
+const POLICY = loadWordpressPolicyFile(readFileSync(new URL("./wordpress-records.json", import.meta.url)));
+
+function assertTypeExpectation(key: string, definition: Record<string, unknown>, expected: TypeExpectation): void {
+  if (
+    definition.name !== expected.name ||
+    definition.slug !== key ||
+    definition.has_archive !== expected.hasArchive ||
+    definition.rest_namespace !== "wp/v2" ||
+    definition.rest_base !== (expected.restBase ?? key)
+  )
+    throw new Error(`Reviewed CMS type changed: ${key}`);
+}
+
+function hasSourceSearchControl(homepage: Observation, hostname: string): boolean {
+  const $ = load(homepage.snapshot.body);
+  const forms = $("form")
+    .toArray()
+    .filter((node) => {
+      const form = $(node);
+      const action = form.attr("action");
+      if (form.attr("method")?.toLowerCase() !== "get" || !action) return false;
+      try {
+        return (
+          hostUrl(action, hostname, homepage.snapshot.url) === `https://${hostname}/` &&
+          form.find('input[name="s"][type="text"]').length === 1
+        );
+      } catch {
+        return false;
+      }
+    });
+  return forms.length === 1;
+}
+
+/** Apply reviewed type and record decisions without assuming observed inventory counts or timestamps. */
 export function createWordpressDiscoveryPolicy(
   hostname: string,
   homepage: Observation,
-  { types, routes, object, link, routeUrl }: WordpressPolicyEvidence,
+  { types, routes, object, link, routeUrl }: PolicyEvidence,
 ): WordpressDiscoveryPolicy {
-  let corroboratedOrthopaedicsHomepage = false;
+  const declared = POLICY.hosts[hostname] ?? {};
+  const observed = new Set<number>();
+
   return {
     isNonDocumentType(key) {
       if (NON_DOCUMENT_TYPES.has(key)) return true;
-      if (hostname === "www.bioteach.ubc.ca" && key === "jp_pay_order") {
-        const item = object(types[key]);
-        const endpoint = `https://${hostname}/wp-json/wp/v2/jp_pay_order`;
-        return (
-          item.name === "Order" &&
-          item.slug === key &&
-          item.has_archive === false &&
-          item.rest_namespace === "wp/v2" &&
-          item.rest_base === key &&
-          link(item, "wp:items") === endpoint &&
-          routeUrl(`/wp/v2/${key}`) === endpoint
-        );
-      }
-      const label =
-        hostname === "ires.ubc.ca" && key === "wpa-helper"
-          ? "WordPress Archives Blocks"
-          : hostname === "korean.arts.ubc.ca" && key === "ubcvrpress"
-            ? "Tours"
-            : null;
-      if (!label || Object.hasOwn(routes, `/wp/v2/${key}`)) return false;
-      const item = object(types[key]);
-      return (
-        item.name === label &&
-        item.slug === key &&
-        item.has_archive === false &&
-        item.rest_namespace === "wp/v2" &&
-        item.rest_base === key &&
-        link(item, "wp:items") === `https://${hostname}/wp-json/wp/v2/${key}`
-      );
+      const expected = declared.nonDocumentTypes?.[key];
+      if (!expected || Object.hasOwn(routes, `/wp/v2/${key}`) === false) return false;
+      const definition = object(types[key]);
+      assertTypeExpectation(key, definition, expected);
+      const endpoint = `https://${hostname}/wp-json/wp/v2/${key}`;
+      if (link(definition, "wp:items") !== endpoint || routeUrl(`/wp/v2/${key}`) !== endpoint)
+        throw new Error(`Reviewed CMS type links changed: ${key}`);
+      return true;
     },
     collection({ type, definition, namespace, restBase, collection }) {
-      const reviewedOrganizer = hostname === "www.advancinghealth.ubc.ca" && type === "tribe_organizer";
-      if (
-        reviewedOrganizer &&
-        (definition.name !== "Organizers" ||
-          definition.slug !== type ||
-          definition.has_archive !== false ||
-          namespace !== "wp/v2" ||
-          restBase !== type ||
-          collection !== `https://${hostname}/wp-json/wp/v2/${type}`)
-      )
-        throw new Error("Reviewed organizer type changed");
-      const reviewedVisitLocation = hostname === "visit.ubc.ca" && type === "location";
-      if (
-        reviewedVisitLocation &&
-        (definition.name !== "Locations" ||
-          definition.slug !== type ||
-          definition.has_archive !== false ||
-          namespace !== "wp/v2" ||
-          restBase !== type ||
-          collection !== `https://${hostname}/wp-json/wp/v2/${type}`)
-      )
-        throw new Error("Reviewed location type changed");
-      const reviewedVisitSearch = hostname === "visit.ubc.ca" && type === "page";
-      if (
-        reviewedVisitSearch &&
-        (definition.name !== "Pages" ||
-          definition.slug !== type ||
-          definition.has_archive !== false ||
-          namespace !== "wp/v2" ||
-          restBase !== "pages" ||
-          collection !== `https://${hostname}/wp-json/wp/v2/pages`)
-      )
-        throw new Error("Reviewed search page type changed");
-      const allowIdenticalRecurrences =
-        type === "event" &&
-        RECURRING_EVENT_HOSTS.has(hostname) &&
-        definition.name === "Events" &&
-        definition.slug === "event" &&
-        definition.has_archive === "events/event" &&
+      const expected = declared.types?.[type];
+      if (expected) {
+        if (definition.slug !== type || namespace !== "wp/v2") throw new Error(`Reviewed CMS type changed: ${type}`);
+        assertTypeExpectation(type, definition, expected);
+      }
+      const typeRecords = (declared.records ?? []).filter((entry) => entry.type === type);
+      const recordsById = new Map(typeRecords.map((entry) => [`${entry.type}:${entry.id}`, entry]));
+      const recordsByUrl = new Map<string, RecordDeclaration[]>();
+      for (const entry of typeRecords) recordsByUrl.set(entry.url, [...(recordsByUrl.get(entry.url) ?? []), entry]);
+      const recurring = POLICY.recurringEvents;
+      const allowIdenticalRecurrences = Boolean(
+        recurring?.hosts.includes(hostname) &&
+        type === recurring.type.slug &&
+        definition.name === recurring.type.name &&
+        definition.has_archive === recurring.type.hasArchive &&
         namespace === "wp/v2" &&
-        restBase === "events";
-      const reviewedOrganizerIds = new Set<number>();
-      const reviewedLocationIds = new Set<number>();
-      let reviewedSearchPage = false;
+        restBase === type &&
+        collection === `https://${hostname}/wp-json/wp/v2/${type}`,
+      );
       return {
         allowIdenticalRecurrences,
-        assertPage(count, pageCount, rowCount) {
-          if (reviewedOrganizer && (count !== 12 || pageCount !== 1 || rowCount !== 12))
-            throw new Error("Reviewed organizer inventory changed");
-          if (reviewedVisitLocation && (count !== 60 || pageCount !== 1 || rowCount !== 60))
-            throw new Error("Reviewed location inventory changed");
-          if (reviewedVisitSearch && (count !== 68 || pageCount !== 1 || rowCount !== 68))
-            throw new Error("Reviewed search inventory changed");
-        },
         beforeNormalizeRow(row, id) {
-          if (
-            hostname === "orthopaedics.med.ubc.ca" &&
-            type === "post" &&
-            id === 5444 &&
-            row.link === `https://${hostname}/` &&
-            row.modified_gmt === "-0001-11-30T07:00:00" &&
-            object(row.title).rendered === "" &&
-            corroboratedOrthopaedicsHomepage
-          )
-            return "omit";
+          for (const omission of declared.omit ?? []) {
+            if (
+              omission.id === id &&
+              omission.type === type &&
+              row.link === omission.url &&
+              object(row.title).rendered === omission.title &&
+              observed.has(omission.requires)
+            )
+              return "omit";
+          }
           return "normalize";
         },
-        row(row, id, url, sourceModified) {
+        row(row, id, url) {
+          const declaration = recordsById.get(`${type}:${id}`) ?? recordsByUrl.get(url)?.[0];
+          if (!declaration) return "document";
           if (
-            reviewedVisitLocation &&
-            (VISIT_MISSING_LOCATION_RECORDS.has(id) ||
-              url === VISIT_MISSING_LOCATION ||
-              url === VISIT_MISSING_RESTAURANT)
-          ) {
-            const expected = VISIT_MISSING_LOCATION_RECORDS.get(id);
-            if (
-              !expected ||
-              row.link !== expected[0].replace("https://", "http://") ||
-              url !== expected[0] ||
-              object(row.title).rendered !== expected[1] ||
-              sourceModified !== expected[2]
-            )
-              throw new Error("Reviewed location identity changed");
-            reviewedLocationIds.add(id);
-            return "missing-location";
-          }
-          if (reviewedVisitSearch && (id === 970 || url === "https://visit.ubc.ca/?s=search")) {
-            if (
-              id !== 970 ||
-              url !== "https://visit.ubc.ca/?s=search" ||
-              object(row.title).rendered !== "Search" ||
-              sourceModified !== "2019-10-23T15:47:35Z"
-            )
-              throw new Error("Reviewed search page identity changed");
-            const $ = load(homepage.snapshot.body);
-            const forms = $("form")
-              .toArray()
-              .filter((node) => {
-                const form = $(node);
-                const action = form.attr("action");
-                if (form.attr("method")?.toLowerCase() !== "get" || !action) return false;
-                try {
-                  return (
-                    hostUrl(action, hostname, homepage.snapshot.url) === `https://${hostname}/` &&
-                    form.find('input[name="s"][type="text"]').length === 1
-                  );
-                } catch {
-                  return false;
-                }
-              });
-            if (forms.length !== 1) throw new Error("Reviewed search page lacks its source form");
-            reviewedSearchPage = true;
-            return "search-control";
-          }
-          if (reviewedOrganizer) {
-            const expected = ADVANCING_HEALTH_ORGANIZER_ROOT_RECORDS.get(id);
-            if (url === ADVANCING_HEALTH_ORGANIZER_ROOT || expected) {
-              if (
-                url !== ADVANCING_HEALTH_ORGANIZER_ROOT ||
-                !expected ||
-                object(row.title).rendered !== expected[0] ||
-                sourceModified !== expected[1]
-              )
-                throw new Error("Reviewed organizer identity changed");
-              reviewedOrganizerIds.add(id);
-              return "non-document";
-            }
-          }
-          if (
-            hostname === "orthopaedics.med.ubc.ca" &&
-            type === "page" &&
-            id === 133 &&
-            url === `https://${hostname}/` &&
-            object(row.title).rendered === "UBC Orthopaedics" &&
-            sourceModified === "2026-07-07T22:50:50Z"
+            declaration.type !== type ||
+            declaration.id !== id ||
+            declaration.url !== url ||
+            object(row.title).rendered !== declaration.title
           )
-            corroboratedOrthopaedicsHomepage = true;
-          return "document";
+            throw new Error("Reviewed CMS record identity changed");
+          if (declaration.decision === "search-control" && !hasSourceSearchControl(homepage, hostname))
+            throw new Error("Reviewed search control lacks its source form");
+          observed.add(id);
+          return declaration.decision === "corroborate" ? "document" : declaration.decision;
         },
         complete() {
-          if (reviewedOrganizer && reviewedOrganizerIds.size !== ADVANCING_HEALTH_ORGANIZER_ROOT_RECORDS.size)
-            throw new Error("Reviewed organizer inventory changed");
-          if (reviewedVisitSearch && !reviewedSearchPage) throw new Error("Reviewed search inventory changed");
-          if (reviewedVisitLocation && reviewedLocationIds.size !== VISIT_MISSING_LOCATION_RECORDS.size)
-            throw new Error("Reviewed location inventory changed");
+          for (const declaration of typeRecords) {
+            if (declaration.decision !== "corroborate" && !observed.has(declaration.id))
+              throw new Error("Reviewed CMS record inventory changed");
+          }
         },
       };
     },

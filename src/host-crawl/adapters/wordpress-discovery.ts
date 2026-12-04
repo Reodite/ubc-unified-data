@@ -186,7 +186,6 @@ export async function discoverWordpress(
       expectedPages ??= pageCount;
       if (count !== expectedTotal || pageCount !== expectedPages)
         throw new Error("CMS totals changed during discovery");
-      collectionPolicy.assertPage(count, pageCount, records.length);
       for (const raw of records) {
         const row = object(raw);
         const id = row.id;
@@ -207,7 +206,7 @@ export async function discoverWordpress(
           ? inventoryUrl(string(row.link), scraper.hostname)
           : hostUrl(string(row.link), scraper.hostname);
         if (!url) continue;
-        const decision = collectionPolicy.row(row, id, url, sourceModified);
+        const decision = collectionPolicy.row(row, id, url);
         if (decision !== "document") {
           const reviewed = {
             "non-document": reviewedNonDocuments,
