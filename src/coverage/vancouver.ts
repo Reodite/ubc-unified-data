@@ -52,6 +52,12 @@ export interface HostExplanation {
 export interface GraduateProgramCoverage {
   url: string;
   hasContent: boolean;
+  linked: boolean;
+}
+
+export interface GraduateDirectoryPage {
+  url: string;
+  hasContent: boolean;
 }
 
 export interface CoverageInputs {
@@ -66,6 +72,7 @@ export interface CoverageInputs {
   hosts: readonly HostCoverage[];
   hostExplanations: Readonly<Record<string, HostExplanation>>;
   graduatePrograms: readonly GraduateProgramCoverage[];
+  graduateDirectoryPages: readonly GraduateDirectoryPage[];
 }
 
 export interface UnitCoverage {
@@ -312,8 +319,12 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     else if (host !== "www.grad.ubc.ca") gaps.push(`Graduate program is not on the graduate directory: ${program.url}`);
     if (program.hasContent) graduateWithContent++;
     else gaps.push(`Graduate directory program has no crawled article: ${program.url}`);
+    if (!program.linked) gaps.push(`Graduate program is not linked from the directory: ${program.url}`);
   }
   if (inputs.graduatePrograms.length === 0) gaps.push("Graduate program directory has no crawled programs");
+  for (const page of inputs.graduateDirectoryPages)
+    if (!page.hasContent) gaps.push(`Graduate directory page has no crawled article: ${page.url}`);
+  if (inputs.graduateDirectoryPages.length === 0) gaps.push("Graduate program directory has no crawled pages");
 
   const calendarRecords = [...inputs.programs, ...inputs.pages, ...inputs.courses, ...inputs.subjects];
   let departmentsWithContent = 0;

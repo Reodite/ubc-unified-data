@@ -84,7 +84,11 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
       {
         url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-anthropology",
         hasContent: true,
+        linked: true,
       },
+    ],
+    graduateDirectoryPages: [
+      { url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs", hasContent: true },
     ],
     ...overrides,
   };
@@ -316,6 +320,7 @@ describe("Vancouver coverage report", () => {
           {
             url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-anthropology",
             hasContent: false,
+            linked: true,
           },
         ],
       }),
@@ -326,10 +331,40 @@ describe("Vancouver coverage report", () => {
     );
   });
 
+  it("reports a program that the directory does not link", () => {
+    const report = coverageReport(
+      inputs({
+        graduatePrograms: [
+          {
+            url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-anthropology",
+            hasContent: true,
+            linked: false,
+          },
+        ],
+      }),
+    );
+    expect(report.gaps).toContain(
+      "Graduate program is not linked from the directory: https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-anthropology",
+    );
+  });
+
+  it("reports a directory page without a crawled article", () => {
+    const report = coverageReport(
+      inputs({
+        graduateDirectoryPages: [
+          { url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2", hasContent: false },
+        ],
+      }),
+    );
+    expect(report.gaps).toContain(
+      "Graduate directory page has no crawled article: https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+    );
+  });
+
   it("rejects a graduate program outside the Vancouver directory", () => {
     const report = coverageReport(
       inputs({
-        graduatePrograms: [{ url: "https://www.grad.ok.ubc.ca/program", hasContent: true }],
+        graduatePrograms: [{ url: "https://www.grad.ok.ubc.ca/program", hasContent: true, linked: true }],
       }),
     );
     expect(report.gaps).toContain("Okanagan graduate program admitted: https://www.grad.ok.ubc.ca/program");

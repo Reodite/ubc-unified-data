@@ -7,6 +7,7 @@ import type {
   CoverageInputs,
   CoverageRecord,
   CoverageTerm,
+  GraduateDirectoryPage,
   GraduateProgramCoverage,
   HostCoverage,
   ProseCoverage,
@@ -29,7 +30,7 @@ function hostOf(value: unknown): string {
 
 const GRADUATE_DIRECTORY = "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs";
 const GRADUATE_ADMIN_DIRECTORY = "https://www.grad.ubc.ca/graduate-degree-programs-admin-faculties";
-const NON_PROGRAM_PAGES = new Set(["unit", "specialization"]);
+const NON_PROGRAM_PAGES = new Set(["unit", "specialization", "part-time-doctoral-programs"]);
 
 function trimmedPath(value: string): string {
   return value.replace(/\/+$/, "");
@@ -50,7 +51,7 @@ function isGraduateDirectory(url: string): boolean {
   }
 }
 
-function graduateProgramLinks(articles: readonly { source_url: string; links: Array<{ url: string }> }[]): string[] {
+function graduateProgramLinks(articles: readonly { source_url: string; links: Array<{ url: string }> }[]): Set<string> {
   const links = new Set<string>();
   for (const article of articles) {
     if (!isGraduateDirectory(article.source_url)) continue;
@@ -69,7 +70,7 @@ function graduateProgramLinks(articles: readonly { source_url: string; links: Ar
       }
     }
   }
-  return [...links].sort();
+  return links;
 }
 
 /**
@@ -136,10 +137,55 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
   const articleByUrl = new Map(
     graduateArticles.map((article) => [trimmedPath(new URL(article.source_url).pathname), article]),
   );
-  const graduatePrograms: GraduateProgramCoverage[] = graduateProgramLinks(graduateArticles).map((pathname) => ({
-    url: `https://www.grad.ubc.ca${pathname}`,
-    hasContent: Boolean(articleByUrl.get(pathname)?.content_markdown?.trim()),
-  }));
+  const directoryLinks = graduateProgramLinks(graduateArticles);
+  const inventoryFile = path.join(root, "prose", "graduate-studies", "_inventory.json");
+  const inventory = await readRows<{ url?: unknown }>(inventoryFile).catch((error: NodeJS.ErrnoException) => {
+    if (error.code === "ENOENT") return [];
+    throw error;
+  });
+  const inventoryPrograms = inventory
+    .flatMap((row) => (typeof row.url === "string" ? [row.url] : []))
+    .filter((url) => {
+      try {
+        const parsed = new URL(url);
+        if (parsed.hostname !== "www.grad.ubc.ca") return false;
+        const pathname = trimmedPath(parsed.pathname);
+        const prefix = `${trimmedPath(new URL(GRADUATE_DIRECTORY).pathname)}/`;
+        const slug = pathname.startsWith(prefix) ? pathname.slice(prefix.length) : "";
+        return Boolean(slug) && !slug.includes("/") && !NON_PROGRAM_PAGES.has(slug);
+      } catch {
+        return false;
+      }
+    });
+  const uniquePrograms = [...new Set(inventoryPrograms)].sort();
+  const graduatePrograms: GraduateProgramCoverage[] = uniquePrograms.map((url) => {
+    const pathname = trimmedPath(new URL(url).pathname);
+    return {
+      url,
+      hasContent: Boolean(articleByUrl.get(pathname)?.content_markdown?.trim()),
+      linked: directoryLinks.has(pathname),
+    };
+  });
+  const articleUrls = new Set(
+    graduateArticles.map((article) => {
+      const url = new URL(article.source_url);
+      url.hash = "";
+      return trimmedPath(url.href);
+    }),
+  );
+  const graduateDirectoryPages: GraduateDirectoryPage[] = inventory
+    .flatMap((row) => (typeof row.url === "string" ? [row.url] : []))
+    .filter(isGraduateDirectory)
+    .map((url) => {
+      const parsed = new URL(url);
+      const key = trimmedPath(parsed.href);
+      const pageZero = parsed.searchParams.get("page") === "0";
+      return {
+        url,
+        hasContent:
+          articleUrls.has(key) || (pageZero && articleUrls.has(trimmedPath(`${parsed.origin}${parsed.pathname}`))),
+      };
+    });
 
   return {
     faculties,
@@ -153,5 +199,6 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     hosts,
     hostExplanations: {},
     graduatePrograms,
+    graduateDirectoryPages,
   };
 }
