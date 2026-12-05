@@ -1,12 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ProseClient } from "./client.ts";
-import {
-  discoverDrupal,
-  discoverSitemaps,
-  discoverWordpress,
-  sitemapEntries,
-  wordpressPayload,
-} from "./discovery.ts";
+import { discoverDrupal, discoverSitemaps, discoverWordpress, sitemapEntries, wordpressPayload } from "./discovery.ts";
 import type { ProseSource } from "./model.ts";
 
 const source: ProseSource = {

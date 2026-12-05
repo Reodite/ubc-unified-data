@@ -126,7 +126,8 @@ export async function writeProseCategory(
   };
 }
 
-const BLOCKED_REASON = /403|429|too many requests|rate limit|robots|anti-bot|unusual activity|access interstitial|forbidden|timeout|timed out|blocked/i;
+const BLOCKED_REASON =
+  /403|429|too many requests|rate limit|robots|anti-bot|unusual activity|access interstitial|forbidden|timeout|timed out|blocked/i;
 
 function failureReason(reason: string | null): string {
   return (reason ?? "Unknown failure").replace(/\s*https?:\/\/\S+$/, "").trim();
@@ -186,9 +187,7 @@ export async function writeProseFailures(sources: ProseSource[], root = DATA_DIR
     const blocked =
       failures.some(
         (entry) =>
-          entry.http_status === 403 ||
-          entry.http_status === 429 ||
-          BLOCKED_REASON.test(String(entry.reason ?? "")),
+          entry.http_status === 403 || entry.http_status === 429 || BLOCKED_REASON.test(String(entry.reason ?? "")),
       ) || discoveryErrors.some((error) => BLOCKED_REASON.test(error));
 
     hosts.push({

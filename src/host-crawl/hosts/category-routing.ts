@@ -142,8 +142,7 @@ export const HOST_REJECTIONS = {
     evidence: "https://sage.ubc.ca/",
   },
   "sparc.ubc.ca": {
-    reason:
-      "SPARC declares a ten-second crawl delay, so a bounded crawl cannot finish its pages deterministically.",
+    reason: "SPARC declares a ten-second crawl delay, so a bounded crawl cannot finish its pages deterministically.",
     authority: "Owner instruction to keep host crawls bounded and deterministic",
     evidence: "https://sparc.ubc.ca/robots.txt",
   },

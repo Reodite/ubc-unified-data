@@ -172,7 +172,9 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
     sourceModifiedAt: modified,
     warnings: [
       ...(headingText || pageTitleText ? [] : [`Title derived from the source URL; the page exposes no usable title.`]),
-      ...(SHORTCODE.test(html) ? [`Unexpanded source shortcode remains in ${selected}; review the rendered page.`] : []),
+      ...(SHORTCODE.test(html)
+        ? [`Unexpanded source shortcode remains in ${selected}; review the rendered page.`]
+        : []),
     ],
   };
 }

@@ -39,11 +39,7 @@ export function publicProseScope(value: string, title = ""): string | null {
  * Keep a source's public prose to the top-level path sections that define its collection scope.
  * Flat sites can also name individual root-level pages that carry program or admission content.
  */
-export function pathSectionScope(
-  sections: readonly string[],
-  outsideNote: string,
-  rootPages: readonly string[] = [],
-) {
+export function pathSectionScope(sections: readonly string[], outsideNote: string, rootPages: readonly string[] = []) {
   const allowed = new Set(sections);
   const pages = new Set(rootPages.map((page) => page.replace(/^\/|\/$/g, "").toLowerCase()));
   return (value: string, title = ""): string | null => {

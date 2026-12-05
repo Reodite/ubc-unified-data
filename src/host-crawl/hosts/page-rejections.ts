@@ -50,7 +50,6 @@ export function rejectedPage(value: string): string | null {
   try {
     pathname = decodeURIComponent(pathname);
   } catch {}
-  for (const entry of COMPILED)
-    if (entry.hostname === hostname && entry.pattern.test(pathname)) return entry.reason;
+  for (const entry of COMPILED) if (entry.hostname === hostname && entry.pattern.test(pathname)) return entry.reason;
   return null;
 }

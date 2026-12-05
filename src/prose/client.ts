@@ -288,7 +288,10 @@ export class ProseClient {
           retrieved_at: new Date(this.now()).toISOString(),
           cached: false,
         });
-        if ((!RETRYABLE_HTTP_STATUSES.has(response.status) && response.status !== 403) || attempt >= (this.options.retries ?? 2))
+        if (
+          (!RETRYABLE_HTTP_STATUSES.has(response.status) && response.status !== 403) ||
+          attempt >= (this.options.retries ?? 2)
+        )
           break;
         const header = response.headers.get("retry-after");
         const numeric = header === null ? NaN : Number(header);

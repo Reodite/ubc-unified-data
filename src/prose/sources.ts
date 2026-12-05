@@ -14,8 +14,7 @@ export const PROSE_RETIRED: Record<string, string> = {
   "enterpriseriskassurance.ubc.ca": "Site relocated to https://era.ubc.ca/; content is collected under that host.",
   "entrepreneurship.ubc.ca": "Site relocated to https://innovation.ubc.ca/; content is collected under that host.",
   "eplt.educ.ubc.ca": "No public website remains; the host redirects to the CMS website-request form.",
-  "globalhealth.pediatrics.ubc.ca":
-    "No public website remains; the host redirects to the CMS website-request form.",
+  "globalhealth.pediatrics.ubc.ca": "No public website remains; the host redirects to the CMS website-request form.",
   "journalism.ubc.ca": "Site relocated to https://jwam.ubc.ca/; content is collected under that host.",
   "kin.ubc.ca": "Site relocated to https://kin.educ.ubc.ca/; content is collected under that host.",
   "rms.ubc.ca": "Site relocated to https://srs.ubc.ca/; content is collected under that host.",
@@ -304,9 +303,7 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     strategy: "auto",
     audience: "public_institutional",
     scope: (url, title) =>
-      /^\/(?:course|program|guides?)\/?$|^\/(?:project-category|research-category)(?:\/|$)/.test(
-        new URL(url).pathname,
-      )
+      /^\/(?:course|program|guides?)\/?$|^\/(?:project-category|research-category)(?:\/|$)/.test(new URL(url).pathname)
         ? "Taxonomy archive without article prose."
         : publicProseScope(url, title),
     roots: ["https://sala.ubc.ca/"],
@@ -319,7 +316,16 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     strategy: "auto",
     audience: "public_institutional",
     scope: pathSectionScope(
-      ["about-us", "planning-development", "sustainability", "transportation", "ncap", "community", "programs", "admissions"],
+      [
+        "about-us",
+        "planning-development",
+        "sustainability",
+        "transportation",
+        "ncap",
+        "community",
+        "programs",
+        "admissions",
+      ],
       "Outside SCARP's program, research and community sections.",
     ),
     roots: [
@@ -626,7 +632,15 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     strategy: "auto",
     audience: "public_institutional",
     scope: pathSectionScope(
-      ["about", "about-us", "programs-credentials", "areas-study", "registration-info", "admissions", "courses-programs"],
+      [
+        "about",
+        "about-us",
+        "programs-credentials",
+        "areas-study",
+        "registration-info",
+        "admissions",
+        "courses-programs",
+      ],
       "Outside UBC Extended Learning's program and registration sections.",
     ),
     roots: ["https://extendedlearning.ubc.ca/"],

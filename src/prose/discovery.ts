@@ -107,8 +107,7 @@ export async function discoverSitemaps(source: ProseSource, client: ProseClient)
       result.entries.push(...parsed.entries);
       queue.push(...parsed.children);
     } catch (error) {
-      const unavailable =
-        error instanceof ProseFetchError && [403, 404, 410, 429].includes(error.status ?? 0);
+      const unavailable = error instanceof ProseFetchError && [403, 404, 410, 429].includes(error.status ?? 0);
       const invalid = error instanceof Error && /Expected an XML sitemap/.test(error.message);
       if (guessed || unavailable || invalid) {
         result.notes.push(`Sitemap endpoint unavailable: ${url}: ${String(error)}`);

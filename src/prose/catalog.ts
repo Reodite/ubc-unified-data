@@ -11,10 +11,7 @@ export function curatedProseSources(): ProseSource[] {
 }
 
 /** Curated sources plus one derived public source for every published or registered official host. */
-export function proseSources(
-  published: readonly PublishedHost[],
-  registered: readonly string[] = [],
-): ProseSource[] {
+export function proseSources(published: readonly PublishedHost[], registered: readonly string[] = []): ProseSource[] {
   const curated = curatedProseSources();
   // Rejected hosts and hosts whose homepage is a rejected page stay out even when a
   // registry or discovery run lists them again.
@@ -24,7 +21,7 @@ export function proseSources(
     ),
   );
   const derived = [...hosts].sort().map((hostname) => ({ hostname }));
-  return [...curated, ...facultyProseSources(derived, new Set(curated.map((source) => source.host)))].map(
-    (source) => (PROSE_RETIRED[source.key] ? { ...source, retired: PROSE_RETIRED[source.key] } : source),
+  return [...curated, ...facultyProseSources(derived, new Set(curated.map((source) => source.host)))].map((source) =>
+    PROSE_RETIRED[source.key] ? { ...source, retired: PROSE_RETIRED[source.key] } : source,
   );
 }
