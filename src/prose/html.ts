@@ -103,6 +103,7 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
             "article .field--name-body",
             "article .field-name-body",
             "#unit-content",
+            ".region-content",
             "article",
             "main",
             "#content",

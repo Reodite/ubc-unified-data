@@ -65,6 +65,8 @@ export function fetchDisposition(error: ProseFetchError): "excluded" | "unavaila
   if (error.kind === "nonarticle") return "excluded";
   if (error.kind === "access" || error.kind === "network" || (error.kind === "http" && error.status !== null))
     return "unavailable";
+  // A redirect loop is a bounded, unreachable URL rather than a conversion bug.
+  if (error.kind === "invalid" && /^Repeated or excessive redirects/.test(error.message)) return "unavailable";
   return "failed";
 }
 

@@ -74,6 +74,17 @@ describe("whole article extraction", () => {
     expect(input.warnings).toEqual([]);
   });
 
+  it("uses a Drupal region content container when the page has no article element", () => {
+    const input = extractArticle(
+      response(
+        '<title>Admissions | UBC Chemistry</title><div class="region-content"><div class="panel-pane"><p>Admission requirements apply.</p></div></div>',
+      ),
+      source,
+    );
+    expect(input.html).toContain("Admission requirements apply");
+    expect(input.title).toBe("Admissions");
+  });
+
   it("derives a title when the page has prose but no heading", () => {
     const input = extractArticle(
       {

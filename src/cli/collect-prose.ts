@@ -3,6 +3,7 @@ import path from "node:path";
 import { parseArgs } from "node:util";
 import { DATA_DIR } from "../core/output.ts";
 import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../host-crawl/paths.ts";
+import { registeredHostnames } from "../host-crawl/registry.ts";
 import { proseSources } from "../prose/catalog.ts";
 import { ProseClient } from "../prose/client.ts";
 import { collectLiveSource } from "../prose/collect.ts";
@@ -36,7 +37,7 @@ export async function main(argv: string[]): Promise<number> {
       timeout: { type: "string", default: "30" },
     },
   });
-  const sources = proseSources(await readPublishedHosts());
+  const sources = proseSources(await readPublishedHosts(), registeredHostnames());
   if (values.list) {
     for (const source of sources) console.log(`${source.key.padEnd(48)} ${source.strategy.padEnd(10)} ${source.title}`);
     return 0;

@@ -1,6 +1,40 @@
 import type { ProseSource } from "./model.ts";
 import { pathSectionScope, publicProseScope } from "./scope.ts";
 
+/**
+ * Registered hosts that no longer serve their own prose. Content is collected once, from the
+ * canonical host that replaced them, so the retired inventory records the move instead of
+ * duplicating it or reporting an unreachable source.
+ */
+export const PROSE_RETIRED: Record<string, string> = {
+  "athletics.ubc.ca": "No public website remains; the host redirects to the CMS website-request form.",
+  "barber.library.ubc.ca": "Site relocated to https://maa.library.ubc.ca/; content is collected under that host.",
+  "cr.med.ubc.ca":
+    "Site redirects to https://mdprogram.med.ubc.ca/about/curriculum/; content is collected under that host.",
+  "enterpriseriskassurance.ubc.ca": "Site relocated to https://era.ubc.ca/; content is collected under that host.",
+  "entrepreneurship.ubc.ca": "Site relocated to https://innovation.ubc.ca/; content is collected under that host.",
+  "eplt.educ.ubc.ca": "No public website remains; the host redirects to the CMS website-request form.",
+  "globalhealth.pediatrics.ubc.ca":
+    "No public website remains; the host redirects to the CMS website-request form.",
+  "journalism.ubc.ca": "Site relocated to https://jwam.ubc.ca/; content is collected under that host.",
+  "kin.ubc.ca": "Site relocated to https://kin.educ.ubc.ca/; content is collected under that host.",
+  "rms.ubc.ca": "Site relocated to https://srs.ubc.ca/; content is collected under that host.",
+  "security.ubc.ca": "Site relocated to https://communitysafety.ubc.ca/; content is collected under that host.",
+  "urology.ubc.ca": "Site relocated to https://urology.med.ubc.ca/; content is collected under that host.",
+  "wine.landfood.ubc.ca": "Site relocated to https://wine.ubc.ca/; content is collected under that host.",
+  "www.cellphys.ubc.ca": "Site relocated to https://cps.med.ubc.ca/; content is collected under that host.",
+  "www.derm.ubc.ca": "Site relocated to https://derm.med.ubc.ca/; content is collected under that host.",
+  "www.medicine.ubc.ca": "Site relocated to https://medicine.med.ubc.ca/; content is collected under that host.",
+  "www.ophthalmology.ubc.ca":
+    "Site relocated to https://ophthalmology.med.ubc.ca/; content is collected under that host.",
+  "www.orthosurgery.ubc.ca":
+    "Site relocated to https://orthopaedics.med.ubc.ca/; content is collected under that host.",
+  "www.radiology.ubc.ca": "Site relocated to https://radiology.med.ubc.ca/; content is collected under that host.",
+  "www.rec.ubc.ca": "No public website remains; the host redirects to the CMS website-request form.",
+  "www.treasury.ubc.ca": "Site relocated to https://finance.ubc.ca/; content is collected under that host.",
+  "www.uilo.ubc.ca": "Site relocated to https://innovation.ubc.ca/; content is collected under that host.",
+};
+
 export const LIVE_PROSE_SOURCES: ProseSource[] = [
   {
     key: "workday",
@@ -515,6 +549,66 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     followLinks: false,
     scope: publicProseScope,
     roots: ["https://www.math.ubc.ca/"],
+  },
+  {
+    key: "www.belkin.ubc.ca",
+    title: "Morris and Helen Belkin Art Gallery",
+    host: "www.belkin.ubc.ca",
+    campus: "vancouver",
+    strategy: "sitemap",
+    audience: "public_institutional",
+    sitemaps: [
+      "https://belkin.ubc.ca/post-sitemap.xml",
+      "https://belkin.ubc.ca/page-sitemap.xml",
+      "https://belkin.ubc.ca/article-sitemap.xml",
+      "https://belkin.ubc.ca/exhibitions-sitemap.xml",
+      "https://belkin.ubc.ca/curations-sitemap.xml",
+      "https://belkin.ubc.ca/publications-sitemap.xml",
+    ],
+    followLinks: false,
+    scope: publicProseScope,
+    roots: ["https://www.belkin.ubc.ca/"],
+  },
+  {
+    key: "chem.ubc.ca",
+    title: "UBC Department of Chemistry",
+    host: "chem.ubc.ca",
+    campus: "vancouver",
+    strategy: "links",
+    audience: "public_institutional",
+    scope: pathSectionScope(
+      [
+        "about",
+        "admissions",
+        "advising",
+        "affiliated-research-centres",
+        "alumni",
+        "awards",
+        "career-resources",
+        "contact",
+        "course-archive",
+        "course-requirements",
+        "courses",
+        "current-graduates",
+        "department-resources",
+        "events",
+        "facilities",
+        "faculty",
+        "focus-areas",
+        "forms-files",
+        "giving",
+        "graduate",
+        "news",
+        "people",
+        "programs",
+        "research",
+        "safety",
+        "seminars",
+        "undergraduate",
+      ],
+      "Publication record outside the department's academic and program sections.",
+    ),
+    roots: ["https://chem.ubc.ca/"],
   },
   {
     key: "www.msl.ubc.ca",

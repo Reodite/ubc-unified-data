@@ -13,9 +13,10 @@ describe("derived faculty prose sources", () => {
       expect(source).toMatchObject({
         host: source.key,
         title: `Public ${source.key} prose`,
-        campus: null,
+        campus: "vancouver",
         strategy: "auto",
         audience: "public_institutional",
+        followLinks: false,
         roots: [`https://${source.key}/`],
       });
       expect(source.scope).toBe(publicProseScope);

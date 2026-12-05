@@ -37,7 +37,9 @@ export function pathSectionScope(sections: readonly string[], outsideNote: strin
   return (value: string, title = ""): string | null => {
     const exclusion = publicProseScope(value, title);
     if (exclusion) return exclusion;
-    const section = new URL(value).pathname.split("/").filter(Boolean)[0]?.toLowerCase();
+    const pathname = new URL(value).pathname;
+    if (pathname === "/") return null;
+    const section = pathname.split("/").filter(Boolean)[0]?.toLowerCase();
     return section && allowed.has(section) ? null : outsideNote;
   };
 }

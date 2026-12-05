@@ -21,19 +21,23 @@ import {
   type ProseSource,
 } from "./model.ts";
 
-/** Absent optional CMS APIs are normal on static hosts, not discovery failures. */
+/**
+ * Absent optional CMS APIs are normal: robots rules, unpublished post types and broken REST
+ * collections are discovery accelerators that fail, not gaps in the declared inventory.
+ */
 function optionalDiscovery(source: ProseSource, error: unknown): string | null {
-  if (source.strategy !== "auto") return null;
+  if (source.strategy === "links" || source.strategy === "mirror") return null;
   if (error instanceof ProseFetchError) {
-    const absent =
-      error.kind === "invalid" ||
-      error.kind === "network" ||
-      [403, 404, 410, 429].includes(error.status ?? 0);
+    const missing = error.status !== null && (error.status >= 500 || [401, 403, 404, 410, 429].includes(error.status));
+    const absent = error.kind !== "nonarticle" && (error.kind !== "http" || missing);
     return absent ? `Optional discovery endpoint unavailable: ${error.message}` : null;
   }
   if (error instanceof Error && ["TimeoutError", "AbortError"].includes(error.name))
     return `Optional discovery endpoint timed out: ${error.message}`;
-  return error instanceof Error && /WordPress|JSON:API|No exposed prose/.test(error.message)
+  return error instanceof Error &&
+    /WordPress|JSON:API|wp-json\/|\/jsonapi|No exposed prose|Not a public UBC content endpoint|robots\.txt|HTTP (?:401|5\d\d)/.test(
+      error.message,
+    )
     ? `Optional discovery endpoint unavailable: ${error.message}`
     : null;
 }
@@ -59,6 +63,20 @@ export async function collectLiveSource(
     discoveryErrors: [],
     discoveryNotes: [],
   };
+  if (source.retired) {
+    result.discoveryNotes.push(source.retired);
+    for (const root of source.roots ?? [`https://${source.host}/`]) {
+      result.inventory.push({
+        url: root,
+        discovered_by: ["Declared public source root"],
+        source_modified_at: null,
+        status: "excluded",
+        reason: source.retired,
+        article_id: null,
+      });
+    }
+    return result;
+  }
   const discovered: DiscoveryEntry[] = [];
   const strategies =
     source.strategy === "wordpress"
@@ -67,7 +85,9 @@ export async function collectLiveSource(
         ? [discoverDrupal, discoverSitemaps]
         : source.strategy === "auto"
           ? [discoverSitemaps, discoverWordpress, discoverDrupal]
-          : [discoverSitemaps];
+          : source.strategy === "links"
+            ? []
+            : [discoverSitemaps];
   for (const discover of strategies) {
     try {
       const found = await discover(source, client);
@@ -87,8 +107,26 @@ export async function collectLiveSource(
   discovered.push(
     ...(source.roots ?? []).map((url) => ({ url, discoveredBy: ["Declared public source root"], modified: null })),
   );
-  const queue = mergeDiscovery(discovered);
+  const sourceUrl = (value: string): string => {
+    const url = new URL(value);
+    if (url.hostname === `www.${source.host}` || `www.${url.hostname}` === source.host) {
+      url.hostname = source.host;
+      return url.href;
+    }
+    return value;
+  };
+  const queue = mergeDiscovery(discovered.map((entry) => ({ ...entry, url: sourceUrl(entry.url) })));
   const queued = new Set(queue.map((entry) => urlKey(entry.url)));
+  const follow = (html: string, base: string) => {
+    if (source.followLinks === false) return;
+    for (const link of articleLinks(html, source, base)) {
+      const url = sourceUrl(link);
+      const key = urlKey(url);
+      if (queued.has(key)) continue;
+      queued.add(key);
+      queue.push({ url, discoveredBy: [base], modified: null });
+    }
+  };
   const byUrl = new Map<string, string>();
   const byId = new Map<string, string>();
   progress(`${source.key}: ${queue.length} inventory URLs before scope filtering`);
@@ -137,21 +175,19 @@ export async function collectLiveSource(
           inventory.resolved_url = response.url;
           continue;
         }
-        input = extractArticle(response, source);
+        try {
+          input = extractArticle(response, source);
+        } catch (error) {
+          follow(response.body, response.url);
+          throw error;
+        }
         input.upstreamId = entry.upstreamId ?? input.upstreamId;
         input.apiUrl = entry.apiUrl ?? null;
         input.sourceModifiedAt ??= entry.modified;
         linkHtml = response.body;
       }
       inventory.resolved_url = input.url;
-      if (source.followLinks !== false) {
-        for (const url of articleLinks(linkHtml, source, input.url)) {
-          const key = urlKey(url);
-          if (queued.has(key)) continue;
-          queued.add(key);
-          queue.push({ url, discoveredBy: [entry.url], modified: null });
-        }
-      }
+      follow(linkHtml, input.url);
       const resolvedExclusion = source.scope(input.url, plainText(input.title), entry.recordType);
       if (resolvedExclusion) {
         inventory.status = "excluded";

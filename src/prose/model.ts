@@ -14,13 +14,15 @@ export interface ProseSource {
   title: string;
   host: string;
   campus: ProseCampus;
-  /** "auto" exhausts every discovery strategy, so a host needs no declared strategy. */
-  strategy: "wordpress" | "drupal" | "sitemap" | "mirror" | "auto";
+  /** "auto" exhausts every discovery strategy; "links" crawls only the declared roots. */
+  strategy: "wordpress" | "drupal" | "sitemap" | "links" | "mirror" | "auto";
   /** Defaults to undergraduate_and_shared for curated student sources. */
   audience?: ProseAudience;
   roots?: string[];
   /** Follow in-page links beyond discovered inventories; defaults to true. */
   followLinks?: boolean;
+  /** Declared host no longer serves its own prose; the note names where its content lives instead. */
+  retired?: string;
   wordpressTypes?: string[];
   drupalTypes?: string[];
   sitemaps?: string[];
