@@ -1,0 +1,1 @@
+According to Maja Krzic,”If we don’t evolve, if we don’t try to do new things, we are trapped in how our discipline is taught and regarded\. So I am hopeful that \[open education\] will continue to grow in popularity and use in my discipline\.”

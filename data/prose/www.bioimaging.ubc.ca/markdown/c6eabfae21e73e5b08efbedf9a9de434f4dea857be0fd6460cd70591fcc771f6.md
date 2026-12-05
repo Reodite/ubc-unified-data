@@ -1,0 +1,1 @@
+New space is not ready for us to move in\. Our move has been postponed to January next year\.

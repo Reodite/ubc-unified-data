@@ -1,0 +1,7 @@
+**[Image](http://nccabc.ca/images/interface/ncc-logo.jpg)On Wednesday, Nov 16\[th\], 2011,** the Native Courtworker and Counseling Association of British Columbia \(NCCABC\) will discuss their model of care with the UBC Learning Circle\. Native Courtworkers operate on a holistic model, incorporating all aspects from counseling to education and employment support to family reunification\. NCCABC’s programs and services are available to all Aboriginal peoples in BC\. Join us to learn more about how these can be applied to your community\!
+
+**About the Organization**
+
+NCCABC provides culturally appropriate services to aboriginal people and communities consistent with their needs\. Our service is accomplished through access to counseling and referral services to clients with substance abuse and detox support issues; advocacy services for aboriginal family and youth; facilitating and enhancing access to justice by assisting clients involved in the criminal justice system; provides services to Vancouver community court; providing community outreach; networking and partnerships; advocacy services; and providing training and workshops\. **For information on NCCABC’s programs and services, please visit: [http://www\.nccabc\.ca/](http://www.nccabc.ca/)**
+
+Powerpoint: [NCCABC Presentation and Model of Care November 15 2011](https://med-fom-learningcircle.sites.olt.ubc.ca/files/2011/11/Arthurs-NCCABC-Presentation-and-Model-of-Care-November-15-2011-Final.ppt)

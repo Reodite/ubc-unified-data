@@ -1,0 +1,7 @@
+The Collective Agreement between UBC and the UBC Faculty Association is the legal document protecting your rights and governing your work as a UBC employee\. Its terms are negotiated between the university administration and the Faculty Association, and it is in force until a new agreement is ratified\. It governs many of the terms and conditions of your work at UBC\.
+
+The Collective Agreement is composed of component sections\. Several Letters of Understanding \(LOU\) and Memoranda of Understanding \(MOU\) are also part of the Collective Agreement\.
+
+In May 2026, the bargaining teams for UBC and the Faculty Association reached an agreement for a new contract for the period July 1, 2025 to June 30, 2029\. An information package was released to the membership \([available in our Bargaining Blog\)](https://www.facultyassociation.ubc.ca/bargaining/tentative-collective-agreement-reached/) and the Collective Agreement was ratified by both parties in June 2026\. A compendium of all agreed\-upon changes is available as a [PDF here](https://www.facultyassociation.ubc.ca/wp-content/uploads/Summary-UBCFA-Ratification-Package-2025-2029-CA.pdf)\.
+
+The current Agreement covers the period July 1, 2025 to June 30, 2029\. A draft E&amp;OE version of this Agreement is available below\. If you have any questions, please [contact us](https://ubcfa.wpengine.com/contact-us/)\.

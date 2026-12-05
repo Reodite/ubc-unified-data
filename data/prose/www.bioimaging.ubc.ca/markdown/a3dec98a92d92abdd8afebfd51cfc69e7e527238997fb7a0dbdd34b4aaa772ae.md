@@ -1,0 +1,3 @@
+[Image](https://bioimaging-2018.sites.olt.ubc.ca/files/2025/09/Sawyers-images-1170x500-1.jpg)
+
+Image courtesy of Sawyer d’Entremont \(Upham lab, CHBE\)\. SEM micrographs of elongated particles of metal with carbon covering surface \(left\) and elongated particles of metal with carbon covering surface, containing short multi\-walled carbon nanotubes \(right\)\. Images were acquired with the Zeiss XB350 SEM\.

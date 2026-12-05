@@ -1,0 +1,1 @@
+The Downtown Eastside Research Access Portal provides access to research and research\-related materials about Vancouver’s Downtown Eastside \(DTES\)\. Browse by topic or search for items about the DTES, including scholarly articles and research summaries, as well as community materials such as reports, historical documents, and more\.

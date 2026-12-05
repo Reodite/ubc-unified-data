@@ -1,0 +1,8 @@
+Canvas Commons is UBC’s new learning object repository that enables instructors to find, import, and share resources with UBC and the public\. A worldwide library full of open educational content, the Canvas Commons allow UBC users to discover and find a broad range of subject specific resources from course design elements to problems sets\. [Join us for a workshop](http://events.ctlt.ubc.ca/events/canvas-commons-learning-object-open-educational-resource-sharing-made-easy-2/) on December 11th at 1pm to explore Canvas Commons features that include:
+
+-   *Access to openly available resources*: You can search through a broad range of open resources created at UBC and beyond that can be added and deployed in your course in minutes\.
+-   *Sharing on your terms*: You determine how and to what extent other users can reuse your original course content\.
+-   *Handy backup*: When sharing a course into the Canvas Commons, a copy is created and stored, which can work like a personal learning object repository\.
+-   *Quick, easy, and fast functionality*: Sharing to the Commons, for a typical Canvas course, takes less than a minute\.
+
+This hands\-on session will focus on the pragmatic elements of working with Canvas Commons, including how to find and import resources, best practices for sharing your educational materials, and the basics of working with open educational resources that are licensed to allow revision and reuse\. For more information, please visit the [workshop registration page](http://events.ctlt.ubc.ca/events/canvas-commons-learning-object-open-educational-resource-sharing-made-easy-2/)\.

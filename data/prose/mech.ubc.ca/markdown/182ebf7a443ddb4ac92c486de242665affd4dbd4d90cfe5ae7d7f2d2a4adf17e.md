@@ -1,0 +1,5 @@
+UBC has played a big role in launching companies like MacDonald Dettwiler &amp; Associates, Westport Innovations, and most recently, Awake Labs, reports *[The Georgia Straight](http://www.straight.com/life/684101/tedxeastvan-paul-fijal-hopes-his-teams-biomedical-innovation-can-help-families-coping)*\.
+
+Awake Labs has developed a product that helps families cope with autism\. It’s led by UBC Mechanical Engineering graduate Andrea Palmer and has roots from an entrepreneurship and engineering course at UBC\. The company’s lead biomedical engineer, Paul Fijal, who is also a UBC alumnus, spoke at the TEDxEastVan event held April 23\.
+
+See the full article here: [http://www\.straight\.com/life/684101/tedxeastvan\-paul\-fijal\-hopes\-his\-teams\-biomedical\-innovation\-can\-help\-families\-coping](http://www.straight.com/life/684101/tedxeastvan-paul-fijal-hopes-his-teams-biomedical-innovation-can-help-families-coping)

@@ -1,0 +1,3 @@
+**Case 18, Item 10**  
+[Image](https://rbsc.library.ubc.ca/2004/02/27/canadian-pacific-navigation-company-log-book/files/2014/02/log-book.jpg)  
+This 1903 log book of the Canadian Pacific Navigation Company is open on display to May 15, 1903, which was the first day that the ships of the Canadian Pacific Navigation Company sailed under the C\.P\.R\. flag\. It is noted by a small sketch of the C\.P\.R\. flag, an example of which is displayed next to the log book\.
