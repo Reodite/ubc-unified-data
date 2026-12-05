@@ -158,6 +158,39 @@ describe("whole article extraction", () => {
     expect(article.content_markdown).toContain("Keep every condition");
   });
 
+  it("keeps listing pagination only when the source opts in", () => {
+    const html = (page: number) =>
+      `<title>Programs</title><link rel="canonical" href="https://grad.ubc.ca/programs"><div class="region-content"><h1>Programs</h1><p>Listing ${page}.</p></div>`;
+    const paged = { ...source, preservePage: ["/programs"] };
+    const first = extractArticle(
+      {
+        ...response(html(1)),
+        url: "https://grad.ubc.ca/programs?page=1",
+        requested_url: "https://grad.ubc.ca/programs?page=1",
+      },
+      paged,
+    );
+    expect(first.url).toBe("https://grad.ubc.ca/programs?page=1");
+    const zero = extractArticle(
+      {
+        ...response(html(0)),
+        url: "https://grad.ubc.ca/programs?page=0",
+        requested_url: "https://grad.ubc.ca/programs?page=0",
+      },
+      paged,
+    );
+    expect(zero.url).toBe("https://grad.ubc.ca/programs");
+    const plain = extractArticle(
+      {
+        ...response(html(1)),
+        url: "https://grad.ubc.ca/programs?page=1",
+        requested_url: "https://grad.ubc.ca/programs?page=1",
+      },
+      source,
+    );
+    expect(plain.url).toBe("https://grad.ubc.ca/programs");
+  });
+
   it("recognizes empty and unrendered shortcode bodies", () => {
     expect(needsRenderedHtml("")).toBe(true);
     expect(needsRenderedHtml("[vc_row][vc_column_text]Instructions[/vc_column_text][/vc_row]")).toBe(true);

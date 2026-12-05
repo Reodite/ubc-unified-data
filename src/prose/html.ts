@@ -69,6 +69,16 @@ export function articleLinks(html: string, source: ProseSource, base: string): s
   return [...found];
 }
 
+/**
+ * Publishers often declare the unpaginated URL as canonical, which would merge every
+ * listing page into one article. Keep a nonzero page parameter so each listing page
+ * contributes its own links.
+ */
+function keepsListingPage(responseUrl: string, canonicalUrl: string): boolean {
+  const page = new URL(responseUrl).searchParams.get("page");
+  return page !== null && page !== "0" && !new URL(canonicalUrl).searchParams.has("page");
+}
+
 /** Extract page content without global navigation; collapsed FAQ panels remain in document order. */
 export function extractArticle(response: ProseResponse, source: ProseSource): ArticleInput {
   return extractArticleFromDom(load(response.body), response, source);
@@ -91,9 +101,13 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
   if (/just a moment|access denied|captcha|sign in.*cwl|cwl.*login|page not found|404 not found/i.test(pageTitle))
     throw new AccessInterstitialError(`Access interstitial instead of article content: ${response.url}`);
   const canonicalValue = $("link[rel=canonical]").attr("href");
-  const canonical = canonicalValue
-    ? publicUbcUrl(secureUbcLink(canonicalValue, response.url))
-    : publicUbcUrl(response.url);
+  const responseUrl = publicUbcUrl(response.url);
+  const declaredCanonical = canonicalValue ? publicUbcUrl(secureUbcLink(canonicalValue, response.url)) : responseUrl;
+  const canonical =
+    (source.preservePage ?? []).includes(new URL(responseUrl).pathname.replace(/\/+$/, "")) &&
+    keepsListingPage(responseUrl, declaredCanonical)
+      ? responseUrl
+      : declaredCanonical;
   const headingHtml = articleHeading($);
   const headingText = plainText(headingHtml);
   const pageTitleText = plainText(pageTitle.split(/\s[|–]\s/)[0] ?? "");

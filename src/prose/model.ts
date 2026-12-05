@@ -23,6 +23,8 @@ export interface ProseSource {
   followLinks?: boolean;
   /** Declared host no longer serves its own prose; the note names where its content lives instead. */
   retired?: string;
+  /** Exact paths whose nonzero page query survives a canonical that omits it. */
+  preservePage?: readonly string[];
   wordpressTypes?: string[];
   drupalTypes?: string[];
   sitemaps?: string[];
@@ -118,7 +120,9 @@ export function makeArticle(source: ProseSource, input: ArticleInput): ProseArti
   if (!Number.isFinite(Date.parse(input.retrievedAt))) throw new Error(`Invalid retrieval time: ${sourceUrl}`);
   const converted = toSafeMarkdown(input.html, sourceUrl);
   if (!converted.markdown.trim()) return null;
-  const identity = input.upstreamId ?? createHash("sha256").update(urlKey(sourceUrl)).digest("hex").slice(0, 24);
+  const baseIdentity = input.upstreamId ?? createHash("sha256").update(urlKey(sourceUrl)).digest("hex").slice(0, 24);
+  const listingPage = new URL(sourceUrl).searchParams.get("page");
+  const identity = listingPage && listingPage !== "0" ? `${baseIdentity}-page-${listingPage}` : baseIdentity;
   return {
     id: `prose:${source.key}:${identity}`,
     category: "prose",
