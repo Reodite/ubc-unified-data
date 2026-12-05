@@ -5,7 +5,7 @@ import { stringifyCsv } from "../core/serialization.ts";
 import { object, string, type Row } from "../documents/source.ts";
 import { ProseFetchError, publicUbcUrl } from "../prose/client.ts";
 import { markdownLinks } from "../prose/markdown.ts";
-import { contentHash, type InventoryStatus } from "../prose/model.ts";
+import { contentHash, PROSE_CAMPUSES, type InventoryStatus } from "../prose/model.ts";
 import { PROSE_AUDIENCES, type ProseAudience } from "../prose/scope.ts";
 
 function check(condition: unknown, message: string): asserts condition {
@@ -90,7 +90,10 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       check(!urls.has(url), `Duplicate canonical article URL: ${url}`);
       urls.add(url);
       if (article.api_url) publicUbcUrl(String(article.api_url));
-      check(["vancouver", null].includes(article.campus as string | null), `Unexpected prose campus: ${id}`);
+      check(
+        article.campus === null || PROSE_CAMPUSES.includes(article.campus as (typeof PROSE_CAMPUSES)[number]),
+        `Unexpected prose campus: ${id}`,
+      );
       check(PROSE_AUDIENCES.includes(article.audience as ProseAudience), `Unexpected prose audience: ${id}`);
       check(Number.isFinite(Date.parse(string(article.retrieved_at))), `Invalid article retrieval time: ${id}`);
       check(

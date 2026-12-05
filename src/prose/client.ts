@@ -2,7 +2,6 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createRequire } from "node:module";
 import path from "node:path";
-import { USER_AGENT } from "../core/http.ts";
 import { readResponseBytes, RETRYABLE_HTTP_STATUSES } from "../core/response.ts";
 import { assertExternalPath } from "../host-crawl/paths.ts";
 
@@ -18,6 +17,18 @@ const PRIVATE_PATH =
   /^\/(?:wp-admin|wp-login\.php|admin|user|login|login_required|signin|logout|saml|idp|auth|Shibboleth\.sso)(?:\/|$)/i;
 const PRIVATE_HOST = /^(?:authentication|shib|idp|cwl|sso|accounts|shibboleth)\./i;
 const CACHE_HEADERS = ["content-type", "last-modified", "etag", "link", "x-wp-total", "x-wp-totalpages"];
+const BROWSER_HEADERS = {
+  "User-Agent":
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+  "Accept-Language": "en-CA,en;q=0.9",
+  "Cache-Control": "no-cache",
+  Pragma: "no-cache",
+  "Sec-Fetch-Dest": "document",
+  "Sec-Fetch-Mode": "navigate",
+  "Sec-Fetch-Site": "none",
+  "Upgrade-Insecure-Requests": "1",
+};
 const BINARY_PATH = /\.(?:pdf|docx?|xlsx?|pptx?|zip|gz|png|jpe?g|gif|webp|svg|ico|mp[34]|mov|avi|woff2?|ttf)$/i;
 
 function nonArticleResponse(url: string, type = ""): boolean {
@@ -98,6 +109,7 @@ export class ProseClient {
       cacheMaxAge?: number;
       maxBytes?: number;
       blockedHosts?: string[];
+      headers?: Record<string, string>;
       fetcher?: typeof fetch;
       now?: () => number;
       sleep?: (milliseconds: number) => Promise<void>;
@@ -249,7 +261,7 @@ export class ProseClient {
         try {
           response = await this.startRequest(origin, policy?.minimum ?? this.options.minInterval ?? 500, () =>
             (this.options.fetcher ?? fetch)(url, {
-              headers: { "User-Agent": USER_AGENT },
+              headers: { ...BROWSER_HEADERS, ...this.options.headers },
               redirect: "manual",
               signal: AbortSignal.timeout(this.options.timeout ?? 30_000),
             }),
@@ -274,7 +286,8 @@ export class ProseClient {
           retrieved_at: new Date(this.now()).toISOString(),
           cached: false,
         });
-        if (!RETRYABLE_HTTP_STATUSES.has(response.status) || attempt >= (this.options.retries ?? 2)) break;
+        if ((!RETRYABLE_HTTP_STATUSES.has(response.status) && response.status !== 403) || attempt >= (this.options.retries ?? 2))
+          break;
         const header = response.headers.get("retry-after");
         const numeric = header === null ? NaN : Number(header);
         const delay = Number.isFinite(numeric) ? numeric * 1000 : header ? Date.parse(header) - this.now() : NaN;

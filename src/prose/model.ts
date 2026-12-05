@@ -5,11 +5,15 @@ import { toSafeMarkdown } from "./markdown.ts";
 import type { ProseAudience } from "./scope.ts";
 import { secureUbcLink } from "./urls.ts";
 
+export const PROSE_CAMPUSES = ["vancouver", "okanagan"] as const;
+
+export type ProseCampus = (typeof PROSE_CAMPUSES)[number] | null;
+
 export interface ProseSource {
   key: string;
   title: string;
   host: string;
-  campus: "vancouver" | null;
+  campus: ProseCampus;
   /** "auto" exhausts every discovery strategy, so a host needs no declared strategy. */
   strategy: "wordpress" | "drupal" | "sitemap" | "mirror" | "auto";
   /** Defaults to undergraduate_and_shared for curated student sources. */
@@ -47,7 +51,7 @@ export interface ProseArticle extends Record<string, unknown> {
   title: string;
   content_markdown: string;
   content_sha256: string;
-  campus: "vancouver" | null;
+  campus: ProseCampus;
   audience: ProseAudience;
   source_modified_at: string | null;
   retrieved_at: string;

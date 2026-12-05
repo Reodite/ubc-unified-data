@@ -21,6 +21,13 @@ function optionalDiscovery(source: ProseSource, error: unknown): string | null {
   return absent ? `Optional discovery endpoint unavailable: ${error.message}` : null;
 }
 
+export function extractionDisposition(error: unknown): InventoryEntry["status"] {
+  if (error instanceof NonArticleError) return "excluded";
+  if (error instanceof ProseFetchError) return fetchDisposition(error);
+  if (error instanceof Error && ["TimeoutError", "AbortError"].includes(error.name)) return "unavailable";
+  return "failed";
+}
+
 export async function collectLiveSource(
   source: ProseSource,
   client: ProseClient,
@@ -151,11 +158,8 @@ export async function collectLiveSource(
       }
     } catch (error) {
       inventory.reason = String(error);
-      if (error instanceof NonArticleError) inventory.status = "excluded";
-      if (error instanceof ProseFetchError) {
-        inventory.http_status = error.status;
-        inventory.status = fetchDisposition(error);
-      }
+      if (error instanceof ProseFetchError) inventory.http_status = error.status;
+      inventory.status = extractionDisposition(error);
     }
     done++;
     if (done % 20 === 0)

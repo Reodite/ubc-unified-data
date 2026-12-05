@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { articleLinks, extractArticle, needsRenderedHtml } from "./html.ts";
 import { makeArticle } from "./model.ts";
-import { publicProseScope } from "./scope.ts";
+import { pathSectionScope, publicProseScope } from "./scope.ts";
 import { LIVE_PROSE_SOURCES } from "./sources.ts";
 
 const source = LIVE_PROSE_SOURCES.find((item) => item.key === "science-coop")!;
@@ -143,7 +143,17 @@ describe("public prose scope", () => {
     expect(publicProseScope("https://science.ubc.ca/user/login")).toContain("Authentication");
     expect(publicProseScope("https://science.ubc.ca/search?q=awards")).toContain("Authentication");
     expect(publicProseScope("https://science.ubc.ca/events/seminar/")).toContain("Individual profile");
+    expect(publicProseScope("https://pharmsci.ubc.ca/taxonomy/term/136/feed")).toContain("taxonomy");
     expect(publicProseScope("https://science.ubc.ca/files/guide.pdf")).toContain("attachment");
     expect(publicProseScope("https://science.ubc.ca/guide/", "Page not found")).toContain("interstitial");
+    expect(publicProseScope("https://www.med.ubc.ca/news/cardiac-arrest\u200b/")).toContain("invisible");
+  });
+
+  it("keeps a section-scoped source inside its declared top-level sections", () => {
+    const scope = pathSectionScope(["programs", "admissions"], "Outside the program collection.");
+    expect(scope("https://example.ubc.ca/programs/biology/")).toBeNull();
+    expect(scope("https://example.ubc.ca/admissions/requirements/")).toBeNull();
+    expect(scope("https://example.ubc.ca/news/story/")).toBe("Outside the program collection.");
+    expect(scope("https://example.ubc.ca/programs/files/guide.pdf")).toContain("attachment");
   });
 });

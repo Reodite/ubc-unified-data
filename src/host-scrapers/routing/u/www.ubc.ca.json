@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "hostname": "www.ubc.ca",
+  "decision": {
+    "method": "model-assisted-first-classification",
+    "authority": "UBC official A-Z directory",
+    "rationale": "Official public UBC unit site; shared path rules classify its pages into the existing categories.",
+    "evidence": [
+      "https://www.ubc.ca/our-campuses/vancouver/directories/a-to-z.html",
+      "https://www.ubc.ca/"
+    ]
+  },
+  "rules": [
+    {
+      "id": "news",
+      "category": "news",
+      "rationale": "News and announcement sections.",
+      "path_pattern": "^/(?:news|newsroom|blog|blogs|announcements?|updates?)(?:/|$)"
+    },
+    {
+      "id": "stories",
+      "category": "stories",
+      "rationale": "Feature and story sections.",
+      "path_pattern": "^/(?:stories|story|features?|magazines?)(?:/|$)"
+    },
+    {
+      "id": "research",
+      "category": "research",
+      "rationale": "Research, publication, project, lab, centre and institute sections.",
+      "path_pattern": "^/(?:research|publications?|projects?|labs?|centres?|centers?|institutes?)(?:/|$)"
+    },
+    {
+      "id": "opportunities",
+      "category": "opportunities",
+      "rationale": "Career, co-op, award, scholarship and funding sections.",
+      "path_pattern": "^/(?:careers?|jobs?|employment|co-?op|opportunities|volunteer|awards?|scholarships?|funding)(?:/|$)"
+    },
+    {
+      "id": "academics",
+      "category": "academics",
+      "rationale": "Program, course, degree, admissions and academic-unit sections.",
+      "path_pattern": "^/(?:programs?|courses?|degrees?|undergraduate|graduates?|admissions?|apply|facult(?:y|ies)|schools?|departments?|academics?|curriculum|calendar)(?:/|$)"
+    },
+    {
+      "id": "support",
+      "category": "support",
+      "rationale": "Service, support, contact and resource sections.",
+      "path_pattern": "^/(?:services?|support|help|contact|about|resources?|advising|health|wellbeing|housing|librar(?:y|ies)|accessibility)(?:/|$)"
+    }
+  ],
+  "fallback": {
+    "id": "service-fallback",
+    "category": "support",
+    "rationale": "Service and administrative pages on this unit site."
+  }
+}

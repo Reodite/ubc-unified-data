@@ -88,13 +88,8 @@ export async function discoverSitemaps(source: ProseSource, client: ProseClient)
       result.entries.push(...parsed.entries);
       queue.push(...parsed.children);
     } catch (error) {
-      if (
-        guessed &&
-        roots.includes(url) &&
-        error instanceof ProseFetchError &&
-        [404, 410].includes(error.status ?? 0)
-      ) {
-        result.notes.push(`No sitemap at conventional endpoint: ${url}`);
+      if (error instanceof ProseFetchError && [404, 410].includes(error.status ?? 0)) {
+        result.notes.push(`No sitemap at advertised endpoint: ${url}`);
       } else result.errors.push(`${url}: ${String(error)}`);
     }
   }

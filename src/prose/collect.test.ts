@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ProseClient } from "./client.ts";
-import { collectLiveSource } from "./collect.ts";
+import { collectLiveSource, extractionDisposition } from "./collect.ts";
 import type { ProseSource } from "./model.ts";
 
 const source: ProseSource = {
@@ -27,6 +27,15 @@ const page = (title: string, body: string, canonical?: string) =>
   new Response(
     `<html><head><title>${title}</title>${canonical ? `<link rel="canonical" href="${canonical}">` : ""}</head><body><main><h1>${title}</h1>${body}</main></body></html>`,
   );
+
+describe("article failure classification", () => {
+  it("treats bounded request timeouts as unavailable rather than partial extraction", () => {
+    expect(extractionDisposition(new DOMException("The operation was aborted due to timeout", "TimeoutError"))).toBe(
+      "unavailable",
+    );
+    expect(extractionDisposition(new Error("No recognized prose container"))).toBe("failed");
+  });
+});
 
 describe("exhaustive article collection", () => {
   it("follows articles missing from the sitemap and records scope exclusions", async () => {
@@ -67,6 +76,25 @@ describe("exhaustive article collection", () => {
     expect(result.discoveryErrors).toEqual([]);
     expect(result.discoveryNotes.filter((note) => note.includes("Optional discovery endpoint"))).toHaveLength(2);
     expect(result.articles).toHaveLength(1);
+  });
+
+  it("treats a stale advertised sitemap as optional discovery", async () => {
+    const advertised: ProseSource = {
+      ...source,
+      sitemaps: ["https://example.ubc.ca/sitemap.xml", "https://example.ubc.ca/news-sitemap.xml"],
+    };
+    const result = await collectLiveSource(
+      advertised,
+      client((url) => {
+        if (url.pathname === "/sitemap.xml")
+          return new Response(`<urlset><url><loc>https://example.ubc.ca/first</loc></url></urlset>`);
+        if (url.pathname === "/first") return page("First", "<p>Usable public instructions.</p>");
+        return new Response(null, { status: 404 });
+      }),
+    );
+    expect(result.discoveryErrors).toEqual([]);
+    expect(result.articles).toHaveLength(1);
+    expect(result.discoveryNotes.some((note) => note.includes("news-sitemap.xml"))).toBe(true);
   });
 
   it("records an inaccessible URL instead of dropping it", async () => {
