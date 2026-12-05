@@ -101,6 +101,11 @@ export function isOkanaganHost(hostname: string): boolean {
   return OKANAGAN_HOST.test(hostname);
 }
 
+/** True for ubc.ca and its subdomains. */
+export function isOfficialUbcHost(hostname: string): boolean {
+  return hostname === "ubc.ca" || hostname.endsWith(".ubc.ca");
+}
+
 function normalizeName(value: string): string {
   return value.replace(/^The\s+/, "").trim();
 }
@@ -280,6 +285,9 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     .filter((source) => source.host && isOkanaganHost(source.host))
     .map((source) => source.host.toLowerCase());
   for (const host of okanaganUrls) gaps.push(`Okanagan prose source admitted: ${host}`);
+  for (const source of inputs.prose)
+    if (source.host && !isOfficialUbcHost(source.host.toLowerCase()))
+      gaps.push(`Non-UBC prose source admitted: ${source.host}`);
 
   return {
     units,

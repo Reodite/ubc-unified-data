@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { coverageReport, isOkanaganHost, type CoverageInputs, type CoverageRecord } from "./vancouver.ts";
+import {
+  coverageReport,
+  isOfficialUbcHost,
+  isOkanaganHost,
+  type CoverageInputs,
+  type CoverageRecord,
+} from "./vancouver.ts";
 
 function term(name: string, alias: string, campus = "vancouver") {
   return { name, alias, campus };
@@ -224,10 +230,22 @@ describe("Vancouver coverage report", () => {
     expect(report.gaps).toContain("Program is not on the Vancouver calendar: https://okanagan.calendar.ubc.ca/program");
   });
 
+  it("reports a prose source outside ubc.ca", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      prose: [...base.prose, { key: "external", host: "example.com", articles: 2 }],
+    });
+    expect(report.gaps).toContain("Non-UBC prose source admitted: example.com");
+  });
+
   it("detects Okanagan hosts without matching other UBC hosts", () => {
     for (const host of ["ok.ubc.ca", "ihlcdp.ok.ubc.ca", "ubco.ca", "smp.med.ubc.ca", "OK.UBC.CA"])
       expect(isOkanaganHost(host)).toBe(true);
     for (const host of ["ubc.ca", "www.ubc.ca", "okanagan.calendar.ubc.ca", "vancouver.calendar.ubc.ca"])
       expect(isOkanaganHost(host)).toBe(false);
+    for (const host of ["ubc.ca", "www.ubc.ca", "vancouver.calendar.ubc.ca"])
+      expect(isOfficialUbcHost(host)).toBe(true);
+    for (const host of ["example.com", "ubc.ca.example.com", "notubc.ca"]) expect(isOfficialUbcHost(host)).toBe(false);
   });
 });

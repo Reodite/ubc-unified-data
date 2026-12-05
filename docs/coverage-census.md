@@ -154,7 +154,7 @@ fails when:
   or a URL outside `vancouver.calendar.ubc.ca`;
 - a department term is not referenced by crawled calendar prose, course or subject text;
 - a declared study level has no crawled calendar programs or named source articles;
-- a prose host or calendar page belongs to UBC Okanagan.
+- a prose host belongs to UBC Okanagan or outside `ubc.ca`, or a calendar page is not on the Vancouver calendar.
 
 Law and Vantage College publish no calendar program pages; the report maps them to
 `law` and `vantage-college` prose. Postdoctoral and continuing studies map to
