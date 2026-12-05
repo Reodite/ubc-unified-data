@@ -170,8 +170,10 @@ research master's degrees form the graduate level.
 
 The graduate proof enumerates program links from the unpaginated directory, its
 numbered pages and the faculty-administered list, then requires each link to have a
-crawled article. `preservePage` on the graduate source keeps the directory's page
-queries, which the publisher's canonical omits. Host dispositions classify each
+crawled article. It also requires every program page in the site inventory to be
+linked from the directory and every numbered directory page to be collected, so a
+broken crawl cannot shrink the check. `preservePage` on the graduate source keeps the
+directory's page queries, which the publisher's canonical omits. Host dispositions classify each
 zero-article host as defunct, duplicate, non-Vancouver, non-UBC, restricted or
 no-content; `dropped` entries were removed from the registry, and duplicate entries
 must name a canonical host that has articles.
