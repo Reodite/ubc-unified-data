@@ -36,6 +36,24 @@ export interface ProseCoverage {
   articles: number;
 }
 
+export interface HostCoverage {
+  host: string;
+  registered: boolean;
+  articles: number;
+}
+
+export interface HostExplanation {
+  reason: "defunct" | "duplicate" | "non-vancouver" | "non-ubc" | "restricted" | "no-content";
+  evidence: string;
+  canonical?: string;
+  dropped?: boolean;
+}
+
+export interface GraduateProgramCoverage {
+  url: string;
+  hasContent: boolean;
+}
+
 export interface CoverageInputs {
   faculties: readonly CoverageTerm[];
   schools: readonly CoverageTerm[];
@@ -45,6 +63,9 @@ export interface CoverageInputs {
   courses: readonly CoverageRecord[];
   subjects: readonly CoverageRecord[];
   prose: readonly ProseCoverage[];
+  hosts: readonly HostCoverage[];
+  hostExplanations: Readonly<Record<string, HostExplanation>>;
+  graduatePrograms: readonly GraduateProgramCoverage[];
 }
 
 export interface UnitCoverage {
@@ -63,6 +84,8 @@ export interface CoverageReport {
   units: UnitCoverage[];
   programs: { total: number; withContent: number };
   departments: { total: number; withContent: number };
+  graduatePrograms: { total: number; withContent: number };
+  hosts: { registered: number; withContent: number; explained: number; byReason: Record<string, number> };
   studyLevels: StudyLevelCoverage[];
   okanaganUrls: string[];
   gaps: string[];
@@ -239,6 +262,59 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     if (!unitKey(program)) gaps.push(`Program has no unit attribution: ${key}`);
   }
 
+  const hostRows = new Map(inputs.hosts.map((row) => [row.host.toLowerCase(), row]));
+  let hostsWithContent = 0;
+  let hostsExplained = 0;
+  const hostsByReason: Record<string, number> = {};
+  for (const row of inputs.hosts) {
+    if (!row.registered) continue;
+    const host = row.host.toLowerCase();
+    if (isOkanaganHost(host)) gaps.push(`Okanagan registered host admitted: ${host}`);
+    else if (!isOfficialUbcHost(host)) gaps.push(`Non-UBC registered host admitted: ${host}`);
+    if (row.articles > 0) {
+      hostsWithContent++;
+      continue;
+    }
+    const explanation = inputs.hostExplanations[host];
+    if (!explanation) {
+      gaps.push(`Registered host has no crawled prose and no recorded explanation: ${host}`);
+      continue;
+    }
+    hostsExplained++;
+    hostsByReason[explanation.reason] = (hostsByReason[explanation.reason] ?? 0) + 1;
+    if (!/^https:\/\//.test(explanation.evidence)) gaps.push(`Host explanation has no URL evidence: ${host}`);
+  }
+  for (const [raw, explanation] of Object.entries(inputs.hostExplanations)) {
+    const host = raw.toLowerCase();
+    const row = hostRows.get(host);
+    if (!/^https:\/\//.test(explanation.evidence)) gaps.push(`Host explanation has no URL evidence: ${host}`);
+    if (explanation.dropped) {
+      if (row?.registered) gaps.push(`Dropped host is still registered: ${host}`);
+    } else if (!row?.registered) gaps.push(`Host explanation is for an unregistered host: ${host}`);
+    if (explanation.reason === "duplicate") {
+      const canonical = hostRows.get((explanation.canonical ?? "").toLowerCase());
+      if (!canonical || canonical.articles === 0)
+        gaps.push(
+          `Duplicate host explanation names a canonical host with no articles: ${host} -> ${explanation.canonical ?? "(missing)"}`,
+        );
+    }
+  }
+
+  let graduateWithContent = 0;
+  for (const program of inputs.graduatePrograms) {
+    let host = "";
+    try {
+      host = new URL(program.url).hostname;
+    } catch {
+      host = "";
+    }
+    if (isOkanaganHost(host)) gaps.push(`Okanagan graduate program admitted: ${program.url}`);
+    else if (host !== "www.grad.ubc.ca") gaps.push(`Graduate program is not on the graduate directory: ${program.url}`);
+    if (program.hasContent) graduateWithContent++;
+    else gaps.push(`Graduate directory program has no crawled article: ${program.url}`);
+  }
+  if (inputs.graduatePrograms.length === 0) gaps.push("Graduate program directory has no crawled programs");
+
   const calendarRecords = [...inputs.programs, ...inputs.pages, ...inputs.courses, ...inputs.subjects];
   let departmentsWithContent = 0;
   for (const department of inputs.departments) {
@@ -297,6 +373,13 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     units,
     programs: { total: inputs.programs.length, withContent: programsWithContent },
     departments: { total: inputs.departments.length, withContent: departmentsWithContent },
+    graduatePrograms: { total: inputs.graduatePrograms.length, withContent: graduateWithContent },
+    hosts: {
+      registered: inputs.hosts.filter((row) => row.registered).length,
+      withContent: hostsWithContent,
+      explained: hostsExplained,
+      byReason: Object.fromEntries(Object.entries(hostsByReason).sort()),
+    },
     studyLevels,
     okanaganUrls: [...new Set(okanaganUrls)].sort(),
     gaps,

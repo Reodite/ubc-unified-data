@@ -78,6 +78,14 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
       { key: "admissions", host: "you.ubc.ca", articles: 12 },
       { key: "graduate-studies", host: "www.grad.ubc.ca", articles: 20 },
     ],
+    hosts: [],
+    hostExplanations: {},
+    graduatePrograms: [
+      {
+        url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-anthropology",
+        hasContent: true,
+      },
+    ],
     ...overrides,
   };
 }
@@ -248,6 +256,83 @@ describe("Vancouver coverage report", () => {
       prose: [...base.prose, { key: "external", host: "example.com", articles: 2 }],
     });
     expect(report.gaps).toContain("Non-UBC prose source admitted: example.com");
+  });
+
+  it("reports an unexplained registered host with no prose", () => {
+    const report = coverageReport(inputs({ hosts: [{ host: "english.ubc.ca", registered: true, articles: 0 }] }));
+    expect(report.gaps).toContain("Registered host has no crawled prose and no recorded explanation: english.ubc.ca");
+  });
+
+  it("accepts a dropped host with a recorded explanation", () => {
+    const report = coverageReport(
+      inputs({
+        hostExplanations: {
+          "aquatics.ubc.ca": { reason: "defunct", evidence: "https://aquatics.ubc.ca/", dropped: true },
+        },
+      }),
+    );
+    expect(report.gaps).toEqual([]);
+    expect(report.hosts).toEqual({ registered: 0, withContent: 0, explained: 0, byReason: {} });
+  });
+
+  it("reports a dropped host that is still registered", () => {
+    const report = coverageReport(
+      inputs({
+        hosts: [{ host: "aquatics.ubc.ca", registered: true, articles: 0 }],
+        hostExplanations: {
+          "aquatics.ubc.ca": { reason: "defunct", evidence: "https://aquatics.ubc.ca/", dropped: true },
+        },
+      }),
+    );
+    expect(report.gaps).toContain("Dropped host is still registered: aquatics.ubc.ca");
+  });
+
+  it("reports a duplicate host whose canonical host has no articles", () => {
+    const report = coverageReport(
+      inputs({
+        hosts: [
+          { host: "sbme.ubc.ca", registered: false, articles: 0 },
+          { host: "bme.ubc.ca", registered: false, articles: 0 },
+        ],
+        hostExplanations: {
+          "sbme.ubc.ca": {
+            reason: "duplicate",
+            evidence: "https://bme.ubc.ca/",
+            canonical: "bme.ubc.ca",
+            dropped: true,
+          },
+        },
+      }),
+    );
+    expect(report.gaps).toContain(
+      "Duplicate host explanation names a canonical host with no articles: sbme.ubc.ca -> bme.ubc.ca",
+    );
+  });
+
+  it("reports a graduate directory program without a crawled article", () => {
+    const report = coverageReport(
+      inputs({
+        graduatePrograms: [
+          {
+            url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-anthropology",
+            hasContent: false,
+          },
+        ],
+      }),
+    );
+    expect(report.graduatePrograms).toEqual({ total: 1, withContent: 0 });
+    expect(report.gaps).toContain(
+      "Graduate directory program has no crawled article: https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-anthropology",
+    );
+  });
+
+  it("rejects a graduate program outside the Vancouver directory", () => {
+    const report = coverageReport(
+      inputs({
+        graduatePrograms: [{ url: "https://www.grad.ok.ubc.ca/program", hasContent: true }],
+      }),
+    );
+    expect(report.gaps).toContain("Okanagan graduate program admitted: https://www.grad.ok.ubc.ca/program");
   });
 
   it("detects Okanagan hosts without matching other UBC hosts", () => {

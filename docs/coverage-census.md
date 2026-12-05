@@ -20,13 +20,14 @@ Three independent censuses are cross-referenced:
   lists 13 faculties, 11 schools, 83 departments, 595 program pages, 264 subjects,
   9,491 courses and 1,453 calendar pages.
 - **Official hosts**: the [UBC Vancouver A-Z directory](https://www.ubc.ca/our-campuses/vancouver/directories/a-to-z.html)
-  links 353 distinct `ubc.ca` hostnames. Matching them against the declared,
-  published and specialized host registries leaves 320 already registered, 25
-  `www.` aliases of registered hosts and 8 excluded infrastructure or
-  out-of-scope hosts.
-- **Collected prose**: 748 curated and derived sources, one per registered host
+  links 353 distinct `ubc.ca` hostnames. The generic registry holds 677 hostnames
+  after dead and duplicate aliases were removed and canonical hosts added; 675
+  have a prose source and 2 are owner-rejected declared hosts.
+- **Collected prose**: 687 curated and derived sources, one per registered host
   unless a curated source covers it, each with an inventory, coverage file and
-  Markdown articles.
+  Markdown articles. 33 sources produce no articles; each has a recorded,
+  evidence-backed disposition in
+  [`host-zeroes.ts`](../src/prose/host-zeroes.ts).
 
 Reproduce the host comparison by extracting `href` hostnames from the A-Z page and
 checking them against the three registries. Reproduce a source's numbers with
@@ -128,25 +129,25 @@ Colleges and shared academic programs publish outside the faculty tables:
 Every gap found by the censuses is either closed by collected data or deferred
 with a reason.
 
-| Gap                                           | Evidence                                                                                                                                                  | Resolution                                                                                                                                                                  |
-| --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Graduate program catalogue                    | `www.grad.ubc.ca` scope matched three exact paths; 10,883 excluded URLs included every graduate degree program page.                                      | Closed: scope covers program, admission, funding, supervision, current-student and awards sections; 1,369 articles collected.                                               |
-| Music program and audition pages              | 39 program URLs excluded because they sit outside `programs`; `/degree-programs/`, `/diplomas`, `/dual-degrees` and root program pages were dropped.      | Closed: added sections and named root pages; 83 articles.                                                                                                                   |
-| Nursing admission and program pages           | Flat site kept 81 of 991 URLs; BSN, MSN and PhD admission pages are root slugs outside the section list.                                                  | Closed: named root pages added; 106 articles.                                                                                                                               |
-| iSchool degree pages                          | `/degree/...` sat outside the section list while `/programs` was admitted.                                                                                | Closed: `degree` section added; 36 articles.                                                                                                                                |
-| Earth, Ocean and Atmospheric Sciences         | Sitemap served 1,769 `http://default/...` URLs, so 1,768 rows were rejected as another host and one article was collected.                                | Closed: curated source crawls the live site from its homepage; 1,283 articles. Two linked NetCDF/VTK course files are classified as attachments rather than fetch failures. |
-| Zoology                                       | Sitemap served `http://www.zoology.ubc.ca/...`; 6,172 rows were unavailable and one article was collected. The host now serves `https://zoology.ubc.ca/`. | Closed: canonical host registered and curated source added; 2,185 articles; `www` entry marked retired.                                                                     |
-| Library main site                             | `www.library.ubc.ca` returns an anti-bot page to unauthenticated requests.                                                                                | Deferred: structured `libraries` data and `prose:library` cover branch catalogues and Ask Us answers; the main site's prose requires access the collector does not have.    |
-| Crawl-delayed and blocked hosts               | `HOST_REJECTIONS` records hosts that refuse automated collection or declare crawl delays that make public collection impractical.                         | Deferred by policy: hostname, scope rule and reason are committed, so re-crawls stay deterministic.                                                                         |
-| UBC Okanagan                                  | `ok.ubc.ca` and `*.ok.ubc.ca` appear in the A-Z directory and cross-link from UBC-wide pages.                                                             | Out of scope: filtered by `HOST_REJECTIONS` and the catalog campus rule.                                                                                                    |
-| Infrastructure hosts                          | `cdn`, `canvas`, broadcast mail, iTunes U and blogs.                                                                                                      | Not public unit information; no collection.                                                                                                                                 |
-| Authenticated applications and dynamic search | Course registration, Workday tasks and program search tools require a session or JavaScript interaction.                                                  | Not collected: the dataset keeps public HTML and structured calendar/course exports.                                                                                        |
+| Gap                                           | Evidence                                                                                                                                                  | Resolution                                                                                                                                                                                                                               |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Graduate program catalogue                    | `www.grad.ubc.ca` scope matched three exact paths; 10,883 excluded URLs included every graduate degree program page.                                      | Closed: scope covers program, admission, funding, supervision, current-student and awards sections; 1,372 articles collected, including the three paginated directory pages. All 356 programs linked from the directory have an article. |
+| Music program and audition pages              | 39 program URLs excluded because they sit outside `programs`; `/degree-programs/`, `/diplomas`, `/dual-degrees` and root program pages were dropped.      | Closed: added sections and named root pages; 83 articles.                                                                                                                                                                                |
+| Nursing admission and program pages           | Flat site kept 81 of 991 URLs; BSN, MSN and PhD admission pages are root slugs outside the section list.                                                  | Closed: named root pages added; 106 articles.                                                                                                                                                                                            |
+| iSchool degree pages                          | `/degree/...` sat outside the section list while `/programs` was admitted.                                                                                | Closed: `degree` section added; 36 articles.                                                                                                                                                                                             |
+| Earth, Ocean and Atmospheric Sciences         | Sitemap served 1,769 `http://default/...` URLs, so 1,768 rows were rejected as another host and one article was collected.                                | Closed: curated source crawls the live site from its homepage; 1,283 articles. Two linked NetCDF/VTK course files are classified as attachments rather than fetch failures.                                                              |
+| Zoology                                       | Sitemap served `http://www.zoology.ubc.ca/...`; 6,172 rows were unavailable and one article was collected. The host now serves `https://zoology.ubc.ca/`. | Closed: canonical host registered and curated source added; 2,185 articles; `www` entry marked retired.                                                                                                                                  |
+| Library main site                             | `www.library.ubc.ca` returns an anti-bot page to unauthenticated requests.                                                                                | Deferred: structured `libraries` data and `prose:library` cover branch catalogues and Ask Us answers; the main site's prose requires access the collector does not have.                                                                 |
+| Crawl-delayed and blocked hosts               | `HOST_REJECTIONS` records hosts that refuse automated collection or declare crawl delays that make public collection impractical.                         | Deferred by policy: hostname, scope rule and reason are committed, so re-crawls stay deterministic.                                                                                                                                      |
+| UBC Okanagan                                  | `ok.ubc.ca` and `*.ok.ubc.ca` appear in the A-Z directory and cross-link from UBC-wide pages.                                                             | Out of scope: filtered by `HOST_REJECTIONS` and the catalog campus rule.                                                                                                                                                                 |
+| Infrastructure hosts                          | `cdn`, `canvas`, broadcast mail, iTunes U and blogs.                                                                                                      | Not public unit information; no collection.                                                                                                                                                                                              |
+| Authenticated applications and dynamic search | Course registration, Workday tasks and program search tools require a session or JavaScript interaction.                                                  | Not collected: the dataset keeps public HTML and structured calendar/course exports.                                                                                                                                                     |
 
 ## Verification
 
 `npm run validate:coverage` proves the census against the committed data and runs in
-CI. It reads `data/academic-calendar/vancouver/` and every prose article envelope and
-fails when:
+CI. It reads `data/academic-calendar/vancouver/`, every prose article envelope and
+`src/prose/host-zeroes.ts`, and fails when:
 
 - a faculty, school or program-attributed unit has neither a crawled calendar program
   nor articles from its mapped prose source;
@@ -154,6 +155,11 @@ fails when:
   or a URL outside `vancouver.calendar.ubc.ca`;
 - a department term is not referenced by crawled calendar prose, course or subject text;
 - a declared study level has no crawled calendar programs or named source articles;
+- a registered host has no articles and no recorded disposition, a duplicate
+  disposition names a canonical host with no articles, or a dropped host is still
+  registered;
+- a program linked from the graduate degree directory has no crawled article or sits
+  outside `www.grad.ubc.ca`;
 - a prose host belongs to UBC Okanagan or outside `ubc.ca`, or a calendar page is not on the Vancouver calendar.
 
 Law and Vantage College publish no calendar program pages; the report maps them to
@@ -161,6 +167,14 @@ Law and Vantage College publish no calendar program pages; the report maps them 
 `postdocs.ubc.ca` and `extended-learning`. Professional programs are the calendar
 programs whose titles name a professional master's or non-PhD doctorate; the PhD and
 research master's degrees form the graduate level.
+
+The graduate proof enumerates program links from the unpaginated directory, its
+numbered pages and the faculty-administered list, then requires each link to have a
+crawled article. `preservePage` on the graduate source keeps the directory's page
+queries, which the publisher's canonical omits. Host dispositions classify each
+zero-article host as defunct, duplicate, non-Vancouver, non-UBC, restricted or
+no-content; `dropped` entries were removed from the registry, and duplicate entries
+must name a canonical host that has articles.
 
 ## Determinism
 

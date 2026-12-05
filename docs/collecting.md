@@ -237,11 +237,14 @@ Validate citations, hashes, joins, export equality, counts/sizes, safe Markdown,
 body equality, inventory accounting and complete categorized host roots/article
 quality. Do not format data or canonical routing policies to satisfy style checks.
 
-`validate:coverage` reads the Vancouver calendar and every prose article envelope.
-It requires a crawled calendar program or a mapped prose source for each faculty and
-school, crawled references for each department, body content for each program, and
-content for every study level it declares. It exits non-zero when any of those is
-missing or when an Okanagan host is admitted. See
+`validate:coverage` reads the Vancouver calendar, every prose article envelope and
+`src/prose/host-zeroes.ts`. It requires a crawled calendar program or a mapped prose
+source for each faculty and school, crawled references for each department, body
+content for each program, content for every study level it declares, and a crawled
+article for every program linked from the graduate degree directory. Every registered
+host must have articles or an evidence-backed disposition; a dropped host must be
+absent from the registry, and a duplicate's canonical host must have articles. It
+exits non-zero when any of those is missing or when an Okanagan host is admitted. See
 [the coverage census](coverage-census.md#verification).
 
 ### Native qualification
