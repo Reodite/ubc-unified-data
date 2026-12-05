@@ -1,21 +1,21 @@
 {
   "source": "graduate-studies",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
   "format": "markdown",
-  "inventory_urls": 10889,
-  "articles": 3,
+  "inventory_urls": 12424,
+  "articles": 1369,
   "dispositions": {
-    "collected": 3,
-    "excluded": 10883,
-    "unavailable": 0,
+    "collected": 1369,
+    "excluded": 9535,
+    "unavailable": 6,
     "failed": 0,
-    "duplicate": 3,
-    "no_prose": 0
+    "duplicate": 1513,
+    "no_prose": 1
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://www.grad.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://www.grad.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://www.grad.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.grad.ubc.ca/sitemap.xml",
     "Inventory: https://www.grad.ubc.ca/sitemap.xml?page=1",
     "Inventory: https://www.grad.ubc.ca/sitemap.xml?page=2",

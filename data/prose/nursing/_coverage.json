@@ -4,18 +4,18 @@
   "mode": "auto",
   "format": "markdown",
   "inventory_urls": 991,
-  "articles": 81,
+  "articles": 106,
   "dispositions": {
-    "collected": 81,
-    "excluded": 880,
+    "collected": 106,
+    "excluded": 852,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 29,
-    "no_prose": 1
+    "no_prose": 4
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at conventional endpoint: https://macisaacnursing.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://macisaacnursing.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://macisaacnursing.ubc.ca/wp-sitemap.xml",
     "Inventory: https://macisaacnursing.ubc.ca/sitemap.xml",
     "Optional discovery endpoint unavailable: HTTP 404: https://macisaacnursing.ubc.ca/wp-json/wp/v2/types",
     "https://macisaacnursing.ubc.ca/jsonapi/node/ubc_page: 98 accessible records across 2 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

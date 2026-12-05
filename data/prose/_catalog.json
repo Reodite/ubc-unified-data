@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-05T16:46:19Z",
+  "generated_at": "2026-12-05T18:47:26Z",
   "how_to_read": "All prose lives below prose/<subcategory>/. Read articles.json (array), articles.csv (same rows) or each row's markdown_path. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
   "tables": [
     {
@@ -112,6 +112,26 @@
       "csv": "prose/library/articles.csv",
       "inventory": "prose/library/_inventory.json",
       "coverage": "prose/library/_coverage.json"
+    },
+    {
+      "subcategory": "earth-ocean-atmospheric-sciences",
+      "title": "Department of Earth, Ocean and Atmospheric Sciences programs and research",
+      "status": "complete_with_unavailable",
+      "records": 1283,
+      "json": "prose/earth-ocean-atmospheric-sciences/articles.json",
+      "csv": "prose/earth-ocean-atmospheric-sciences/articles.csv",
+      "inventory": "prose/earth-ocean-atmospheric-sciences/_inventory.json",
+      "coverage": "prose/earth-ocean-atmospheric-sciences/_coverage.json"
+    },
+    {
+      "subcategory": "zoology",
+      "title": "Department of Zoology programs and research",
+      "status": "complete_with_unavailable",
+      "records": 2185,
+      "json": "prose/zoology/articles.json",
+      "csv": "prose/zoology/articles.csv",
+      "inventory": "prose/zoology/_inventory.json",
+      "coverage": "prose/zoology/_coverage.json"
     },
     {
       "subcategory": "applied-science",
@@ -237,7 +257,7 @@
       "subcategory": "information-school",
       "title": "School of Information programs and research",
       "status": "complete_with_unavailable",
-      "records": 34,
+      "records": 36,
       "json": "prose/information-school/articles.json",
       "csv": "prose/information-school/articles.csv",
       "inventory": "prose/information-school/_inventory.json",
@@ -266,8 +286,8 @@
     {
       "subcategory": "graduate-studies",
       "title": "Graduate and Postdoctoral Studies admissions, awards and supervision",
-      "status": "complete",
-      "records": 3,
+      "status": "complete_with_unavailable",
+      "records": 1369,
       "json": "prose/graduate-studies/articles.json",
       "csv": "prose/graduate-studies/articles.csv",
       "inventory": "prose/graduate-studies/_inventory.json",
@@ -286,8 +306,8 @@
     {
       "subcategory": "music",
       "title": "School of Music programs, research and student services",
-      "status": "complete",
-      "records": 80,
+      "status": "complete_with_unavailable",
+      "records": 83,
       "json": "prose/music/articles.json",
       "csv": "prose/music/articles.csv",
       "inventory": "prose/music/_inventory.json",
@@ -297,7 +317,7 @@
       "subcategory": "nursing",
       "title": "School of Nursing programs, research and student services",
       "status": "complete",
-      "records": 81,
+      "records": 106,
       "json": "prose/nursing/articles.json",
       "csv": "prose/nursing/articles.csv",
       "inventory": "prose/nursing/_inventory.json",
@@ -6622,16 +6642,6 @@
       "csv": "prose/www.enve.ubc.ca/articles.csv",
       "inventory": "prose/www.enve.ubc.ca/_inventory.json",
       "coverage": "prose/www.enve.ubc.ca/_coverage.json"
-    },
-    {
-      "subcategory": "www.eoas.ubc.ca",
-      "title": "Public www.eoas.ubc.ca prose",
-      "status": "complete",
-      "records": 1,
-      "json": "prose/www.eoas.ubc.ca/articles.json",
-      "csv": "prose/www.eoas.ubc.ca/articles.csv",
-      "inventory": "prose/www.eoas.ubc.ca/_inventory.json",
-      "coverage": "prose/www.eoas.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "www.equity.ubc.ca",

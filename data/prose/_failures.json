@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-05T16:46:22Z",
+  "generated_at": "2026-12-05T18:47:29Z",
   "campus_scope": "UBC Vancouver and shared UBC-wide sources",
   "how_to_read": "One row per source with discovered URLs that could not be scraped. `blocked` marks rate limits, access interstitials, robots restrictions and timeouts; `reasons` groups failures by HTTP status and message. `sample_urls` lists the first affected URLs.",
   "hosts": [
@@ -237,6 +237,104 @@
         "https://goglobal.ubc.ca/career/international-experiences/summer-abroad/keio-university-keio-summer-program",
         "https://goglobal.ubc.ca/career/international-experiences/summer-abroad/ko%C3%A7-university-international-summer-programs",
         "https://goglobal.ubc.ca/career/international-experiences/summer-abroad/nankai-university-summer-school"
+      ]
+    },
+    {
+      "subcategory": "earth-ocean-atmospheric-sciences",
+      "host": "www.eoas.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 1283,
+      "failed": 0,
+      "unavailable": 734,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 563
+        },
+        {
+          "reason": "ProseFetchError: HTTP 401:",
+          "http_status": 401,
+          "count": 158
+        },
+        {
+          "reason": "ProseFetchError: HTTP 403:",
+          "http_status": 403,
+          "count": 5
+        },
+        {
+          "reason": "ProseFetchError: HTTP 400:",
+          "http_status": 400,
+          "count": 3
+        },
+        {
+          "reason": "ProseFetchError: HTTP 414:",
+          "http_status": 414,
+          "count": 2
+        },
+        {
+          "reason": "ProseFetchError: Not a public UBC content endpoint:",
+          "http_status": null,
+          "count": 2
+        },
+        {
+          "reason": "ProseFetchError: The operation was aborted due to timeout",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://www.eoas.ubc.ca/A%20case%20study%20from%20the%20Yukon%20Territory",
+        "https://www.eoas.ubc.ca/A%20window%20into%20Mars'%20interior%20structure%20and%20evolution%20and%20an%20elegant%20probe%20of%20atmospheric%20and%20space%20environments",
+        "https://www.eoas.ubc.ca/Challenges%20and%20opportunities%20within%20machine%20learning",
+        "https://www.eoas.ubc.ca/H06-114%20Interpretable%20Machine%20Learning%20to%20Understand%20Wetland%20Hydrology%20Across%20Prairie%20Pothole%20Region",
+        "https://www.eoas.ubc.ca/H51O-0904%20Evidence%20of%20deep%20long-lasting%20frost%20at%20temperate%20latitudes%20with%20climate%20change",
+        "https://www.eoas.ubc.ca/Insights%20from%20CAM6%20Simulations",
+        "https://www.eoas.ubc.ca/about/equity-diversity-inclusion",
+        "https://www.eoas.ubc.ca/about/faculty/K.Grimm.html",
+        "https://www.eoas.ubc.ca/about/visit-contact/feedback",
+        "https://www.eoas.ubc.ca/academics"
+      ]
+    },
+    {
+      "subcategory": "zoology",
+      "host": "zoology.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 2185,
+      "failed": 0,
+      "unavailable": 6248,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Not a public UBC content endpoint:",
+          "http_status": null,
+          "count": 6174
+        },
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 49
+        },
+        {
+          "reason": "ProseFetchError: HTTP 403:",
+          "http_status": 403,
+          "count": 25
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "http://zoology.ubc.ca/",
+        "http://zoology.ubc.ca/2010-winter-session-vacancies",
+        "http://zoology.ubc.ca/2012-winter-sessional-lecturer-vacancies-term-1-and-2",
+        "http://zoology.ubc.ca/403-error",
+        "http://zoology.ubc.ca/404-error",
+        "http://zoology.ubc.ca/abcs-fisheries-management-oriented-approach",
+        "http://zoology.ubc.ca/about",
+        "http://zoology.ubc.ca/about/buildings",
+        "http://zoology.ubc.ca/about/buildings/biodiv-brc-beaty-biodiversity-research-centre",
+        "http://zoology.ubc.ca/about/buildings/biosci-biological-sciences-building"
       ]
     },
     {
@@ -592,19 +690,20 @@
       "subcategory": "information-school",
       "host": "ischool.ubc.ca",
       "status": "complete_with_unavailable",
-      "articles": 34,
+      "articles": 36,
       "failed": 0,
-      "unavailable": 2,
+      "unavailable": 3,
       "blocked": false,
       "reasons": [
         {
           "reason": "ProseFetchError: HTTP 404:",
           "http_status": 404,
-          "count": 2
+          "count": 3
         }
       ],
       "discovery_errors": [],
       "sample_urls": [
+        "https://ischool.ubc.ca/?p=25459",
         "https://ischool.ubc.ca/programs/prospective-students/",
         "https://ischool.ubc.ca/programs/specializations/blockchain-ubc-pathway/"
       ]
@@ -634,6 +733,36 @@
       ]
     },
     {
+      "subcategory": "graduate-studies",
+      "host": "www.grad.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 1369,
+      "failed": 0,
+      "unavailable": 6,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 403:",
+          "http_status": 403,
+          "count": 5
+        },
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://www.grad.ubc.ca/awards/gustave-o-arlt-award-humanities",
+        "https://www.grad.ubc.ca/awards/queen-elizabeth-scholars",
+        "https://www.grad.ubc.ca/awards/rio-tinto-graduate-scholarship-program",
+        "https://www.grad.ubc.ca/current-students/dissertation-thesis-preparation/unable-get-permission",
+        "https://www.grad.ubc.ca/current-students/professional-development/graduate-path%E2%80%A6",
+        "https://www.grad.ubc.ca/current-students/professional-development/resources"
+      ]
+    },
+    {
       "subcategory": "law",
       "host": "allard.ubc.ca",
       "status": "complete_with_unavailable",
@@ -659,6 +788,26 @@
         "https://allard.ubc.ca/research/research-centres-and-programs/centre-asian-legal-studies/Shigenori%20Matsui",
         "https://allard.ubc.ca/research/research-centres-and-programs/centre-business-law/about-us/our-faculty/adjunct-profiles/adjunct-profile-jon-festinger",
         "https://allard.ubc.ca/research/research-centres-and-programs/centre-business-law/corporate-counsel-externship/202223-externship-students"
+      ]
+    },
+    {
+      "subcategory": "music",
+      "host": "music.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 83,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://music.ubc.ca/auditions"
       ]
     },
     {
