@@ -48,9 +48,8 @@ it.each([
   "principal.ok.ubc.ca",
   "recreation.ok.ubc.ca",
   "vems.ok.ubc.ca",
-])("admits the reviewed collection and saved routing policy for %s", async (hostname) => {
-  expect(() => assertAdmittedHostname(hostname)).not.toThrow();
-  expect((await loadRoutingPolicy(hostname)).hostname).toBe(hostname);
+])("has no saved routing policy for removed Okanagan host %s", async (hostname) => {
+  await expect(loadRoutingPolicy(hostname)).rejects.toThrow();
 });
 
 it.each(["istand.ok.ubc.ca", "unitedway.ok.ubc.ca", "smp.med.ubc.ca"])(

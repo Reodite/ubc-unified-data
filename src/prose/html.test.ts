@@ -63,6 +63,29 @@ describe("whole article extraction", () => {
     expect(input.html).toContain("Fee qualifications");
   });
 
+  it("uses the document title when the heading contains only an image", () => {
+    const input = extractArticle(
+      response(
+        '<title>About the retreat | Loon Lake</title><main><h1><img src="/logo.png" alt="Loon Lake"></h1><p>Retreat guidance.</p></main>',
+      ),
+      source,
+    );
+    expect(input.title).toBe("About the retreat");
+    expect(input.warnings).toEqual([]);
+  });
+
+  it("derives a title when the page has prose but no heading", () => {
+    const input = extractArticle(
+      {
+        ...response("<title></title><main><h1></h1><p>Planted hedgerows reduce wind erosion.</p></main>"),
+        url: "https://sciencecoop.ubc.ca/projects/planted-hedgerow1",
+      },
+      source,
+    );
+    expect(input.title).toBe("planted hedgerow1");
+    expect(input.warnings).toContain("Title derived from the source URL; the page exposes no usable title.");
+  });
+
   it("rejects access interstitials and soft error pages", () => {
     expect(() => extractArticle(response("<title>Just a moment</title><main>Checking browser</main>"), source)).toThrow(
       "interstitial",

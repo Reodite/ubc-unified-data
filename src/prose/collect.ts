@@ -2,7 +2,14 @@ import { compareStrings } from "../core/utils.ts";
 import { plainText } from "../documents/source.ts";
 import { fetchDisposition, ProseFetchError, type ProseClient } from "./client.ts";
 import { discoverDrupal, discoverSitemaps, discoverWordpress } from "./discovery.ts";
-import { articleLinks, extractArticle, needsRenderedHtml, NonArticleError } from "./html.ts";
+import {
+  AccessInterstitialError,
+  articleLinks,
+  extractArticle,
+  needsRenderedHtml,
+  NonArticleError,
+  NoProseError,
+} from "./html.ts";
 import {
   makeArticle,
   mergeDiscovery,
@@ -16,13 +23,25 @@ import {
 
 /** Absent optional CMS APIs are normal on static hosts, not discovery failures. */
 function optionalDiscovery(source: ProseSource, error: unknown): string | null {
-  if (source.strategy !== "auto" || !(error instanceof ProseFetchError)) return null;
-  const absent = error.kind === "invalid" || [403, 404, 410].includes(error.status ?? 0);
-  return absent ? `Optional discovery endpoint unavailable: ${error.message}` : null;
+  if (source.strategy !== "auto") return null;
+  if (error instanceof ProseFetchError) {
+    const absent =
+      error.kind === "invalid" ||
+      error.kind === "network" ||
+      [403, 404, 410, 429].includes(error.status ?? 0);
+    return absent ? `Optional discovery endpoint unavailable: ${error.message}` : null;
+  }
+  if (error instanceof Error && ["TimeoutError", "AbortError"].includes(error.name))
+    return `Optional discovery endpoint timed out: ${error.message}`;
+  return error instanceof Error && /WordPress|JSON:API|No exposed prose/.test(error.message)
+    ? `Optional discovery endpoint unavailable: ${error.message}`
+    : null;
 }
 
 export function extractionDisposition(error: unknown): InventoryEntry["status"] {
   if (error instanceof NonArticleError) return "excluded";
+  if (error instanceof NoProseError) return "no_prose";
+  if (error instanceof AccessInterstitialError) return "unavailable";
   if (error instanceof ProseFetchError) return fetchDisposition(error);
   if (error instanceof Error && ["TimeoutError", "AbortError"].includes(error.name)) return "unavailable";
   return "failed";
@@ -53,7 +72,11 @@ export async function collectLiveSource(
     try {
       const found = await discover(source, client);
       discovered.push(...found.entries);
-      result.discoveryErrors.push(...found.errors);
+      for (const error of found.errors) {
+        const optional = optionalDiscovery(source, new Error(error));
+        if (optional) result.discoveryNotes.push(optional);
+        else result.discoveryErrors.push(error);
+      }
       result.discoveryNotes.push(...found.notes, ...found.inventories.map((url) => `Inventory: ${url}`));
     } catch (error) {
       const optional = optionalDiscovery(source, error);
@@ -93,10 +116,11 @@ export async function collectLiveSource(
     try {
       let input: ArticleInput;
       let linkHtml: string;
-      if (entry.html !== undefined && entry.title && entry.retrievedAt && !needsRenderedHtml(entry.html)) {
+      const entryTitle = plainText(entry.title ?? "");
+      if (entry.html !== undefined && entryTitle && entry.retrievedAt && !needsRenderedHtml(entry.html)) {
         input = {
           url: entry.url,
-          title: entry.title,
+          title: entryTitle,
           html: entry.html,
           upstreamId: entry.upstreamId,
           apiUrl: entry.apiUrl,
@@ -120,11 +144,13 @@ export async function collectLiveSource(
         linkHtml = response.body;
       }
       inventory.resolved_url = input.url;
-      for (const url of articleLinks(linkHtml, source, input.url)) {
-        const key = urlKey(url);
-        if (queued.has(key)) continue;
-        queued.add(key);
-        queue.push({ url, discoveredBy: [entry.url], modified: null });
+      if (source.followLinks !== false) {
+        for (const url of articleLinks(linkHtml, source, input.url)) {
+          const key = urlKey(url);
+          if (queued.has(key)) continue;
+          queued.add(key);
+          queue.push({ url, discoveredBy: [entry.url], modified: null });
+        }
       }
       const resolvedExclusion = source.scope(input.url, plainText(input.title), entry.recordType);
       if (resolvedExclusion) {

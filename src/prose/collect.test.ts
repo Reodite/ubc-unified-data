@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ProseClient } from "./client.ts";
 import { collectLiveSource, extractionDisposition } from "./collect.ts";
+import { AccessInterstitialError, NoProseError } from "./html.ts";
 import type { ProseSource } from "./model.ts";
 
 const source: ProseSource = {
@@ -33,7 +34,9 @@ describe("article failure classification", () => {
     expect(extractionDisposition(new DOMException("The operation was aborted due to timeout", "TimeoutError"))).toBe(
       "unavailable",
     );
-    expect(extractionDisposition(new Error("No recognized prose container"))).toBe("failed");
+    expect(extractionDisposition(new NoProseError("No recognized prose container"))).toBe("no_prose");
+    expect(extractionDisposition(new AccessInterstitialError("Access interstitial"))).toBe("unavailable");
+    expect(extractionDisposition(new Error("Unexpected parser failure"))).toBe("failed");
   });
 });
 
@@ -128,7 +131,20 @@ describe("exhaustive article collection", () => {
     expect(result.inventory[0]!.article_id).toBe(result.inventory[1]!.article_id);
   });
 
-  it("keeps processing after a source parser failure and marks that URL failed", async () => {
+  it("stops at the declared inventory when link following is disabled", async () => {
+    const result = await collectLiveSource(
+      { ...source, followLinks: false },
+      client((url) => {
+        if (url.pathname === "/sitemap.xml")
+          return new Response(`<urlset><url><loc>https://example.ubc.ca/first</loc></url></urlset>`);
+        return page("First", '<p>Full explanation.</p><a href="/second">Second guide</a>');
+      }),
+    );
+    expect(result.articles).toHaveLength(1);
+    expect(result.inventory).toHaveLength(1);
+  });
+
+  it("records a page without a prose container as no_prose and keeps processing", async () => {
     const result = await collectLiveSource(
       source,
       client((url) => {
@@ -142,7 +158,7 @@ describe("exhaustive article collection", () => {
       }),
     );
     expect(result.articles).toHaveLength(1);
-    expect(result.inventory.find((entry) => entry.url.endsWith("broken"))?.status).toBe("failed");
+    expect(result.inventory.find((entry) => entry.url.endsWith("broken"))?.status).toBe("no_prose");
     expect(result.inventory.find((entry) => entry.url.endsWith("good"))?.status).toBe("collected");
   });
 });

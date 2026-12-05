@@ -35,6 +35,12 @@ const NON_ARTICLE_TYPES = new Set([
   "profile",
 ]);
 
+function sitemapModified(value: string): string | null {
+  const text = value.trim();
+  const year = new Date(text).getUTCFullYear();
+  return text && Number.isFinite(Date.parse(text)) && year >= 1990 && year <= 2100 ? text : null;
+}
+
 export function sitemapEntries(xml: string, origin: string): { children: string[]; entries: DiscoveryEntry[] } {
   const $ = load(xml, { xml: true });
   if ($("sitemapindex").length === 1) {
@@ -51,7 +57,7 @@ export function sitemapEntries(xml: string, origin: string): { children: string[
     entries: $("urlset > url")
       .map((_, node) => ({
         url: new URL($(node).children("loc").text().trim(), origin).href,
-        modified: $(node).children("lastmod").text().trim() || null,
+        modified: sitemapModified($(node).children("lastmod").text()),
         discoveredBy: [origin],
       }))
       .get(),
@@ -88,8 +94,11 @@ export async function discoverSitemaps(source: ProseSource, client: ProseClient)
       result.entries.push(...parsed.entries);
       queue.push(...parsed.children);
     } catch (error) {
-      if (error instanceof ProseFetchError && [404, 410].includes(error.status ?? 0)) {
-        result.notes.push(`No sitemap at advertised endpoint: ${url}`);
+      const unavailable =
+        error instanceof ProseFetchError && [403, 404, 410, 429].includes(error.status ?? 0);
+      const invalid = error instanceof Error && /Expected an XML sitemap/.test(error.message);
+      if (guessed || unavailable || invalid) {
+        result.notes.push(`Sitemap endpoint unavailable: ${url}: ${String(error)}`);
       } else result.errors.push(`${url}: ${String(error)}`);
     }
   }

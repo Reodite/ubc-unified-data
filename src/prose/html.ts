@@ -16,6 +16,14 @@ export class NonArticleError extends Error {
   override name = "NonArticleError";
 }
 
+export class NoProseError extends Error {
+  override name = "NoProseError";
+}
+
+export class AccessInterstitialError extends Error {
+  override name = "AccessInterstitialError";
+}
+
 export function needsRenderedHtml(html: string | undefined): boolean {
   return !html || !plainText(html) || SHORTCODE.test(html);
 }
@@ -65,12 +73,23 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
       `Publisher identifies a profile, student listing, event or sandbox rather than a prose article: ${response.url}`,
     );
   if (/just a moment|access denied|captcha|sign in.*cwl|cwl.*login|page not found|404 not found/i.test(pageTitle))
-    throw new Error(`Access interstitial instead of article content: ${response.url}`);
+    throw new AccessInterstitialError(`Access interstitial instead of article content: ${response.url}`);
   const canonicalValue = $("link[rel=canonical]").attr("href");
   const canonical = canonicalValue
     ? publicUbcUrl(secureUbcLink(canonicalValue, response.url))
     : publicUbcUrl(response.url);
-  const title = $("h1").first().html() || $(".s-la-faq-title").first().html() || pageTitle.split(/\s[|–]\s/)[0] || "";
+  const headingHtml = $("h1").first().html() || $(".s-la-faq-title").first().html() || "";
+  const headingText = plainText(headingHtml);
+  const pageTitleText = plainText(pageTitle.split(/\s[|–]\s/)[0] ?? "");
+  const pathTitle = decodeURIComponent(new URL(canonical).pathname)
+    .replace(/\/+$/, "")
+    .split("/")
+    .pop()
+    ?.replace(/\.[a-z0-9]+$/i, "")
+    .replace(/[-_]+/g, " ")
+    .trim();
+  const derivedTitle = pathTitle || new URL(canonical).hostname;
+  const title = headingText ? headingHtml : pageTitleText || derivedTitle;
   const selectors = [
     ...new Set([
       ...(source.selectors ?? []),
@@ -123,7 +142,7 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
     }
   }
   if (html === null && matchedContainer) html = "";
-  if (html === null) throw new Error(`No recognized prose container at ${response.url}`);
+  if (html === null) throw new NoProseError(`No recognized prose container at ${response.url}`);
   const id = /\b(?:page-id|postid|page-node)-(\d+)\b/.exec($("body").attr("class") ?? "")?.[1];
   const modified =
     $("meta[property='article:modified_time'],meta[property='og:updated_time']").first().attr("content") || null;
@@ -134,8 +153,9 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
     upstreamId: id,
     retrievedAt: response.retrieved_at,
     sourceModifiedAt: modified,
-    warnings: SHORTCODE.test(html)
-      ? [`Unexpanded source shortcode remains in ${selected}; review the rendered page.`]
-      : [],
+    warnings: [
+      ...(headingText || pageTitleText ? [] : [`Title derived from the source URL; the page exposes no usable title.`]),
+      ...(SHORTCODE.test(html) ? [`Unexpanded source shortcode remains in ${selected}; review the rendered page.`] : []),
+    ],
   };
 }

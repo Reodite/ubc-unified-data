@@ -19,6 +19,8 @@ export interface ProseSource {
   /** Defaults to undergraduate_and_shared for curated student sources. */
   audience?: ProseAudience;
   roots?: string[];
+  /** Follow in-page links beyond discovered inventories; defaults to true. */
+  followLinks?: boolean;
   wordpressTypes?: string[];
   drupalTypes?: string[];
   sitemaps?: string[];
