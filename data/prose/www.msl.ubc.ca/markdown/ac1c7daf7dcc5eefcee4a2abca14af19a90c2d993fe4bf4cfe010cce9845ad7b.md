@@ -1,1 +1,0 @@
-[Image](https://www.msl.ubc.ca/wp-content/uploads/2023/01/Zandstra-lab-image-scaled.jpg)

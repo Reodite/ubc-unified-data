@@ -18,8 +18,8 @@
       "https://studentplan.ubc.ca/sitemap.html"
     ],
     "source_modified_at": null,
-    "status": "failed",
-    "reason": "Error: No recognized prose container at https://studentplan.ubc.ca/page-sitemap.html",
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://studentplan.ubc.ca/page-sitemap.html",
     "article_id": null
   },
   {
@@ -28,8 +28,8 @@
       "https://studentplan.ubc.ca/sitemap.html"
     ],
     "source_modified_at": null,
-    "status": "failed",
-    "reason": "Error: No recognized prose container at https://studentplan.ubc.ca/sitemap-misc.html",
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://studentplan.ubc.ca/sitemap-misc.html",
     "article_id": null
   },
   {

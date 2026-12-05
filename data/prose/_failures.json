@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-05T05:25:14Z",
+  "generated_at": "2026-12-05T06:06:39Z",
   "campus_scope": "UBC Vancouver and shared UBC-wide sources",
   "how_to_read": "One row per source with discovered URLs that could not be scraped. `blocked` marks rate limits, access interstitials, robots restrictions and timeouts; `reasons` groups failures by HTTP status and message. `sample_urls` lists the first affected URLs.",
   "hosts": [
@@ -859,11 +859,11 @@
     {
       "subcategory": "cases.open.ubc.ca",
       "host": "cases.open.ubc.ca",
-      "status": "partial",
+      "status": "complete_with_unavailable",
       "articles": 229,
       "failed": 0,
       "unavailable": 8,
-      "blocked": true,
+      "blocked": false,
       "reasons": [
         {
           "reason": "ProseFetchError: HTTP 404:",
@@ -871,9 +871,7 @@
           "count": 8
         }
       ],
-      "discovery_errors": [
-        "https://cases.open.ubc.ca/wp-json/wp/v2/posts: TimeoutError: The operation was aborted due to timeout"
-      ],
+      "discovery_errors": [],
       "sample_urls": [
         "https://cases.open.ubc.ca/slutwalk/10%22-10",
         "https://cases.open.ubc.ca/slutwalk/10%22_10-0",
@@ -1046,10 +1044,10 @@
     {
       "subcategory": "ipo.ubc.ca",
       "host": "ipo.ubc.ca",
-      "status": "partial",
+      "status": "complete_with_unavailable",
       "articles": 92,
-      "failed": 1,
-      "unavailable": 33,
+      "failed": 0,
+      "unavailable": 34,
       "blocked": true,
       "reasons": [
         {
@@ -1063,7 +1061,7 @@
           "count": 3
         },
         {
-          "reason": "Error: Access interstitial instead of article content:",
+          "reason": "AccessInterstitialError: Access interstitial instead of article content:",
           "http_status": null,
           "count": 1
         }
@@ -1336,21 +1334,6 @@
       ]
     },
     {
-      "subcategory": "licenses.library.ubc.ca",
-      "host": "licenses.library.ubc.ca",
-      "status": "partial",
-      "articles": 1,
-      "failed": 0,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [],
-      "discovery_errors": [
-        "https://licenses.library.ubc.ca/sitemap.xml: Error: Expected an XML sitemap at https://licenses.library.ubc.ca/sitemap.xml",
-        "https://licenses.library.ubc.ca/wp-sitemap.xml: Error: Expected an XML sitemap at https://licenses.library.ubc.ca/wp-sitemap.xml"
-      ],
-      "sample_urls": []
-    },
-    {
       "subcategory": "lindinitiative.ubc.ca",
       "host": "lindinitiative.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1427,17 +1410,12 @@
     {
       "subcategory": "loonlake.ubc.ca",
       "host": "loonlake.ubc.ca",
-      "status": "partial",
-      "articles": 0,
-      "failed": 87,
+      "status": "complete_with_unavailable",
+      "articles": 86,
+      "failed": 0,
       "unavailable": 7,
       "blocked": false,
       "reasons": [
-        {
-          "reason": "Error: Article has no title:",
-          "http_status": null,
-          "count": 87
-        },
         {
           "reason": "ProseFetchError: HTTP 404:",
           "http_status": 404,
@@ -1446,16 +1424,13 @@
       ],
       "discovery_errors": [],
       "sample_urls": [
-        "https://loonlake.ubc.ca/",
-        "https://loonlake.ubc.ca/about",
-        "https://loonlake.ubc.ca/bentley-family-dining-hall",
         "https://loonlake.ubc.ca/blog/a-healthy-approach-to-meetings",
         "https://loonlake.ubc.ca/blog/benefits-planning-corporate-retreat",
         "https://loonlake.ubc.ca/blog/digital-detox-bc-retreat",
         "https://loonlake.ubc.ca/blog/yoga-retreat-in-bc",
-        "https://loonlake.ubc.ca/church-retreats",
-        "https://loonlake.ubc.ca/contact-us",
-        "https://loonlake.ubc.ca/covid19-protocols"
+        "https://loonlake.ubc.ca/pinnacle-pursuits-programs",
+        "https://loonlake.ubc.ca/sitemap",
+        "https://loonlake.ubc.ca/wellness"
       ]
     },
     {
@@ -1546,27 +1521,6 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://mastercardfdn.scholars.ubc.ca/https://thewalrus.ca/mining-as-a-blessing-to-africas-next-generation/"
-      ]
-    },
-    {
-      "subcategory": "masterdatascience.ubc.ca",
-      "host": "masterdatascience.ubc.ca",
-      "status": "partial",
-      "articles": 551,
-      "failed": 2,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 2
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://masterdatascience.ubc.ca/image-captcha-refresh/webform_submission_mds_contact_paragraph_140_add_form",
-        "https://masterdatascience.ubc.ca/index%2Ephp/image-captcha-refresh/webform_submission_mds_contact_paragraph_140_add_form"
       ]
     },
     {
@@ -2005,26 +1959,6 @@
       ]
     },
     {
-      "subcategory": "outreach.math.ubc.ca",
-      "host": "outreach.math.ubc.ca",
-      "status": "partial",
-      "articles": 0,
-      "failed": 1,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://outreach.math.ubc.ca/"
-      ]
-    },
-    {
       "subcategory": "outreach.phas.ubc.ca",
       "host": "outreach.phas.ubc.ca",
       "status": "complete_with_unavailable",
@@ -2199,35 +2133,6 @@
       ]
     },
     {
-      "subcategory": "polqm.med.ubc.ca",
-      "host": "polqm.med.ubc.ca",
-      "status": "partial",
-      "articles": 99,
-      "failed": 10,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "Error: Article has no title:",
-          "http_status": null,
-          "count": 10
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://polqm.med.ubc.ca/1800_installment/",
-        "https://polqm.med.ubc.ca/abstract-submission/",
-        "https://polqm.med.ubc.ca/ast_500/",
-        "https://polqm.med.ubc.ca/ast_installment/",
-        "https://polqm.med.ubc.ca/home-new/",
-        "https://polqm.med.ubc.ca/installment-full/",
-        "https://polqm.med.ubc.ca/lqm-course-installments-discount/",
-        "https://polqm.med.ubc.ca/lqm-group-discount/",
-        "https://polqm.med.ubc.ca/residents/",
-        "https://polqm.med.ubc.ca/residents_group/"
-      ]
-    },
-    {
       "subcategory": "pop-culture.arts.ubc.ca",
       "host": "pop-culture.arts.ubc.ca",
       "status": "complete_with_unavailable",
@@ -2279,17 +2184,12 @@
     {
       "subcategory": "postgrad.med.ubc.ca",
       "host": "postgrad.med.ubc.ca",
-      "status": "partial",
-      "articles": 241,
-      "failed": 2,
+      "status": "complete_with_unavailable",
+      "articles": 243,
+      "failed": 0,
       "unavailable": 2,
       "blocked": false,
       "reasons": [
-        {
-          "reason": "Error: Article has no title:",
-          "http_status": null,
-          "count": 2
-        },
         {
           "reason": "ProseFetchError: HTTP 404:",
           "http_status": 404,
@@ -2298,32 +2198,8 @@
       ],
       "discovery_errors": [],
       "sample_urls": [
-        "https://postgrad.med.ubc.ca/competency-based-medical-education/",
         "https://postgrad.med.ubc.ca/mistreatment-help/",
-        "https://postgrad.med.ubc.ca/prospective-trainees/area-of-focused-competency-afc/",
         "https://postgrad.med.ubc.ca/resident-wellness/resources/resident-wellness-champions-network/"
-      ]
-    },
-    {
-      "subcategory": "powerhouse.sauder.ubc.ca",
-      "host": "powerhouse.sauder.ubc.ca",
-      "status": "partial",
-      "articles": 7,
-      "failed": 3,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 3
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://powerhouse.sauder.ubc.ca/",
-        "https://powerhouse.sauder.ubc.ca/frontpage/",
-        "https://powerhouse.sauder.ubc.ca/gallery/"
       ]
     },
     {
@@ -2352,9 +2228,9 @@
     {
       "subcategory": "rbsc.library.ubc.ca",
       "host": "rbsc.library.ubc.ca",
-      "status": "partial",
-      "articles": 1000,
-      "failed": 9,
+      "status": "complete_with_unavailable",
+      "articles": 1009,
+      "failed": 0,
       "unavailable": 13,
       "blocked": false,
       "reasons": [
@@ -2362,11 +2238,6 @@
           "reason": "ProseFetchError: HTTP 404:",
           "http_status": 404,
           "count": 12
-        },
-        {
-          "reason": "Error: Article has no title:",
-          "http_status": null,
-          "count": 9
         },
         {
           "reason": "ProseFetchError: Not a public UBC content endpoint:",
@@ -2452,26 +2323,6 @@
       ]
     },
     {
-      "subcategory": "rel-lex.arts.ubc.ca",
-      "host": "rel-lex.arts.ubc.ca",
-      "status": "partial",
-      "articles": 0,
-      "failed": 1,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://rel-lex.arts.ubc.ca/"
-      ]
-    },
-    {
       "subcategory": "rojas.chbe.ubc.ca",
       "host": "rojas.chbe.ubc.ca",
       "status": "complete_with_unavailable",
@@ -2503,17 +2354,12 @@
     {
       "subcategory": "sal-lab.landfood.ubc.ca",
       "host": "sal-lab.landfood.ubc.ca",
-      "status": "partial",
-      "articles": 86,
-      "failed": 1,
+      "status": "complete_with_unavailable",
+      "articles": 87,
+      "failed": 0,
       "unavailable": 1,
       "blocked": false,
       "reasons": [
-        {
-          "reason": "Error: Article has no title:",
-          "http_status": null,
-          "count": 1
-        },
         {
           "reason": "ProseFetchError: HTTP 404:",
           "http_status": 404,
@@ -2522,7 +2368,6 @@
       ],
       "discovery_errors": [],
       "sample_urls": [
-        "https://sal-lab.landfood.ubc.ca/projects/bryanna-hedgerows/planted-hedgerow1/",
         "https://sal-lab.landfood.ubc.ca/projects/nousheen-nutrientdatabase/photo-page/"
       ]
     },
@@ -2704,37 +2549,6 @@
       ]
     },
     {
-      "subcategory": "status.it.ubc.ca",
-      "host": "status.it.ubc.ca",
-      "status": "partial",
-      "articles": 1,
-      "failed": 40,
-      "unavailable": 0,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 40
-        }
-      ],
-      "discovery_errors": [
-        "https://status.it.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 403: https://status.it.ubc.ca/wp-sitemap.xml"
-      ],
-      "sample_urls": [
-        "https://status.it.ubc.ca/history",
-        "https://status.it.ubc.ca/history.atom",
-        "https://status.it.ubc.ca/history.rss",
-        "https://status.it.ubc.ca/incidents/0jwf3vms2620",
-        "https://status.it.ubc.ca/incidents/3m43qyjmhl0m",
-        "https://status.it.ubc.ca/incidents/4jn145w5lgr6",
-        "https://status.it.ubc.ca/incidents/4ly6pvgnhbnf",
-        "https://status.it.ubc.ca/incidents/4vnmxns9q84k",
-        "https://status.it.ubc.ca/incidents/4z6wmnv5z1dh",
-        "https://status.it.ubc.ca/incidents/57k1ndrrz0p3"
-      ]
-    },
-    {
       "subcategory": "stonecentre.economics.ubc.ca",
       "host": "stonecentre.economics.ubc.ca",
       "status": "complete_with_unavailable",
@@ -2754,47 +2568,6 @@
         "https://stonecentre.economics.ubc.ca/24954-2/",
         "https://stonecentre.economics.ubc.ca/hopkins_negative_financial_shocks/",
         "https://stonecentre.economics.ubc.ca/research/research-projects/disentangling-the-impact-of-settler-colonialism-and-structural-racism-on-the-economic-well-being-of-indigenous-and-black-populations-in-canada/"
-      ]
-    },
-    {
-      "subcategory": "studentplan.ubc.ca",
-      "host": "studentplan.ubc.ca",
-      "status": "partial",
-      "articles": 3,
-      "failed": 2,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 2
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://studentplan.ubc.ca/page-sitemap.html",
-        "https://studentplan.ubc.ca/sitemap-misc.html"
-      ]
-    },
-    {
-      "subcategory": "systopia.cs.ubc.ca",
-      "host": "systopia.cs.ubc.ca",
-      "status": "partial",
-      "articles": 0,
-      "failed": 1,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://systopia.cs.ubc.ca/"
       ]
     },
     {
@@ -2861,9 +2634,9 @@
     {
       "subcategory": "treebiotech.forestry.ubc.ca",
       "host": "treebiotech.forestry.ubc.ca",
-      "status": "partial",
-      "articles": 40,
-      "failed": 2,
+      "status": "complete_with_unavailable",
+      "articles": 42,
+      "failed": 0,
       "unavailable": 2,
       "blocked": false,
       "reasons": [
@@ -2871,19 +2644,12 @@
           "reason": "ProseFetchError: HTTP 404:",
           "http_status": 404,
           "count": 2
-        },
-        {
-          "reason": "Error: Article has no title:",
-          "http_status": null,
-          "count": 2
         }
       ],
       "discovery_errors": [],
       "sample_urls": [
         "https://treebiotech.forestry.ubc.ca/alumni/miranda-j-meents/dx.doi.org//10.1021/acs.jproteome.5b00876",
-        "https://treebiotech.forestry.ubc.ca/alumni/yingli-ma/a%20href=",
-        "https://treebiotech.forestry.ubc.ca/lab-members/noah-kaufman/",
-        "https://treebiotech.forestry.ubc.ca/lab-members/zimou-david-sun/"
+        "https://treebiotech.forestry.ubc.ca/alumni/yingli-ma/a%20href="
       ]
     },
     {
@@ -2977,15 +2743,15 @@
     {
       "subcategory": "vision.med.ubc.ca",
       "host": "vision.med.ubc.ca",
-      "status": "partial",
+      "status": "complete_with_unavailable",
       "articles": 44,
-      "failed": 1,
-      "unavailable": 0,
-      "blocked": false,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
       "reasons": [
         {
-          "reason": "ProseFetchError: Response exceeds explicit 25000000-byte limit:",
-          "http_status": 200,
+          "reason": "TimeoutError: The operation was aborted due to timeout",
+          "http_status": null,
           "count": 1
         }
       ],
@@ -2993,20 +2759,6 @@
       "sample_urls": [
         "https://vision.med.ubc.ca/files/2021/08/UBCFOM.sCr"
       ]
-    },
-    {
-      "subcategory": "visionlab.psych.ubc.ca",
-      "host": "visionlab.psych.ubc.ca",
-      "status": "partial",
-      "articles": 48,
-      "failed": 0,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [],
-      "discovery_errors": [
-        "https://visionlab.psych.ubc.ca/wp-json/wp/v2/pages: Error: WordPress response contains no complete JSON record array"
-      ],
-      "sample_urls": []
     },
     {
       "subcategory": "visit.ubc.ca",
@@ -3062,17 +2814,12 @@
     {
       "subcategory": "wfrt.eoas.ubc.ca",
       "host": "wfrt.eoas.ubc.ca",
-      "status": "partial",
+      "status": "complete_with_unavailable",
       "articles": 20,
-      "failed": 6,
+      "failed": 0,
       "unavailable": 1,
       "blocked": false,
       "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 6
-        },
         {
           "reason": "ProseFetchError: HTTP 404:",
           "http_status": 404,
@@ -3081,13 +2828,7 @@
       ],
       "discovery_errors": [],
       "sample_urls": [
-        "https://wfrt.eoas.ubc.ca/mailto:%6Bpexa@eoas.ubc.ca",
-        "https://wfrt.eoas.ubc.ca/portfolio/",
-        "https://wfrt.eoas.ubc.ca/portfolio/cleanenergy/",
-        "https://wfrt.eoas.ubc.ca/portfolio/hazards/",
-        "https://wfrt.eoas.ubc.ca/portfolio/specialprojects/",
-        "https://wfrt.eoas.ubc.ca/portfolio/transportation/",
-        "https://wfrt.eoas.ubc.ca/research/instrumentation/"
+        "https://wfrt.eoas.ubc.ca/mailto:%6Bpexa@eoas.ubc.ca"
       ]
     },
     {
@@ -3199,17 +2940,12 @@
     {
       "subcategory": "www.facultyassociation.ubc.ca",
       "host": "www.facultyassociation.ubc.ca",
-      "status": "partial",
+      "status": "complete_with_unavailable",
       "articles": 298,
-      "failed": 322,
+      "failed": 0,
       "unavailable": 4,
       "blocked": false,
       "reasons": [
-        {
-          "reason": "Error: No recognized prose container at",
-          "http_status": null,
-          "count": 322
-        },
         {
           "reason": "ProseFetchError: HTTP 404:",
           "http_status": 404,
@@ -3218,16 +2954,10 @@
       ],
       "discovery_errors": [],
       "sample_urls": [
-        "https://www.facultyassociation.ubc.ca/2026-okanagan-wildfires/",
-        "https://www.facultyassociation.ubc.ca/achieving-faculty-progress/",
-        "https://www.facultyassociation.ubc.ca/advisory-travel-united/",
-        "https://www.facultyassociation.ubc.ca/bargaining/",
         "https://www.facultyassociation.ubc.ca/bargaining/sessionals-appointments-salaries/bargainingblog2010.php",
         "https://www.facultyassociation.ubc.ca/bargaining/sessionals-appointments-salaries/bargainingblog2012.php",
-        "https://www.facultyassociation.ubc.ca/call-for-volunteers-join-a-standing-committee/",
-        "https://www.facultyassociation.ubc.ca/caut-fall-council-motion-on-palestine-survey/",
-        "https://www.facultyassociation.ubc.ca/collective-agreement/bargaining-2012/bargaining-faqs-2012/",
-        "https://www.facultyassociation.ubc.ca/collegial-governance-responses/"
+        "https://www.facultyassociation.ubc.ca/worklife/benefits/app.greenshieldplus.ca",
+        "https://www.facultyassociation.ubc.ca/workplace-accommodation-employees/The%20UBCFA%20has%20responded%20to%20the%20Draft%20Workplace%20Accommodation%20Policy%20for%20UBC%20Employees%20proposed%20by%20the%20University.%20Our%20correspondence%20to%20Hubert%20Lai,%20Q.C.,%20University%20Counsel%20is%20available%20at%20this%20link."
       ]
     },
     {
@@ -3277,60 +3007,6 @@
         "https://www.magic.ubc.ca/wiki/pmwiki.php/NeUbiCare/NeUbiCare",
         "https://www.magic.ubc.ca/wiki/pmwiki.php/ParticipativeSensingAndSustainability/Description",
         "https://www.magic.ubc.ca/wiki/pmwiki.php/ParticipativeSensingAndSustainability/FeedbackDesignAlternatives"
-      ]
-    },
-    {
-      "subcategory": "www.math.ubc.ca",
-      "host": "www.math.ubc.ca",
-      "status": "not_collected",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 0,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "No inventory produced",
-          "http_status": null,
-          "count": 0
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://www.math.ubc.ca/"
-      ]
-    },
-    {
-      "subcategory": "www.msl.ubc.ca",
-      "host": "www.msl.ubc.ca",
-      "status": "partial",
-      "articles": 1063,
-      "failed": 1,
-      "unavailable": 574,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 574
-        },
-        {
-          "reason": "Error: Article has no title:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://www.msl.ubc.ca/apsc.ubc.ca/news/2020/06/ubc-applied-science-shutdownstem-statement",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-07/",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-15/",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-16/",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-17/",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-18/",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-21/",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-22/",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-23/",
-        "https://www.msl.ubc.ca/events-calendar/2019-01-25/"
       ]
     },
     {

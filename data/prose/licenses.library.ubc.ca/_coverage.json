@@ -1,6 +1,6 @@
 {
   "source": "licenses.library.ubc.ca",
-  "status": "partial",
+  "status": "complete",
   "mode": "auto",
   "format": "markdown",
   "inventory_urls": 1,
@@ -13,11 +13,10 @@
     "duplicate": 0,
     "no_prose": 0
   },
-  "discovery_errors": [
-    "https://licenses.library.ubc.ca/sitemap.xml: Error: Expected an XML sitemap at https://licenses.library.ubc.ca/sitemap.xml",
-    "https://licenses.library.ubc.ca/wp-sitemap.xml: Error: Expected an XML sitemap at https://licenses.library.ubc.ca/wp-sitemap.xml"
-  ],
+  "discovery_errors": [],
   "discovery_notes": [
+    "Sitemap endpoint unavailable: https://licenses.library.ubc.ca/sitemap.xml: Error: Expected an XML sitemap at https://licenses.library.ubc.ca/sitemap.xml",
+    "Sitemap endpoint unavailable: https://licenses.library.ubc.ca/wp-sitemap.xml: Error: Expected an XML sitemap at https://licenses.library.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
     "Optional discovery endpoint unavailable: Expected JSON: https://licenses.library.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: Expected JSON: https://licenses.library.ubc.ca/jsonapi"

@@ -1,6 +1,6 @@
 {
   "source": "wfrt.eoas.ubc.ca",
-  "status": "partial",
+  "status": "complete_with_unavailable",
   "mode": "auto",
   "format": "markdown",
   "inventory_urls": 27,
@@ -9,13 +9,13 @@
     "collected": 20,
     "excluded": 0,
     "unavailable": 1,
-    "failed": 6,
+    "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 6
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://wfrt.eoas.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://wfrt.eoas.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://wfrt.eoas.ubc.ca/wp-sitemap.xml",
     "Inventory: https://wfrt.eoas.ubc.ca/sitemap.xml",
     "Optional discovery endpoint unavailable: HTTP 404: https://wfrt.eoas.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://wfrt.eoas.ubc.ca/jsonapi"

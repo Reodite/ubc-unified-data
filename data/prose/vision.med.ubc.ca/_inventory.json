@@ -29,10 +29,9 @@
       "https://vision.med.ubc.ca/how-to-install-the-screensaver-on-windows-machines/"
     ],
     "source_modified_at": null,
-    "status": "failed",
-    "reason": "ProseFetchError: Response exceeds explicit 25000000-byte limit: https://vision.med.ubc.ca/files/2021/08/UBCFOM.sCr",
-    "article_id": null,
-    "http_status": 200
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://vision.med.ubc.ca/how-to-install-the-screensaver-on-macos-machines/",

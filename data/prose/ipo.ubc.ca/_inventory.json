@@ -120,8 +120,8 @@
       "https://ipo.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2018-11-14T11:18:28-08:00",
-    "status": "failed",
-    "reason": "Error: Access interstitial instead of article content: https://ipo.ubc.ca/access-denied",
+    "status": "unavailable",
+    "reason": "AccessInterstitialError: Access interstitial instead of article content: https://ipo.ubc.ca/access-denied",
     "article_id": null
   },
   {

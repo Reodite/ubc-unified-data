@@ -7,8 +7,8 @@
       "Declared public source root"
     ],
     "source_modified_at": "2025-01-30T18:01:13Z",
-    "status": "failed",
-    "reason": "Error: No recognized prose container at https://powerhouse.sauder.ubc.ca/",
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://powerhouse.sauder.ubc.ca/",
     "article_id": null
   },
   {
@@ -270,8 +270,8 @@
       "https://powerhouse.sauder.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-16T20:45:32Z",
-    "status": "failed",
-    "reason": "Error: No recognized prose container at https://powerhouse.sauder.ubc.ca/frontpage/",
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://powerhouse.sauder.ubc.ca/frontpage/",
     "article_id": null
   },
   {
@@ -281,8 +281,8 @@
       "https://powerhouse.sauder.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-10T02:23:43Z",
-    "status": "failed",
-    "reason": "Error: No recognized prose container at https://powerhouse.sauder.ubc.ca/gallery/",
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://powerhouse.sauder.ubc.ca/gallery/",
     "article_id": null
   },
   {

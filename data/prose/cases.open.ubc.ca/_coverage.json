@@ -1,6 +1,6 @@
 {
   "source": "cases.open.ubc.ca",
-  "status": "partial",
+  "status": "complete_with_unavailable",
   "mode": "auto",
   "format": "markdown",
   "inventory_urls": 240,
@@ -13,9 +13,7 @@
     "duplicate": 2,
     "no_prose": 0
   },
-  "discovery_errors": [
-    "https://cases.open.ubc.ca/wp-json/wp/v2/posts: TimeoutError: The operation was aborted due to timeout"
-  ],
+  "discovery_errors": [],
   "discovery_notes": [
     "Non-article author/taxonomy sitemap excluded: https://cases.open.ubc.ca/wp-sitemap-taxonomies-category-1.xml",
     "Non-article author/taxonomy sitemap excluded: https://cases.open.ubc.ca/wp-sitemap-taxonomies-post_tag-1.xml",
@@ -24,7 +22,11 @@
     "Inventory: https://cases.open.ubc.ca/wp-sitemap.xml",
     "Inventory: https://cases.open.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://cases.open.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "https://cases.open.ubc.ca/wp-json/wp/v2/posts: 218 advertised records, 218 identified, 0 unexposed placeholders.",
     "https://cases.open.ubc.ca/wp-json/wp/v2/pages: 14 advertised records, 14 identified, 0 unexposed placeholders.",
+    "Inventory: https://cases.open.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://cases.open.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://cases.open.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=3&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://cases.open.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Optional discovery endpoint unavailable: HTTP 404: https://cases.open.ubc.ca/jsonapi"
   ],

@@ -358,8 +358,8 @@
       "https://masterdatascience.ubc.ca/contact-us"
     ],
     "source_modified_at": null,
-    "status": "failed",
-    "reason": "Error: No recognized prose container at https://masterdatascience.ubc.ca/image-captcha-refresh/webform_submission_mds_contact_paragraph_140_add_form",
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://masterdatascience.ubc.ca/image-captcha-refresh/webform_submission_mds_contact_paragraph_140_add_form",
     "article_id": null
   },
   {
@@ -588,8 +588,8 @@
       "https://masterdatascience.ubc.ca/index%2Ephp/contact-us"
     ],
     "source_modified_at": null,
-    "status": "failed",
-    "reason": "Error: No recognized prose container at https://masterdatascience.ubc.ca/index%2Ephp/image-captcha-refresh/webform_submission_mds_contact_paragraph_140_add_form",
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://masterdatascience.ubc.ca/index%2Ephp/image-captcha-refresh/webform_submission_mds_contact_paragraph_140_add_form",
     "article_id": null
   },
   {

@@ -1,6 +1,6 @@
 {
   "source": "masterdatascience.ubc.ca",
-  "status": "partial",
+  "status": "complete",
   "mode": "auto",
   "format": "markdown",
   "inventory_urls": 680,
@@ -9,13 +9,13 @@
     "collected": 551,
     "excluded": 56,
     "unavailable": 0,
-    "failed": 2,
+    "failed": 0,
     "duplicate": 71,
-    "no_prose": 0
+    "no_prose": 2
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://masterdatascience.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://masterdatascience.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://masterdatascience.ubc.ca/wp-sitemap.xml",
     "Inventory: https://masterdatascience.ubc.ca/sitemap.xml",
     "Optional discovery endpoint unavailable: HTTP 404: https://masterdatascience.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://masterdatascience.ubc.ca/jsonapi"

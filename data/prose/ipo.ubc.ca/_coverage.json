@@ -1,6 +1,6 @@
 {
   "source": "ipo.ubc.ca",
-  "status": "partial",
+  "status": "complete_with_unavailable",
   "mode": "auto",
   "format": "markdown",
   "inventory_urls": 161,
@@ -8,14 +8,14 @@
   "dispositions": {
     "collected": 92,
     "excluded": 6,
-    "unavailable": 33,
-    "failed": 1,
+    "unavailable": 34,
+    "failed": 0,
     "duplicate": 19,
     "no_prose": 10
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://ipo.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://ipo.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://ipo.ubc.ca/wp-sitemap.xml",
     "Inventory: https://ipo.ubc.ca/sitemap.xml",
     "Optional discovery endpoint unavailable: HTTP 404: https://ipo.ubc.ca/wp-json/wp/v2/types",
     "https://ipo.ubc.ca/jsonapi/node/ubc_page: 31 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

@@ -1,6 +1,6 @@
 {
   "source": "status.it.ubc.ca",
-  "status": "partial",
+  "status": "complete",
   "mode": "auto",
   "format": "markdown",
   "inventory_urls": 41,
@@ -9,15 +9,14 @@
     "collected": 1,
     "excluded": 0,
     "unavailable": 0,
-    "failed": 40,
+    "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 40
   },
-  "discovery_errors": [
-    "https://status.it.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 403: https://status.it.ubc.ca/wp-sitemap.xml"
-  ],
+  "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://status.it.ubc.ca/sitemap.xml",
+    "Sitemap endpoint unavailable: https://status.it.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://status.it.ubc.ca/sitemap.xml",
+    "Sitemap endpoint unavailable: https://status.it.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 403: https://status.it.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
     "Optional discovery endpoint unavailable: HTTP 403: https://status.it.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://status.it.ubc.ca/jsonapi"

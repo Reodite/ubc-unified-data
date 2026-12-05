@@ -1,1 +1,0 @@
-[Image](https://www.msl.ubc.ca/wp-content/uploads/2021/03/Sally-Otto-thumbnail-300x300-1.jpg)
