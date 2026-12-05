@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-05T03:14:16Z",
+  "generated_at": "2026-12-05T03:28:01Z",
   "how_to_read": "All prose lives below prose/<subcategory>/. Read articles.json (array), articles.csv (same rows) or each row's markdown_path. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
   "tables": [
     {
@@ -496,20 +496,20 @@
     {
       "subcategory": "alli.arts.ubc.ca",
       "title": "Public alli.arts.ubc.ca prose",
-      "status": "not_collected",
-      "records": null,
+      "status": "complete_with_unavailable",
+      "records": 15,
       "json": "prose/alli.arts.ubc.ca/articles.json",
-      "csv": null,
+      "csv": "prose/alli.arts.ubc.ca/articles.csv",
       "inventory": "prose/alli.arts.ubc.ca/_inventory.json",
       "coverage": "prose/alli.arts.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "anthfilm.anth.ubc.ca",
       "title": "Public anthfilm.anth.ubc.ca prose",
-      "status": "not_collected",
-      "records": null,
+      "status": "complete",
+      "records": 20,
       "json": "prose/anthfilm.anth.ubc.ca/articles.json",
-      "csv": null,
+      "csv": "prose/anthfilm.anth.ubc.ca/articles.csv",
       "inventory": "prose/anthfilm.anth.ubc.ca/_inventory.json",
       "coverage": "prose/anthfilm.anth.ubc.ca/_coverage.json"
     },
@@ -526,10 +526,10 @@
     {
       "subcategory": "broadcastemail.ubc.ca",
       "title": "Public broadcastemail.ubc.ca prose",
-      "status": "not_collected",
-      "records": null,
+      "status": "complete_with_unavailable",
+      "records": 446,
       "json": "prose/broadcastemail.ubc.ca/articles.json",
-      "csv": null,
+      "csv": "prose/broadcastemail.ubc.ca/articles.csv",
       "inventory": "prose/broadcastemail.ubc.ca/_inventory.json",
       "coverage": "prose/broadcastemail.ubc.ca/_coverage.json"
     },
@@ -586,10 +586,10 @@
     {
       "subcategory": "cwc.ubc.ca",
       "title": "Public cwc.ubc.ca prose",
-      "status": "not_collected",
-      "records": null,
+      "status": "complete",
+      "records": 6,
       "json": "prose/cwc.ubc.ca/articles.json",
-      "csv": null,
+      "csv": "prose/cwc.ubc.ca/articles.csv",
       "inventory": "prose/cwc.ubc.ca/_inventory.json",
       "coverage": "prose/cwc.ubc.ca/_coverage.json"
     },
@@ -856,10 +856,10 @@
     {
       "subcategory": "landone.ubc.ca",
       "title": "Public landone.ubc.ca prose",
-      "status": "not_collected",
-      "records": null,
+      "status": "complete_with_unavailable",
+      "records": 12,
       "json": "prose/landone.ubc.ca/articles.json",
-      "csv": null,
+      "csv": "prose/landone.ubc.ca/articles.csv",
       "inventory": "prose/landone.ubc.ca/_inventory.json",
       "coverage": "prose/landone.ubc.ca/_coverage.json"
     },
