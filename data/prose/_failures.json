@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-05T15:30:53Z",
+  "generated_at": "2026-12-05T16:46:22Z",
   "campus_scope": "UBC Vancouver and shared UBC-wide sources",
   "how_to_read": "One row per source with discovered URLs that could not be scraped. `blocked` marks rate limits, access interstitials, robots restrictions and timeouts; `reasons` groups failures by HTTP status and message. `sample_urls` lists the first affected URLs.",
   "hosts": [
@@ -900,6 +900,26 @@
       ]
     },
     {
+      "subcategory": "aerl.ubc.ca",
+      "host": "aerl.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://aerl.ubc.ca/"
+      ]
+    },
+    {
       "subcategory": "ahva.ubc.ca",
       "host": "ahva.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1018,6 +1038,51 @@
       ]
     },
     {
+      "subcategory": "arc.ubc.ca",
+      "host": "arc.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 197,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://arc.ubc.ca/research-data-management/research-data-management-resources"
+      ]
+    },
+    {
+      "subcategory": "artscoop.ubc.ca",
+      "host": "artscoop.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 301,
+      "failed": 0,
+      "unavailable": 6,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 6
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://artscoop.ubc.ca/employers/4-steps-to-hiring/",
+        "https://artscoop.ubc.ca/employers/4-steps-to-hiring/ubc-employers/",
+        "https://artscoop.ubc.ca/employers/available-disciplines/",
+        "https://artscoop.ubc.ca/prospective-students/phd/",
+        "https://artscoop.ubc.ca/prospective-students/phd/employers-roles/",
+        "https://artscoop.ubc.ca/prospective-students/phd/how-co-op-works/"
+      ]
+    },
+    {
       "subcategory": "asia.ubc.ca",
       "host": "asia.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1129,6 +1194,26 @@
       ]
     },
     {
+      "subcategory": "brimm.ubc.ca",
+      "host": "brimm.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 143,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 500:",
+          "http_status": 500,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://brimm.ubc.ca/affiliates/the-biofoundry/"
+      ]
+    },
+    {
       "subcategory": "broadcastemail.ubc.ca",
       "host": "broadcastemail.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1186,6 +1271,46 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://cap.arts.ubc.ca/awards/"
+      ]
+    },
+    {
+      "subcategory": "capico.ubc.ca",
+      "host": "capico.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://capico.ubc.ca/"
+      ]
+    },
+    {
+      "subcategory": "cart-grac.ubc.ca",
+      "host": "cart-grac.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 137,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://cart-grac.ubc.ca/about-us/why-family-planning-research-matters/#new_tab"
       ]
     },
     {
@@ -1253,6 +1378,78 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://ccfi.educ.ubc.ca/"
+      ]
+    },
+    {
+      "subcategory": "ccli.ubc.ca",
+      "host": "ccli.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 601,
+      "failed": 0,
+      "unavailable": 4,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Not a public UBC content endpoint:",
+          "http_status": null,
+          "count": 4
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://ccli.ubc.ca/fr/resource/briefing-for-finance-biodiversity/",
+        "https://ccli.ubc.ca/fr/resource/climate-change-risk-on-the-boardroom-table/",
+        "https://ccli.ubc.ca/fr/resource/exposure-draft-ifrs-general-requirements/",
+        "https://ccli.ubc.ca/fr/resource/exposure-draft-ifrs-sustainability-disclosure-standard/"
+      ]
+    },
+    {
+      "subcategory": "ces.ubc.ca",
+      "host": "ces.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 102,
+      "failed": 0,
+      "unavailable": 5,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 4
+        },
+        {
+          "reason": "ProseFetchError: Repeated or excessive redirects:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://ces.ubc.ca/alumni/",
+        "https://ces.ubc.ca/awards/",
+        "https://ces.ubc.ca/community/",
+        "https://ces.ubc.ca/graduate-program/",
+        "https://ces.ubc.ca/undergraduate-program/"
+      ]
+    },
+    {
+      "subcategory": "cfet.ubc.ca",
+      "host": "cfet.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://cfet.ubc.ca/"
       ]
     },
     {
@@ -1338,6 +1535,31 @@
       ]
     },
     {
+      "subcategory": "climatejustice.ubc.ca",
+      "host": "climatejustice.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 110,
+      "failed": 0,
+      "unavailable": 6,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 6
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://climatejustice.ubc.ca/alumni/",
+        "https://climatejustice.ubc.ca/awards/",
+        "https://climatejustice.ubc.ca/community/",
+        "https://climatejustice.ubc.ca/graduate-program/",
+        "https://climatejustice.ubc.ca/research/research-streams/indigenous-led-c%E2%80%A6ion-and-planning/",
+        "https://climatejustice.ubc.ca/undergraduate-program/"
+      ]
+    },
+    {
       "subcategory": "clp.ubc.ca",
       "host": "clp.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1355,6 +1577,26 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://clp.ubc.ca/"
+      ]
+    },
+    {
+      "subcategory": "cnlh.ubc.ca",
+      "host": "cnlh.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 107,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 500:",
+          "http_status": 500,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://cnlh.ubc.ca/gallery/publications-gallery/"
       ]
     },
     {
@@ -1378,6 +1620,26 @@
       ]
     },
     {
+      "subcategory": "conferencediversity.ubc.ca",
+      "host": "conferencediversity.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://conferencediversity.ubc.ca/"
+      ]
+    },
+    {
       "subcategory": "cps.med.ubc.ca",
       "host": "cps.med.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1395,6 +1657,30 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://cps.med.ubc.ca/claudia-krebs-named-as-fellow-for-the-american-association-for-anatomy/"
+      ]
+    },
+    {
+      "subcategory": "creativewriting.ubc.ca",
+      "host": "creativewriting.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 578,
+      "failed": 0,
+      "unavailable": 5,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 5
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://creativewriting.ubc.ca/about/job-opportunities/",
+        "https://creativewriting.ubc.ca/continuing-education-creative-writing/creative-writing-taster-month/",
+        "https://creativewriting.ubc.ca/graduate/optional-summer-residency/2024-summer-residency/",
+        "https://creativewriting.ubc.ca/program-information/opportunities/",
+        "https://creativewriting.ubc.ca/wade"
       ]
     },
     {
@@ -1472,6 +1758,62 @@
       ]
     },
     {
+      "subcategory": "dontchoke.ubc.ca",
+      "host": "dontchoke.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 37,
+      "failed": 0,
+      "unavailable": 3,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 500:",
+          "http_status": 500,
+          "count": 3
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://dontchoke.ubc.ca/cn/saving-lives/injury-prevention-worldwide/",
+        "https://dontchoke.ubc.ca/fr/saving-lives/injury-prevention-worldwide/",
+        "https://dontchoke.ubc.ca/pt/saving-lives/injury-prevention-worldwide/"
+      ]
+    },
+    {
+      "subcategory": "economics.ubc.ca",
+      "host": "economics.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 472,
+      "failed": 0,
+      "unavailable": 23,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 17
+        },
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 6
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://economics.ubc.ca/?p=10313",
+        "https://economics.ubc.ca/?p=10313#new_tab",
+        "https://economics.ubc.ca/CIDER",
+        "https://economics.ubc.ca/awards/",
+        "https://economics.ubc.ca/cider-researchcentre/cider/",
+        "https://economics.ubc.ca/cider/cider-small-grants/",
+        "https://economics.ubc.ca/cider/research-activity/bc-basic-income-project/",
+        "https://economics.ubc.ca/cider/research-activity/other-projects/",
+        "https://economics.ubc.ca/cider/team/",
+        "https://economics.ubc.ca/community/meet-our-faculty/#new_tab"
+      ]
+    },
+    {
       "subcategory": "edst.educ.ubc.ca",
       "host": "edst.educ.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1489,6 +1831,26 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://edst.educ.ubc.ca/hanging-by-threads-encountering-transnationalism-in-chiharu-shiotas-home-less-home/"
+      ]
+    },
+    {
+      "subcategory": "eerf.ubc.ca",
+      "host": "eerf.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://eerf.ubc.ca/"
       ]
     },
     {
@@ -1580,6 +1942,26 @@
       ]
     },
     {
+      "subcategory": "ghon.ubc.ca",
+      "host": "ghon.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://ghon.ubc.ca/"
+      ]
+    },
+    {
       "subcategory": "give.ubc.ca",
       "host": "give.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1597,6 +1979,26 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://give.ubc.ca/intranet/"
+      ]
+    },
+    {
+      "subcategory": "global.ubc.ca",
+      "host": "global.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 244,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 403:",
+          "http_status": 403,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://global.ubc.ca/go-global/coming-ubc-study-abroad"
       ]
     },
     {
@@ -1681,6 +2083,26 @@
       ]
     },
     {
+      "subcategory": "hksi.ubc.ca",
+      "host": "hksi.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 335,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://hksi.ubc.ca/courses/2018w-courses/"
+      ]
+    },
+    {
       "subcategory": "hr.ubc.ca",
       "host": "hr.ubc.ca",
       "status": "complete_with_unavailable",
@@ -1719,6 +2141,33 @@
       "sample_urls": [
         "https://iii.lsi.ubc.ca/primary-members/dr-georgia-perona-wright/",
         "https://iii.lsi.ubc.ca/primary-members/dr-gerald-weeks/"
+      ]
+    },
+    {
+      "subcategory": "ikblc.ubc.ca",
+      "host": "ikblc.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 1261,
+      "failed": 0,
+      "unavailable": 3,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 2
+        },
+        {
+          "reason": "ProseFetchError: Not a public UBC content endpoint:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://ikblc.ubc.ca/allevents/exhibits/art-and-cultural-exhibit-proposals/art-exhibition-application-form/",
+        "https://ikblc.ubc.ca/bc-history-digitization-program-2022-2023-call-for-applications/",
+        "https://ikblc.ubc.ca/initiatives/writer-in-residence-program/application-form/"
       ]
     },
     {
@@ -1768,6 +2217,26 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://innovation.ubc.ca/subscribe"
+      ]
+    },
+    {
+      "subcategory": "inrelation.ubc.ca",
+      "host": "inrelation.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://inrelation.ubc.ca/"
       ]
     },
     {
@@ -2405,6 +2874,26 @@
       ]
     },
     {
+      "subcategory": "magnet.ubc.ca",
+      "host": "magnet.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://magnet.ubc.ca/"
+      ]
+    },
+    {
       "subcategory": "mastercardfdn.scholars.ubc.ca",
       "host": "mastercardfdn.scholars.ubc.ca",
       "status": "complete_with_unavailable",
@@ -2499,26 +2988,6 @@
       ]
     },
     {
-      "subcategory": "med-fom-spph-internal.sites.olt.ubc.ca",
-      "host": "med-fom-spph-internal.sites.olt.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 290,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://med-fom-spph-internal.sites.olt.ubc.ca/"
-      ]
-    },
-    {
       "subcategory": "mednet.med.ubc.ca",
       "host": "mednet.med.ubc.ca",
       "status": "complete_with_unavailable",
@@ -2582,6 +3051,35 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://membrane.civil.ubc.ca/"
+      ]
+    },
+    {
+      "subcategory": "menshealthresearch.ubc.ca",
+      "host": "menshealthresearch.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 32,
+      "failed": 0,
+      "unavailable": 13,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 13
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://menshealthresearch.ubc.ca/?p=3304",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=13431",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=5222",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=5223",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=5224",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=5225",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=5226",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=5227",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=5228",
+        "https://menshealthresearch.ubc.ca/?post_type=popup_theme&p=5229"
       ]
     },
     {
@@ -2918,6 +3416,26 @@
       ]
     },
     {
+      "subcategory": "openscience.ubc.ca",
+      "host": "openscience.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://openscience.ubc.ca/"
+      ]
+    },
+    {
       "subcategory": "ophthalmology.med.ubc.ca",
       "host": "ophthalmology.med.ubc.ca",
       "status": "complete_with_unavailable",
@@ -2961,6 +3479,35 @@
       ]
     },
     {
+      "subcategory": "orice.ubc.ca",
+      "host": "orice.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 229,
+      "failed": 0,
+      "unavailable": 12,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 12
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://orice.ubc.ca/alumni/",
+        "https://orice.ubc.ca/bipoc-creatives-community-research-project/#new_tab",
+        "https://orice.ubc.ca/community/humans-of-orice/",
+        "https://orice.ubc.ca/covid-19-academic-freedom-and-human-rights-research-project-cohort-2/#new_tab",
+        "https://orice.ubc.ca/covid-19-academic-freedom-and-human-rights-research-project/#new_tab",
+        "https://orice.ubc.ca/orice-design-research-project-remote-placement-with-sharp-ngo-india/#new_tab",
+        "https://orice.ubc.ca/previous-course-offerings/",
+        "https://orice.ubc.ca/programs/faqs/",
+        "https://orice.ubc.ca/programs/research-collectives/",
+        "https://orice.ubc.ca/programs/research-collectives/blog/"
+      ]
+    },
+    {
       "subcategory": "osot.ubc.ca",
       "host": "osot.ubc.ca",
       "status": "complete_with_unavailable",
@@ -3001,6 +3548,26 @@
         "https://outreach.phas.ubc.ca/phenomenal-physics-astronomy-at-home/challenge-no-5-make-your-wind-dispersed-seeds/_wp_link_placeholder",
         "https://outreach.phas.ubc.ca/resources/external-links/_wp_link_placeholder",
         "https://outreach.phas.ubc.ca/resources/mentorship-request/"
+      ]
+    },
+    {
+      "subcategory": "pacificaffairs.ubc.ca",
+      "host": "pacificaffairs.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 2916,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://pacificaffairs.ubc.ca/about-us/"
       ]
     },
     {
@@ -3112,6 +3679,26 @@
       ]
     },
     {
+      "subcategory": "pet.ubc.ca",
+      "host": "pet.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 28,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://pet.ubc.ca/test/"
+      ]
+    },
+    {
       "subcategory": "physoly.phas.ubc.ca",
       "host": "physoly.phas.ubc.ca",
       "status": "complete_with_unavailable",
@@ -3172,6 +3759,32 @@
         "https://plantcare.ubc.ca/node/760",
         "https://plantcare.ubc.ca/node/762",
         "https://plantcare.ubc.ca/node/764"
+      ]
+    },
+    {
+      "subcategory": "pme.ubc.ca",
+      "host": "pme.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 134,
+      "failed": 0,
+      "unavailable": 7,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 7
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://pme.ubc.ca/?post_type=view&p=2342",
+        "https://pme.ubc.ca/?post_type=view&p=314",
+        "https://pme.ubc.ca/?post_type=view&p=404",
+        "https://pme.ubc.ca/?post_type=view-template&p=2343",
+        "https://pme.ubc.ca/?post_type=view-template&p=390",
+        "https://pme.ubc.ca/?post_type=view-template&p=6083",
+        "https://pme.ubc.ca/?post_type=view-template&p=8907"
       ]
     },
     {
@@ -3245,6 +3858,26 @@
       ]
     },
     {
+      "subcategory": "powerofaname.ubc.ca",
+      "host": "powerofaname.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://powerofaname.ubc.ca/"
+      ]
+    },
+    {
       "subcategory": "psychiatry.ubc.ca",
       "host": "psychiatry.ubc.ca",
       "status": "complete_with_unavailable",
@@ -3263,6 +3896,47 @@
       "sample_urls": [
         "https://psychiatry.ubc.ca/carol-lane/",
         "https://psychiatry.ubc.ca/ubc-psychiatry-publishes-the-largest-study-on-brain-age-across-the-human-lifespan/"
+      ]
+    },
+    {
+      "subcategory": "publichumanities.ubc.ca",
+      "host": "publichumanities.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 331,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://publichumanities.ubc.ca/?p=30612"
+      ]
+    },
+    {
+      "subcategory": "pwhs.ubc.ca",
+      "host": "pwhs.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 230,
+      "failed": 0,
+      "unavailable": 2,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 2
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://pwhs.ubc.ca/research/policy-and-program-evaluation/return-to-work-in-the-construction-sector/http://www.spph.ubc.ca/research-highlight-investigating-how-injured-construction-workers-can-get-back-to-work-quickly-and-safely/",
+        "https://pwhs.ubc.ca/research/policy-and-program-evaluation/return-to-work-in-the-construction-sector/http://www.spph.ubc.ca/research-highlight-investigating-how-injured-construction-workers-can-get-back-to-work-quickly-and-safely/#new_tab"
       ]
     },
     {
@@ -3320,6 +3994,26 @@
         "https://rbsc.library.ubc.ca/2011/page/8/search/collection/advanced/results/as_subject/Law%20%2526%20legal%20affairs/subject/766",
         "https://rbsc.library.ubc.ca/2011/page/8/search/collection/advanced/results/as_term/any%7Cdock%20yip%7CAND",
         "https://rbsc.library.ubc.ca/2023/01/31/rbsc-satellite-reading-room-open/"
+      ]
+    },
+    {
+      "subcategory": "rc.ubc.ca",
+      "host": "rc.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 22,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://rc.ubc.ca/sitemap.html"
       ]
     },
     {
@@ -3406,6 +4100,26 @@
       ]
     },
     {
+      "subcategory": "researchsecurity.ubc.ca",
+      "host": "researchsecurity.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 61,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 500:",
+          "http_status": 500,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://researchsecurity.ubc.ca/test-3"
+      ]
+    },
+    {
       "subcategory": "rojas.chbe.ubc.ca",
       "host": "rojas.chbe.ubc.ca",
       "status": "complete_with_unavailable",
@@ -3432,6 +4146,35 @@
         "https://rojas.chbe.ubc.ca/publications/10.1021/acsami.2c07579",
         "https://rojas.chbe.ubc.ca/publications/10.1021/acssuschemeng.2c02678",
         "https://rojas.chbe.ubc.ca/publications/10.1038/s41893-022-00887-8"
+      ]
+    },
+    {
+      "subcategory": "roots.ubc.ca",
+      "host": "roots.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 28,
+      "failed": 0,
+      "unavailable": 20,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 20
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://roots.ubc.ca/resource/becoming-kin-v2/",
+        "https://roots.ubc.ca/resource/building-capacity-for-indigenous-partnerships-with-the-spring-roots-circle/",
+        "https://roots.ubc.ca/resource/cbc-interview-with-patty-krawec-v2/",
+        "https://roots.ubc.ca/resource/ciedar/",
+        "https://roots.ubc.ca/resource/ciedars-canoe-manuscript-v2/",
+        "https://roots.ubc.ca/resource/creating-structures-blueprint/",
+        "https://roots.ubc.ca/resource/holding-space-for-ceremony-in-conference-culture/",
+        "https://roots.ubc.ca/resource/indigenous-led-research-in-conversation/",
+        "https://roots.ubc.ca/resource/indigenous-student-experiences/",
+        "https://roots.ubc.ca/resource/learnings-from-the-fall-roots-circle/"
       ]
     },
     {
@@ -3535,6 +4278,26 @@
       ]
     },
     {
+      "subcategory": "scoi.ubc.ca",
+      "host": "scoi.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://scoi.ubc.ca/"
+      ]
+    },
+    {
       "subcategory": "scwrl.ubc.ca",
       "host": "scwrl.ubc.ca",
       "status": "complete_with_unavailable",
@@ -3606,6 +4369,27 @@
         "https://seoi.ubc.ca/2021/04/student-experience-of-instruction-open-forum-notes-march-10-2021/",
         "https://seoi.ubc.ca/reports",
         "https://seoi.ubc.ca/surveys"
+      ]
+    },
+    {
+      "subcategory": "sociology.ubc.ca",
+      "host": "sociology.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 611,
+      "failed": 0,
+      "unavailable": 2,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 2
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://sociology.ubc.ca/awards/",
+        "https://sociology.ubc.ca/job-opportunities/lecturer-in-family-studies-full-time/"
       ]
     },
     {
@@ -3906,6 +4690,46 @@
       ]
     },
     {
+      "subcategory": "transformativememory.ubc.ca",
+      "host": "transformativememory.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://transformativememory.ubc.ca/"
+      ]
+    },
+    {
+      "subcategory": "travelfieldsafety.ubc.ca",
+      "host": "travelfieldsafety.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 29,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://travelfieldsafety.ubc.ca/sitemap.html"
+      ]
+    },
+    {
       "subcategory": "treebiotech.forestry.ubc.ca",
       "host": "treebiotech.forestry.ubc.ca",
       "status": "complete_with_unavailable",
@@ -3947,6 +4771,49 @@
       ]
     },
     {
+      "subcategory": "ubcfarm.ubc.ca",
+      "host": "ubcfarm.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 1035,
+      "failed": 0,
+      "unavailable": 4,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 4
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://ubcfarm.ubc.ca/?post_type=view&p=10206",
+        "https://ubcfarm.ubc.ca/?post_type=view&p=23957",
+        "https://ubcfarm.ubc.ca/?post_type=view&p=2468",
+        "https://ubcfarm.ubc.ca/?post_type=view&p=2889"
+      ]
+    },
+    {
+      "subcategory": "ubcsuppliers.ubc.ca",
+      "host": "ubcsuppliers.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://ubcsuppliers.ubc.ca/"
+      ]
+    },
+    {
       "subcategory": "ubctoday.ubc.ca",
       "host": "ubctoday.ubc.ca",
       "status": "complete_with_unavailable",
@@ -3965,6 +4832,26 @@
       "sample_urls": [
         "https://ubctoday.ubc.ca/news/december-12-2020/ubc.zoom.us/webinar/register/%20WN_VgY9R7FpRuCmkEQtXLjQOA",
         "https://ubctoday.ubc.ca/stories/august-5-2020/read-all-thank-you-messages-faculty-and-staff"
+      ]
+    },
+    {
+      "subcategory": "ubcventurefunds.ubc.ca",
+      "host": "ubcventurefunds.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://ubcventurefunds.ubc.ca/"
       ]
     },
     {
@@ -4009,6 +4896,26 @@
       ]
     },
     {
+      "subcategory": "uprightopenmri.ubc.ca",
+      "host": "uprightopenmri.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 12,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "AccessInterstitialError: Access interstitial instead of article content:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://uprightopenmri.ubc.ca/access-denied"
+      ]
+    },
+    {
       "subcategory": "utown.ubc.ca",
       "host": "utown.ubc.ca",
       "status": "complete_with_unavailable",
@@ -4026,6 +4933,26 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://utown.ubc.ca/"
+      ]
+    },
+    {
+      "subcategory": "vancouver2014.ubc.ca",
+      "host": "vancouver2014.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 0,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": true,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: Disallowed by robots.txt:",
+          "http_status": null,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://vancouver2014.ubc.ca/"
       ]
     },
     {

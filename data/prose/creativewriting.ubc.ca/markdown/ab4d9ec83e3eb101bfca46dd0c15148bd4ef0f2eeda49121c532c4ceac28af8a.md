@@ -1,0 +1,3 @@
+In collaboration with the [UBC Creative Writing Program](https://creativewriting.ubc.ca/), the Belkin Art Gallery presents a reading and book signing featuring four acclaimed authors\. Join us in the *Rereading Room*, a reconstruction of the Vancouver Women’s Bookstore \(1973\-1996\), as we celebrate new books by UBC faculty members **Amber Dawn, Kevin Chong, Maureen Medved** and **Timothy Taylor**\.
+
+Tuesday April 3, 2018 – 4\-6pm\. Belkin Gallery, UBC\.

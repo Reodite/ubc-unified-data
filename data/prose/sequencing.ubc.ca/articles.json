@@ -1,0 +1,1400 @@
+[
+  {
+    "id": "prose:sequencing.ubc.ca:0276645b-c190-4159-8253-b581167d9a31",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/home",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/0276645b-c190-4159-8253-b581167d9a31",
+    "upstream_id": "0276645b-c190-4159-8253-b581167d9a31",
+    "title": "Home",
+    "content_markdown": "SEQUENCING \\+ BIOINFORMATICS CONSORTIUM\n\nWe provide state\\-of\\-the\\-art facilities, training and expert support for UBC and external partners with projects involving sequencing\\.\n\nThe Sequencing and Bioinformatics Consortium is a shared research facility funded as a partnership between the Faculty of Science, Faculty of Pharmaceutical Sciences and Office of the Vice\\-President, Research &amp; Innovation\\.",
+    "content_sha256": "5d4943740ca86dd3f632077d9ef87956134d3349a1c3add1f953ba2695079ae9",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-01-09T15:45:19+00:00",
+    "retrieved_at": "2026-12-05T16:02:55.781Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/cf35d1c829939b3e8a2fd0889507e2fc3991ca78c1dd93c55c6e4b5ab14353b6.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:07284921b757899515286617",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/news/may-05-2021/upcoming-workshops-introduction-linux-command-line-high-performance-computing",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Upcoming workshops: Introduction to Linux Command Line & High-Performance Computing",
+    "content_markdown": "The Sequencing and Bioinformatics Consortium, with the support of UBC’s Advanced Research Computing team, is pleased to offer a series of bioinformatics workshops designed to assist beginner and intermediate level attendees\\.  Specifically designed with graduate students in mind, our workshop series will complement existing training resources on campus and assist trainees in building competencies in computing and data analysis\\.\n\nOur first workshops are now available for registration\\. **The registration deadline for both workshops is 12 noon on Friday, May 14th, 2021**\\.  Registration is expected to be competitive, and you will be informed of your successful registration on Tuesday May 18th, 2021\\.  A waitlist will be maintained, with additional sessions added in the near future\\.\n\n**Workshop 1: Introduction to the Linux Command Line**  \nTuesday, May 25th &amp; Thursday, May 27th, 1:30 \\- 3:30 p\\.m\\.\n\n**Workshop 2: Introduction to High\\-Performance Computing\\***  \nMonday, June 14th  &amp; Thursday, June 17th, 1:30 \\- 3:30 p\\.m\\.  \n\\*Note that familiarity with Linux/UNIX is expected of attendees to this workshop\\.\n\n[Register for Workshop 1: Introduction to the Linux Command Line](https://sequencing.ubc.ca/announcement/introduction-linux-command-line)\n\n[Register for Workshop 2: Introduction to High\\-Performance Computing](https://sequencing.ubc.ca/announcement/introduction-high-performance-computing)",
+    "content_sha256": "b9edd1bd0087b1535a2edcf4950d4766f990007f26aa4c80d66c311638c89931",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-06-23T14:30:36-07:00",
+    "retrieved_at": "2026-12-05T16:02:57.420Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Register for Workshop 1: Introduction to the Linux Command Line",
+        "url": "https://sequencing.ubc.ca/announcement/introduction-linux-command-line"
+      },
+      {
+        "text": "Register for Workshop 2: Introduction to High-Performance Computing",
+        "url": "https://sequencing.ubc.ca/announcement/introduction-high-performance-computing"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/027b06b2468285fad55cd991282f3e2a47701c390a266c63b021da97ff9c2be9.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:1ce3bfd0-139e-4631-b568-5b90cbb75767",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/bioinformatics-consultation",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/1ce3bfd0-139e-4631-b568-5b90cbb75767",
+    "upstream_id": "1ce3bfd0-139e-4631-b568-5b90cbb75767",
+    "title": "BIOINFORMATICS SERVICES",
+    "content_markdown": "Our team provides data analysis and training for all researchers, including free consultations on experimental and analysis design\\.\n\n#### **Data Analysis**\n\nWe can conduct bioinformatics analyses on data sequenced at the SBC or externally\\. Analysis projects include:\n\n-   Whole genome assembly \\(including organellar genomes\\)\n-   RNA\\-Seq differential expression analysis \\(including miRNA\\)\n-   Chromatin immunoprecipitation sequencing \\(ChIP\\-Seq\\) analysis\n-   Shotgun metagenomics analysis\n-   Amplicon analysis \\(including 16S, ITS, 18S\\)\n-   Metatranscriptomic analysis\n-   Genome/exome single nucleotide variants \\(SNVs\\) analysis\n-   Other custom projects\n\nWe work with you to provide custom reports to answer your scientific question\\. We can also develop computational pipelines for your research group to use\\. The expected cost of the analysis is project dependent and will be communicated beforehand\\.\n\n#### **Training**\n\nWe can provide bioinformatics training to users with varying levels of bioinformatics experience\\. Our training comes in two formats:\n\n**1\\.   Customized, one\\-on\\-one training**\n\nWe provide individual training lessons that are tailored to your data analysis needs\\. These sessions typically include theory and practical components\\. Popular topics include:\n\n-   Learning to program for bioinformaticians \\(languages include R, Python, Bash\\)\n-   Whole genome assembly analysis\n-   RNA\\-Seq analysis \\(includes DESeq2\\)\n-   Amplicon analysis \\(includes QIIME and dada2\\)\n\n**2\\.**   **Workshops**\n\nWe host both remote and in\\-person workshops on popular bioinformatics related topics\\. Stay tuned on our website for upcoming workshops\\. Feel free to reach out if you would like to suggest a topic\\.\n\nPlease e\\-mail [**sequencing\\.centre@ubc\\.ca**](mailto:sequencing.centre@ubc.ca) for your bioinformatics inquiries\\. We look forward to helping you with your research projects\\!",
+    "content_sha256": "35d61f7f23f147958b20dd736615b13a996c4bf9687e6ee7b2d3faee5f87edb3",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-07-14T20:45:00+00:00",
+    "retrieved_at": "2026-12-05T16:02:59.537Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/56b746a2ea0ab8ed8f1ae5730f1e42ee13d88595392de88916dbe1ae374a2247.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:249233e4-7444-43dc-b63e-1dcecdc5f42f",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/249233e4-7444-43dc-b63e-1dcecdc5f42f",
+    "upstream_id": "249233e4-7444-43dc-b63e-1dcecdc5f42f",
+    "title": "NEXT-GENERATION SEQUENCING",
+    "content_markdown": "Next\\-generation sequencing, or high\\-throughput sequencing, allows the rapid and cost\\-effective sequencing of DNA and RNA, and is widely used in genomics and molecular biology\\.\n\n#### **What is next\\-generation sequencing?**\n\nThe basis of NGS is the simultaneous sequencing of millions of small DNA fragments, prepared from an entire genome, transcriptome, or targeted regions of interest\\. Our facility exclusively uses Illumina NGS technology\\. More information can be found [here](http://www.illumina.com/techniques/sequencing.html)\\. \n\n#### **What services do we offer?**\n\nWe offer [library preparation](https://sequencing.ubc.ca/node/1457#prep) and [sequencing](https://sequencing.ubc.ca/node/1457#sequencing) on Illumina instruments, and cater for small to large\\-scale sequencing projects\\. We provide raw and fastq data files with a very fast turnaround time\\. We also offer [bioinformatics support](https://sequencing.ubc.ca/node/1425) for sequence analysis\\.\n\n#### **New to sequencing?**\n\nWe can help every step of the way, from project planning to execution and data delivery within a matter of weeks\\. \n\n#### **What would you do if you could sequence everything?** \n\nEight years ago this was a speculative question, but today this is reality\\. Advances in technology and plummeting costs, combined with scientific creativity have made the impossible accessible\\. We have, for example, sequenced dozens of our hominid ancestors, decoded fetal DNA in maternal blood, and uncovered extraordinary microbial complexity in every environment\\. The next challenge is to apply this technology to ask new questions and imagine the possibilities\\. At the University of British Columbia Sequencing and Bioinformatics Consortium \\(SBC\\) our mission is to make these technologies available and train the next generation of genomic scientists\\. We look forward to working with you on your next generation genomics project\\.\n\n[Next\\-Generation Sequencing and Library Preparation](https://sequencing.ubc.ca/node/1457)",
+    "content_sha256": "7d5fbd80ab8fdca409929840ea1ab3625017b1898a6a1310fc89d3c5b559113f",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2021-04-15T17:13:33+00:00",
+    "retrieved_at": "2026-12-05T16:03:00.307Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "here",
+        "url": "http://www.illumina.com/techniques/sequencing.html"
+      },
+      {
+        "text": "library preparation",
+        "url": "https://sequencing.ubc.ca/node/1457#prep"
+      },
+      {
+        "text": "sequencing",
+        "url": "https://sequencing.ubc.ca/node/1457#sequencing"
+      },
+      {
+        "text": "bioinformatics support",
+        "url": "https://sequencing.ubc.ca/node/1425"
+      },
+      {
+        "text": "Next-Generation Sequencing and Library Preparation",
+        "url": "https://sequencing.ubc.ca/node/1457"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/461da61f7239da9bd24c384bba0d18fce2b8498b598aaab20ff8b7504b7f12a2.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:279204c5f466432dba697c52",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/node/1561",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Genomics Technology Platform Launched",
+    "content_markdown": "BC Cancer’s Genome Sciences Centre \\(GSC\\) and UBC’s Sequencing and Bioinformatics Consortium \\(SBC\\) are now collaborating as the Genomics Technology Platform, supported by Genome BC and Genome Canada\\. For quotes and sample submission enquiries please contact [Dr\\. Sunita Sinha\\.](mailto:sunita.sinha@ubc.ca)",
+    "content_sha256": "e764fe929772126f42333b4281c4a67f30fb8314022e7d82d18db40c572e8c31",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-06-23T14:30:59-07:00",
+    "retrieved_at": "2026-12-05T16:02:57.910Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Dr. Sunita Sinha.",
+        "url": "mailto:sunita.sinha@ubc.ca"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/1886bee21947441a1ca6d1c47b2a87cf30256d6c32f51f648536b9d56d021aa7.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:43a2738a31f235d281c061da",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/node/1534",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Sequencing + Bioinformatics Consortium",
+    "content_markdown": "#### SEQUENCING \\+ BIOINFORMATICS CONSORTIUM\n\nWe provide state\\-of\\-the\\-art facilities, training and expert support for UBC and external partners with projects involving sequencing\\.\n\nThe Sequencing and Bioinformatics Consortium is a shared research facility funded as a partnership between the Faculty of Science, Faculty of Pharmaceutical Sciences and the Office of the Vice\\-President, Research &amp; Innovation\\.",
+    "content_sha256": "714f36300cddb886282f7f6510f49c4e2bfc3aa88e9c4914e53e93af6eb71a1f",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-05T10:48:21-07:00",
+    "retrieved_at": "2026-12-05T16:02:53.846Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/a86030d1cd733494a0c3164598a94dbcb86eca8541983a80db9fc614e825533b.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:43c6903023fd7050a413b6c3",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/news/march-03-2020/sequencing-and-bioinformatics-consortium-impacted-service-levels",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Sequencing and Bioinformatics Consortium: Impacted service levels",
+    "content_markdown": "As of March 16, the Sequencing and Bioinformatics Consortium is currently experiencing processing delays\\. All efforts are being made to process samples in a timely fashion, but impacts on specific services are outlined below\\. **Please note that all sample drop\\-offs and collections MUST be arranged in advance with [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca)\\.**\n\nFor all questions and for new submissions, please email [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) with details about your project and associated timeline requirements\\.\n\n**Sanger sequencing, genotyping and microsatellite services**  \nSamples submitted for these services between will be significantly delayed, and processing may be outsourced to an alternate Vancouver\\-based facility \\(at no additional cost to the submitter\\)\\. Submission of samples implies understanding of extended timelines and consent to outsourcing as required\\.\n\n**Next Generation Sequencing Services**  \nExpected new sample submissions for NGS services should be communicated to [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) with information about the project\\. Extended timelines should be expected\\. Please do not drop off samples without prior approval\\.\n\n**Data analysis services**  \nData analysis requests should be communicated to [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca)\\. Our ability to provide analysis with short turnaround time is currently reduced, and may impact projects already in our queue\\.\n\n**QIAGEN storefront**  \nQIAGEN reagent ordering is proceeding as normal, but specific times for in person ordering or collection of delivered items must be arranged in advance through [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca)\\. Building closure may impact shipping of orders to the storefront\\.\n\n*Thank you for your patience\\!*",
+    "content_sha256": "64b6d2100e0f78321e36a2691c803976b792a2b427472769bcb93ca20736b39e",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-06-23T14:30:32-07:00",
+    "retrieved_at": "2026-12-05T16:02:57.015Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/a1143845856af68c5ffdf8f91521c1d2a188121e04fe6a8c83bf743161418f33.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:444583a6-4926-4efb-8f87-af17b265b524",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/services-and-pricing",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/444583a6-4926-4efb-8f87-af17b265b524",
+    "upstream_id": "444583a6-4926-4efb-8f87-af17b265b524",
+    "title": "SERVICES AND PRICING",
+    "content_markdown": "Researchers are able to choose from four options to best suit their needs\\.\n\n#### Service Levels \\+ Pricing\n\nPrices valid from 1 April 2025\\. \n\n[sanger\\_\\_service\\_levels\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/sanger__service_levels.jpg?itok=4zk87fIt)\n\n#### A: SBC\\_Core\\-Prepared\n\n-   Template and primers are submitted separately\n-   SBC staff will prepare the reaction and add sequencing chemistry, followed by cycling, post\\-reaction clean\\-up, and electrophoresis\n-   Please see our [submission guidelines](https://sequencing.ubc.ca/node/1445) for more details\n\n### Academic Pricing and Turnaround Time\n\n$9\\.00/sample\n\nResults available within 2\\-5 business days \\(for orders &lt;24 samples\\)\n\nResults available within 2\\-7 business days \\(for orders &gt;24 samples\\)\n\n### Industry Pricing and Turnaround Time\n\n$14\\.00/sample\n\nResults available within 3\\-10 business days\n\n---\n\n#### B: User\\-Prepared, Pre\\-Mixed\n\n-   Required amounts of template and primer are submitted pre\\-mixed with water\n-   SBC staff will add sequencing chemistry and perform cycling, post\\-reaction clean\\-up, and electrophoresis\n-   Please see our [submission guidelines](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/submission-guidelines) for more details\n\n### Academic Pricing and Turnaround Time\n\n$6\\.50/sample\n\nResults available within 1\\-3 business days\n\n### Industry Pricing and Turnaround Time\n\n$10\\.00/sample\n\nResults available within 2\\-5 business days\n\n---\n\n#### C: User\\-Prepared, SBC\\_Core\\-Cleaned\n\n-   Sanger Sequencing reactions are submitted post\\-cycling \\(extension with BigDye chemistry\\)\n-   SBC staff will perform post\\-reaction clean\\-up and electrophoresis\n-   Please see our [submission guidelines](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/submission-guidelines) for more details\\.\n\n### Academic Pricing and Turnaround Time\n\n$5\\.50/sample\n\nResults available within 1\\-3 business days\n\n### Industry Pricing and Turnaround Time\n\n$8\\.50/sample\n\nResults available within 2\\-5 business days\n\n---\n\n#### D: User\\-Prepared, User\\-Cleaned\n\n-   Sequencing reactions are submitted post\\-cycling and post\\-reaction clean\\-up\n-   SBC staff will perform electrophoresis\n-   Please see our [submission guidelines](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/submission-guidelines) for more details\\.\n\n### Academic Pricing and Turnaround Time\n\n$1\\.00/sample\n\nResults available within 1\\-2 business days\n\n### Industry Pricing and Turnaround Time \n\n$1\\.50/sample\n\nResults available within 2\\-3 business days\n\n---",
+    "content_sha256": "fff015c96577d7413d37a1a9802f2069666df3c1da62e24df790cb1b8d7ef703",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-23T16:32:59+00:00",
+    "retrieved_at": "2026-12-05T16:03:01.987Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sanger__service_levels.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/sanger__service_levels.jpg?itok=4zk87fIt"
+      },
+      {
+        "text": "submission guidelines",
+        "url": "https://sequencing.ubc.ca/node/1445"
+      },
+      {
+        "text": "submission guidelines",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/submission-guidelines"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/fc0cc3b520237b8bd1a843bd7025960583e73a668b769ced4177625e1b6a1742.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:50dc289f-a1d0-4bc9-a83a-9d28ed0a53f8",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/how-work-us/payment-options",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/50dc289f-a1d0-4bc9-a83a-9d28ed0a53f8",
+    "upstream_id": "50dc289f-a1d0-4bc9-a83a-9d28ed0a53f8",
+    "title": "PAYMENT OPTIONS",
+    "content_markdown": "The SBC provides flexible payment options for UBC researchers and non\\-UBC clients\\.\n\n### Internal \\(UBC\\) Researchers\n\nFor Sanger sequencing and Genotyping services, please provide the appropriate funding Worktag for each submission in the 'PO Number' section of the order form on dnaLIMS\\. Invoices will be generated quarterly and provided for review prior to funds transfer\\.\n\nFor NGS and Bioinformatics services, researchers will be invoiced monthly, with 30 day payment terms\\. Indicate the appropriate funding Worktag on the sample submission form\\. \n\n### External \\(non\\-UBC\\) Clients\n\nInvoices are generated quarterly for Sanger sequencing and Genotyping services, and at the end of each month for NGS services\\.   \n*\\*\\* Payment should be received within 30 days \\*\\**\n\nAcceptable forms of payment:\n\n1.  **Cheque**, made payable to “The University of British Columbia”, clearly indicating invoice number \\(SBC \\#\\#\\#\\#\\)\\. Please mail to:\n    \n    Sequencing and Bioinformatics Consortium  \n    University of British Columbia  \n    Room 3124 \\- Pharmaceutical Sciences Building  \n    2405 Wesbrook Mall  \n    Vancouver, BC V6T 1Z3  \n     \n    \n2.  **Wire transfer**  \n    \\*\\* Please contact [us](mailto:sequencing.centre@ubc.ca) to provide wire transfer information\\.",
+    "content_sha256": "fb476152b62795eec0ea14fdfdd6ad0713a053e098f5b775a0c308ebd06000a0",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-02-03T16:41:25+00:00",
+    "retrieved_at": "2026-12-05T16:02:56.068Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "us",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/9426d44e1952ddfa06e8bb36a013623f79e524a5d405dc22fec55870763ea7d2.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:5435e10ceeff25b54c883b3a",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/node/1562",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Sequencing + Bioinformatics Consortium Launched",
+    "content_markdown": "The SBC brings together the services and expertise previously offered by the UBC Sequencing Centre, the Biodiversity Research Centre NextGen Sequencing Facility, and the NAPS Unit\\.",
+    "content_sha256": "4b22192196f2c9d2f6aa05e1a2e8f6a235e9f526d0e194ab9d48f19a9925551c",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2018-10-24T11:17:41-07:00",
+    "retrieved_at": "2026-12-05T16:02:58.117Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/edd219a13be5599253c2d0a8a9248d391cf3844b74b90c9def79878f35e35879.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:55833907-ec17-4cb1-8e49-6e9b2c454d28",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/about-consortium/our-team",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/55833907-ec17-4cb1-8e49-6e9b2c454d28",
+    "upstream_id": "55833907-ec17-4cb1-8e49-6e9b2c454d28",
+    "title": "OUR TEAM",
+    "content_markdown": "Our core team consists of researchers and staff, who work in partnership to provide top\\-quality services to users\\.\n\n#### LABORATORY AND ANALYSIS SERVICES\n\n**Research Manager: Sunita Sinha**, PhD  \nSunita manages the research activities at the SBC, ensuring efficient delivery of all services\\.  She oversees all the SBC services, including Next Generation Sequencing, Sanger Sequencing, and Genotyping\\.  Sunita is involved at every step from project planning, sample receipt, library preparation and sequencing, and project follow up\\.  Sunita also organizes and provides ‘in lab’ training as requested by users\\.  Sunita works closely with all users and ensures that every project receives the services most suited to their needs\\.  \n  \n**Bioinformatics Specialist: Sean Beatty,** PhD  \nSean oversees the data management and analysis pipelines at the SBC\\. Sean provides guidance to the SBC and users, ensuring that analysis requirements are included in project design\\. Sean's skills and extensive experience in bioinformatics are available to researchers who require their data analyzed, and he will provide advice and training for clients who choose to analyze their own data\\.    \n\n**Research and Sequencing Technologist: Donna Lau**\n\n#### ADVISORY TEAM\n\n##### Steering Committee\n\nZamyla Chan, VP Research &amp; Innovation Office  \nJanice Andrade, VP Research &amp; Innovation Office  \nLeonard Foster, Institutional Programs Office  \nColin Ross, Faculty of Pharmacy  \nSusan Baldwin, Faculty of Applied Science  \nMichael Underhill, Faculty of Medicine",
+    "content_sha256": "30cc8bd3ea5998d565be5b8758efc9d20f421734b4f14317bb08da173ad74496",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-05T17:49:45+00:00",
+    "retrieved_at": "2026-12-05T16:02:54.642Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/c69000fe5b1a7a1feb1d55d7891666f84b955ec4c21be0b9f4080fbe639b6b14.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:6331acd69a25e90aa327da58",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/node/1567",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Sequencing and Bioinformatics Consortium: Impacted service levels",
+    "content_markdown": "As of March 16, the Sequencing and Bioinformatics Consortium is currently experiencing processing delays\\. All efforts are being made to process samples in a timely fashion, but impacts on specific services are outlined below\\. **Please note that all sample drop\\-offs and collections MUST be arranged in advance with [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca)\\.**\n\nFor all questions and for new submissions, please email [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) with details about your project and associated timeline requirements\\.\n\n**Sanger sequencing, genotyping and microsatellite services**  \nSamples submitted for these services between will be significantly delayed, and processing may be outsourced to an alternate Vancouver\\-based facility \\(at no additional cost to the submitter\\)\\. Submission of samples implies understanding of extended timelines and consent to outsourcing as required\\.\n\n**Next Generation Sequencing Services**  \nExpected new sample submissions for NGS services should be communicated to [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) with information about the project\\. Extended timelines should be expected\\. Please do not drop off samples without prior approval\\.\n\n**Data analysis services**  \nData analysis requests should be communicated to [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca)\\. Our ability to provide analysis with short turnaround time is currently reduced, and may impact projects already in our queue\\.\n\n**QIAGEN storefront**  \nQIAGEN reagent ordering is proceeding as normal, but specific times for in person ordering or collection of delivered items must be arranged in advance through [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca)\\. Building closure may impact shipping of orders to the storefront\\.\n\n*Thank you for your patience\\!*",
+    "content_sha256": "64b6d2100e0f78321e36a2691c803976b792a2b427472769bcb93ca20736b39e",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2020-03-17T12:43:18-07:00",
+    "retrieved_at": "2026-12-05T16:02:58.497Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/29e85f5da4cf515e8235a6878c74a8b939ba1c076a34dbca9cf838a949e879b6.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:6a27b579-5221-453e-b37a-79342c2fbeaf",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/services-pricing",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/6a27b579-5221-453e-b37a-79342c2fbeaf",
+    "upstream_id": "6a27b579-5221-453e-b37a-79342c2fbeaf",
+    "title": "SERVICES + PRICING",
+    "content_markdown": "Discover more about our library preparation and sequencing services below\\.\n\n### Library Preparation and QC\n\nWe favour Illumina's library preparation kits, but also work with kits from other vendors and varied custom protocols\\. Our most common library types are listed in the pricing section below\\. Don't see your required library type listed? Please [contact us](mailto:sequencing.centre@ubc.ca) for details\\. \n\nNote that although we currently cannot isolate input material, we can advise you on the best isolation procedures for your sample\\.\n\nPrices valid from 12 May 2026\\. \n\n#### Process\n\n1.  *Optional:* Contact us for advice and planning\n2.  Consult our [submission guidelines](https://sequencing.ubc.ca/node/1411) for input material\n3.  Complete a sample submission form and email it to [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) and [sbc\\.lab@ubc\\.ca](mailto:sbc.lab@ubc.ca) \\(cc'ing your supervisor\\)\n4.  Once approved, submit sample\\(s\\) to our facility for processing\n\n##### **Quality Control**\n\n### Sample or Library QC\n\nPricing is per sample, library or pool submitted\\. Note that our prices for library construction including incoming sample QC using fluorometric methods at no additional charge\\.  \n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| **Method** | **UBC** | **Non\\-UBC Academic** | **Industry/For Profit** |\n| Qubit quantification | $5 | $6 | $7 |\n| Agilent Bioanalyzer | $14 | $15 | $16 |\n\n##### **Library Preparation**\n\n### DNA Libraries\n\nPricing is per library and includes incoming sample quantification by fluorometric methods\\.\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| **Library Type** | **UBC** | **Non\\-UBC Academic** | **Industry/For Profit** |\n| Illumina DNA Prep | $75 | $85 | $95 |\n| Custom: Amplicon, CRISPR screens, cDNA, low input DNA, alternative protocols \\(e\\.g\\. NEB Next Ultra II, Nextera XT\\) | Contact us | Contact us | Contact us |\n\n### Sequencing\n\nWe accept Illumina\\-compatible user\\-prepared libraries\\. For such libraries, certain QC metrics are required before sample submission\\. Please [contact us](mailto:sequencing.centre@ubc.ca) for details\\.  Library validation and quantification services \\(Qubit, BioAnalyzer, qPCR\\) are also available for user\\-prepared libraries\\. \n\nPrices valid from 12 May 2026\\. \n\n### MiSeq i100\n\n#### Pricing\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| **MiSeq i100** | **Millions of Reads** | **Common Read Lengths** | **UBC Pricing** |\n| 5M 300 cycles | 5 | 2 x 150 bp | $1,000 |\n| 5M 600 cycles | 5 | 2 x 300 bp | $1,350 |\n| 25M 100 cycles | 25 | 2 x 50 bp | $1,300 |\n| 25M 300 cycles | 25 | 2 x 150 bp | $1,900 |\n| 25M 600 cycles | 25 | 2 x 300 bp | $2,200 |\n| 25M 1000 cycles | 25 | 2 x 500 bp | $3,300 |\n\n\\*Please contact us at [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) for non\\-UBC academic and Industry pricing\\.\n\n### NextSeq2000\n\n#### Pricing\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| **NextSeq 2000** | **Millions of Reads** | **Common Read Lengths** | **UBC Pricing** |\n| P1 100 cycles | 100 | 2 x 50bp | $1,400 |\n| P1 300 cycles | 100 | 2 x 150bp | $1,800 |\n| P1 600 cycles | 100 | 2 x 300bp | $3,000 |\n| P2 100 cycles | 400 | 2 x 50bp | $1,700 |\n| P2 200 cycles | 400 | 2 x 100bp | $2,900 |\n| P2 300 cycles | 400 | 2 x 150bp | $3,800 |\n| P2 600 cycles | 300 | 2 x 300bp | $5,000 |\n| P3 100 cycles | 1200 | 2 x 50bp | $3,300 |\n| P3 200 cycles | 1200 | 2 x 100bp | $4,600 |\n| P3 300 cycles | 1200 | 2 x 150bp | $6,000 |\n| P4 50 cycles | 1800 | 1 x 50bp | $3,000 |\n| P4 100 cycles | 1800 | 2 x 50bp | $4,000 |\n| P4 200 cycles | 1800 | 2 x 100bp | $6,300 |\n| P4 300 cycles | 1800 | 2 x 150bp | $7,000 |\n\n\\*Please note: Projects requiring custom primers will incur an additional charge of $200\\.\n\n\\*Please contact us at [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) for non\\-UBC academic and Industry pricing\\.",
+    "content_sha256": "dbb6c001da01819a7679b26fe2278ba8edb777c30973161fae1a0960239d331c",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-04T20:01:37+00:00",
+    "retrieved_at": "2026-12-05T16:03:00.713Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "contact us",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      },
+      {
+        "text": "submission guidelines",
+        "url": "https://sequencing.ubc.ca/node/1411"
+      },
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      },
+      {
+        "text": "sbc.lab@ubc.ca",
+        "url": "mailto:sbc.lab@ubc.ca"
+      }
+    ],
+    "warnings": [
+      "A headerless table receives an empty Markdown header; all source rows remain data rows."
+    ],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/9130cda06e48d4ea4ec7ce7b753c014b1f4c02094a7917f22b751392ff570043.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:6c552312-5f59-41c5-9169-b35984b84c00",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/6c552312-5f59-41c5-9169-b35984b84c00",
+    "upstream_id": "6c552312-5f59-41c5-9169-b35984b84c00",
+    "title": "Sanger FAQ",
+    "content_markdown": "### About Sanger sequencing \n\n### How does Sanger sequencing work?\n\nSanger sequencing, also known as the chain termination method of sequencing, is based on the selective incorporation of chain\\-terminating dideoxynucleotide triphosphates \\(ddNTPs\\)\\.  Various sized fragments are produced that are then separated by size during capillary electrophoresis\\. Sanger sequencing reactions require a double\\-stranded DNA \\(dsDNA\\) template \\(most commonly plasmids and purified PCR products\\), DNA polymerase, deoxynucleotide triphosphates \\(dNTPs\\), ddNTPs and primers\\.\n\nThe ddNTPs are particularly important due to their lack of a 3’\\-OH group which prevents the formation of a phosphodiester bond between two adjacent nucleotides\\. As such, when a ddNTP is incorporated into a DNA sequence, DNA polymerase is unable to extend the sequence past the ddNTP, terminating the reaction\\. In our process, the ddNTPs are fluorescently labelled to allow for the detection of terminated fragments in an automated DNA sequencing instrument\\.\n\nThere are 4 main steps to the Sanger Sequencing workflow:\n\n1.  PCR amplification\n2.  PCR purification\n3.  Sequencing/capillary electrophoresis\n4.  Data analysis\n\n**PCR Amplification**: During PCR amplification, dsDNA is denatured to single\\-stranded DNA \\(ssDNA\\), allowing a primer to bind the template DNA next to the region of interest\\. DNA polymerase extends the primer by adding a single nucleotide complementary to the template, allowing for extension of the sequence one nucleotide at a time\\. When a ddNTP is incorporated into the sequence instead of a dNTP, the chain is terminated, which results in products of varying lengths\\.\n\n**PCR Purification**: Amplification is followed by a purification process to removes salts, unincorporated ddNTPs, dNTPs, primers, and DNA polymerase prior to sequencing\\.\n\n**Sequencing**: During sequencing, the extension products are injected by an electrical current into a long glass capillary filled with a gel polymer\\.  The application of an electrical field migrates the negatively charged DNA products towards the positively charged electrode, allowing for the separation of extension products by size\\. When using fluorescently labelled ddNTPs on an automated instrument, as extension products migrate to the end of the capillary, a laser excites the fluorescent label at the end of the product which emits light back at a characteristic wavelength\\. This wavelength is detected by a light sensor, and the software translates the signal into a base call\\. When capillary electrophoresis complete, you will get a data file \\(an \\.ab1 file\\) that provides you with the DNA sequence, as well as an electropherogram\\.\n\nMore information about the process of Sanger sequencing can be found below, and at the following links:\n\n-   The [ThermoFisher website](https://www.thermofisher.com/blog/behindthebench/how-does-sanger-sequencing-work/) provides an overview of the process, including an explanatory video\\.\n-   The [ScienceDirect website](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/sanger-sequencing) contains a collection of articles related to Sanger sequencing\\.\n\n### What can Sanger sequencing be used for?\n\nSanger sequencing can generate a sequence of 800 or more contiguous high\\-resolution bases \\(Ewing &amp; Green, 1998\\)\\. Sanger sequencing is often used to:\n\n-   Identify single nucleotide polymorphisms \\(SNPs\\), small indels and mosaic mutations\\.\n-   Verify a cloned plasmid insert\\.\n-   Identify unknown bacterial isolates \n-   Confirm next\\-generation sequencing \\(NGS\\) variants\\.\n-   Sequence GC\\-rich regions poorly covered by NGS\\.\n-   Study a small subset of genes\\.\n\n### How can the Sequencing and Bioinformatics Consortium help me with Sanger sequencing?\n\nWe provide automated DNA sequencing using [Applied Biosystems 3730XL instrumentation and chemistries](https://www.thermofisher.com/order/catalog/product/3730XL#/3730XL)\\.  This instrument is the gold standard for high\\-throughput genetic analysis, allowing up to 96 samples to be sequenced in a single run\\.   \n\n### What type of template can I submit for Sanger sequencing?\n\nWe accept the following purified templates:\n\n-   plasmid DNA\n-   PCR products\n-   cosmids\n-   fosmids \n-   BACs\n\nMore information on the types of templates you can submit, as well as the required concentrations and volumes for specific sample types can be found in our [Submission Guidelines](https://sequencing.ubc.ca/node/1445)\\.\n\n### How much will my sequencing cost?\n\nThe total cost of your sequencing will depend on the number of samples submitted and the service option selected\\.  Detailed information on our service options and associated pricing can be found under [Services and Pricing](https://sequencing.ubc.ca/node/1459)\\.  \n\n### When will I be invoiced? How can I pay?\n\nWe generate invoices after the close of each fiscal quarter\\.  If you require an invoice urgently, please email us at [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca)\\.  Payment from non\\-UBC clients can be made by cheque or wire transfer\\.  \n\n### Can I sequence DNA that may have been stored incorrectly?\n\nIf you have any reservations about your DNA quality, we suggest running an agarose gel on your DNA to check for any signs of degradation prior to submitting to the SBC for sequencing\\.  \n\n### How do I sequence a long amplicon or a plasmid with a large insert?\n\nSanger sequencing allows for the generation of a sequence of 800 or more contiguous high\\-resolution bases \\(Ewing &amp; Green, 1998\\)\\.\n\nIf there is a need to sequence a longer insert, or even your entire plasmid, proceed by one of the following options\\. \n\n-   If you are looking for mutations in a **known** sequence, you can tile the sequence of interest with individual primers\\.\n    -   Use computer software to design primers that will tile the length of the DNA of interest\\. Ensure that your primers meet our sequencing specifications\\. Design your sequenced fragments to overlap,  because the base calls at the beginning and end of each sequenced fragment can sometimes be of lower quality\\. Have all your primers synthesized at once and submit your primers along with your template for simultaneous sequencing\\. Remember to include enough template DNA for all required reactions\\.\n-   If you are looking to sequence an **unknown** region, you can ‘primer walk’ \\(Shapter &amp; Waters, 2014\\) the sequence of interest with individual primers\\.\n    -   Use computer software to design a single primer that will bind a known sequence in your DNA of interest\\. Ensure that your primer meets our sequencing specifications\\. Have your primer synthesized and submit this along with your template for sequencing\\.\n    -   Based on your sequencing results, design one or more new primers that will sequence further bases along your region of interest\\. Have these primers synthesized and submit them along with your template for sequencing\\. Repeat this process until your sequencing requirements have been met\\.\n-   If you are looking to sequence an **unknown insert** that is **greater than 10 kb in length,** next\\-generation sequencing might be an option**\\.** \n    -   We recommend contacting us at [sanger\\.submissions@ubc\\.ca](mailto:sanger.submissions@ubc.ca) to discuss how we can help you obtain your complete sequence\\.\n\nFor tips on primer design, please refer to the question **\"**[**Can you help me design my primers?**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#design_primers)**\"**\\.\n\n### Can I directly sequence a PCR product?\n\nWhile it is possible to directly sequence a PCR product without first cloning the fragment, it can be tricky\\.  The following tips will maximize your chance of sequencing success\\.\n\n-   Make sure you amplified the right fragment\\.  Aside from confirming the correct size of your amplified product and the absence of amplification in a negative control, there are numerous ways to verify that you amplified the correct fragment including: \n    -   Cutting with a restriction enzyme to verify any known restriction sites in the fragment\\.  \n    -   Using nested primers to reamplify the desired product to verify its identity and eliminate any spurious products\\.\n-   Remove all residual PCR primers, unincorporated nucleotides and spurious products\\.\n    -   Refer to the question **\"**[**How should I prepare my DNA prior to submission for sequencing?**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Prepare_DNA)**\"** for more information\\.\n-   Quantify your amplicon prior to submitting\\.\n    -   Refer to the question \"[**How should I quantify my DNA prior to submission?**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Quantify_DNA)\" for more information\\. We will adjust the amount of DNA input into the reaction depending on the amplicon length, based on the quantification information provided during submission, so it is important to quantify accurately\\.\n-   If your PCR primers will also be used as your sequencing primers, make sure they meet our primer requirements as stated in the primer recommendations in our [submission guidelines](https://sequencing.ubc.ca/node/1445)\\.\n    -   Note that inefficient primers may work for PCR \\(an exponential process\\), but the same primers may fail for sequencing \\(a linear process\\)\\.\n    -   Refer to the question \"[**My primers produce an amplicon during PCR, but the same primers do not produce a sequence during Sanger sequencing\\. Why is this?**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Same_primers)\" for additional information\\. \n\n### Can you help me design my primers?\n\nIf you are new to primer design, here are some general guidelines to follow:\n\n-   Primers are always specified 5’ to 3’, left to right\\. Verify that your primers are designed and ordered in the correct orientation\\.\n-   Use primer design software to avoid primers with hairpin or dimer characteristics\\. Thermofisher provides a free primer design tool on their [website](https://www.thermofisher.com/ca/en/home/life-science/sequencing/sanger-sequencing/pre-designed-primers-pcr-sanger-sequencing.html)\\.\n-   Ensure that your primer is between 18 to 25 nucleotides in length, with a T\\[subscript: m\\] between 55°C and 60°C\\.\n-   Ensure the 3′ end of the primer is a C or G to promote binding\\.\n-   Avoid dinucleotide repeats and runs of 3 or more of one base as this may cause primer mispriming\\.\n-   Verify the specificity of your primers to prevent binding to other non\\-specific regions through [NCBI Primer BLAS](http://www.ncbi.nlm.nih.gov/tools/primer-blast/)T or [UCSC in\\-silico PCR](https://genome.ucsc.edu/)\\.\n-   Submit custom primers in a 1\\.5 ml Eppendorf at a concentration of 5 pmol/µl, resuspended in distilled water or 10 mM Tris pH 7\\-8, with no EDTA\\.\n\n### What are the additives betaine and DMSO used for?\n\nThe addition of DMSO and betaine during cycle sequencing are often recommended when sequencing GC\\-rich samples \\(Choi *et al*\\., 1999\\)\\. These additives help denature the DNA duplex to allow the sequencing polymerase to process the template\\.\n\n### What are the concerns when sequencing GC\\-rich samples? What should I do if my template has secondary structures?\n\nGC\\-rich samples are prone to forming secondary structures such as hairpin loops\\. These secondary structures will prevent the sequencing polymerase from processing the template\\. Sequences with secondary structure may initially proceed normally but suddenly experience a drop\\-in signal or end prematurely\\.\n\nIf a secondary structure is encountered during sequencing, your primer may need to be redesigned\\. The position of the primer may need to be moved to the complementary strand, or to a location nearer to the secondary structure\\. Additions of betaine and DMSO may also assist \\(Choi *et al*\\., 1999\\)\\. Please email us at [sanger\\.submissions@ubc\\.ca](mailto:sanger.submissions@ubc.ca) if you have any concerns regarding difficult\\-to\\-sequence templates\\.\n\n### I’ve performed the Sanger sequencing reaction in my own lab\\.  How do I purify the products so the electrophoresis will work?\n\nEthanol precipitation, dextran gel \\(Sephadex\\), and magnetic bead\\-based purification methods can all be successful at purifying Sanger reactions post\\-amplification, prior to injection on the 3730XL\\. The utilization of these methods will largely be determined by cost and the equipment your lab has access to\\. Improper purification can result in failed sequencing runs or dye blobs\\.\n\n### What do I need to know about submitting samples?\n\n### How should I prepare my DNA prior to submitting for sequencing?\n\nHigh\\-quality template DNA is crucial for high\\-quality sequencing results\\. Our clients have had much success with purifying plasmid and PCR products with commercially available kits\\. To optimize sequencing results, DNA should be eluted in distilled water or 10 mM Tris pH 7\\-8, with **no EDTA**\\. Samples that contain EDTA generally do not sequence well\\.\n\nPCR products can also be run on an agarose gel to allow purification of a desired band using a gel extraction kit\\. Make sure that the dim background smear near the bottom of your gel, extraneous bands, primers and residual nucleotides are removed, as these will negatively affect your sequencing results\\.\n\n### How should I check the quality of my sample? \n\nPrior to submitting your purified sample to the SBC for Sanger sequencing, we strongly recommend that you run an agarose gel to confirm the integrity and size of your DNA\\. On an agarose gel, a tight single band is indicative of good quality DNA\\.  Numerous bands or smearing may indicate:\n\n-   degraded DNA\n-   primer mis\\-binding \\(when seen in PCR products\\)\n-   primer dimers, resulting from improper purification\n-   different plasmid conformations \\(supercoiled, relaxed / linear, nicked\\)\n\nAdditional information to help troubleshoot your agarose gel results can be found by accessing the [ThermoFisher website](https://www.thermofisher.com/ca/en/home/life-science/cloning/cloning-learning-center/invitrogen-school-of-molecular-biology/na-electrophoresis-education/na-electrophoresis-troubleshooting.html)\\.\n\nIn addition, we recommend that you also check the A260/A280 and A260/A230 ratios to assess sample purity\\. The A260/A280 must be between 1\\.7 and 1\\.9\\.\n\n### How should I quantify my DNA prior to submission? Why does this matter?\n\nIncorrect quantitation of your DNA is one of the most common causes of poor sequencing results\\. We recommend that you submit the appropriate concentration and volume of DNA for your submission type, as described in our [submission guidelines](https://sequencing.ubc.ca/node/1445)\\. Depending on the sample type or amplicon length, we will adjust the amount of DNA input into the reaction\\.\n\nAlthough there are numerous ways to quantify your DNA for Sanger sequencing, we recommend UV absorbance or dsDNA quantification assays such as Qubit or PicoGreen\\. Nanodrop quantification is quick and dependable for Sanger sequencing purposes, with the major disadvantage being that it overestimates sample concentration due to the presence of contaminants\\. Please note that the required concentrations listed in our [sample guidelines](https://sequencing.ubc.ca/node/1445) are based on this type of measurement and not fluorometric quantification methods \\(e\\.g\\. Qubit, PicoGreen, QuantIT\\)\\. Please contact us if the concentrations listed in your sample submission form were not obtained using UV absorbance\\.\n\n### How do I know that my samples have been handled appropriately, the sequencing process worked, and that the data I received is from my sample?\n\n### How do you keep from mixing up samples or data?\n\nOur team controls and monitors the samples and processes at all stages through the sequencing process\\.\n\n-   During submission:\n    -   Our technologists will check that your submission form contains all required details \\(sample name, sample concentration, service type, primer name and primer volume\\) and that your samples are accurately and clearly labelled\\. They will also visually inspect submitted volumes, comparing these against the printed submission form\\. Should any clarification be required, someone from our team will contact you before proceeding\\.\n-   During the reaction set up and while sequencing:\n    -   We include internal positive and negative controls on all plates to monitor our sequencing process and identify any reagent or instrument issues\\. If issues are noted in our controls, our team will immediately troubleshoot internal processes to identify the cause\\. Should troubleshooting cause a delay in data generation, we will notify you as soon as possible\\.\n-   During data review and dissemination:\n    -   Our LIMS\\-based submission system ensures that the client controls sample\\-related information\\. Data generated by sequencing the samples is automatically associated with the correct sample, ensuring that client only receives data generated by their samples\\.\n\n### Do you use any controls in your Sanger sequencing pipeline?\n\nThe SBC includes positive and negative controls on every plate, which allows us to monitor our Sanger sequencing process, including any issues associated with the 3730XL sequencer\\.\n\nIf issues are noted in our controls, our team will immediately troubleshoot internal processes to identify the cause\\. Should troubleshooting cause a delay in data generation, you will be notified as soon as possible\\. \n\n### How do I know that my samples are not contaminated while being processed?\n\nWe follow numerous separate rigid processes that minimize the risk of cross\\-contamination\\. If you suspect that there has been a sample mix\\-up or that you received results that are not appropriate for the samples submitted, please contact us immediately at [sanger\\.submissions@ubc\\.ca](mailto:sanger.submissions@ubc.ca)\\.\n\nPlease refer to our [**Resequencing Policy**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#resequencing) for more information\\.\n\n### How do I assess the quality of my sequence?\n\n### How do I know if my sequence is of good quality?\n\nFollowing sequencing, we inspect each sequence prior to data release\\. Through our analysis software, our technicians evaluate:\n\n-   The sequences’ overall sample scores to ensure that the sequence has reliable and usable data\\.\n-   The length of the sequence to determine if the sequence generated is longer or shorter than expected\\.\n\nIf any issues are identified in your sequencing results, we will notify you of the issues when we send out your data\\.\n\nAs a general rule, a good quality sequence should have singular peaks that are well defined, sharp and have even spacing between them\\. The peak height should be high enough that the background noise is minimal in comparison\\. A sequence failure will often display some of the following characteristics:\n\n-   No signal is produced and no peaks are identified\\.\n    -   Base calls are replaced with N’s\\.\n-   All noise in the electropherogram\n    -   The low peak signal in conjunction with baseline noise renders the sample’s signal indecipherable\n\n[FIG5\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/FIG5.jpg?itok=F3cXGXZf)\n\n*Figure 1: The sequencing software failed to call any bases with background noise interfering with sample peaks* \n\n### Why do I need to review the chromatogram file and not just the text file?\n\nReviewing your chromatogram is an essential part of analyzing and troubleshooting your Sanger sequencing results\\. As an example, review the text file and chromatogram below\\. If you only reviewed your data in a text file and blasting this confirms what you were expecting \\(without ever looking at your chromatogram\\), you would likely be pleased with your sequencing results\\. However, your data analysis would be incomplete as a quick view of the overlapping peaks in the chromatogram would suggest your results are not as certain as the sequence initially suggests\\. As such, your chromatogram acts as a visual control\\. The Sequencing team will notify you by email if we identified any issues in your sequencing results, which would be apparent in the chromatogram\\. If your Sanger sequencing result is of lower quality, as shown in the left image of Figure 2, sequencing should be repeated\\. Please review our [**Resequencing Policy**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#resequencing) for more information\\.\n\n[figure11\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure11.jpg?itok=fuBUCk0r)\n\n*Figure 2: \\(Left\\) Text file and corresponding chromatogram trace showing poor quality sequencing data due to spectral pull\\-up, \\(Right\\) Text file and corresponding chromatogram trace showing good quality sequencing data*\n\n### How do you tell the difference between traces of a PCR product and a plasmid?\n\nSeveral DNA polymerases such as Taq add a single nucleotide base to the 3‘ end of amplified DNA fragments\\. The AmpliTaq DNA Polymerase we use during PCR amplification in our Sanger sequencing adds a 3’ adenine overhang to the end of the PCR product\\. As such, sequenced PCR products are easily identified by their signature adenine peak at the end of the amplicon sequence \\(Figure 3\\)\\. This adenine peak is generally larger than its neighbouring peaks and should be well defined, appearing at the end of your sequenced amplicon product \\(only visible if the amplicon is shorter than the length of sequencing read\\)\\. \n\n[fig1\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/fig1.jpg?itok=ZDWVnmWL)\n\n*Figure 3: Chromatogram showing the A\\-tail seen at the end of an amplicon generated with AmpliTaq\\.*\n\nWhen sequencing a plasmid, no A\\-tail or abrupt stop is seen at the end of the sequencing product\\. In a successfully sequenced plasmid, the bases called may seemingly never end \\(Figure 4\\)\\. The sequencing software however will stop calling bases once the limits of the 3730XL DNA sequencing instrument are reached\\. Similarly, longer PCR amplicons, such as those exceeding 1kb, may exhibit comparable characteristics to those seen in a plasmid trace\\.\n\n[fig3\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/fig3.jpg?itok=cwnAMyUg)\n\n*Figure 4: Raw trace file for a successfully sequenced plasmid* \n\n### My results aren’t what I expected, can you help me understand what went wrong? \n\n### What are common reasons for sequencing failures?\n\nFailed or suboptimal sequencing results may be due to a variety of reasons, including: \n\n-   The wrong concentration of DNA and/or primer used\\. The former can be due to inaccurate quantification of the template\\.\n-   The template and primer are not compatible \\(e\\.g\\. submission of the wrong combination of template or primer, or incorrect primer design\\)\n-   The template is degraded or absent\\.\n-   Multiple priming sites or templates are present\\.\n-   The presence of contaminating elements interfering with the capillary electrophoresis sequencer\\. The presence of salt, EDTA, alcohol or detergent in DNA due to insufficient purification of the template can inhibit our 3730XL from producing a sequence\\. Refer to \"[**What are the effects of contaminants on Sanger sequencing?**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Contaminants)\"\\. \n-   Secondary structures in your template\\.\n-   Technical issues with the 3730XL\\.\n\nIf your samples have failed and you would like help figuring out why we’d be more than happy to assist\\. Please send an email as soon as you can to [sanger\\.submissions@ubc\\.ca](mailto:sanger.submissions@ubc.ca) and we’ll be in touch to troubleshoot\\.\n\nThe SBC will repeat any samples that fail due to our processes or if the 3730XL experiences technical issues but cannot accept responsibility for poor results due to poor quality samples\\. Please review our [**Resequencing Policy**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#resequencing) for more information\\. \n\n### What are the effects of too much or too little DNA in Sanger sequencing?\n\nA ‘ski slope’ effect is often seen in samples that:\n\n-   are over\\- or underloaded with DNA\n-   use insufficient or too much primer for the sequencing reaction\n-   use degraded template\n\nAs such, it is essential that template material submitted for Sanger sequencing is correctly quantified\\. We will adjust the amount of DNA input into the reaction, based on the quantifications provided on your sample submission form, as appropriate for the template type and length\\. Refer to **\"**[**How should I quantify my DNA prior to submission?**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Quantify_DNA)**\"** for recommendations on how to quantify your DNA prior to submission for Sanger sequencing\\.\n\n[Fig6\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/Fig6.jpg?itok=XsGAo1Kt)\n\n*Figure 5: Ski slope effect* \n\n### What are the effects of contaminants \\(salt in DNA, EDTA, alcohol, protein, RNA, detergent, cesium\\) on Sanger sequencing?\n\nContaminants such as salt, EDTA, alcohol, protein, RNA, detergents or cesium may not affect your results during PCR or restriction digests, however, they can lead to a reduction in resolution when sequencing with capillary electrophoresis\\. Contaminants can prevent the sequencing polymerase from proceeding further along the template, which may result in numerous short fragments\\. In extreme cases of contamination, the sequencing signal may be absent altogether\\.\n\nSamples must be purified prior to submission\\.  Please review the section **\"**[**How should I prepare my DNA prior to submission for sequencing**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Prepare_DNA)**\"** for more information\\. In our experience, failed or suboptimal sequences that occur as a subset within an otherwise successful sequencing plate \\(e\\.g\\. all of the samples from a particular submission\\), indicate that there may have been an issue in the sample preparation\\.\n\n### Why are there multiple overlapping peaks at the same position? Does this mean my data is unusable?\n\nOverlapping peaks at the same position is often referred to as a ‘mixed trace’ or ‘peaks on peaks’\\. We will notify you if multiple overlapping peaks are observed in your sequence\\. Whether or not you can use the data will depend on the goals of your sequencing\\.\n\nCommon explanations for mixed traces are listed below\\. If unexpected mixed traces occur, we suggest double checking your primers for specificity\\. In certain cases, the primers may need to be redesigned\\. Examining your template using agarose gel electrophoresis prior to submission for Sanger sequencing is also recommended, as it will allow you to identify the presence of multiple templates\n\n-   Mutations such as insertions or deletions in some of the DNA fragments\\.\n-   Multiple primer binding sites on the template\\.\n-   Multiple templates or primers present in the reaction\\.  \n\n[Fig7\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/Fig7.jpg?itok=wLKxB0lM)\n\n*Figure 5: Example of a mixed trace*\n\n### What are dye blobs, and what are they caused by? Does this mean the data is unusable?\n\nDye blobs are sharp peaks seen in the chromatogram that are a result of unincorporated dye terminators that were not fully eliminated during the cleanup of the sequencing reaction\\. At the SBC, we purify after the sequencing reaction to remove unincorporated dye terminators, enzymes and salts that remain following the cycling reaction\\. \n\nThere are a few cases where dye blobs may persist, even following the purification process\\. For example, samples that failed during the sequencing reaction resulting in weak or no signal may leave a greater proportion of unincorporated dye terminators\\. This is commonly seen in our non\\-template controls, where the lack of amplifiable template results in weak signals and a large dye blob\\. Additionally, the presence of any contaminants such as salt or EDTA in your storage buffers may prevent thorough amplification of the template, resulting in dye blobs\\.\n\nDye blobs generally occur in the 70 bp region\\. In more extreme cases, they may also occur in the 120 bp region\\. If dye blobs are observed in these regions, we will notify the client about their presence\\. Even though dye blobs may be observed in your sample, the underlying peaks should allow you to identify your bases manually\\. However, please contact us at [sanger\\.submissions@ubc\\.ca](mailto:sanger.submissions@ubc.ca) if this is not the case\\.\n\n[fig8\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/fig8.jpg?itok=fMHK4Sse)\n\n*Figure 6: Dye blob occurring in the 70bp region* \n\n### What are C and G shoulders?\n\nC or G shoulders are described as irregular C or G peaks seen in a chromatogram sequence following sequencing\\. The end of the C or G peak is not sharp and well defined as seen in a good peak but instead shows an irregularity at the end of the peak where the peak trace extends into a “shoulder”\\.  Please contact us at [sanger\\.submissions@ubc\\.ca](mailto:sanger.submissions@ubc.ca) for more information if C or G shoulders are interfering with your data quality\\. \n\n[figure2\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure2.jpg?itok=RKnLIV6l)\n\n*Figure 7: Chromatogram showing good quality sequence, absent of C or G shoulders*\n\n[Figure 10](https://sequencing.ubc.ca/sites/default/files//images/image%20%2810%29.png)\n\n*Figure 8: Chromatogram showing the presence of C shoulders* \n\n### I observed a loss of resolution near the end of my sequence \\~800bp\\. Why does this happen?\n\nAs the sequence approaches the resolution limits of the 3730XL sequencer, the probability of errors in base calling increases \\(Ewing &amp; Green, 1998\\)\\. Towards the ends of the sequence, the system sometimes has difficulty resolving fragments, which results in lower quality base calling as the base peaks are not well resolved and bleed into each other\\.\n\nYou may notice the following in lower quality regions:\n\n-   a reduced quality score\n-   broader overlapping peaks \n-   the presence of peaks with no bases called by the sequencing software\n\n[figure2\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure2.jpg?itok=RKnLIV6l)\n\n*Figure 9: Example of high quality, well\\-defined peaks* \n\n[figure3\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure3.jpg?itok=Uc0WThxk)\n\n*Figure 10: Reduction of quality around the 800th base*\n\n[figure4\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure4.jpg?itok=F46RI5gt)\n\n*Figure 11: Low\\-quality peaks near the end of the sequence* \n\n### Why are the first 15\\-40 nucleotides in my sequence undeterminable and of poor quality?\n\nThe first 15 to 40 nucleotides of a sequence are often poor in quality\\. The poor quality is due to the Sanger sequencing technology itself, as the technology involves the use of bulky ‘big’ dyes bound to terminator bases\\. Although these dyes allow the instrument to differentiate between nucleotides during sequencing, the large molecular weights and charges on these dyes cause a shift in migration for the sequencing reaction products undergoing electrophoresis\\. At shorter fragment lengths, such as those seen in the first 40 nucleotides, these shifts will be more dramatic as the dye composes a greater percentage of the total molecular weight and charge of the sequencing product\\. Additionally, the presence of unincorporated dyes or incomplete removal of primer dimers following PCR purification may contribute to the messy peaks seen at the beginning of the sequence\\.\n\nIf you require high\\-quality bases in the first 40 nucleotides of your sequence, we suggest redesigning your primer further upstream of your sequence of interest to avoid any reduction in sequence quality\\.\n\n[figure5\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure5.jpg?itok=2fKEZUb4)\n\n*Figure 12: Low\\-quality sequence in the first 40 bases* \n\n### My primers produce an amplicon during PCR, but the same primers do not produce a sequence during Sanger sequencing\\. Why is this?\n\nThere are several reasons why the primer you used in PCR amplification failed to produce a DNA sequence:\n\n-   There may be residual PCR primers, unincorporated nucleotides and spurious products in your submission\\.\n    -   Refer to the section **\"**[**How should I prepare my DNA prior to submission for sequencing**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Prepare_DNA)**\"** for more information\\.\n-   Your submission was inaccurately quantified\\.\n    -   Refer to the section **\"**[**How should I quantify my DNA prior to submission?**](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Quantify_DNA)**\"** for more information\\. We will adjust the amount of DNA input into the reaction depending on the amplicon length\\.\n-   Your submitted primer does not meet our primer requirements as stated in our [primer recommendations](https://sequencing.ubc.ca/node/1445)\\.\n    -   As a sequencing core, we are not able to modify the denaturation, annealing and extension temperatures for each primer\\.\n-   PCR is more forgiving than sequencing\\.\n    -   As PCR is an exponential process using two primers that replicate on opposing strands, amplification can still be seen with suboptimal primers\\. This is not the case for the amplification stage of Sanger sequencing, which is a linear process using a single primer\\. Consequently, while primers that do not adhere to our recommendations may work for PCR, these same primers may fail in the sequencing reaction or lead to sub\\-optimal data\\.\n-   Your primers and/or template were submitted in a solution that contains EDTA\\.\n    -   In our experience, the presence of EDTA often results in downstream sequencing complications\\.\n\n### Resequencing Policy\n\n### My results are not what I expected\\. What should I do? Will I incur a fee for resequencing?\n\nIf you feel a mistake was made on our end, we will be glad to resequence the sample to find out if there was an error made, with the following conditions:\n\n-   Please contact us as soon as possible at [sanger\\.submissions@ubc\\.ca](mailto:sanger.submissions@ubc.ca) to let us know of the potential error\\.\n-   We will need to resequence the original sample \\(template \\+ primer\\) in its original tube\\.\n-   Unfortunately, any sample substitutions or dilutions would not allow us to make conclusions on whether or not a mistake was made on our end\\.\n-   If you require us to quantify the failed samples prior to resequencing, this option is available at an additional cost\\. Otherwise, we can resequence based on your submitted quantification\\.\n-   If the resequenced reaction is successful, then a mistake was clearly made on our end and you will not be charged for the resequencing\\.\n-   If your sample fails a second time, then we must assume the problem was with your sample and you will be charged for the original sequence as well as for the resequencing due to the extra effort involved\\.\n\nPlease note: two \"identical\" sequencing reactions may differ slightly but noticeably\\. Resequencing may produce marginally better or worse results when compared to the first run\\.\n\n## References\n\nChoi, J\\. S\\., Kim, J\\. S\\., Joe, C\\. O\\., Kim, S\\., Ha, K\\. S\\., &amp; Park, Y\\. M\\. 1999\\. Improved cycle sequencing of GC\\-rich DNA template\\. 1999\\. Experimental Molecular Medicine, 31, 31\\(1\\) 20\\-24\\. DOI: 10\\.1038/emm\\.1999\\.3\n\nEwing, B\\., &amp; Green, P\\. 1998\\. Base\\-Calling of Automated Sequencer Traces Using Phred II Error Probabilities\\. Genome Research, 8, 186\\-194\\. Cold Spring Harbor Laboratory Press\\. ISSN 1054\\-9803\\-98\n\nShapter, F\\. M\\., &amp; Waters, D\\. L\\. 2014\\. Genome Walking\\. Methods Molecular Biology, 1099, 133\\-146\\. DOI: 10\\.1007/978\\-1\\-62703\\-715\\-0\\_12\\.",
+    "content_sha256": "e6cc76ee81bd2be5d1f85858fdb352fd1fe7ca6f1a834e4dfecabefecc8e2777",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-09T18:55:51+00:00",
+    "retrieved_at": "2026-12-05T16:03:01.838Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "ThermoFisher website",
+        "url": "https://www.thermofisher.com/blog/behindthebench/how-does-sanger-sequencing-work/"
+      },
+      {
+        "text": "ScienceDirect website",
+        "url": "https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/sanger-sequencing"
+      },
+      {
+        "text": "Applied Biosystems 3730XL instrumentation and chemistries",
+        "url": "https://www.thermofisher.com/order/catalog/product/3730XL#/3730XL"
+      },
+      {
+        "text": "Submission Guidelines",
+        "url": "https://sequencing.ubc.ca/node/1445"
+      },
+      {
+        "text": "Services and Pricing",
+        "url": "https://sequencing.ubc.ca/node/1459"
+      },
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      },
+      {
+        "text": "sanger.submissions@ubc.ca",
+        "url": "mailto:sanger.submissions@ubc.ca"
+      },
+      {
+        "text": "Can you help me design my primers?",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#design_primers"
+      },
+      {
+        "text": "How should I prepare my DNA prior to submission for sequencing?",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Prepare_DNA"
+      },
+      {
+        "text": "How should I quantify my DNA prior to submission?",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Quantify_DNA"
+      },
+      {
+        "text": "submission guidelines",
+        "url": "https://sequencing.ubc.ca/node/1445"
+      },
+      {
+        "text": "My primers produce an amplicon during PCR, but the same primers do not produce a sequence during Sanger sequencing. Why is this?",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Same_primers"
+      },
+      {
+        "text": "website",
+        "url": "https://www.thermofisher.com/ca/en/home/life-science/sequencing/sanger-sequencing/pre-designed-primers-pcr-sanger-sequencing.html"
+      },
+      {
+        "text": "NCBI Primer BLAS",
+        "url": "http://www.ncbi.nlm.nih.gov/tools/primer-blast/"
+      },
+      {
+        "text": "UCSC in-silico PCR",
+        "url": "https://genome.ucsc.edu/"
+      },
+      {
+        "text": "ThermoFisher website",
+        "url": "https://www.thermofisher.com/ca/en/home/life-science/cloning/cloning-learning-center/invitrogen-school-of-molecular-biology/na-electrophoresis-education/na-electrophoresis-troubleshooting.html"
+      },
+      {
+        "text": "sample guidelines",
+        "url": "https://sequencing.ubc.ca/node/1445"
+      },
+      {
+        "text": "Resequencing Policy",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#resequencing"
+      },
+      {
+        "text": "FIG5.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/FIG5.jpg?itok=F3cXGXZf"
+      },
+      {
+        "text": "figure11.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure11.jpg?itok=fuBUCk0r"
+      },
+      {
+        "text": "fig1.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/fig1.jpg?itok=ZDWVnmWL"
+      },
+      {
+        "text": "fig3.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/fig3.jpg?itok=cwnAMyUg"
+      },
+      {
+        "text": "What are the effects of contaminants on Sanger sequencing?",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Contaminants"
+      },
+      {
+        "text": "Fig6.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/Fig6.jpg?itok=XsGAo1Kt"
+      },
+      {
+        "text": "How should I prepare my DNA prior to submission for sequencing",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq#Prepare_DNA"
+      },
+      {
+        "text": "Fig7.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/Fig7.jpg?itok=wLKxB0lM"
+      },
+      {
+        "text": "fig8.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/fig8.jpg?itok=fMHK4Sse"
+      },
+      {
+        "text": "figure2.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure2.jpg?itok=RKnLIV6l"
+      },
+      {
+        "text": "Figure 10",
+        "url": "https://sequencing.ubc.ca/sites/default/files//images/image%20%2810%29.png"
+      },
+      {
+        "text": "figure3.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure3.jpg?itok=Uc0WThxk"
+      },
+      {
+        "text": "figure4.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure4.jpg?itok=F46RI5gt"
+      },
+      {
+        "text": "figure5.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/figure5.jpg?itok=2fKEZUb4"
+      },
+      {
+        "text": "primer recommendations",
+        "url": "https://sequencing.ubc.ca/node/1445"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/2533650070e7a8d7df906f3c2fedf1e099bef52d9b49c06ed4454923e7c6e029.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:6e312c3b-fba6-48f0-bbfb-d76a1afe3cda",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/instrumentation-chemistries",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/6e312c3b-fba6-48f0-bbfb-d76a1afe3cda",
+    "upstream_id": "6e312c3b-fba6-48f0-bbfb-d76a1afe3cda",
+    "title": "INSTRUMENTATION + CHEMISTRIES",
+    "content_markdown": "We provide the following instrumentation, chemistries and primers for our users:\n\n-   Applied Biosystems 3730xl 96\\-capillary DNA Analyzer, with 50 cm array and POP\\-7 polymer\n-   BigDye® Terminator v3\\.1 Sequencing Chemistry\n\nAlternative chemistries available for “difficult templates”\n\n-   dGTP BigDye® Terminator v3\\.0\n-   Additives \\(Betaine or DMSO\\)\n\n#### Standard Sequencing Primers\n\nSBC stocks the following standard sequencing primers, complimentary for SBC\\_Core\\-Prepared reactions:\n\n**Primer Name**\n\n**Primer Sequence \\(5’ – 3’\\)**\n\n\\-21M13 \n\nTGT AAA ACG ACG GCC AGT\n\nM13R \n\nCAG GAA ACA GCT ATG ACC\n\nT3 \n\nATT AAC CCT CAC TAA AGG GA\n\nT7 \n\nTAA TAC GAC TCA CTA TAG GG\n\nT7 Term \n\nGCT AGT TAT TGC TCA GCG G\n\nSP6\n\nATT TAG GTG ACA CTA TAG\n\npGEX 3’ \n\nCCG GGA GCT GCA TGT GTC AGA GG\n\npGEX 5’ \n\nGGG CTG GCA AGC CAC GTT TGG TG\n\nBGH\n\nTAG AAG GCA CAG TCG AGG\n\n#### Custom Sequencing Primers\n\nCustom primers must be submitted at a concentration of 5pmol/µl, **resuspended in Tris or dH2O \\(NO EDTA\\)**",
+    "content_sha256": "26db05f0cceca54bf67b34e4497768e434eb7448e644cc278b7b1c56f60ec9d1",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-02-19T22:28:18+00:00",
+    "retrieved_at": "2026-12-05T16:03:01.322Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/6ca1b6e819221732ddcf7d99371d4b4bfd5c2d9d7e1c98ba81b66879c48daaee.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:71d1075c-cf43-40b3-bfc3-91eac29d2cd7",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/about-consortium",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/71d1075c-cf43-40b3-bfc3-91eac29d2cd7",
+    "upstream_id": "71d1075c-cf43-40b3-bfc3-91eac29d2cd7",
+    "title": "ABOUT THE CONSORTIUM",
+    "content_markdown": "The UBC Sequencing and Bioinformatics Consortium \\(SBC\\) brings together the facilities, expertise and experience of multiple units across UBC to provide end\\-to\\-end support for any sequencing project, with rapid turnaround times\\.\n\nThe SBC is an institution\\-supported shared facility\\. It was initially created to bring together the services and expertise previously offered by the UBC Sequencing Centre, the Biodiversity Research Centre NextGen Sequencing Facility and the NAPS Unit\\.\n\nThe shared facility’s mandate is to provide an efficient sequencing platform for UBC researchers and external users\\. \n\n### On campus friendly service\n\n-   We are easy to access by phone, email, and in person\\. \n-   Samples can be conveniently dropped off on campus\\.  We also have a secure refrigerator on the main floor of the Pharmaceutical Sciences building to allow submission of Sanger and Genotyping samples outside of regular storefront hours \n\n### Timely turnaround\n\n-   Data is returned quickly to provide you with the results you require to move ahead with your project or publication\n-   We go from sample to data in 24\\-72 hours for Sanger and Genotyping, and 3\\-4 weeks for next generation sequencing\n\n### Support and Training\n\n-   We provide support at all phases of your project: \n    -   project planning and experimental design\n    -   sample preparation and sequencing\n    -   data analysis\n-   We will provide recommendations for your project, based on our experiences and the latest technology advances\n-   We can provide class or personalized tours, and regularly offer workshops for both ‘wet lab’ and 'dry lab' training\\.\n\n### Flexible, service model for bespoke projects\n\n-   Our service can be customized to suit the needs of your individual project and samples\n-   We are experienced with varied input materials, including samples from unusual species and those with low input amounts or with lower quality \n\n### Extensive experience with small scale, pilot, and proof of concept projects\n\n-   Projects with small numbers of samples and/or samples requiring minimal data are processed with the same priority and attention as large projects\n-   We will work with you to determine the best strategy for your proof of concept or pilot project, and will advise on alternatives if our standard processes are not suitable for your requirements\\.\n\n### External, academic and industry projects welcome\n\n-   Although our focus is the support of researchers at UBC, we also work with external academic and industry projects in BC, across Canada and internationally\\.\n\nWe invite you to explore the facilities and support we can provide in the following broad areas:\n\n##### **Services**\n\n[Next\\-Generation Sequencing and Library Preparation](https://sequencing.ubc.ca/node/1419)  \n\n[Sanger sequencing](https://sequencing.ubc.ca/node/1423) \n\n[Genotyping](https://sequencing.ubc.ca/node/1449) \n\n##### **Training \\+ Consultation**\n\n[Training \\+ Support](https://sequencing.ubc.ca/node/1429)  \n\n[Bioinformatics Consultation](https://sequencing.ubc.ca/node/1425) \n\n##### **Resumption Plan** \n\nThe Sequencing and Bioinformatics Consortium’s Resumption Plan is available to Faculty, staff and students upon request\\.",
+    "content_sha256": "86f3f358356f2845ec4fadb6593c48d9beda5df21009a280da93b562365e212d",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-02-20T17:22:59+00:00",
+    "retrieved_at": "2026-12-05T16:02:53.988Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Next-Generation Sequencing and Library Preparation",
+        "url": "https://sequencing.ubc.ca/node/1419"
+      },
+      {
+        "text": "Sanger sequencing",
+        "url": "https://sequencing.ubc.ca/node/1423"
+      },
+      {
+        "text": "Genotyping",
+        "url": "https://sequencing.ubc.ca/node/1449"
+      },
+      {
+        "text": "Training + Support",
+        "url": "https://sequencing.ubc.ca/node/1429"
+      },
+      {
+        "text": "Bioinformatics Consultation",
+        "url": "https://sequencing.ubc.ca/node/1425"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/43e19541dee533a485317dd8f0072f974bcab257a392d2b29a2cfa7298b33416.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:73214b2812fad423ff391dd7",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/node/1569",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "New SBC Bioinformatics Specialist",
+    "content_markdown": "The SBC is pleased to welcome David Levy\\-Booth, PhD, our new Bioinformatics Specialist\\. \n\nDavid joins us with a wealth of experience in genomics, metagenomics, and bioinformatics, as demonstrated in his most recent publication “Genomics and metatranscriptomics of biogeochemical cycling and degradation of lignin\\-derived aromatic compounds in thermal swamp sediment”\\(ISME J \\(2020\\)\\. [https://doi\\.org/10\\.1038/s41396\\-020\\-00820\\-x](https://doi.org/10.1038/s41396-020-00820-x)\\)\\.  \n\nContact us or [book a consultation to meet David](https://sequencing.ubc.ca/node/1489) and find out more\\!",
+    "content_sha256": "5cd94940217e90fc84b47312a9e750b5c95fc66b92a06830101bde60f2049b02",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2020-11-13T09:06:56-08:00",
+    "retrieved_at": "2026-12-05T16:02:58.966Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "https://doi.org/10.1038/s41396-020-00820-x",
+        "url": "https://doi.org/10.1038/s41396-020-00820-x"
+      },
+      {
+        "text": "book a consultation to meet David",
+        "url": "https://sequencing.ubc.ca/node/1489"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/ec0fb5b6aed555ddeececce22f02a192524d02983d1db90b97dbe0a41a391f34.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:8bdf610e2ef48e0f25400a0d",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/news/june-06-2023/virtual-office-hours-continue",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Virtual Office Hours Continue",
+    "content_markdown": "We continue to offer virtual office hours to answer queries and questions and provide guidance and assistance as you plan sequencing projects\\.",
+    "content_sha256": "f115c760722498ef1e6d44223deff40482f4a3a632f27125e79e1a0b16f9d0bd",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-06-23T14:31:35-07:00",
+    "retrieved_at": "2026-12-05T16:02:56.925Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/20fe941509595a90773457360a8d6747154b4c612bebb29666c61d918df82b3e.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:8e855082-3e49-483c-b49d-61dc37f9924a",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/submission-guidelines",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/8e855082-3e49-483c-b49d-61dc37f9924a",
+    "upstream_id": "8e855082-3e49-483c-b49d-61dc37f9924a",
+    "title": "SUBMISSION GUIDELINES",
+    "content_markdown": "Users may submit samples for QC only, library preparation or prepared libraries for sequencing\\.\n\n#### Process\n\n1.  *Optional:* Contact us for advice and planning\n2.  Consult our submission guidelines below for your service of choice\n3.  Download and complete a sample submission form and email it to [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) and [sbc\\.lab@ubc\\.ca](mailto:sbc.lab@ubc.ca) \\(cc'ing your supervisor\\)\n4.  Once approved, submit sample\\(s\\) to our facility for processing \\(see \"Sample submission fridge\" below\\)\n\n#### Sample submission for QC only\n\nUnless otherwise advised, please submit your DNA samples undiluted\\. If available, please include Nanodrop or other quantification values in the submission form\\. Where possible, a minimum of 5 μL sample should be provided\\.\n\n[Download Sample Submission Form for DNA/RNA QC Only](https://sequencing.ubc.ca/sites/default/files/2025-05/Sample_Submission-QC_onlyv2.xlsx)\n\n#### Sample submission for library preparation\n\nOur library construction includes incoming sample quantification, so please submit your DNA samples undiluted\\. If available, please include Nanodrop or other quantification values in the submission form\\.\n\nDNA should be provided in nuclease\\-free water or 10 mM Tris\\-Cl pH 8\\.0\\. The presence of EDTA can interfere with enzymatic reactions during library preparation and should therefore be avoided\\. A minimum of 15 μL sample should be provided\\.\n\nAll samples submitted for library preparation must be intact and free of contaminants\\. We are not responsible for poor library quality resulting from low sample quality\\.\n\n[Download Sample Submission Form for Library Preparation](https://sequencing.ubc.ca/sites/default/files/2024-11/SampleSubmissionDNARNAv2_0.xlsx)\n\n#### Library submission for sequencing\n\nUser\\-prepared libraries must be compatible with the Illumina platform\\. If required, custom primers should be submitted with your library pool\\. We require 10 μL of primer at a concentration of 100 μM\\.\n\nWe are not responsible for failed or suboptimal sequencing runs resulting from poor library quality or inaccurate library quantification\\. Re\\-runs are only performed in cases of instrument failure, and although we strive to accommodate such failures in scheduling, we cannot guarantee their timing\\.\n\n**Submission of library pools for sequencing**: Library pools should be provided at a concentration of 4 nM as determined by fluorometry or qPCR, in a minimum of 15 μL of buffer\\. We are able to provide library validation and quantification at extra cost\\.\n\n[Download Sample Submission Form for Pool QC and/or Sequencing](https://sequencing.ubc.ca/sites/default/files/2025-04/SampleSubmissionPoolv2.xlsx)\n\n**Submission of constructed libraries for QC, pooling and sequencing**: Constructed libraries should be provided at a concentration of \\~10 nM, in a minimum of 15 μL of buffer\\. If available, please include Nanodrop or other quantification values in the submission form\\. \n\n[Download Sample Submission Form for Constructed libraries requiring Pooling and Sequencing](https://sequencing.ubc.ca/sites/default/files/2025-05/Sample_Submission_Libraries-For_Poolingv2_0.xlsx)\n\n#### Sample submission fridge\n\n[Download Submission Fridge Instructions](https://sequencing.ubc.ca/sites/default/files/2025-04/Submission%20Fridge.pdf)",
+    "content_sha256": "6c4a44f39b29553084fd48a524929a65ef3af2d6a6b3d4209d65b5d4b245ea89",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-05-14T18:36:34+00:00",
+    "retrieved_at": "2026-12-05T16:03:00.905Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      },
+      {
+        "text": "sbc.lab@ubc.ca",
+        "url": "mailto:sbc.lab@ubc.ca"
+      },
+      {
+        "text": "Download Sample Submission Form for DNA/RNA QC Only",
+        "url": "https://sequencing.ubc.ca/sites/default/files/2025-05/Sample_Submission-QC_onlyv2.xlsx"
+      },
+      {
+        "text": "Download Sample Submission Form for Library Preparation",
+        "url": "https://sequencing.ubc.ca/sites/default/files/2024-11/SampleSubmissionDNARNAv2_0.xlsx"
+      },
+      {
+        "text": "Download Sample Submission Form for Pool QC and/or Sequencing",
+        "url": "https://sequencing.ubc.ca/sites/default/files/2025-04/SampleSubmissionPoolv2.xlsx"
+      },
+      {
+        "text": "Download Sample Submission Form for Constructed libraries requiring Pooling and Sequencing",
+        "url": "https://sequencing.ubc.ca/sites/default/files/2025-05/Sample_Submission_Libraries-For_Poolingv2_0.xlsx"
+      },
+      {
+        "text": "Download Submission Fridge Instructions",
+        "url": "https://sequencing.ubc.ca/sites/default/files/2025-04/Submission%20Fridge.pdf"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/e8a32e636cac5a8e3fce524b06b32031a8735a72db73dee8908557b36cb9f1c7.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:8ecf0b043a787201953c6d82",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/node/1566",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Monthly Drop-in Sesssions",
+    "content_markdown": "Have a sequencing or bioinformatics project, but don’t know where to start?\n\nNeed to generate sequence data for a pilot study or grant application?\n\n**Join us at our monthly drop\\-in sessions\\.**\n\nMeet with the SBC team and find out how we can help you with your sequencing and bioinformatics projects\\.\n\nAll drop\\-ins are held on the **first Wednesday of every month, 10\\-11am** in the Pharmaceutical Sciences Building, Mezzanine Level “Story of Medicines”\\. Refreshments will be provided\\.\n\n## Upcoming dates\n\n-   **April 1**,  *Cancelled*\n-   **May 6**, 10\\-11am\n-   **June 3**, 10\\-11am\n\n[Embedded iframe \\(view source\\)](https://maps.google.ca/maps?f=q&amp;source=s_q&amp;hl=en&amp;geocode=&amp;q=ubc+pharmaceutical+sience&amp;aq=&amp;sll=54.112352,-126.555646&amp;sspn=23.654519,67.631836&amp;ie=UTF8&amp;hq=ubc+pharmaceutical+science&amp;hnear=&amp;t=m&amp;cid=3404761728233407193&amp;ll=49.263184,-123.243406&amp;spn=0.003361,0.006866&amp;z=17&amp;iwloc=A&amp;output=embed)  \n[View Larger Map](https://maps.google.ca/maps?f=q&amp;source=embed&amp;hl=en&amp;geocode=&amp;q=ubc+pharmaceutical+sience&amp;aq=&amp;sll=54.112352,-126.555646&amp;sspn=23.654519,67.631836&amp;ie=UTF8&amp;hq=ubc+pharmaceutical+science&amp;hnear=&amp;t=m&amp;cid=3404761728233407193&amp;ll=49.263184,-123.243406&amp;spn=0.003361,0.006866&amp;z=17&amp;iwloc=A)\n\n   \nMezzanine Level “Story of Medicines”  \nPharmaceutical Sciences Building  \n2405 Wesbrook Mall  \nVancouver, BC V6T 1Z3",
+    "content_sha256": "7a308e169914109757f51b0db564d651abfcdf595f047a5f7acfb820f948e490",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2020-03-17T12:35:38-07:00",
+    "retrieved_at": "2026-12-05T16:02:58.316Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Embedded iframe (view source)",
+        "url": "https://maps.google.ca/maps?f=q&source=s_q&hl=en&geocode=&q=ubc+pharmaceutical+sience&aq=&sll=54.112352,-126.555646&sspn=23.654519,67.631836&ie=UTF8&hq=ubc+pharmaceutical+science&hnear=&t=m&cid=3404761728233407193&ll=49.263184,-123.243406&spn=0.003361,0.006866&z=17&iwloc=A&output=embed"
+      },
+      {
+        "text": "View Larger Map",
+        "url": "https://maps.google.ca/maps?f=q&source=embed&hl=en&geocode=&q=ubc+pharmaceutical+sience&aq=&sll=54.112352,-126.555646&sspn=23.654519,67.631836&ie=UTF8&hq=ubc+pharmaceutical+science&hnear=&t=m&cid=3404761728233407193&ll=49.263184,-123.243406&spn=0.003361,0.006866&z=17&iwloc=A"
+      }
+    ],
+    "warnings": [
+      "Embedded content is linked rather than embedded; consult the source for its full content."
+    ],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/996729bd081d70ddb93274529b2f173d6171b40c0c561e43adfd9c7b89cd768d.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:a11494dc-243b-440f-945c-93b93a1db2eb",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/training-support",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/a11494dc-243b-440f-945c-93b93a1db2eb",
+    "upstream_id": "a11494dc-243b-440f-945c-93b93a1db2eb",
+    "title": "TRAINING + SUPPORT",
+    "content_markdown": "The SBC was developed to serve the needs of researchers and trainees at all career levels and we strive to empower individuals and groups with sequencing expertise\\.\n\nTo date we have trained researchers from across Canada and internationally in both academia and industry with on\\-site programs of 1 day to 2 weeks\\.\n\nTraining in diverse types of sample preparation and analysis are available, both on\\-site and in the near future via video link\\. Please [contact us](https://sequencing.ubc.ca/node/1399) for details\\.",
+    "content_sha256": "7d44b5d997456a2cab7ca793657d5a05de9c2debd2917c55e440c78c36ca524d",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2016-11-10T16:39:33+00:00",
+    "retrieved_at": "2026-12-05T16:03:02.400Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "contact us",
+        "url": "https://sequencing.ubc.ca/node/1399"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/143ca26625a1dfefb38e1792914319e1d397e9a934dfde0ef49dda973819ffc1.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:a1b6512c-f4e4-4072-bb9a-673e57c9f13c",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/about-consortium/contact-us",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/a1b6512c-f4e4-4072-bb9a-673e57c9f13c",
+    "upstream_id": "a1b6512c-f4e4-4072-bb9a-673e57c9f13c",
+    "title": "CONTACT US",
+    "content_markdown": "Find out more about the services, equipment, training, and collaboration opportunities available through the SBC\\.\n\n##### Sequencing \\+ Bioinformatics Consortium\n\nPharmaceutical Sciences Building  \nRoom 3124  \n2405 Wesbrook Mall  \nVancouver, BC V6T 1Z3\n\nFor project inquiries please contact:  \n[sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca)\n\n[Embedded iframe \\(view source\\)](https://maps.google.ca/maps?f=q&amp;source=s_q&amp;hl=en&amp;geocode=&amp;q=ubc+pharmaceutical+sience&amp;aq=&amp;sll=54.112352,-126.555646&amp;sspn=23.654519,67.631836&amp;ie=UTF8&amp;hq=ubc+pharmaceutical+science&amp;hnear=&amp;t=m&amp;cid=3404761728233407193&amp;ll=49.263184,-123.243406&amp;spn=0.003361,0.006866&amp;z=17&amp;iwloc=A&amp;output=embed)",
+    "content_sha256": "a6905cf4d1a201df68e3092cbe0d58de0fb5157277e3bcd225b9e043f55c19a0",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-02-20T17:24:33+00:00",
+    "retrieved_at": "2026-12-05T16:02:54.187Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      },
+      {
+        "text": "Embedded iframe (view source)",
+        "url": "https://maps.google.ca/maps?f=q&source=s_q&hl=en&geocode=&q=ubc+pharmaceutical+sience&aq=&sll=54.112352,-126.555646&sspn=23.654519,67.631836&ie=UTF8&hq=ubc+pharmaceutical+science&hnear=&t=m&cid=3404761728233407193&ll=49.263184,-123.243406&spn=0.003361,0.006866&z=17&iwloc=A&output=embed"
+      }
+    ],
+    "warnings": [
+      "Embedded content is linked rather than embedded; consult the source for its full content."
+    ],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/7c8070c0077eb5e0f8bd6b4b3e7001372cb6a1651e8745e6334d86fa32155221.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:a61e0a21-1be0-4c89-a00c-2cd478934f07",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/genotyping/retrieving-your-data",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/a61e0a21-1be0-4c89-a00c-2cd478934f07",
+    "upstream_id": "a61e0a21-1be0-4c89-a00c-2cd478934f07",
+    "title": "RETRIEVING YOUR DATA",
+    "content_markdown": "Genotyping results will be shared through [dnaLIMS](https://dnalims.sequencing.ubc.ca/dnalims.html)\\.\n\nYou will be notified by email when results are ready for downloading \\(please add us to your \"safe list\" to ensure you receive our emails\\)\\.\n\nData analysis software options available from [Life Technologies](https://products.appliedbiosystems.com/ab/en/US/adirect/ab?cmd=catNavigate2&amp;catID=600793) include:\n\n-   [GeneMapper](https://www.thermofisher.com/order/catalog/product/4475073) \n-   [Peak Scanner](https://www.thermofisher.com/order/catalog/product/4381867)",
+    "content_sha256": "a46856fef1bf23a4ca26c879119029b18098d8ff52b2eb096dfc7082d0315ffc",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-02-19T22:39:20+00:00",
+    "retrieved_at": "2026-12-05T16:02:59.903Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "dnaLIMS",
+        "url": "https://dnalims.sequencing.ubc.ca/dnalims.html"
+      },
+      {
+        "text": "Life Technologies",
+        "url": "https://products.appliedbiosystems.com/ab/en/US/adirect/ab?cmd=catNavigate2&catID=600793"
+      },
+      {
+        "text": "GeneMapper",
+        "url": "https://www.thermofisher.com/order/catalog/product/4475073"
+      },
+      {
+        "text": "Peak Scanner",
+        "url": "https://www.thermofisher.com/order/catalog/product/4381867"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/c45731e6f7f6cb5bd2465dd80198c5300955d21fc706597234f6190b22131a6c.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:a7c71231-5855-4739-a7ca-56dc34339dde",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/genotyping",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/a7c71231-5855-4739-a7ca-56dc34339dde",
+    "upstream_id": "a7c71231-5855-4739-a7ca-56dc34339dde",
+    "title": "GENOTYPING",
+    "content_markdown": "As of May 20, 2026, **we are no longer accepting samples** for genotyping\\. We will notify you when our services resume\\.\n\nThank you for your understanding and patience\\.\n\nSBC provides automated fragment sizing of multicolor fluorescent PCR products, utilizing Applied Biosystems instrumentation \\(Applied Biosystems 3730XL 96\\-capillary DNA Analyzer\\)\\.\n\nUp to four different fluorescent dyes may be used for labeling, increasing throughput by multiplexing\\. Co\\-injection of an internal size standard, labeled with a different dye, provides accurate and reproducible size determination, eliminating issues of sample\\-to\\-sample or run\\-to\\-run electrophoretic variability\\.\n\nSome applications which can be accommodated include:\n\n-   Microsatellite analysis\n-   T\\-RFLP\n-   AFLP\n-   SNP\n\n### Planning your Project\n\nPlease contact SBC staff to discuss these questions:\n\n-   What fragment sizes do you expect?\n-   Which is the most suitable [size standard](https://sequencing.ubc.ca/node/1451#size)?\n-   Will you be multiplexing? If so, which [fluorophores](https://sequencing.ubc.ca/node/1451#filter) are available to you?\n\nFragment Analysis kits may be purchased through [Life Technologies](http://www.lifetechnologies.com/ca/en/home.html) \\(formerly Applied Biosystems\\), or researchers may choose to order customized fluorescently\\-labeled primers directly through SBC\\. Please contact SBC staff  to discuss your primer labeling options\\.\n\n##### **Serial Dilution Run**\n\nContact us if you require assistance in determining a dilution factor to be applied to all of your samples in your project\\. \n\n### Pricing\n\n**Academic Pricing \\- Injection Costs**\n\nCost is $96 per submission of 48 samples or less\\. Additional samples are an extra $2 per sample\\.",
+    "content_sha256": "926d7ec636905f874ed0047e63097d24c013c8ad1cbaec29dcc56bfa46f5e765",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-09T18:56:15+00:00",
+    "retrieved_at": "2026-12-05T16:02:59.687Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "size standard",
+        "url": "https://sequencing.ubc.ca/node/1451#size"
+      },
+      {
+        "text": "fluorophores",
+        "url": "https://sequencing.ubc.ca/node/1451#filter"
+      },
+      {
+        "text": "Life Technologies",
+        "url": "http://www.lifetechnologies.com/ca/en/home.html"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/e3cb8ac986c5d8eed42cebe43d69643b949ec0eeb53656779d8ca9f25d6f81b8.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:b15b4d9f76e4cc2997e94e36",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/bioinformatics-fundamentals-video",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Bioinformatics Fundamentals Video",
+    "content_markdown": "Posted on June 23, 2023",
+    "content_sha256": "91aa337cc6f13f6806a57173d7690d56714fb9dd90d006b207d8e9b7ac71efe6",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-06-23T10:45:59-07:00",
+    "retrieved_at": "2026-12-05T16:02:55.572Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [
+      "Removed executable markup, form controls, or event attributes."
+    ],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/5ed805bc1a8aaf0ba80d595ac181d37689a8f8729ebf53ad9875cd25eebe87d0.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:b2d3066a-c754-4bbd-ace9-ba26dc249144",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/quick-links",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/b2d3066a-c754-4bbd-ace9-ba26dc249144",
+    "upstream_id": "b2d3066a-c754-4bbd-ace9-ba26dc249144",
+    "title": "Quick Links",
+    "content_markdown": "[Next\\-Generation Sequencing Pricing](https://sequencing.ubc.ca/node/1457)\n\n[Next\\-Generation Sequencing Sample Submission Guidelines](https://sequencing.ubc.ca/node/1411)\n\n[dnaLIMS Log\\-In](http://dnalims.sequencing.ubc.ca/)\n\n[Contact Us](https://sequencing.ubc.ca/node/1399)",
+    "content_sha256": "04792a02c5a5e3e37e02e0a5ca3d98a52970c0ac02e40618d4e5f5c34aa4c693",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2018-05-16T14:26:00+00:00",
+    "retrieved_at": "2026-12-05T16:03:02.785Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Next-Generation Sequencing Pricing",
+        "url": "https://sequencing.ubc.ca/node/1457"
+      },
+      {
+        "text": "Next-Generation Sequencing Sample Submission Guidelines",
+        "url": "https://sequencing.ubc.ca/node/1411"
+      },
+      {
+        "text": "dnaLIMS Log-In",
+        "url": "http://dnalims.sequencing.ubc.ca/"
+      },
+      {
+        "text": "Contact Us",
+        "url": "https://sequencing.ubc.ca/node/1399"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/20e36ff6d46f1770d34c5f4be48ca825f799d9edc9fec2be4f9918247888842a.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:b559498e-85ab-4eb3-9150-4458ab9af633",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/retrieving-data",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/b559498e-85ab-4eb3-9150-4458ab9af633",
+    "upstream_id": "b559498e-85ab-4eb3-9150-4458ab9af633",
+    "title": "SEQUENCING RESULTS",
+    "content_markdown": "Sequencing results will be shared by email\\.\n\n#### Viewing your results\n\nThere are many options for viewing your data\\. Some suggested *free* viewers include:\n\n-   [FinchTV](https://digitalworldbiology.com/FinchTV)\n-   [Sequence Scanner v1\\.0](https://products.appliedbiosystems.com/ab/en/US/adirect/ab?cmd=catNavigate2&amp;catID=600583&amp;tab=Overview)\n-   [Unipro UGENE](https://ugene.net/)",
+    "content_sha256": "2e3c3eda77cf2590718c0d5eb3bdf17e64624eca3bb728d8401af3b8d0ce11e2",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-09T18:53:06+00:00",
+    "retrieved_at": "2026-12-05T16:03:01.520Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "FinchTV",
+        "url": "https://digitalworldbiology.com/FinchTV"
+      },
+      {
+        "text": "Sequence Scanner v1.0",
+        "url": "https://products.appliedbiosystems.com/ab/en/US/adirect/ab?cmd=catNavigate2&catID=600583&tab=Overview"
+      },
+      {
+        "text": "Unipro UGENE",
+        "url": "https://ugene.net/"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/3c99ea74329f28439607006b3b748f8dff600ee713f2ecdee2f78d1a347488e8.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:b8851c7813a1b43b34905610",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/how-work-us",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "HOW TO WORK WITH US",
+    "content_markdown": "There are multiple opportunitites to engage with the Sequencing and Bioinformatics Consortium at different stages of your research project\\.\n\nWe provide general training for researchers wishing to learn more about how sequencing and bioinformatics can impact their research, specific technical training, bioinformatics consultation, and a range of sequencing services that can be tailored to meet the needs and budgets of research teams\\. Together these provide an end\\-to\\-end service available to researchers both at and outside the UBC community\\.\n\nWe encourage you to explore our [range of services](https://sequencing.ubc.ca/node/1431) or to contact us with any enquiry\\. \n\nEnquiries may be made [directly by email](https://sequencing.ubc.ca/node/1399)\\. We aim to respond to your enquiry within one business day\\.",
+    "content_sha256": "f8e2195e687fbf4e1848ec1566bc0c2a9e5f7772fdd5c29400ea89dcd38e3b72",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-08-04T11:13:55-07:00",
+    "retrieved_at": "2026-12-05T16:02:55.869Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "range of services",
+        "url": "https://sequencing.ubc.ca/node/1431"
+      },
+      {
+        "text": "directly by email",
+        "url": "https://sequencing.ubc.ca/node/1399"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/620beeb7ebf48834c4ce6921b0b57592f75618dece62404354c64bc1897e9047.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:bca07f0e-820e-41a7-ac84-553e154f134e",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/submission-guidelines",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/bca07f0e-820e-41a7-ac84-553e154f134e",
+    "upstream_id": "bca07f0e-820e-41a7-ac84-553e154f134e",
+    "title": "SUBMISSION GUIDELINES",
+    "content_markdown": "### Submission Overview\n\n##### **Step 1: Fill in the** [**sample submission form**](https://ubc.yul1.qualtrics.com/jfe/form/SV_3sFMurcRMRwKxvM)\n\n##### **Step 2: Prepare your submission \\- see Submission Guidelines below**\n\n##### **Step 3: Submit your samples in\\-person in** **the refrigerated dropbox on the main floor of the Pharmaceutical Sciences building \\(contact us for details\\)****, by campus mail, or by courier to:**\n\n**Sequencing and Bioinformatics Consortium**  \nUniversity of British Columbia  \nRoom 3124 \\- PharmSci Building  \n2405 Wesbrook Mall  \nVancouver, BC V6T 1Z3\n\n##### Submission Deadlines: \n\n-   9:00 am for SBC\\_Core\\-Prepared samples\n-   2:00 pm for all other sample types\n\n### Submission Guidelines\n\n***Following these guidelines will ensure that your samples are processed without delay\\.*** **Incorrectly labelled samples will be returned**\n\n#### **Preparing Your Order**\n\n-   DNA / primer amounts vary based on your sample and order type \\(see below\\)\n-   Tube labelling:\n    -   **Orders ≤ 24 samples:** Submit in 8\\-well PCR tubes\\. Label the strips on one side only, number the tubes and not the lids with the numbers 1\\-24 to correspond with the information provided in your submission form\\. No other labelling should be visible\n    -   **Orders &gt; 24 samples:** Submit in 96\\-well PCR plate, filling by column not by row\\. If you submit more than one plate, write the plate number \\(1, 2, and so on, as in the Plate column of your sample list\\) on the side of each plate\\. No other labelling should be visible\n    -   Note: We can provide you with strips or plates if needed, please contact us at [sanger\\.submissions@ubc\\.ca](mailto:sanger.submissions@ubc.ca) for details\\.\n-   Place your prepared samples in a ziploc bag, labelled **only** with your order number\\. Include your samples with no parafilm or extra tubes\n\n#### **DNA / Primer amounts** \n\n-   The SBC offers four service levels for Sanger sequencing, each with its own submission guidelines:\n\n[sanger\\_\\_service\\_levels\\.jpg](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/sanger__service_levels.jpg?itok=4zk87fIt)\n\n### A: SBC\\_Core\\-Prepared\n\n###### Template and primer are submitted separately\\. Our staff will prepare the reaction and add sequencing chemistry, perform cycling, post\\-reaction clean\\-up, and electrophoreses\\.\n\n**Template Submission Requirements:**\n\n-   Submit a minimum of **10 µL** of DNA sample\n-   Template concentrations must be measured **accurately\\***\n-   Multiple reactions using the same DNA template must be submitted as **separate** reactions \\(i\\.e\\. one 10 µl aliquot per reaction\\)\n\n**Custom Primer Submission Requirements:**\n\n-   Submit **5 µL** of custom primer at **5 pmol/µL** per reaction\n-   All primers must be submitted in 1\\.5 mL Eppendorf tubes\n-   All tubes must be **clearly** labelled with the primer name on the lid\n\n\\*Please note that the required concentrations listed are based on UV absorbance / nanodrop and not fluorometric quantification\\. See also “How should I quantify my DNA prior to submission?” in our FAQ section: [https://sequencing\\.ubc\\.ca/our\\-services\\-equipment/sanger\\-sequencing/sanger\\-faq](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq)\n\n|  |  |  |  |  |\n| --- | --- | --- | --- | --- |\n| **Standard Templates** | **Minimum Quantity Required** **\\(per reaction\\)** | **MInimum Quantity Required** **\\(per submission\\)** | **Concentration** | **Volume** |\n| plasmid DNA | 200 ng | 400 ng | 40 \\- 250 ng/µL | &gt;10 µL per reaction |\n| purified PCR product \\(100 \\- 300 bp\\) | 5 ng | 10 ng | 1 \\- 20 ng/µL | &gt;10 µL per reaction |\n| purified PCR product \\(301 \\- 1,000 bp\\) | 15 ng | 30 ng | 3 \\- 40 ng/µL | &gt;10 µL per reaction |\n| purified PCR product \\(over 1,000 bp\\) | 50 ng | 100 ng | 10 \\- 200 ng/µL | &gt;10 µL per reaction |\n|  |  |  |  |  |\n| **Other Templates** |  |  |  |  |\n| cosmid/fosmid/BAC \\(over 20 kbp\\) | 600 ng | 1200 ng | 500 \\- 800 ng/µL | &gt;10 µL per reaction |\n|  |  |  |  |  |\n| **Custom primer, if required\\*** |  |  |  |  |\n| primer, submitted separately from template |  |  | 5 pmol/µL | &gt;5 µL per reaction |\n|  |  |  |  |  |\n\n\\*only required if a standard sequencing primer is not specified\n\nPlease read important information on [template/primer considerations](https://sequencing.ubc.ca/node/1445#templateprimer) below\\.\n\n### B: User\\-Prepared, Pre\\-Mixed\n\n###### Template and primer are submitted pre\\-mixed with water\\. Our staff add sequencing chemistry, perform cycling, post\\-reaction clean\\-up, and electrophoreses\\.\n\n-   We require **14 µL of sample**, containing template and primer at the amounts specified in the table below, mixed with water as needed\\.\n-   It is **critical that the concentrations are measured carefully\\***\n    -   Please note that the required concentrations listed are based on UV absorbance / nanodrop and not fluorometric quantification\\. See also “How should I quantify my DNA prior to submission?” in our FAQ section: [https://sequencing\\.ubc\\.ca/our\\-services\\-equipment/sanger\\-sequencing/sanger\\-faq](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq)\n\n|  |  |  |\n| --- | --- | --- |\n| **Standard Template** | **Final Amount Required** | **Total volume** |\n| Plasmid DNA | 400 ng | 14 µL |\n| purified PCR product \\(100 \\- 300 bp\\) | 10 ng | 14 µL |\n| purified PCR product \\(301 \\- 1,000 bp\\) | 30 ng | 14 µL |\n| purified PCR product \\(over 1,000 bp\\) | 100 ng | 14 µL |\n| primer | 10 pmol | included in above |\n|  |  |  |\n| **Other Templates** |  |  |\n| cosmid/fosmid/BAC \\(over 20 kbp\\) | 1200 ng | 14 µL |\n| primer | 10 pmol | included in above |\n|  |  |  |\n\nPlease read important information on [template/primer considerations](https://sequencing.ubc.ca/node/1445#templateprimer) below\\.\n\n### C: User\\-Prepared, SBC\\_Core\\-Cleaned\n\n###### User performs the cycle sequencing with [ABI Big Dye 3\\.1 Cycle Sequencing kit](https://assets.thermofisher.com/TFS-Assets/LSG/manuals/cms_081527.pdf), and submits cycled product for post\\-reaction cleaning, injection, and electrophoretic separation\\.\n\n-   We require a minimum of **12 µL of cycled material**\n\nPlease read important information on [template/primer considerations](https://sequencing.ubc.ca/node/1445#templateprimer) below\\.\n\n### D: User\\-Prepared, User\\-Cleaned\n\n###### User performs the cycle sequencing and post\\-reaction clean\\-up, and submits samples for injection and electrophoretic separation\\.\n\n-   We require **14 µL of sample** resuspended in water \\(not formamide\\)\n\nPlease read important information on [template/primer considerations](https://sequencing.ubc.ca/node/1445#templateprimer) below\\.\n\n### Protocol: Standard Sequencing \\(Plasmid, PCR Product\\)\n\n##### **Reaction Set\\-up:**\n\n**Plasmid DNA** \n\n|  |  |\n| --- | --- |\n| Template | 200 ng |\n| Primer | 5 pmol |\n| BigDye® dilution mix | 3  µL |\n| dH\\[subscript: 2\\]O to final volume: | 10 µL |\n\n**PCR Product \\(choose product length\\)**\n\n|  |  |\n| --- | --- |\n| Template \\(100\\-300bp\\) | 5 ng |\n|          OR \\(301\\-1000bp\\) | 15 ng |\n|          OR \\(over 1000bp\\) | 50 ng |\n| Primer | 5 pmol |\n| BigDye® dilution mix | 3 µL |\n| dH\\[subscript: 2\\]O to final volume: | 10 µL |\n\nBigDye® dilution mix can be purchased from SBC \\([please see services and pricing](https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/services-and-pricing)\\)\n\n##### **Cycling Protocol:**\n\n-   ramp rate \\= 1°C/sec\n\n- **Row 1**\n\n  - **Cell 1:**\n  \n    hot start\n  \n  - **Cell 2:**\n  \n    96°C\n  \n  - **Cell 3:**\n  \n    1 min\n\n- **Row 2**\n\n  - **Cell 1 (colspan 1):**\n  \n    25x\n  \n  - **Cell 2:**\n  \n    96°C\n    \n    50°C\n    \n    60°C\n  \n  - **Cell 3:**\n  \n    10 sec\n    \n    5 sec\n    \n    4 min\n\n- **Row 3**\n\n  - **Cell 1:**\n  \n    hold\n  \n  - **Cell 2:**\n  \n    4°C\n  \n  - **Cell 3:**\n  \n    (empty)\n\n#### **Template and Primer Requirements**\n\n-   Important: Templates and primers must be resuspended in molecular biology grade water or 10 mM Tris pH 7\\-8 with *no EDTA*, as EDTA will interfere with the ion concentration in the sequencing reaction\\.\n\n##### Template Considerations\n\nOf primary importance to the success of DNA sequencing reactions is the quality and quantity of sample provided\\. SBC cannot be held responsible for failures in sequencing which are related to poor preparation of the DNA template used, or failure to follow recommended guidelines\\.\n\n-   Contaminated template will give high background noise and poor, or no, sequence information\n-   Many of the commercially\\-available extraction and purification kits \\(eg\\. Qiagen, Promega, Wizard Plus, Sigma\\) are recommended\n-   It is ***critical that the concentrations are measured carefully with UV absorbance / Nanodrop quantification \\(not fluorometric\\),*** as incorrect quantitation \\(whether higher or lower\\) will result in poor sequencing results\\.\n-   Modified conditions are available for “difficult” templates \\(GC\\-rich, poly\\-T\\)\n\n##### Primer Considerations\n\nRecommendations when designing custom sequencing primers:\n\n-   Tm between 55°C and 60°C\n-   Formula: ºC \\= 4\\(G\\+C\\) \\+ 2\\(A\\+T\\)\n-   “G” or “C” at 3’end\n-   Avoid primers with runs of 3 or more of the same base\n-   Use primer design software to avoid primers with hairpin or dimer characteristics\n\n[Standard Sequencing Primers](https://sequencing.ubc.ca/node/1443#primers) available at SBC",
+    "content_sha256": "9b73c5e86e59e812186ee389b27f220656ef4106858b98eac85dcc0202090bfc",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-17T23:34:16+00:00",
+    "retrieved_at": "2026-12-05T16:03:02.186Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sample submission form",
+        "url": "https://ubc.yul1.qualtrics.com/jfe/form/SV_3sFMurcRMRwKxvM"
+      },
+      {
+        "text": "sanger.submissions@ubc.ca",
+        "url": "mailto:sanger.submissions@ubc.ca"
+      },
+      {
+        "text": "sanger__service_levels.jpg",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/sanger__service_levels.jpg?itok=4zk87fIt"
+      },
+      {
+        "text": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq"
+      },
+      {
+        "text": "template/primer considerations",
+        "url": "https://sequencing.ubc.ca/node/1445#templateprimer"
+      },
+      {
+        "text": "ABI Big Dye 3.1 Cycle Sequencing kit",
+        "url": "https://assets.thermofisher.com/TFS-Assets/LSG/manuals/cms_081527.pdf"
+      },
+      {
+        "text": "please see services and pricing",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/services-and-pricing"
+      },
+      {
+        "text": "Standard Sequencing Primers",
+        "url": "https://sequencing.ubc.ca/node/1443#primers"
+      }
+    ],
+    "warnings": [
+      "A headerless table receives an empty Markdown header; all source rows remain data rows.",
+      "A complex table is represented as row/cell lists; merged-cell spans are labelled."
+    ],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/2f0997169f52af84a714dc00a8d980f7a626c5d3600767c7af78a363367f3a5b.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:bdd1431473b79f435362e571",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/training-support/workshop-training-recordings",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Workshop & Training Recordings",
+    "content_markdown": "View the recordings from past workshops and training from the list below\\.",
+    "content_sha256": "b5543371d94214b06da2377c770609c95aee495f48aab22462ab09555117f994",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-06-16T11:55:36-07:00",
+    "retrieved_at": "2026-12-05T16:03:02.589Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/6e8de2350bb8a70e6dcb366ecd5541bc826d3f7f13da26c9e2628ede036ff97d.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:c1a660f0-eb51-472c-9743-baf70851de9f",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/genotyping/submitting-samples",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/c1a660f0-eb51-472c-9743-baf70851de9f",
+    "upstream_id": "c1a660f0-eb51-472c-9743-baf70851de9f",
+    "title": "SUBMITTING SAMPLES",
+    "content_markdown": "Samples can be submitted for genotyping using the following process and guidelines:\n\n### Process\n\n## **1**\n\n**Enter your order request online [using dnaLIMS](https://dnalims.sequencing.ubc.ca/dnalims.html)**\n\nChoose the correct [filter set](https://sequencing.ubc.ca/our-services-equipment/genotyping/submitting-samples#filter) based on the appropriate [size standard](https://sequencing.ubc.ca/our-services-equipment/genotyping/submitting-samples#size) and include the requested size standard in the Comments section\\.\n\nPlease contact us to ensure we have the required size standard in stock\n\n## **2**\n\n**Submit samples with a printed copy of your request form**\n\n-   A minimum of 5µl labeled PCR products are submitted \\(8\\-strip tubes or 96\\-well plate \\- see the [orientation grid](https://sequencing.ubc.ca/our-services-equipment/genotyping/submitting-samples#orientation)\\)\n-   Please contact us to discuss processing requirements for 384\\-well plates\n\n## **3**\n\n**Drop off in\\-person, by campus mail, or by courier to:**\n\n**Sequencing and Bioinformatics Consortium**  \nUniversity of British Columbia  \nRoom 3124 \\- PharmSci Building  \n2405 Wesbrook Mall  \nVancouver, BC V6T 1Z3  \n  \nSamples can be dropped off at any time in the refrigerated dropbox on the main floor of the Pharmaceutical Sciences Building\\. Contact us for more information\\.  \n\n---\n\n### Size Standards\n\nAn appropriate size standard is chosen based on the expected fragment sizes for the project, and it is imperative that the same size standard be used for the duration of that project\\. Based on the Local Southern Size\\-Calling Method, there must be two size standard peaks smaller than the shortest fragment, and two size standard peaks larger than the longest fragment\\.\n\nLocal Southern Size\\-calling Method\n\n-   A curve is created by using three standard points \\(two points below and one point above the fragment\\), then a fragment size is determined\\.\n-   Another curve is created by looking at an additional set of three points \\(one point below and two points above the fragment\\), then another value is assigned\n-   The two size values are averaged to determine the unknown fragment l\n\nThe fluorophore label on the size standard determines the level of multiplexing available\\. The ROX™ size standards can accomodate sample fragments labeled with up to three different fluorophores, whereas the LIZ™ size standards permit multiplexing with four different fluorophores\\.\n\nSBC maintains stocks of the following size standards:\n\n#### 4\\-COLOUR FLUORESCENCE – each DNA fragment labeled with ROX™ Fluorophore\n\n### GeneScan™ 400HD ROX™ Size Standard \\(High Density\\)\n\nDesigned for sizing DNA fragments in the **50\\-400 nucleotides** range\n\nProvides 21 labeled fragments of:\n\n50, 60, 90, 100, 120, 150, 160, 180, 190, 200, 220, 240, 260, 280, 290, 300, 320, 340, 360, 380 and 400 nucleotides\n\n### GeneScan™ 500 ROX™ Size Standard\n\nDesigned for sizing DNA fragments in the **35\\-500 nucleotides** range\n\nProvides 16 single\\-stranded labeled fragments of:\n\n35, 50, 75, 100, 139, 150, 160, 200, 250, 300, 340, 350, 400, 450, 490 and 500 nucleotides\n\n#### 5\\-COLOUR FLUORESCENCE – each DNA fragment labeled with LIZ® Fluorophore\n\n### GeneScan™ 120 LIZ® Size Standard\n\nDesigned for sizing DNA fragments in the **15\\-120 nucleotides** range\n\nProvides 9 single\\-stranded labeled fragments of:\n\n15, 20, 25, 35, 50, 62, 80, 110 and 120 nucleotides\\.\n\nThe sizing curve generated from these short fragments makes this size standard ideal for use with the ABI Prism SNaPshot® Multiplex Kit, as well as other short fragment analysis applications\\.\n\n### GeneScan™ 500 LIZ® Size Standard\n\nDesigned for sizing DNA fragments in the **35\\-500 nucleotides** range\n\nProvides 16 single\\-stranded labeled fragments of:\n\n35, 50, 75, 100, 139, 150, 160, 200, 250, 300, 340, 350, 400, 450, 490 and 500 nucleotides\n\n### GeneScan™ 600 LIZ® Size Standard \\(High Density\\)\n\nDesigned for sizing DNA fragments in the **20\\-600 nucleotides** range\n\nProvides 36 single\\-stranded labeled fragments of:\n\n20, 40, 60, 80, 100, 114, 120, 140, 160, 180, 200, 214, 220, 240, 250, 260, 280, 300, 314, 320, 340, 360, 380, 400, 414, 420, 440, 460, 480, 500, 514, 520, 540, 560, 580 and 600 nucleotides\n\n### GeneScan™ 1200 LIZ® Size Standard \\(High Density\\)\n\nDesigned for sizing DNA fragments in the **20\\-1200 nucleotides** range\n\nProvides 68 single\\-stranded labeled fragments of:\n\n20, 30, 40, 60, 80, 100, 114, 120, 140, 160, 180, 200, 214, 220, 240, 250, 260, 280, 300, 314, 320, 340, 360, 380, 400, 414, 420, 440, 460, 480, 500, 514, 520, 540, 560, 580, 600, 614, 620, 640, 660, 680, 700, 714, 720, 740, 760, 780, 800, 820, 840, 850, 860, 880, 900, 920, 940, 960, 980, 1000, 1020, 1040, 1060, 1080, 1100, 1120, 1160, 1200 nucleotides\n\n---\n\n### Filter Sets  \n \n\n[Genotyping\\-Filter\\-Sets\\.png](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/Genotyping-Filter-Sets.png?itok=D-yVnwIq)\n\n---\n\n### Orientation Grid\n\n[96\\-well\\-plate\\.PNG](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/96-well-plate.PNG?itok=pbkzgPTq)\n\n[96\\-well\\-plate\\-orientation\\.png](https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/96-well-plate-orientation.png?itok=vmrZWWvV)",
+    "content_sha256": "bc279f0689485f25ee719e94d97f43c550a920edc390b35477a2d53a0b9b33c8",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-10-26T21:45:43+00:00",
+    "retrieved_at": "2026-12-05T16:03:00.104Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "using dnaLIMS",
+        "url": "https://dnalims.sequencing.ubc.ca/dnalims.html"
+      },
+      {
+        "text": "filter set",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/genotyping/submitting-samples#filter"
+      },
+      {
+        "text": "size standard",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/genotyping/submitting-samples#size"
+      },
+      {
+        "text": "orientation grid",
+        "url": "https://sequencing.ubc.ca/our-services-equipment/genotyping/submitting-samples#orientation"
+      },
+      {
+        "text": "Genotyping-Filter-Sets.png",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/Genotyping-Filter-Sets.png?itok=D-yVnwIq"
+      },
+      {
+        "text": "96-well-plate.PNG",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/96-well-plate.PNG?itok=pbkzgPTq"
+      },
+      {
+        "text": "96-well-plate-orientation.png",
+        "url": "https://sequencing.ubc.ca/sites/default/files/styles/max_325x325/public/images/96-well-plate-orientation.png?itok=vmrZWWvV"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/ef95b91e281169714e3ea3ed7a548c482553e574e9a94cbed863704428647f85.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:c6ad8c6d-5be0-4470-b97c-bcb2931c27df",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/c6ad8c6d-5be0-4470-b97c-bcb2931c27df",
+    "upstream_id": "c6ad8c6d-5be0-4470-b97c-bcb2931c27df",
+    "title": "OUR SERVICES + EQUIPMENT",
+    "content_markdown": "Our sequencing and bioinformatics consortium allows researchers to access services, equipment, consultation and training in the following areas: \n\n### Next\\-generation Sequencing\n\nAlso known as high\\-throughput sequencing, this allows the rapid and cost\\-effective sequencing of DNA and RNA\\.\n\n[Read More](https://sequencing.ubc.ca/node/1419)\n\n### Sanger Sequencing\n\nA valuable and widely\\-used process delivering highly\\-accurate results, Sanger Sequencing is often used for smaller\\-scale projects, for validating next\\-generation sequencing results, and for its long\\-read capabilities\\.\n\n[Read More](https://sequencing.ubc.ca/node/1423)\n\n### Genotyping\n\nAutomated fragment sizing of multi\\-colour fluorescent PCR products is utilized for determing genetic variation\\.\n\n[Read More](https://sequencing.ubc.ca/node/1449)\n\n### Bioinformatics Consultation\n\nOur team can consult on analysis and additional services to support your project\\.\n\n[Read More](https://sequencing.ubc.ca/node/1425)",
+    "content_sha256": "ee8b65d3a8e137f96a85b77121c9b348f302f742b7c025ce6c8ae8f9f70cef1e",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2024-09-06T15:41:31+00:00",
+    "retrieved_at": "2026-12-05T16:02:59.287Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Read More",
+        "url": "https://sequencing.ubc.ca/node/1419"
+      },
+      {
+        "text": "Read More",
+        "url": "https://sequencing.ubc.ca/node/1423"
+      },
+      {
+        "text": "Read More",
+        "url": "https://sequencing.ubc.ca/node/1449"
+      },
+      {
+        "text": "Read More",
+        "url": "https://sequencing.ubc.ca/node/1425"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/4f8194274572a36d159d1fe3e8c5d8f373c7c8bf7f34a46fedc2fd3b6e2b1856.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:cd9e2f0eed528acb26b9de4f",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/announcement/sequencing-bioinformatics-consortium-launched",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Sequencing + Bioinformatics Consortium Launched",
+    "content_markdown": "The SBC brings together the services and expertise previously offered by the UBC Sequencing Centre, the Biodiversity Research Centre NextGen Sequencing Facility, and the NAPS Unit\\.",
+    "content_sha256": "4b22192196f2c9d2f6aa05e1a2e8f6a235e9f526d0e194ab9d48f19a9925551c",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-06-15T14:32:04-07:00",
+    "retrieved_at": "2026-12-05T16:02:55.206Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/39cb1597c141a77ed55a4310dfbd33b942719a8848db4ea2f211bd6bfc803ffd.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:ceaa4f1539e96206a49615ca",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/announcement/enquiry-form",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "ENQUIRY FORM",
+    "content_markdown": "Posted on October 11, 2016",
+    "content_sha256": "affb9a4d48dc5cd8fdd9ebbe5affeca57784596f05da30f0a61ba87688196416",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2023-06-15T14:32:04-07:00",
+    "retrieved_at": "2026-12-05T16:02:55.010Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [
+      "Removed executable markup, form controls, or event attributes."
+    ],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/f06df2aa1f7dbbec5e4a774a4ee0710b277eebadc3e3317620c77f0f30c165c9.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:d1c9db399967908524403e41",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/node/1568",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "SBC offering Virtual Office Hours and limited processing for urgent and exempted projects",
+    "content_markdown": "As we look towards a phased resumption of on\\-campus research activities, we appreciate that many of you are actively planning your projects and experiments\\. \n\nWe are pleased to now offer virtual office hours to answer questions about sequencing methods, project planning or if you would like to understand mnore about UBC sequencing resources and how they can be integrated into your research\\. These virtual office hours provide direct online access to our technical experts\\. Office hours are individual, allowing for an in\\-depth discussion and specific responses to your questions\\. \n\nWe are also pleased to share that we are able to process a limited number of samples that are urgent and from exempted projects\\. Don’t hesitate to contact us at [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) for more information on our processing\\.\n\n[Register for a Virtual Office Hour](https://sequencing.ubc.ca/node/1489)",
+    "content_sha256": "128a2f9fb7f60abbee5749842a5971bcc55e53ed7ceee63452c9dd4d2ee72ab7",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2020-06-10T12:21:17-07:00",
+    "retrieved_at": "2026-12-05T16:02:58.782Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      },
+      {
+        "text": "Register for a Virtual Office Hour",
+        "url": "https://sequencing.ubc.ca/node/1489"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/97cd04af716c17a4f85dc273011d15a2ad5229909ef9ae8c6a367e8762c75b95.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:d678f9de5210b395f4da67ff",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/node/1574",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Enhancing our Sanger Services",
+    "content_markdown": "We are happy to announce a number of improvements to our Sanger sequencing services\\.\n\n#### **Secure on\\-campus sample submission**\n\nWe now have a secure refrigerated drop\\-box on the main floor of the Pharmaceutical Sciences building\\.  The box is located inside the Agronomy Road \\(Plaza\\) entrance, to the left of the stairs to the mezzanine\\.  \n\n#### **Updated processing and result deadlines**\n\nWe are now processing Sanger samples five days per week\\.\n\nSubmit your pre\\-mixed samples by 2pm using our new drop\\-box and receive your data within 1\\-3 business days\\. This new time is applicable to pre\\-mixed, and user\\-prepared samples only\\. \n\nThe deadline for submitting core\\-prepared samples is 9:00am, with results available within 2\\-5 business days\n\n#### **Sanger Resources**\n\nWe have created an [FAQ section](https://sequencing.ubc.ca/node/1494) on our website explaining how Sanger works and troubleshooting tips\\.",
+    "content_sha256": "fe81353ed45f7b3e038b415ca38427a39ed2eac09e981e5455cb53df291ff1ae",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-04-01T19:41:20-07:00",
+    "retrieved_at": "2026-12-05T16:02:59.078Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "FAQ section",
+        "url": "https://sequencing.ubc.ca/node/1494"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/79eb226d81b115ec83dcd9a02af66e265609b9fd0a026c70c27bc58c91110c37.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:dc84e80d-a43d-4022-9e3e-fc479d761218",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/lsi-sanger-dropbox-submission",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/dc84e80d-a43d-4022-9e3e-fc479d761218",
+    "upstream_id": "dc84e80d-a43d-4022-9e3e-fc479d761218",
+    "title": "LSI Sanger Dropbox Submission",
+    "content_markdown": "The new SBC dropbox in LSI stores for easy submission of Sanger sequencing samples\\. \n\n## Submit your pre\\-mixed samples by 12:45 pm and receive your data the next business day\\.  \n\n### Submit your samples in four easy steps:  \n\n1.  Prepare your premixed samples: mix your template and desired primer following the submission guidelines below\\.\n2.  Log into [dnaLIMS](https://dnalims.sequencing.ubc.ca/) and enter your order selecting the *User\\-Prepared Pre\\-Mixed Service\\.*\n3.  Print out your order and put it in a bag along with your samples\\.\n4.  Drop in our new LSI drop\\-box by 12:45 pm and expect your data the next business day\\.\n\nSubmit template and primers premixed with water according to the table:\n\n| Standard Template | Final Amount Required | Total Volume |\n| --- | --- | --- |\n| Plasmid DNA | 400ng | 14 µl |\n| purified PCR product \\(100 \\- 300 bp\\) | 10 ng | 14 µl |\n| purified PCR product \\(301 \\- 1,000 bp\\) | 30 ng | 14 µl |\n| purified PCR product \\(over 1,000 bp\\) | 100 ng | 14 µl |\n| primer | 10 pmol | included in above |\n\nSee full details on preparing samples, template and primer requirements in our [submission guidelines](https://sequencing.ubc.ca/node/1445)\\.\n\n**Full Service: SBC Core\\-Prepared**: Submit your template and primers separately, as described below, and we do everything else\\.   \nFull service samples will be processed the next business day\\.  For same\\-day processing, submit your samples by 9:30 am in the submission fridge in the Pharmaceutical Sciences Building \\(across the Agronomy Road\\)\\.\n\n| Standard Template | Concentration | Volume |\n| --- | --- | --- |\n| plasmid DNA | 40 \\- 250 ng/µl | &gt;10 µl per reaction |\n| purified PCR product \\(100 \\- 300 bp\\) | 2 \\- 20 ng/µl | &gt;10 µl per reaction |\n| purified PCR product \\(301 \\- 1,000 bp\\) | 3 \\- 40 ng/µl | &gt;10 µl per reaction |\n| purified PCR product \\(over 1,000 bp\\) | 20 \\- 200 ng/µl | &gt;10 µl per reaction |\n| custom primer, if required |  |  |\n| primer, submitted separately from template | 5 pmol/µl | &gt;5 µl per reaction |\n\n**User\\-prepared, User\\-cleaned:** Submit your cycled and cleaned reaction for electrophoresis\\. Refer to our guidelines for more informaiton\n\nCheck out our [**Illumina Sequencing Services**](https://sequencing.ubc.ca/sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/services-pricing)\\!\\!  Discover more about our library preparation and sequencing services\\.",
+    "content_sha256": "d2c6b6974cc7edbd67dfe977508438fe316055604c239564aebe29b94069c0b7",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2022-10-27T00:56:24+00:00",
+    "retrieved_at": "2026-12-05T16:02:56.561Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "dnaLIMS",
+        "url": "https://dnalims.sequencing.ubc.ca/"
+      },
+      {
+        "text": "submission guidelines",
+        "url": "https://sequencing.ubc.ca/node/1445"
+      },
+      {
+        "text": "Illumina Sequencing Services",
+        "url": "https://sequencing.ubc.ca/sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/services-pricing"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/dd2eb8c6f83bdf0e9f5a75a00980088c970f18ed20cc96379610780e38267735.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:e61f6a4e-7148-4a8a-a7a1-be4cb7fe43e0",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/virtual-office-hours",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/e61f6a4e-7148-4a8a-a7a1-be4cb7fe43e0",
+    "upstream_id": "e61f6a4e-7148-4a8a-a7a1-be4cb7fe43e0",
+    "title": "Virtual Office Hours",
+    "content_markdown": "We appreciate that many of you are actively planning your projects and experiments and we are happy to offer virtual office hours to address your questions and enquiries\\.\n\nIf you have questions about sequencing methods, if you need assistance with sequencing project planning, or you would just like to understand more about UBC sequencing resources and how they can be integrated into your research, the SBC staff are available to help\\.\n\nOur virtual office hours provide direct online access to our technical experts\\.  Office hours are individual, allowing for an in\\-depth discussion and specific responses to your questions\\.\n\nPlease email us at [sequencing\\.centre@ubc\\.ca](mailto:sequencing.centre@ubc.ca) with your inquiry and availability and an SBC expert will follow up to schedule a Zoom meeting\\.",
+    "content_sha256": "c682a91c44348382a0bb50a71a43c041b109b66dc3aaea48c5de3986ae131011",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-04-02T02:44:51+00:00",
+    "retrieved_at": "2026-12-05T16:03:02.987Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "sequencing.centre@ubc.ca",
+        "url": "mailto:sequencing.centre@ubc.ca"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/f3d7f0693d1f8378fbc9431d600d0d132f892d1a62c1adc49aed8bbc4b2552f5.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:f127da39-ea8b-4a63-97b5-66ea32c945ea",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/about-consortium/our-partners",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/f127da39-ea8b-4a63-97b5-66ea32c945ea",
+    "upstream_id": "f127da39-ea8b-4a63-97b5-66ea32c945ea",
+    "title": "OUR PARTNERS",
+    "content_markdown": "The SBC involves multiple partners across the UBC campus and externally\\.\n\nOur technology partners include:\n\n-   [Illumina](https://www.illumina.com/)\n-   [Thermo Fisher / Life Technologies](https://www.thermofisher.com/)",
+    "content_sha256": "9df04382a998d95c890f7e2419674cd230accc43c5edde74e2def9c719cc03e4",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-04-02T17:45:36+00:00",
+    "retrieved_at": "2026-12-05T16:02:54.384Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Illumina",
+        "url": "https://www.illumina.com/"
+      },
+      {
+        "text": "Thermo Fisher / Life Technologies",
+        "url": "https://www.thermofisher.com/"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/89b4e4fac0cb9be88f3aefac30d37e7482940de62cc35488aa964c203d7060a5.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:f7fdab32a41f8aecff613577",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/intake-form-test",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Intake form test",
+    "content_markdown": "Posted on November 5, 2026",
+    "content_sha256": "c0ad3cae89919164434636ed6b19675c73801e4ca4895880843fbd5143394ad0",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-11-05T14:58:19-07:00",
+    "retrieved_at": "2026-12-05T16:02:56.468Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/cc2cb07b4367844c200a11c1f1abd4bd58cdac28daf2d50d52fcd45a040182e8.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:fd7b7656-73b1-4c7b-a6e9-dc8e3186c23f",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/equipment",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/fd7b7656-73b1-4c7b-a6e9-dc8e3186c23f",
+    "upstream_id": "fd7b7656-73b1-4c7b-a6e9-dc8e3186c23f",
+    "title": "EQUIPMENT",
+    "content_markdown": "We provide access to a range of next\\-generation sequencing equipment\\.\n\nTo take advantage of our equipment, please enquire about our [library preparation](https://sequencing.ubc.ca/node/1457#prep) and [sequencing services](https://sequencing.ubc.ca/node/1457#sequencing), or [contact us](https://sequencing.ubc.ca/node/1399) about engaging in a research collaboration\\.\n\n---\n\n[Image](https://sequencing.ubc.ca/sites/default/files/inline-images/miseq-i100-perspective-view.png)\n\n#### MiSeq i100\n\nThe MiSeq i100 delivers a rapid sample\\-to\\-data workflow, generating high\\-quality sequencing data in just hours\\. With support for read lengths of up to 2 × 500 bp, this compact benchtop sequencer is ideal for focused applications such as microbial genomics and amplicon sequencing — providing fast and reliable results\\.\n\n[Full specifications](https://www.illumina.com/systems/sequencing-platforms/miseq-i100/specifications.html)\n\n---\n\n[ns2000\\_final](https://sequencing.ubc.ca/sites/default/files/inline-images/system-nextseq-1000-2000.png)\n\n#### NextSeq2000\n\nThe NextSeq2000 delivers the power of high\\-throughput sequencing with the speed, simplicity, and affordability of a desktop NGS system\\. The fast, integrated, sample\\-to\\-results workflow enables many sequencing applications—including transcriptomes, exomes, and targeted panels—in a single run\\.\n\n[Full specifications](https://www.illumina.com/systems/sequencing-platforms/nextseq-1000-2000/specifications.html)\n\n---",
+    "content_sha256": "37a2ab0f0c0f34ab5fbcce1298778f04f695f62601a8c4eb7b48bf16559f68a9",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2026-04-22T22:06:33+00:00",
+    "retrieved_at": "2026-12-05T16:03:00.507Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "library preparation",
+        "url": "https://sequencing.ubc.ca/node/1457#prep"
+      },
+      {
+        "text": "sequencing services",
+        "url": "https://sequencing.ubc.ca/node/1457#sequencing"
+      },
+      {
+        "text": "contact us",
+        "url": "https://sequencing.ubc.ca/node/1399"
+      },
+      {
+        "text": "Image",
+        "url": "https://sequencing.ubc.ca/sites/default/files/inline-images/miseq-i100-perspective-view.png"
+      },
+      {
+        "text": "Full specifications",
+        "url": "https://www.illumina.com/systems/sequencing-platforms/miseq-i100/specifications.html"
+      },
+      {
+        "text": "ns2000_final",
+        "url": "https://sequencing.ubc.ca/sites/default/files/inline-images/system-nextseq-1000-2000.png"
+      },
+      {
+        "text": "Full specifications",
+        "url": "https://www.illumina.com/systems/sequencing-platforms/nextseq-1000-2000/specifications.html"
+      }
+    ],
+    "warnings": [
+      "An image has no text alternative; any instructions or data within it are not transcribed or OCR-extracted."
+    ],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/f471559fe4dc96786a03114562b6b13d2c5fd1247cced3addac6b4fbfd9c94a2.md"
+  },
+  {
+    "id": "prose:sequencing.ubc.ca:fea84886-a2b4-40ea-bd6c-653f79be3f67",
+    "category": "prose",
+    "subcategory": "sequencing.ubc.ca",
+    "source_id": "sequencing.ubc.ca",
+    "source_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing",
+    "api_url": "https://sequencing.ubc.ca/jsonapi/node/ubc_page/fea84886-a2b4-40ea-bd6c-653f79be3f67",
+    "upstream_id": "fea84886-a2b4-40ea-bd6c-653f79be3f67",
+    "title": "SANGER SEQUENCING",
+    "content_markdown": "Sanger Sequencing remains a valuable and widely used process delivering highly accurate results\\.\n\nSanger sequencing is often used for smaller\\-scale projects, for validating next\\-generation sequencing results, and for its long\\-read capabilities\\.\n\nSBC provides automated DNA sequencing utilizing [Applied Biosystems instrumentation and chemistries](https://sequencing.ubc.ca/node/1443)\\.\n\n[Services and Pricing](https://sequencing.ubc.ca/node/1459) \n\n[Instrumentation \\+ Chemistries](https://sequencing.ubc.ca/node/1443) \n\n[Submission Guidelines](https://sequencing.ubc.ca/node/1445)  \n   \n[Retrieving Data](https://sequencing.ubc.ca/node/1447) \n\n[FAQs](https://sequencing.ubc.ca/node/1494)",
+    "content_sha256": "be36d5e533167988b19dca72310ba2cfff7c40c14893465ab3b6ee147aaf19e6",
+    "campus": "vancouver",
+    "audience": "public_institutional",
+    "source_modified_at": "2025-02-03T21:15:54+00:00",
+    "retrieved_at": "2026-12-05T16:03:01.122Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Applied Biosystems instrumentation and chemistries",
+        "url": "https://sequencing.ubc.ca/node/1443"
+      },
+      {
+        "text": "Services and Pricing",
+        "url": "https://sequencing.ubc.ca/node/1459"
+      },
+      {
+        "text": "Instrumentation + Chemistries",
+        "url": "https://sequencing.ubc.ca/node/1443"
+      },
+      {
+        "text": "Submission Guidelines",
+        "url": "https://sequencing.ubc.ca/node/1445"
+      },
+      {
+        "text": "Retrieving Data",
+        "url": "https://sequencing.ubc.ca/node/1447"
+      },
+      {
+        "text": "FAQs",
+        "url": "https://sequencing.ubc.ca/node/1494"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/sequencing.ubc.ca/markdown/ec33e76abf38973d651d9f60d96a9b27d092364560d3943d1d890463a9052b92.md"
+  }
+]

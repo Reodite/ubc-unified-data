@@ -1,0 +1,3 @@
+A team of UBC and SFU researchers led by Dr\. Nadja Kunz was awarded DSI postdoctoral matching funds for their project that will examine the impacts of mining on the environment\. Specifically, the team will build advanced statistical models using newly available data sets to better understand how mining is influencing hydrological variability, wildfires, and other environmental disturbances in Canada\.
+
+Learn more about this project [here](https://dsi.ubc.ca/news/quantifying-cascade-effects-mining-terrestrial-and-aquatic-ecosystems-north-american-context)\.

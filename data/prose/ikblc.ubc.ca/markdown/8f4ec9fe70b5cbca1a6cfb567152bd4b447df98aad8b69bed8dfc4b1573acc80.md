@@ -1,0 +1,8 @@
+UBC researchers appointed by the Vancouver Organizing Committee for the 2010 Olympic and Paralympic Winter Games \(VANOC\) to provide third\-party data and analysis for the Olympic Games Impact \(OGI\) research project will be releasing their findings in a panel discussion at the Irving K\. Barber Learning Centre as part of a series of events from the [IKBLC Olympics 2010 Programming](http://www.ikebarberlearningcentre.ubc.ca/ps/Olympics2010_event.html)\.  The Olympic Games Impact \(OGI\) Study is an indicator\-based analysis of economic, environmental, and socio\-cultural impacts which aims to provide a sustainability assessment of the Olympic and Paralympic Games’ impacts on the host city, region, and country\.
+
+The University of British Columbia has been assigned to lead the OGI Study for the 2010 Winter Olympic and Paralympic Games, to be held in Vancouver and Whistler, B\.C\., Canada\. As a research program, the OGI IS interested in developing appropriate tools and methods for using the prescribed indicators to determine changes \(if any\) in the host city, region, and country, and investigate whether or not such changes can be attributed to the 2010 Winter Olympic and Paralympic Games\.   How sustainable are the 2010 Games in Vancouver, BC?   We’ll find out as [Rob Van Wynsberghe](http://www.robvanwynsberghe.ca/) and his team of OGI research experts reveal their findings\.
+
+**Irving K\. Barber Learning Centre – Lillooet Room \(301\)  
+January 23, 2010 – 4:00\-6:00pm**
+
+For more information: http://www\.ogi\-ubc\.ca/home\.asp

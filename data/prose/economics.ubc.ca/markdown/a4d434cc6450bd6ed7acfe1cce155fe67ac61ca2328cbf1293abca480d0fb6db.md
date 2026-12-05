@@ -1,0 +1,1 @@
+Firms play a critical role in mediating the effects of trade on the economy through the flow of goods and services\. The new detailed data on firms, products, and trade will allow us to ask important questions about firms engaged in trade and investment\.

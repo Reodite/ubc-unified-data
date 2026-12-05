@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://master-7rqtwti-ypmky5tj5dolw.ca-1.platformsh.site/",
+    "discovered_by": [
+      "https://sba.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://sba.ubc.ca/",
+    "discovered_by": [
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:sba.ubc.ca:b0d4d44a3427142d3bfcc494",
+    "resolved_url": "https://sba.ubc.ca/"
+  }
+]
