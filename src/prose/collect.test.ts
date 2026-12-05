@@ -161,4 +161,37 @@ describe("exhaustive article collection", () => {
     expect(result.inventory.find((entry) => entry.url.endsWith("broken"))?.status).toBe("no_prose");
     expect(result.inventory.find((entry) => entry.url.endsWith("good"))?.status).toBe("collected");
   });
+
+  it("records a moved host without fetching the replacement site twice", async () => {
+    let requested = 0;
+    const result = await collectLiveSource(
+      { ...source, retired: "Site relocated to https://canonical.ubc.ca/; content is collected under that host." },
+      client(() => {
+        requested++;
+        return page("Moved", "<p>Should not be fetched.</p>");
+      }),
+    );
+    expect(requested).toBe(0);
+    expect(result.articles).toEqual([]);
+    expect(result.discoveryErrors).toEqual([]);
+    expect(result.inventory.map((entry) => entry.status)).toEqual(["excluded"]);
+    expect(result.discoveryNotes[0]).toContain("relocated");
+  });
+
+  it("notes unpublished WordPress collections instead of failing discovery", async () => {
+    const auto: ProseSource = { ...source, key: "auto", strategy: "auto" };
+    const result = await collectLiveSource(
+      auto,
+      client((url) => {
+        if (url.pathname === "/sitemap.xml") return new Response(null, { status: 404 });
+        if (url.pathname === "/wp-json/wp/v2/types")
+          return new Response(JSON.stringify({ page: { rest_base: "pages", rest_namespace: "wp/v2" } }));
+        if (url.pathname === "/wp-json/wp/v2/pages") return new Response(null, { status: 401 });
+        if (url.pathname === "/jsonapi") return new Response(null, { status: 404 });
+        return new Response(null, { status: 404 });
+      }),
+    );
+    expect(result.discoveryErrors).toEqual([]);
+    expect(result.discoveryNotes.some((note) => note.includes("HTTP 401"))).toBe(true);
+  });
 });
