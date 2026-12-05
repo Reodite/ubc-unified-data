@@ -212,7 +212,7 @@ The courses in this Option will explore human structure and function responsible
 
   - **Cell 1:**
   
-    Select 7 from KIN\_V 311, 313, 316, 318, 320, 324, 330, 335, 411, 413, 415, 418, 419, 420, 422, 424, 432, 434, 435, 438
+    Select 7 from KIN\_V 310, 311, 313, 316, 318, 320, 324, 330, 335, 411, 413, 415, 418, 419, 420, 421, 422, 423, 424, 428, 432, 434, 435, 438
   
   - **Cell 2:**
   
@@ -269,4 +269,4 @@ The courses in this Option will explore human structure and function responsible
 Students in this Option must take a minimum of 36 credits in 300\- or 400\-level kinesiology courses including at least 21 credits from those listed below:
 
 -   Neuromechanics: KIN\_V 310, 311, 313, 316, 318, 411, 413, 415, 418, 419
--   Systems Biology, Exercise &amp; Health: KIN\_V 320, 324, 330, 335, 421, 422, 423, 424, 428, 432, 434, 435, 438
+-   Systems Biology, Exercise &amp; Health: KIN\_V 320, 324, 330, 335, 420, 421, 422, 423, 424, 428, 432, 434, 435, 438
