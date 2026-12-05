@@ -11,6 +11,22 @@ const SHORTCODE =
   /\[(?:\/?(?:vc_|et_pb_|fusion_|ubc_|titled_box|column|row|accordion|tab|display-posts)[\w-]*)(?:\s|\]|=)/i;
 const BOILERPLATE =
   "script,style,noscript,template,nav,[role=navigation],.breadcrumb,.breadcrumbs,.site-header,.site-footer,.navbar,.ubc7-back-to-top,.share-links,.social-share,.addtoany_share_save_container,svg[aria-hidden=true],#secondary-navigation,.region-help,#comments-template,#comments,#respond,.comments-area,.entry-meta,.entry-utility,.byline,.entry-byline,.entry-date,.read-more,#primary.sidebar,#primary-secondary.sidebar,#secondary.sidebar";
+const INTERSTITIAL_HEADING = /^(?:search(?: results)?|site search|log ?in|sign ?in|page not found|404)\b/i;
+
+/**
+ * Choose the page's own heading, preferring one inside the main content region: site chrome
+ * sometimes publishes a hidden search or login heading ahead of the article.
+ */
+function articleHeading($: CheerioAPI): string {
+  const usable = $("h1")
+    .toArray()
+    .filter((element) => !INTERSTITIAL_HEADING.test(plainText($(element).html() ?? "").trim()));
+  const scoped = usable.find(
+    (element) => $(element).closest("main,article,#content,[role=main],.region-content").length > 0,
+  );
+  const picked = scoped ?? usable[0];
+  return (picked ? $(picked).html() : null) || $("h1").first().html() || $(".s-la-faq-title").first().html() || "";
+}
 
 export class NonArticleError extends Error {
   override name = "NonArticleError";
@@ -78,7 +94,7 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
   const canonical = canonicalValue
     ? publicUbcUrl(secureUbcLink(canonicalValue, response.url))
     : publicUbcUrl(response.url);
-  const headingHtml = $("h1").first().html() || $(".s-la-faq-title").first().html() || "";
+  const headingHtml = articleHeading($);
   const headingText = plainText(headingHtml);
   const pageTitleText = plainText(pageTitle.split(/\s[|–]\s/)[0] ?? "");
   const pathTitle = decodeURIComponent(new URL(canonical).pathname)

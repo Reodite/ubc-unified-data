@@ -30,6 +30,17 @@ describe("whole article extraction", () => {
     expect(article.content_markdown).not.toMatch(/Global chrome|Site menu|Global legal footer/);
   });
 
+  it("uses the article heading rather than a hidden search heading ahead of it", () => {
+    const input = extractArticle(
+      response(
+        `<html><head><title>Walking tour | Belkin</title></head><body><div class="collections-search"><h1>Search Results</h1></div><main><h1>Walking tour</h1><p>House posts guide.</p></main></body></html>`,
+      ),
+      source,
+    );
+    expect(input.title).toBe("Walking tour");
+    expect(makeArticle(source, input)!.content_markdown).toContain("House posts guide");
+  });
+
   it("preserves supporting fields and every collapsed FAQ answer", () => {
     const panels = Array.from(
       { length: 13 },
