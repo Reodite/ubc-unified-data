@@ -1,6 +1,6 @@
 {
   "name": "UBC open data",
-  "generated_at": "2026-11-29T01:33:14Z",
+  "generated_at": "2026-12-05T22:13:18Z",
   "campus": "vancouver",
   "how_to_read": "Index of every table in this dataset. One entry per table, not per file: `json` and `csv` hold the same rows, the JSON keeping nested values intact and the CSV encoding them into the cell. `grain` says what a single row is, `columns` describes the ones worth knowing about (not always all of them), and `joins` names the other tables a row can be linked to and on which column. Start here rather than guessing from filenames. manifest.json has the same information plus per-file sizes, sources and run status.",
   "groups": {
@@ -986,10 +986,11 @@
       "description": "Official course catalogue entries with descriptions and credit values, plus prerequisites, corequisites, equivalencies, credit exclusions and hours vectors parsed out of the description prose; every calendar page with its body text, place in the hierarchy and the courses it references; the degree and specialization requirement pages on their own; the term dates and drop deadlines; and the faculty, school, department and subject hierarchy for both campuses.",
       "folder": "academic-calendar",
       "status": "ok",
-      "updated_at": "2026-08-11T08:32:10Z",
+      "updated_at": "2026-12-05T22:13:18Z",
       "sources": [
         "https://vancouver.calendar.ubc.ca/jsonapi",
-        "https://okanagan.calendar.ubc.ca/jsonapi"
+        "https://okanagan.calendar.ubc.ca/jsonapi",
+        "https://cogsys.ubc.ca/module-courses/"
       ],
       "tables": [
         {
@@ -1007,6 +1008,29 @@
           "json": "academic-calendar/vancouver/academic_years.json",
           "source": "https://vancouver.calendar.ubc.ca/jsonapi/node/academic_year",
           "csv": "academic-calendar/vancouver/academic_years.csv"
+        },
+        {
+          "name": "cogs_module_courses",
+          "path": "academic-calendar/vancouver/cogs_module_courses",
+          "records": 139,
+          "json": "academic-calendar/vancouver/cogs_module_courses.json",
+          "grain": "one course code per source module listing; active and historical listings remain distinct",
+          "columns": {
+            "code": "subject and number, including any letter suffix",
+            "code_raw": "source code cell, including alternatives and cross-listed codes",
+            "subject": "course subject without the Vancouver campus marker",
+            "number": "course number including any letter suffix",
+            "course_name": "course name as listed by Cognitive Systems",
+            "faculty_group": "faculty group assigned by the module list",
+            "notes": "source restrictions, equivalencies and advising notes",
+            "section": "Module List or Historic Modules",
+            "active": "false for historical listings or explicit no-longer-offered notices; past credit may still qualify"
+          },
+          "joins": [
+            "subject + number ~ academic-calendar/vancouver/courses (retain lettered variants)"
+          ],
+          "source": "https://cogsys.ubc.ca/module-courses/",
+          "csv": "academic-calendar/vancouver/cogs_module_courses.csv"
         },
         {
           "name": "courses",
@@ -1113,7 +1137,7 @@
         {
           "name": "programs",
           "path": "academic-calendar/vancouver/programs",
-          "records": 587,
+          "records": 595,
           "json": "academic-calendar/vancouver/programs.json",
           "source": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools",
           "csv": "academic-calendar/vancouver/programs.csv"
