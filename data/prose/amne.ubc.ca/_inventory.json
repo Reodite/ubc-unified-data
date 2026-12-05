@@ -1,0 +1,4744 @@
+[
+  {
+    "url": "https://academic.oup.com/book/7832",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-17T00:08:28Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.air.arts.ubc.ca/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-05-24T20:23:43Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2026-09-24T21:27:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13932",
+    "resolved_url": "https://amne.ubc.ca/"
+  },
+  {
+    "url": "https://amne.ubc.ca/40195-2/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-08T19:50:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40195",
+    "resolved_url": "https://amne.ubc.ca/40195-2/"
+  },
+  {
+    "url": "https://amne.ubc.ca/?post_type=redirect_rule&p=37506",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:45:30+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/?post_type=redirect_rule&p=37506"
+  },
+  {
+    "url": "https://amne.ubc.ca/Congratulations-to-Siobhan-McElduff/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2013-07-15T17:56:30Z",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://amne.ubc.ca/Congratulations-to-Siobhan-McElduff/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://amne.ubc.ca/about-ubc/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:27:58+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13966",
+    "resolved_url": "https://amne.ubc.ca/about/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about-vancouver/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:28:06+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13966",
+    "resolved_url": "https://amne.ubc.ca/about/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-03-06T23:34:44Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13966",
+    "resolved_url": "https://amne.ubc.ca/about/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/alumni/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-12-18T23:54:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14043",
+    "resolved_url": "https://amne.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/alumni/get-involved/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:32:33+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14043",
+    "resolved_url": "https://amne.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/contact/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-08-30T18:39:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14049",
+    "resolved_url": "https://amne.ubc.ca/about/contact/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/donate/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-04-03T21:35:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14047",
+    "resolved_url": "https://amne.ubc.ca/about/donate/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/highlights/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-10-21T23:07:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14039",
+    "resolved_url": "https://amne.ubc.ca/about/highlights/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/job-opportunities/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-24T21:40:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14045",
+    "resolved_url": "https://amne.ubc.ca/about/job-opportunities/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/job-opportunities/postdoctoral-fellowships/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:31:46+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14045",
+    "resolved_url": "https://amne.ubc.ca/about/job-opportunities/"
+  },
+  {
+    "url": "https://amne.ubc.ca/about/statements/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-10-25T20:44:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14041",
+    "resolved_url": "https://amne.ubc.ca/about/statements/"
+  },
+  {
+    "url": "https://amne.ubc.ca/alumni/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:39+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14043",
+    "resolved_url": "https://amne.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://amne.ubc.ca/alumni/alumni-faq/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:32:42+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14043",
+    "resolved_url": "https://amne.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://amne.ubc.ca/amne-cenes-halloween-party/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-27T20:02:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38742",
+    "resolved_url": "https://amne.ubc.ca/amne-cenes-halloween-party/"
+  },
+  {
+    "url": "https://amne.ubc.ca/amne-convocation-reception-rsvp/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-07T18:21:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37633",
+    "resolved_url": "https://amne.ubc.ca/amne-convocation-reception-rsvp/"
+  },
+  {
+    "url": "https://amne.ubc.ca/amne-gingerbread-party-quick-interest-poll/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-11-12T19:57:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40744",
+    "resolved_url": "https://amne.ubc.ca/amne-gingerbread-party-quick-interest-poll/"
+  },
+  {
+    "url": "https://amne.ubc.ca/amne-grad-sessions/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-06T22:48:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40171",
+    "resolved_url": "https://amne.ubc.ca/amne-grad-sessions/"
+  },
+  {
+    "url": "https://amne.ubc.ca/amne-pumpkin-carving-quick-interest-poll/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-10-20T19:42:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40730",
+    "resolved_url": "https://amne.ubc.ca/amne-pumpkin-carving-quick-interest-poll/"
+  },
+  {
+    "url": "https://amne.ubc.ca/amne-virtual-open-house-for-prospective-students/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-09-02T03:25:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38545",
+    "resolved_url": "https://amne.ubc.ca/amne-virtual-open-house-for-prospective-students/"
+  },
+  {
+    "url": "https://amne.ubc.ca/amneprogramsinfo2025w/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-03-26T23:33:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39105",
+    "resolved_url": "https://amne.ubc.ca/amneprogramsinfo2025w/"
+  },
+  {
+    "url": "https://amne.ubc.ca/amnes-land-acknowledgement/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-06-25T21:25:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40280",
+    "resolved_url": "https://amne.ubc.ca/amnes-land-acknowledgement/"
+  },
+  {
+    "url": "https://amne.ubc.ca/apple-fest-rsvp/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-09-15T16:32:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37615",
+    "resolved_url": "https://amne.ubc.ca/apple-fest-rsvp/"
+  },
+  {
+    "url": "https://amne.ubc.ca/author/btushita/",
+    "discovered_by": [
+      "https://amne.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-26T22:27:03+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/author/langle6/",
+    "discovered_by": [
+      "https://amne.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-06T20:07:12+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/author/leannalc/",
+    "discovered_by": [
+      "https://amne.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2025-04-08T18:40:42+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/author/spak/",
+    "discovered_by": [
+      "https://amne.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2022-11-02T20:35:28+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/awards/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:05+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://amne.ubc.ca/about/awards/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://amne.ubc.ca/centre-for-the-study-of-ancient-sicily/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-08-24T09:40:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14029",
+    "resolved_url": "https://amne.ubc.ca/centre-for-the-study-of-ancient-sicily/"
+  },
+  {
+    "url": "https://amne.ubc.ca/chelsea-gardner-has-been-awarded-the-philip-lockhart-fellowship/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2013-07-15T18:16:43Z",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://amne.ubc.ca/chelsea-gardner-has-been-awarded-the-philip-lockhart-fellowship/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://amne.ubc.ca/cners-welcomes-our-newest-faculty-member-dr-kevin-fisher/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2013-07-15T17:49:53Z",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://amne.ubc.ca/cners-welcomes-our-newest-faculty-member-dr-kevin-fisher/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://amne.ubc.ca/community/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:21+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13973",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/opportunities/"
+  },
+  {
+    "url": "https://amne.ubc.ca/courses/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-01-05T21:17:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37928",
+    "resolved_url": "https://amne.ubc.ca/courses/"
+  },
+  {
+    "url": "https://amne.ubc.ca/events",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2023-05-18T23:14:31+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/events/event",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-10-18T18:58:56Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/exploreamne2024-copy/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-03-20T22:24:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40375",
+    "resolved_url": "https://amne.ubc.ca/exploreamne2024-copy/"
+  },
+  {
+    "url": "https://amne.ubc.ca/exploreamne2025/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-19T16:33:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39718",
+    "resolved_url": "https://amne.ubc.ca/exploreamne2025/"
+  },
+  {
+    "url": "https://amne.ubc.ca/for-graduates/admission/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:29:22+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14003",
+    "resolved_url": "https://amne.ubc.ca/graduate/admissions/"
+  },
+  {
+    "url": "https://amne.ubc.ca/for-graduates/funding/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:29:31+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14011",
+    "resolved_url": "https://amne.ubc.ca/graduate/funding/"
+  },
+  {
+    "url": "https://amne.ubc.ca/for-undergraduates/courses/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:28:32+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:37928",
+    "resolved_url": "https://amne.ubc.ca/courses/"
+  },
+  {
+    "url": "https://amne.ubc.ca/gradconference2024/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-18T01:54:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38960",
+    "resolved_url": "https://amne.ubc.ca/gradconference2024/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate-program/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:43:17+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13962",
+    "resolved_url": "https://amne.ubc.ca/graduate/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-10-26T21:42:50Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13962",
+    "resolved_url": "https://amne.ubc.ca/graduate/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/admissions/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-09-02T07:24:24Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14003",
+    "resolved_url": "https://amne.ubc.ca/graduate/admissions/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/advising/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-01-10T17:49:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14676",
+    "resolved_url": "https://amne.ubc.ca/graduate/advising/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/courses/graduate-seminars/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-12-02T16:52:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37896",
+    "resolved_url": "https://amne.ubc.ca/graduate/courses/graduate-seminars/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/funding/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-30T17:55:15Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14011",
+    "resolved_url": "https://amne.ubc.ca/graduate/funding/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/gradconference/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-11-20T20:52:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39599",
+    "resolved_url": "https://amne.ubc.ca/graduate/gradconference/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/masters-programs/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-10-26T22:01:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13999",
+    "resolved_url": "https://amne.ubc.ca/graduate/masters-programs/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/masters-programs/ancient-culture-religion-and-ethnicity/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-13T00:03:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14688",
+    "resolved_url": "https://amne.ubc.ca/graduate/masters-programs/ancient-culture-religion-and-ethnicity/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/masters-programs/classical-and-near-eastern-archaeology/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-13T00:05:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14692",
+    "resolved_url": "https://amne.ubc.ca/graduate/masters-programs/classical-and-near-eastern-archaeology/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/masters-programs/classics/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-13T00:04:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14690",
+    "resolved_url": "https://amne.ubc.ca/graduate/masters-programs/classics/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/masters-programs/religious-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-13T00:05:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14694",
+    "resolved_url": "https://amne.ubc.ca/graduate/masters-programs/religious-studies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/opportunities/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T12:57:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14009",
+    "resolved_url": "https://amne.ubc.ca/graduate/opportunities/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/phd-programs/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-10-26T23:27:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14001",
+    "resolved_url": "https://amne.ubc.ca/graduate/phd-programs/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/phd-programs/phd-in-classics/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-13T00:12:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14696",
+    "resolved_url": "https://amne.ubc.ca/graduate/phd-programs/phd-in-classics/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/phd-programs/phd-in-religious-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-13T00:16:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14698",
+    "resolved_url": "https://amne.ubc.ca/graduate/phd-programs/phd-in-religious-studies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/readingroom/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-07-22T19:52:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14013",
+    "resolved_url": "https://amne.ubc.ca/graduate/readingroom/"
+  },
+  {
+    "url": "https://amne.ubc.ca/graduate/resources/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:31:30+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://amne.ubc.ca/graduate/opportunities/resources/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://amne.ubc.ca/group/department-contacts/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:30:03+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/people/?type=staff"
+  },
+  {
+    "url": "https://amne.ubc.ca/group/emeriti/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:30:31+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/people/"
+  },
+  {
+    "url": "https://amne.ubc.ca/group/faculty/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:29:39+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/people/"
+  },
+  {
+    "url": "https://amne.ubc.ca/group/graduate-students/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:30:12+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/people/?type=graduate_student"
+  },
+  {
+    "url": "https://amne.ubc.ca/group/graduate-supervisors/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:29:47+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/people/"
+  },
+  {
+    "url": "https://amne.ubc.ca/group/postdocs-and-visiting-students/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:30:22+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/people/?type=postdoctoral-fellows"
+  },
+  {
+    "url": "https://amne.ubc.ca/group/staff/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:29:55+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/people/?type=staff"
+  },
+  {
+    "url": "https://amne.ubc.ca/job-opportunities/sessional-lecturer-positions-2026-27-academic-year/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-03-27T21:40:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40393",
+    "resolved_url": "https://amne.ubc.ca/job-opportunities/sessional-lecturer-positions-2026-27-academic-year/"
+  },
+  {
+    "url": "https://amne.ubc.ca/job-opportunities/teaching-assistant-positions-for-2025-26-academic-year/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-03-23T18:13:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39773",
+    "resolved_url": "https://amne.ubc.ca/job-opportunities/teaching-assistant-positions-for-2025-26-academic-year/"
+  },
+  {
+    "url": "https://amne.ubc.ca/logos/blogos/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-12-13T21:10:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39038",
+    "resolved_url": "https://amne.ubc.ca/logos/blogos/"
+  },
+  {
+    "url": "https://amne.ubc.ca/luthieros/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-03-15T22:35:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38177",
+    "resolved_url": "https://amne.ubc.ca/luthieros/"
+  },
+  {
+    "url": "https://amne.ubc.ca/mmiller-copy/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-09-21T16:12:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38643",
+    "resolved_url": "https://amne.ubc.ca/mmiller-copy/"
+  },
+  {
+    "url": "https://amne.ubc.ca/mythicmusings/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-26T21:23:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39066",
+    "resolved_url": "https://amne.ubc.ca/mythicmusings/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-10-18T18:57:30Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/news/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news-events/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-10-18T18:55:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13947",
+    "resolved_url": "https://amne.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news-events/aia-vancouver/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:32:13+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14039",
+    "resolved_url": "https://amne.ubc.ca/about/highlights/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news-events/archaeology-day/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:32:22+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/events/event/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news-events/calendar/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:32:04+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/events/event/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news-events/news/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:31:55+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/news/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/%f0%9f%8d%8ea-sunny-fall-outing-to-ubc-apple-fest%f0%9f%8d%8e/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-10-20T18:09:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40721",
+    "resolved_url": "https://amne.ubc.ca/news/%f0%9f%8d%8ea-sunny-fall-outing-to-ubc-apple-fest%f0%9f%8d%8e/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/%f0%9f%8e%83-amne-pumpkin-carving-2025-%f0%9f%8e%83/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-10-29T17:00:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40216",
+    "resolved_url": "https://amne.ubc.ca/news/%f0%9f%8e%83-amne-pumpkin-carving-2025-%f0%9f%8e%83/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/12-month-lecturer-in-early-formative-christianity/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-02-18T08:11:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35967",
+    "resolved_url": "https://amne.ubc.ca/news/12-month-lecturer-in-early-formative-christianity/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/12-month-lecturer-in-greek-and-roman-history/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-07-14T18:34:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35955",
+    "resolved_url": "https://amne.ubc.ca/news/12-month-lecturer-in-greek-and-roman-history/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/2019-20-postdoctoral-teaching-and-research-fellows/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-12-06T17:37:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36282",
+    "resolved_url": "https://amne.ubc.ca/news/2019-20-postdoctoral-teaching-and-research-fellows/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/2020-21-course-delivery-online/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2020-06-10T20:34:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36309",
+    "resolved_url": "https://amne.ubc.ca/news/2020-21-course-delivery-online/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/2020-grad-zoom-gingerbread/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-11-23T06:56:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37721",
+    "resolved_url": "https://amne.ubc.ca/news/2020-grad-zoom-gingerbread/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/2021-22-courses/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-06-10T20:57:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36358",
+    "resolved_url": "https://amne.ubc.ca/news/2021-22-courses/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/2021-halloween-how-we-pumpkin/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-10-08T18:42:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36396",
+    "resolved_url": "https://amne.ubc.ca/news/2021-halloween-how-we-pumpkin/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/2024w-call-for-submissions-logos-the-amne-undergraduate-journal/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2024-12-12T00:31:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39664",
+    "resolved_url": "https://amne.ubc.ca/news/2024w-call-for-submissions-logos-the-amne-undergraduate-journal/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/2025w-call-for-submissions-logos-the-amne-undergraduate-journal/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-08T00:38:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40269",
+    "resolved_url": "https://amne.ubc.ca/news/2025w-call-for-submissions-logos-the-amne-undergraduate-journal/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/37836/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-05-12T08:28:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37836",
+    "resolved_url": "https://amne.ubc.ca/news/37836/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/3d-modeling-augmented-reality-being-applied-to-dr-kevin-fishers-work-at-kalavasos-ayios-dhimitrios-cyprus/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-02-05T18:30:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36155",
+    "resolved_url": "https://amne.ubc.ca/news/3d-modeling-augmented-reality-being-applied-to-dr-kevin-fishers-work-at-kalavasos-ayios-dhimitrios-cyprus/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/amne-student-association-wins-aus-best-club-award-for-2022-2023/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-09-01T21:47:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38278",
+    "resolved_url": "https://amne.ubc.ca/news/amne-student-association-wins-aus-best-club-award-for-2022-2023/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/amne-undergraduate-research-conference/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T21:11:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39742",
+    "resolved_url": "https://amne.ubc.ca/news/amne-undergraduate-research-conference/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/amne-welcomes-dr-isaac-soon-as-our-new-assistant-professor-of-early-christianity/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-30T23:10:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39261",
+    "resolved_url": "https://amne.ubc.ca/news/amne-welcomes-dr-isaac-soon-as-our-new-assistant-professor-of-early-christianity/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/amne-welcomes-dr-rachel-philbrick-as-assistant-professor-of-latin-literature/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-30T23:09:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39299",
+    "resolved_url": "https://amne.ubc.ca/news/amne-welcomes-dr-rachel-philbrick-as-assistant-professor-of-latin-literature/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/amnes-dr-matt-mccarty-awarded-killam-teaching-prize/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-30T23:10:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39279",
+    "resolved_url": "https://amne.ubc.ca/news/amnes-dr-matt-mccarty-awarded-killam-teaching-prize/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/amnes-experiencing-antiquity-project-receives-scs-ancient-worlds-modern-communities-grant/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-09-01T21:46:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38397",
+    "resolved_url": "https://amne.ubc.ca/news/amnes-experiencing-antiquity-project-receives-scs-ancient-worlds-modern-communities-grant/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/ancient-egypt-and-the-environment-conference-proceedings-co-edited-by-dr-schneider-published/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-01-25T22:52:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36326",
+    "resolved_url": "https://amne.ubc.ca/news/ancient-egypt-and-the-environment-conference-proceedings-co-edited-by-dr-schneider-published/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/ancient-papyrus-brought-to-light/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-19T23:22:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36007",
+    "resolved_url": "https://amne.ubc.ca/news/ancient-papyrus-brought-to-light/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/another-award-for-the-from-stone-to-screen-project/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-12-19T06:43:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36025",
+    "resolved_url": "https://amne.ubc.ca/news/another-award-for-the-from-stone-to-screen-project/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/another-new-book-by-dr-keddie/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-11-02T18:24:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36198",
+    "resolved_url": "https://amne.ubc.ca/news/another-new-book-by-dr-keddie/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/application-for-one-year-assistant-professor-without-review-in-greek-history-and-language/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-06-22T22:18:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36439",
+    "resolved_url": "https://amne.ubc.ca/news/application-for-one-year-assistant-professor-without-review-in-greek-history-and-language/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/application-for-one-year-leave-replacement-lecturer-in-classical-studies-and-latin-language/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-06-22T22:29:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36441",
+    "resolved_url": "https://amne.ubc.ca/news/application-for-one-year-leave-replacement-lecturer-in-classical-studies-and-latin-language/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/archaeology-courses-at-ubc/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-06-17T17:54:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36363",
+    "resolved_url": "https://amne.ubc.ca/news/archaeology-courses-at-ubc/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/archaeology-of-mithraism-oct-23-29-in-alba-iulia-romania/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2017-07-21T22:47:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36135",
+    "resolved_url": "https://amne.ubc.ca/news/archaeology-of-mithraism-oct-23-29-in-alba-iulia-romania/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/assistant-professor-without-review-in-latin-language-and-literature/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-03-19T23:06:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36165",
+    "resolved_url": "https://amne.ubc.ca/news/assistant-professor-without-review-in-latin-language-and-literature/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/ayehsa-chaudhrys-new-book-featured-in-the-vancouver-sun/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-03-03T06:05:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35909",
+    "resolved_url": "https://amne.ubc.ca/news/ayehsa-chaudhrys-new-book-featured-in-the-vancouver-sun/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/ayesha-chaudhrys-op-ed-in-the-globe-and-mail/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-03-27T23:40:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35911",
+    "resolved_url": "https://amne.ubc.ca/news/ayesha-chaudhrys-op-ed-in-the-globe-and-mail/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/call-for-papers-aigsc-conference-2023-order-and-chaos/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-05-12T08:27:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37967",
+    "resolved_url": "https://amne.ubc.ca/news/call-for-papers-aigsc-conference-2023-order-and-chaos/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cillian-ohogan-new-assistant-professor-without-review/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-07-19T22:27:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36080",
+    "resolved_url": "https://amne.ubc.ca/news/cillian-ohogan-new-assistant-professor-without-review/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cillian-ohogan-publishes-the-british-library-greek-manuscripts-project/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-10-08T19:41:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36119",
+    "resolved_url": "https://amne.ubc.ca/news/cillian-ohogan-publishes-the-british-library-greek-manuscripts-project/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/classical-arabic/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-03-20T18:00:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36208",
+    "resolved_url": "https://amne.ubc.ca/news/classical-arabic/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/classical-studies-at-the-university-of-british-columbia-a-brief-history/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-12-02T19:23:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36277",
+    "resolved_url": "https://amne.ubc.ca/news/classical-studies-at-the-university-of-british-columbia-a-brief-history/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/clst-231-002-ancient-greece/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2012-11-06T03:51:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35658",
+    "resolved_url": "https://amne.ubc.ca/news/clst-231-002-ancient-greece/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-changes-name-to-better-reflect-departmental-goals/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-10-06T20:25:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36446",
+    "resolved_url": "https://amne.ubc.ca/news/cners-changes-name-to-better-reflect-departmental-goals/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-department-faculty-among-recent-grant-and-award-winners/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-04-10T18:02:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35915",
+    "resolved_url": "https://amne.ubc.ca/news/cners-department-faculty-among-recent-grant-and-award-winners/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-faculty-and-emeriti-in-the-uk/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-07-08T16:57:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36078",
+    "resolved_url": "https://amne.ubc.ca/news/cners-faculty-and-emeriti-in-the-uk/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-faculty-members-win-sshrc-competitions/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-08-07T21:55:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36243",
+    "resolved_url": "https://amne.ubc.ca/news/cners-faculty-members-win-sshrc-competitions/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-graduate-tia-sager-wins-russ-patrick-award-for-undergraduate-research-in-the-arts/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-01-02T18:33:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35965",
+    "resolved_url": "https://amne.ubc.ca/news/cners-graduate-tia-sager-wins-russ-patrick-award-for-undergraduate-research-in-the-arts/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-head-promoted-to-full-professor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-19T23:16:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36001",
+    "resolved_url": "https://amne.ubc.ca/news/cners-head-promoted-to-full-professor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-holiday-reception-thursday-dec-9-6pm-ish/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-11-03T23:38:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36400",
+    "resolved_url": "https://amne.ubc.ca/news/cners-holiday-reception-thursday-dec-9-6pm-ish/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-professors-win-sshrc-grants/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-08-27T21:36:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36009",
+    "resolved_url": "https://amne.ubc.ca/news/cners-professors-win-sshrc-grants/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-statement-on-climate-strikes/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-09-23T23:27:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36251",
+    "resolved_url": "https://amne.ubc.ca/news/cners-statement-on-climate-strikes/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-student-association-kicks-off-a-new-year/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-08-27T21:56:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36011",
+    "resolved_url": "https://amne.ubc.ca/news/cners-student-association-kicks-off-a-new-year/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/cners-students-succeed-at-cac-scec-competition/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-19T23:14:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35999",
+    "resolved_url": "https://amne.ubc.ca/news/cners-students-succeed-at-cac-scec-competition/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congrats-prof-schneider-language-contact-in-ancient-egypt-published/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-05-17T16:59:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38046",
+    "resolved_url": "https://amne.ubc.ca/news/congrats-prof-schneider-language-contact-in-ancient-egypt-published/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congrats-prof-schneider-language-contact-in-ancient-egypt-published/#new_tab",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-19T23:27:46+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:38046",
+    "resolved_url": "https://amne.ubc.ca/news/congrats-prof-schneider-language-contact-in-ancient-egypt-published/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-ashley-samsone-on-receiving-the-outstanding-student-leader-in-the-faculty-of-arts-award/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-05-12T08:26:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38094",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-ashley-samsone-on-receiving-the-outstanding-student-leader-in-the-faculty-of-arts-award/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-christian-brady/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2013-10-24T18:29:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35903",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-christian-brady/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-cners-student-kris-rhude-ubcs-top-academic-varsity-athlete/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-01-29T00:00:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35905",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-cners-student-kris-rhude-ubcs-top-academic-varsity-athlete/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-courtney-innes-on-a-clutch-of-scholarly-awards/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-10-08T19:37:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36117",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-courtney-innes-on-a-clutch-of-scholarly-awards/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-dr-megan-daniels-co-editor-of-data-science-human-science-and-ancient-gods-conversations-in-theory-and-method/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-07-15T09:23:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38393",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-dr-megan-daniels-co-editor-of-data-science-human-science-and-ancient-gods-conversations-in-theory-and-method/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-kevin-fisher-2025-g-ernest-wright-award/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-06-25T21:36:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40295",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-kevin-fisher-2025-g-ernest-wright-award/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-kevin-fisher-monumentality-place-making-and-social-interaction-on-late-bronze-age-cyprus-published/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-09-01T21:46:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38170",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-kevin-fisher-monumentality-place-making-and-social-interaction-on-late-bronze-age-cyprus-published/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-michael-goco-for-his-award-winning-paper-on-second-temple-judaism/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-09-09T17:48:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36113",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-michael-goco-for-his-award-winning-paper-on-second-temple-judaism/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-our-recent-amne-grads/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-11-25T17:54:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37754",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-our-recent-amne-grads/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-talia-neelis-winner-of-the-governor-generals-silver-medal-award-in-arts/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-06-25T21:36:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40032",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-talia-neelis-winner-of-the-governor-generals-silver-medal-award-in-arts/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/congratulations-to-the-2022-peopling-the-past-team/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-05-17T16:56:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38250",
+    "resolved_url": "https://amne.ubc.ca/news/congratulations-to-the-2022-peopling-the-past-team/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/diamond-foundation-donates-1m-to-support-jewish-studies-at-ubc/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-09-23T16:16:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36248",
+    "resolved_url": "https://amne.ubc.ca/news/diamond-foundation-donates-1m-to-support-jewish-studies-at-ubc/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/diet-neufeld-in-memoriam/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-09-25T05:13:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36013",
+    "resolved_url": "https://amne.ubc.ca/news/diet-neufeld-in-memoriam/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-anthony-keddies-new-book-is-published/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-10-07T16:21:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36254",
+    "resolved_url": "https://amne.ubc.ca/news/dr-anthony-keddies-new-book-is-published/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-arden-williams-teaching-latn-100-this-summer/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-07-08T16:56:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36076",
+    "resolved_url": "https://amne.ubc.ca/news/dr-arden-williams-teaching-latn-100-this-summer/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-daniels-awarded-hampton-new-faculty-grant/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-11-26T00:37:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36405",
+    "resolved_url": "https://amne.ubc.ca/news/dr-daniels-awarded-hampton-new-faculty-grant/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-franco-de-angelis-promoted-to-full-professor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-07-05T20:53:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36074",
+    "resolved_url": "https://amne.ubc.ca/news/dr-franco-de-angelis-promoted-to-full-professor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-gregg-gardner-is-awarded-the-jody-ellant-and-howard-reiter-family-fellowship/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-05-21T16:05:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36225",
+    "resolved_url": "https://amne.ubc.ca/news/dr-gregg-gardner-is-awarded-the-jody-ellant-and-howard-reiter-family-fellowship/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-gregg-gardner-promoted-to-associate-professor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-07-05T20:52:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36072",
+    "resolved_url": "https://amne.ubc.ca/news/dr-gregg-gardner-promoted-to-associate-professor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-gregg-gardner-receives-halbert-centre-grant-for-workshop-on-charity-in-classical-jewish-law/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-04-04T23:14:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36167",
+    "resolved_url": "https://amne.ubc.ca/news/dr-gregg-gardner-receives-halbert-centre-grant-for-workshop-on-charity-in-classical-jewish-law/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-keddie-and-dr-yoon-promoted-to-associate-professor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-07-01T16:00:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36365",
+    "resolved_url": "https://amne.ubc.ca/news/dr-keddie-and-dr-yoon-promoted-to-associate-professor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-marshall-receives-sshrc-insight-grant-for-roman-comedy-project/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-07-08T20:54:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36369",
+    "resolved_url": "https://amne.ubc.ca/news/dr-marshall-receives-sshrc-insight-grant-for-roman-comedy-project/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-matt-mccarty-wins-a-dean-of-arts-faculty-research-award/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-05-14T22:42:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36222",
+    "resolved_url": "https://amne.ubc.ca/news/dr-matt-mccarty-wins-a-dean-of-arts-faculty-research-award/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-megan-daniels-awarded-sshrc-insight-development-grant/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-05-12T08:28:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37828",
+    "resolved_url": "https://amne.ubc.ca/news/dr-megan-daniels-awarded-sshrc-insight-development-grant/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-michael-griffin-is-awarded-a-ubc-killam-teaching-prize/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-05-09T16:06:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36216",
+    "resolved_url": "https://amne.ubc.ca/news/dr-michael-griffin-is-awarded-a-ubc-killam-teaching-prize/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-michael-griffin-receives-ubc-killam-research-fellowship/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-02-05T18:33:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36157",
+    "resolved_url": "https://amne.ubc.ca/news/dr-michael-griffin-receives-ubc-killam-research-fellowship/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-milstein-elected-member-of-humanities-and-social-sciences-class-of-the-academy-of-sciences-of-gottingen/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-03-09T21:08:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36421",
+    "resolved_url": "https://amne.ubc.ca/news/dr-milstein-elected-member-of-humanities-and-social-sciences-class-of-the-academy-of-sciences-of-gottingen/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-siobhan-mcelduff-receives-a-public-humanities-course-release-award/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-09-26T17:13:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36253",
+    "resolved_url": "https://amne.ubc.ca/news/dr-siobhan-mcelduff-receives-a-public-humanities-course-release-award/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-susanna-braund-is-elected-a-fellow-of-the-royal-society-of-canada/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-09-10T19:36:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36247",
+    "resolved_url": "https://amne.ubc.ca/news/dr-susanna-braund-is-elected-a-fellow-of-the-royal-society-of-canada/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-susanna-braund-is-elected-to-the-australian-academy-of-the-humanities/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-11-27T17:26:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36203",
+    "resolved_url": "https://amne.ubc.ca/news/dr-susanna-braund-is-elected-to-the-australian-academy-of-the-humanities/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-susanna-braund-wins-ubc-killam-research-prize/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-02-06T22:40:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36205",
+    "resolved_url": "https://amne.ubc.ca/news/dr-susanna-braund-wins-ubc-killam-research-prize/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-thomas-schneider-elected-visiting-professor-of-halbert-centre/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-04-19T18:10:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36175",
+    "resolved_url": "https://amne.ubc.ca/news/dr-thomas-schneider-elected-visiting-professor-of-halbert-centre/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/dr-yoo-awarded-hampton-new-faculty-grant/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-11-10T18:58:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36402",
+    "resolved_url": "https://amne.ubc.ca/news/dr-yoo-awarded-hampton-new-faculty-grant/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/emma-ramsden-ma-acre-a-highly-commended-entrant-in-the-undergraduate-awards/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2017-09-21T20:28:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36145",
+    "resolved_url": "https://amne.ubc.ca/news/emma-ramsden-ma-acre-a-highly-commended-entrant-in-the-undergraduate-awards/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/euripides-chorus-brought-to-life/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-09-01T21:48:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37972",
+    "resolved_url": "https://amne.ubc.ca/news/euripides-chorus-brought-to-life/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/events/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2010-08-20T06:55:48Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/news/explore-the-past-and-gain-insight-into-the-present/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-16T23:22:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35969",
+    "resolved_url": "https://amne.ubc.ca/news/explore-the-past-and-gain-insight-into-the-present/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/faculty-van-dusen-garden-festival-of-lights-thurs-dec-9th-500-pm/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-12-01T00:26:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36408",
+    "resolved_url": "https://amne.ubc.ca/news/faculty-van-dusen-garden-festival-of-lights-thurs-dec-9th-500-pm/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/for-faculty/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2010-08-20T06:56:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35656",
+    "resolved_url": "https://amne.ubc.ca/news/for-faculty/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/for-staff/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2010-08-20T06:56:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35654",
+    "resolved_url": "https://amne.ubc.ca/news/for-staff/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/for-students/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2010-08-20T06:56:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35652",
+    "resolved_url": "https://amne.ubc.ca/news/for-students/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/franco-de-angelis-awarded-two-fellowships/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-05-08T18:39:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36177",
+    "resolved_url": "https://amne.ubc.ca/news/franco-de-angelis-awarded-two-fellowships/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/franco-de-angeliss-new-edited-volume-a-companion-to-greeks-across-the-ancient-world-out/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2020-09-08T17:05:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36319",
+    "resolved_url": "https://amne.ubc.ca/news/franco-de-angeliss-new-edited-volume-a-companion-to-greeks-across-the-ancient-world-out/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/from-stone-to-screen-project-wins-tlef-funding/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-12-19T06:39:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36023",
+    "resolved_url": "https://amne.ubc.ca/news/from-stone-to-screen-project-wins-tlef-funding/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/gingerbread-traditions-at-cners/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-11-23T06:34:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37714",
+    "resolved_url": "https://amne.ubc.ca/news/gingerbread-traditions-at-cners/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/grad-student-research-around-the-world/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-10-24T01:52:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36269",
+    "resolved_url": "https://amne.ubc.ca/news/grad-student-research-around-the-world/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/graduate-student-success-gillian-glass-emma-ramsden-receive-scholarships/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-04-19T17:38:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36169",
+    "resolved_url": "https://amne.ubc.ca/news/graduate-student-success-gillian-glass-emma-ramsden-receive-scholarships/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/gregg-gardner-named-division-chair-for-association-for-jewish-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-05-08T18:42:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36179",
+    "resolved_url": "https://amne.ubc.ca/news/gregg-gardner-named-division-chair-for-association-for-jewish-studies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/gregg-gardner-wins-killam-fellowship/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-02-01T19:48:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36029",
+    "resolved_url": "https://amne.ubc.ca/news/gregg-gardner-wins-killam-fellowship/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/gregg-gardners-book-has-officially-been-published-by-the-university-of-california-press/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-06-22T17:12:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36437",
+    "resolved_url": "https://amne.ubc.ca/news/gregg-gardners-book-has-officially-been-published-by-the-university-of-california-press/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/hello-world/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2010-08-24T00:56:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35646",
+    "resolved_url": "https://amne.ubc.ca/news/hello-world/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/holy-hollywood-what-the-movies-teach-us-about-the-bible/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-08-31T22:44:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36448",
+    "resolved_url": "https://amne.ubc.ca/news/holy-hollywood-what-the-movies-teach-us-about-the-bible/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/homo-migrans-modeling-mobility-and-migration-in-human-history-edited-by-megan-daniels/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-04-28T17:16:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36427",
+    "resolved_url": "https://amne.ubc.ca/news/homo-migrans-modeling-mobility-and-migration-in-human-history-edited-by-megan-daniels/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/how-amne-pumpkins/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-10-08T18:43:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37567",
+    "resolved_url": "https://amne.ubc.ca/news/how-amne-pumpkins/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/how-we-gingerbread/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-11-23T06:08:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37702",
+    "resolved_url": "https://amne.ubc.ca/news/how-we-gingerbread/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/introductory-courses-in-ancient-mediterranean-near-eastern-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-10-11T19:08:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36452",
+    "resolved_url": "https://amne.ubc.ca/news/introductory-courses-in-ancient-mediterranean-near-eastern-studies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/irresistible-the-homeric-heroism-of-muhammad-ali/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-06-15T15:57:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36070",
+    "resolved_url": "https://amne.ubc.ca/news/irresistible-the-homeric-heroism-of-muhammad-ali/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/jayne-knight-appointed-lecturer-at-university-of-tazmania/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-02-01T19:53:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36031",
+    "resolved_url": "https://amne.ubc.ca/news/jayne-knight-appointed-lecturer-at-university-of-tazmania/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/job-posting-assistant-professor-without-review-in-islamic-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-05-05T20:21:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36048",
+    "resolved_url": "https://amne.ubc.ca/news/job-posting-assistant-professor-without-review-in-islamic-studies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/job-posting-assistant-professor-without-review-in-latin-language-and-literature/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-05-05T20:20:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36046",
+    "resolved_url": "https://amne.ubc.ca/news/job-posting-assistant-professor-without-review-in-latin-language-and-literature/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/kevin-fisher-roger-wilson-receive-sshrc-insight-grants/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-04-19T17:43:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36171",
+    "resolved_url": "https://amne.ubc.ca/news/kevin-fisher-roger-wilson-receive-sshrc-insight-grants/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/kevin-fishers-augmented-reality-app-makes-the-news/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-10-31T04:09:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35963",
+    "resolved_url": "https://amne.ubc.ca/news/kevin-fishers-augmented-reality-app-makes-the-news/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/latn402c/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-05-10T05:51:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35929",
+    "resolved_url": "https://amne.ubc.ca/news/latn402c/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/lecturer-greek-and-latin/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-02-08T23:04:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36161",
+    "resolved_url": "https://amne.ubc.ca/news/lecturer-greek-and-latin/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/lecturer-islamic-and-religious-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-02-08T23:03:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36159",
+    "resolved_url": "https://amne.ubc.ca/news/lecturer-islamic-and-religious-studies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/lisa-cooper-recognized-by-asor-for-work-with-damascus-committee-and-syrian-people/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-02-04T20:13:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36328",
+    "resolved_url": "https://amne.ubc.ca/news/lisa-cooper-recognized-by-asor-for-work-with-damascus-committee-and-syrian-people/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/lisa-cooper-runner-up-for-british-kuwait-friendship-society-book-award/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2017-10-20T19:45:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36148",
+    "resolved_url": "https://amne.ubc.ca/news/lisa-cooper-runner-up-for-british-kuwait-friendship-society-book-award/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/lisa-tweten-makes-successful-pitch-at-i-cubed-challenge/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-10-31T03:47:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35961",
+    "resolved_url": "https://amne.ubc.ca/news/lisa-tweten-makes-successful-pitch-at-i-cubed-challenge/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/logos-amne-undergrad-journal-2025w-call-for-editors/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-08T00:42:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40273",
+    "resolved_url": "https://amne.ubc.ca/news/logos-amne-undergrad-journal-2025w-call-for-editors/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/logos-issue-no-07-2021-2022-publication-now-available/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2024-01-25T23:45:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39028",
+    "resolved_url": "https://amne.ubc.ca/news/logos-issue-no-07-2021-2022-publication-now-available/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/logos-student-journal-2023-call-for-editors/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-10-24T17:35:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38797",
+    "resolved_url": "https://amne.ubc.ca/news/logos-student-journal-2023-call-for-editors/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/matt-mccarty-has-received-a-sshrc-explore-grant-for-reforesting-roman-africa-project/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-02-14T22:13:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36411",
+    "resolved_url": "https://amne.ubc.ca/news/matt-mccarty-has-received-a-sshrc-explore-grant-for-reforesting-roman-africa-project/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/matt-mccartys-edited-volume-the-archaeology-of-mithraism-new-finds-and-approaches-to-mithras-worship-released/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2020-07-13T19:59:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36313",
+    "resolved_url": "https://amne.ubc.ca/news/matt-mccartys-edited-volume-the-archaeology-of-mithraism-new-finds-and-approaches-to-mithras-worship-released/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/matthew-mccarty-receives-prize-for-best-article-in-phoenix/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-11-21T16:54:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36200",
+    "resolved_url": "https://amne.ubc.ca/news/matthew-mccarty-receives-prize-for-best-article-in-phoenix/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/michael-griffin-promoted-to-associate-professor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-05-20T20:48:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36060",
+    "resolved_url": "https://amne.ubc.ca/news/michael-griffin-promoted-to-associate-professor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-cillian-ohogan/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-10-29T04:46:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36121",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-cillian-ohogan/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-cners-faculty-members/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-10-23T19:26:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36019",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-cners-faculty-members/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-dr-cousland/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-04-19T18:00:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36173",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-dr-cousland/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-dr-keddie/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-09-25T18:34:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36196",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-dr-keddie/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-dr-kurtis-peters/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-08-15T03:29:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36108",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-dr-kurtis-peters/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-dr-milstein-making-a-case/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-09-16T21:24:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36377",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-dr-milstein-making-a-case/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-dr-sara-milstein/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-09-09T16:18:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36111",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-dr-sara-milstein/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-florence-yoon/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2020-02-14T16:35:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36287",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-florence-yoon/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-prof-gregg-gardner/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-19T23:19:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36005",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-prof-gregg-gardner/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-by-prof-richard-menkis/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-19T23:17:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36003",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-by-prof-richard-menkis/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-book-on-lagash-ceramics-by-dr-steve-renette/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-11-26T00:30:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36404",
+    "resolved_url": "https://amne.ubc.ca/news/new-book-on-lagash-ceramics-by-dr-steve-renette/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/new-publications-from-c-w-marshall/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2017-09-21T20:12:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36143",
+    "resolved_url": "https://amne.ubc.ca/news/new-publications-from-c-w-marshall/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/news/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2010-08-20T06:53:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35648",
+    "resolved_url": "https://amne.ubc.ca/news/news/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/on-the-coast-with-gloria-macarenko-and-dr-matt-mccarty/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-09-29T16:28:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38684",
+    "resolved_url": "https://amne.ubc.ca/news/on-the-coast-with-gloria-macarenko-and-dr-matt-mccarty/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/peopling-the-past-podcast-episode-on-ancient-roman-midwifery-and-childbirth-with-dr-tara-mulder/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-10-06T20:26:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36435",
+    "resolved_url": "https://amne.ubc.ca/news/peopling-the-past-podcast-episode-on-ancient-roman-midwifery-and-childbirth-with-dr-tara-mulder/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/performing-sophocles-in-greece-for-barefaced-greek/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-10-24T00:47:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36260",
+    "resolved_url": "https://amne.ubc.ca/news/performing-sophocles-in-greece-for-barefaced-greek/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/peter-wall-institute-produces-video-about-dr-sara-milsteins-work/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-06-17T21:37:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36234",
+    "resolved_url": "https://amne.ubc.ca/news/peter-wall-institute-produces-video-about-dr-sara-milsteins-work/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/phd-classical-archaeology-reading-lists/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2013-02-08T21:34:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35668",
+    "resolved_url": "https://amne.ubc.ca/news/phd-classical-archaeology-reading-lists/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/prof-lisa-coopers-new-book-on-gertrude-bell-is-published/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-02-06T06:36:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36034",
+    "resolved_url": "https://amne.ubc.ca/news/prof-lisa-coopers-new-book-on-gertrude-bell-is-published/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/prof-rumee-ahmed-appointed-associate-dean-communications-and-innovation/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-04-19T23:20:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36042",
+    "resolved_url": "https://amne.ubc.ca/news/prof-rumee-ahmed-appointed-associate-dean-communications-and-innovation/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/prof-susanna-braund-awarded-2016-killam-research-fellowship/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-04-19T23:15:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36040",
+    "resolved_url": "https://amne.ubc.ca/news/prof-susanna-braund-awarded-2016-killam-research-fellowship/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/prof-thomas-schneider-awarded-a-2016-dean-of-arts-faculty-research-award/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-04-19T23:05:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36038",
+    "resolved_url": "https://amne.ubc.ca/news/prof-thomas-schneider-awarded-a-2016-dean-of-arts-faculty-research-award/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/professor-katharine-kat-huemoeller-gives-the-goods-on-the-ides-of-march/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2017-06-10T00:48:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36133",
+    "resolved_url": "https://amne.ubc.ca/news/professor-katharine-kat-huemoeller-gives-the-goods-on-the-ides-of-march/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/professors-ahmed-and-chaurdhry-receive-prestigious-fellowships/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-19T23:07:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35995",
+    "resolved_url": "https://amne.ubc.ca/news/professors-ahmed-and-chaurdhry-receive-prestigious-fellowships/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/profs-chaudhry-and-ahmed-granted-tenure/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-10-23T19:23:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36017",
+    "resolved_url": "https://amne.ubc.ca/news/profs-chaudhry-and-ahmed-granted-tenure/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/promotion-of-dr-leanne-bablitz-to-full-professor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-08-09T20:57:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36098",
+    "resolved_url": "https://amne.ubc.ca/news/promotion-of-dr-leanne-bablitz-to-full-professor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/pumpkin-ing-at-amne/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-10-08T18:53:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40192",
+    "resolved_url": "https://amne.ubc.ca/news/pumpkin-ing-at-amne/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/recent-phd-andrew-mcclellan-accepts-2-year-post-doctoral-fellowship/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-04-20T15:58:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36044",
+    "resolved_url": "https://amne.ubc.ca/news/recent-phd-andrew-mcclellan-accepts-2-year-post-doctoral-fellowship/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/report-on-ubc-excavations-at-bestansur-iraqi-kurdistan-spring-2019/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-11-14T23:15:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36275",
+    "resolved_url": "https://amne.ubc.ca/news/report-on-ubc-excavations-at-bestansur-iraqi-kurdistan-spring-2019/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/robert-cousland-on-bcits-for-the-record/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2020-02-05T18:14:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36286",
+    "resolved_url": "https://amne.ubc.ca/news/robert-cousland-on-bcits-for-the-record/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/roger-wilson-named-the-dalrymple-lecturer-at-glasgow/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-01-27T19:32:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36027",
+    "resolved_url": "https://amne.ubc.ca/news/roger-wilson-named-the-dalrymple-lecturer-at-glasgow/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/roman-historian-joining-cners-july-1/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-06-01T16:48:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36062",
+    "resolved_url": "https://amne.ubc.ca/news/roman-historian-joining-cners-july-1/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/rsvp-department-curling-april-6-645-pm-to-845-pm/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-03-03T20:26:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36419",
+    "resolved_url": "https://amne.ubc.ca/news/rsvp-department-curling-april-6-645-pm-to-845-pm/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sara-milstein-and-gregg-gardner-are-top-teachers/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-04-13T00:11:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35919",
+    "resolved_url": "https://amne.ubc.ca/news/sara-milstein-and-gregg-gardner-are-top-teachers/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sara-milstein-has-won-the-scott-award-from-the-canadian-society-of-biblical-studies-for-her-new-book/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-06-21T21:03:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36433",
+    "resolved_url": "https://amne.ubc.ca/news/sara-milstein-has-won-the-scott-award-from-the-canadian-society-of-biblical-studies-for-her-new-book/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sara-milstein-promoted-to-associate-professor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2017-09-08T21:03:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36138",
+    "resolved_url": "https://amne.ubc.ca/news/sara-milstein-promoted-to-associate-professor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sara-milstein-receives-award-for-book-tracking-the-master-scribe/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2017-11-23T18:04:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36151",
+    "resolved_url": "https://amne.ubc.ca/news/sara-milstein-receives-award-for-book-tracking-the-master-scribe/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sara-milstein-receives-killam-accelerator-research-fellowship/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-04-22T17:13:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36341",
+    "resolved_url": "https://amne.ubc.ca/news/sara-milstein-receives-killam-accelerator-research-fellowship/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-instructor-latin-101-summer-term-2/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-01-18T21:26:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36153",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-instructor-latin-101-summer-term-2/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-instructors-latn-101-102-350-clst-501/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-03-19T23:05:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36163",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-instructors-latn-101-102-350-clst-501/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-lecturer-position-2021-2022-academic-year-relg-203-002/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-10-06T23:08:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36379",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-lecturer-position-2021-2022-academic-year-relg-203-002/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-lecturer-position-winter-2019-2020/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-08-14T22:05:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36245",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-lecturer-position-winter-2019-2020/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-lecturer-positions-2021-2022-academic-year/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-03-31T23:25:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36337",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-lecturer-positions-2021-2022-academic-year/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-lecturer-positions-2021-summer/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-03-25T19:53:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36332",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-lecturer-positions-2021-summer/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-position-2019-winter-clst-110/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-06-03T23:24:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36232",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-position-2019-winter-clst-110/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-position-2019-winter-relg-209/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-06-24T17:57:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36241",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-position-2019-winter-relg-209/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-posting-summer-2019/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-11-21T17:01:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36201",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-posting-summer-2019/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sessional-posting-winter-2019/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-04-08T17:22:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36214",
+    "resolved_url": "https://amne.ubc.ca/news/sessional-posting-winter-2019/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sex-lies-and-violence-in-the-hebrew-bible/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-03-20T17:52:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36206",
+    "resolved_url": "https://amne.ubc.ca/news/sex-lies-and-violence-in-the-hebrew-bible/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/sheri-pak-awarded-the-dean-of-arts-staff-excellence-award-for-2022/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-05-12T08:28:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37830",
+    "resolved_url": "https://amne.ubc.ca/news/sheri-pak-awarded-the-dean-of-arts-staff-excellence-award-for-2022/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/siobhan-mceldruff-appointed-co-interim-director-of-ubcs-magic-lab/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-04-10T18:15:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35917",
+    "resolved_url": "https://amne.ubc.ca/news/siobhan-mceldruff-appointed-co-interim-director-of-ubcs-magic-lab/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/statement-on-the-destruction-of-cultural-heritage-in-iraq-and-syria/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-03-12T03:03:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35979",
+    "resolved_url": "https://amne.ubc.ca/news/statement-on-the-destruction-of-cultural-heritage-in-iraq-and-syria/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/susanna-braund-awarded-medal-by-college-de-france/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-09-05T22:38:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35959",
+    "resolved_url": "https://amne.ubc.ca/news/susanna-braund-awarded-medal-by-college-de-france/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/susanna-braund-honoured-by-the-college-de-france/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-04-06T01:37:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35913",
+    "resolved_url": "https://amne.ubc.ca/news/susanna-braund-honoured-by-the-college-de-france/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/susanna-braund-receives-national-and-international-recognition/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-10-24T00:32:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36255",
+    "resolved_url": "https://amne.ubc.ca/news/susanna-braund-receives-national-and-international-recognition/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/susanna-braunds-edited-volume-receives-award-for-contribution-to-vergilian-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-02-04T20:32:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36330",
+    "resolved_url": "https://amne.ubc.ca/news/susanna-braunds-edited-volume-receives-award-for-contribution-to-vergilian-studies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/teaching-assistant-positions-2021-2022-academic-year/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-04-01T08:11:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36339",
+    "resolved_url": "https://amne.ubc.ca/news/teaching-assistant-positions-2021-2022-academic-year/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/teaching-assistant-positions-2021-summer/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-03-25T21:16:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36335",
+    "resolved_url": "https://amne.ubc.ca/news/teaching-assistant-positions-2021-summer/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/tenure-track-assistant-professor-in-roman-history-and-culture/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-10-26T03:31:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36021",
+    "resolved_url": "https://amne.ubc.ca/news/tenure-track-assistant-professor-in-roman-history-and-culture/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/test-thing/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2013-03-08T23:33:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35683",
+    "resolved_url": "https://amne.ubc.ca/news/test-thing/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/the-amne-department-is-thrilled-to-congratulate-hannah-stengler-on-winning-the-highly-competitive-outstanding-student-leader-in-the-faculty-of-arts-award-for-2024/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2024-04-05T18:27:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39268",
+    "resolved_url": "https://amne.ubc.ca/news/the-amne-department-is-thrilled-to-congratulate-hannah-stengler-on-winning-the-highly-competitive-outstanding-student-leader-in-the-faculty-of-arts-award-for-2024/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/the-department-of-ancient-mediterranean-and-near-eastern-studies-celebrates-its-new-identity-2/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-10-06T17:27:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:37164",
+    "resolved_url": "https://amne.ubc.ca/news/the-department-of-ancient-mediterranean-and-near-eastern-studies-celebrates-its-new-identity-2/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/the-iliad-and-odyssey/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-03-20T18:23:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36212",
+    "resolved_url": "https://amne.ubc.ca/news/the-iliad-and-odyssey/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/the-logos-editorial-team-is-now-accepting-submissions-for-the-upcoming-2023-24-issue-of-logos-the-journal-welcomes-the-submission-of-any-work-pertaining-to-the-ancient-world-for-consideration/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2023-12-20T16:53:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38936",
+    "resolved_url": "https://amne.ubc.ca/news/the-logos-editorial-team-is-now-accepting-submissions-for-the-upcoming-2023-24-issue-of-logos-the-journal-welcomes-the-submission-of-any-work-pertaining-to-the-ancient-world-for-consideration/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/thomas-schneider-appointed-advisor-to-the-president-at-quest-university/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-08-03T02:11:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36084",
+    "resolved_url": "https://amne.ubc.ca/news/thomas-schneider-appointed-advisor-to-the-president-at-quest-university/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/thomas-schneider-has-established-the-pacific-alliance-of-liberal-arts-colleges-palac/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-03-29T17:40:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36425",
+    "resolved_url": "https://amne.ubc.ca/news/thomas-schneider-has-established-the-pacific-alliance-of-liberal-arts-colleges-palac/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/thomas-schneider-receives-asor-membership-service-award/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-12-21T20:47:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36204",
+    "resolved_url": "https://amne.ubc.ca/news/thomas-schneider-receives-asor-membership-service-award/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/thomas-schneider-wins-killam-research-fellowship/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2014-03-03T05:58:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35907",
+    "resolved_url": "https://amne.ubc.ca/news/thomas-schneider-wins-killam-research-fellowship/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/thomas-schneiders-research-on-early-alphabet-discovery-garners-international-attention/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2018-05-24T19:11:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36180",
+    "resolved_url": "https://amne.ubc.ca/news/thomas-schneiders-research-on-early-alphabet-discovery-garners-international-attention/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/two-new-books-by-cners-professors/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-19T23:11:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35997",
+    "resolved_url": "https://amne.ubc.ca/news/two-new-books-by-cners-professors/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/two-new-books-by-prof-michael-griffin/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-19T22:46:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35993",
+    "resolved_url": "https://amne.ubc.ca/news/two-new-books-by-prof-michael-griffin/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/two-new-volumes-from-sbl-press-co-edited-by-tony-keddie/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-10-18T20:16:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36381",
+    "resolved_url": "https://amne.ubc.ca/news/two-new-volumes-from-sbl-press-co-edited-by-tony-keddie/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/ubc-student-richard-cameron-wins-cac-sight-translation-competition/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-03-30T03:13:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36036",
+    "resolved_url": "https://amne.ubc.ca/news/ubc-student-richard-cameron-wins-cac-sight-translation-competition/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/unearthing-ancient-cultures/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-15T23:39:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35971",
+    "resolved_url": "https://amne.ubc.ca/news/unearthing-ancient-cultures/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/van-dusen-garden-festival-of-lights-thurs-dec-9th-500-pm/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-09-28T22:59:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36398",
+    "resolved_url": "https://amne.ubc.ca/news/van-dusen-garden-festival-of-lights-thurs-dec-9th-500-pm/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/welcome-dr-megan-daniels/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2020-09-22T19:11:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36322",
+    "resolved_url": "https://amne.ubc.ca/news/welcome-dr-megan-daniels/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/welcome-to-dr-philip-yoo/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-10-04T17:03:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36361",
+    "resolved_url": "https://amne.ubc.ca/news/welcome-to-dr-philip-yoo/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/welcome-to-our-new-roman-archaeologist-dr-matthew-mccarty/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-02-28T19:26:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35977",
+    "resolved_url": "https://amne.ubc.ca/news/welcome-to-our-new-roman-archaeologist-dr-matthew-mccarty/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/when-classical-worlds-collide/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2015-07-17T23:40:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:35973",
+    "resolved_url": "https://amne.ubc.ca/news/when-classical-worlds-collide/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/why-study-latin/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2020-01-22T19:32:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36284",
+    "resolved_url": "https://amne.ubc.ca/news/why-study-latin/"
+  },
+  {
+    "url": "https://amne.ubc.ca/news/youcef-soufi-appointed-assistant-professor-without-review/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2016-07-19T22:29:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:36082",
+    "resolved_url": "https://amne.ubc.ca/news/youcef-soufi-appointed-assistant-professor-without-review/"
+  },
+  {
+    "url": "https://amne.ubc.ca/people/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-03-21T18:36:48Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/people/faculty/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:42:38+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://amne.ubc.ca/profile_type/faculty/",
+    "discovered_by": [
+      "https://amne.ubc.ca/profile_type-sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-03T22:38:20+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/profile_type/faculty/"
+  },
+  {
+    "url": "https://amne.ubc.ca/profile_type/graduate_student/",
+    "discovered_by": [
+      "https://amne.ubc.ca/profile_type-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-13T18:32:19+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/profile_type/graduate_student/"
+  },
+  {
+    "url": "https://amne.ubc.ca/profile_type/postdoctoral-fellows/",
+    "discovered_by": [
+      "https://amne.ubc.ca/profile_type-sitemap.xml"
+    ],
+    "source_modified_at": "2025-11-12T23:26:14+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.cms.arts.ubc.ca/profile_type/postdoctoral-fellows/"
+  },
+  {
+    "url": "https://amne.ubc.ca/profile_type/staff/",
+    "discovered_by": [
+      "https://amne.ubc.ca/profile_type-sitemap.xml"
+    ],
+    "source_modified_at": "2026-03-23T17:16:32+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/profile_type/staff/"
+  },
+  {
+    "url": "https://amne.ubc.ca/publications/monumentality-place-making-and-social-interaction-on-late-bronze-age-cyprusby-kevin-d-fisher/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-19T23:28:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38664",
+    "resolved_url": "https://amne.ubc.ca/publications/monumentality-place-making-and-social-interaction-on-late-bronze-age-cyprusby-kevin-d-fisher/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-area/archaeology/",
+    "discovered_by": [
+      "https://amne.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-30T23:15:42+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/research-area/archaeology/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-area/egypt-and-the-near-east/",
+    "discovered_by": [
+      "https://amne.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T17:06:42+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/research-area/egypt-and-the-near-east/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-area/greece-and-rome/",
+    "discovered_by": [
+      "https://amne.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-30T23:15:42+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/research-area/greece-and-rome/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-area/history/",
+    "discovered_by": [
+      "https://amne.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T17:44:49+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/research-area/history/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-area/language/",
+    "discovered_by": [
+      "https://amne.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-03T22:38:20+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/research-area/language/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-area/literature/",
+    "discovered_by": [
+      "https://amne.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-03T22:38:20+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/research-area/literature/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-area/politics-the-state/",
+    "discovered_by": [
+      "https://amne.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2025-09-08T19:01:39+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/research-area/politics-the-state/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-area/religion/",
+    "discovered_by": [
+      "https://amne.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:55:09+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/research-area/religion/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research-resources/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:55+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13964",
+    "resolved_url": "https://amne.ubc.ca/research/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T12:24:28Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13964",
+    "resolved_url": "https://amne.ubc.ca/research/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/asa/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-12-18T23:32:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38746",
+    "resolved_url": "https://amne.ubc.ca/research/asa/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/languages-at-amne/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T12:02:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38297",
+    "resolved_url": "https://amne.ubc.ca/research/languages-at-amne/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/languages-at-amne/akkadian-at-amne/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T12:21:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38525",
+    "resolved_url": "https://amne.ubc.ca/research/languages-at-amne/akkadian-at-amne/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/languages-at-amne/arabic-at-amne/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T20:04:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38622",
+    "resolved_url": "https://amne.ubc.ca/research/languages-at-amne/arabic-at-amne/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/languages-at-amne/aramaic-at-amne/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T12:23:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38527",
+    "resolved_url": "https://amne.ubc.ca/research/languages-at-amne/aramaic-at-amne/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/languages-at-amne/greek-at-amne/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T20:07:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38519",
+    "resolved_url": "https://amne.ubc.ca/research/languages-at-amne/greek-at-amne/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/languages-at-amne/hebrew-at-amne/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T20:06:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38410",
+    "resolved_url": "https://amne.ubc.ca/research/languages-at-amne/hebrew-at-amne/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/languages-at-amne/latin-at-amne/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-14T21:00:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38517",
+    "resolved_url": "https://amne.ubc.ca/research/languages-at-amne/latin-at-amne/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/media/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:31:21+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13947",
+    "resolved_url": "https://amne.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/postdoctoral-fellowship-opportunities/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-10-07T19:07:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38345",
+    "resolved_url": "https://amne.ubc.ca/research/postdoctoral-fellowship-opportunities/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/projects/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-28T18:03:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14027",
+    "resolved_url": "https://amne.ubc.ca/research/projects/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/projects/apulum-roman-villas-project/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:31:13+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14027",
+    "resolved_url": "https://amne.ubc.ca/research/projects/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/projects/centre-for-the-study-of-ancient-sicily/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:31:05+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14029",
+    "resolved_url": "https://amne.ubc.ca/centre-for-the-study-of-ancient-sicily/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/projects/from-stone-to-screen-project/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:30:39+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14027",
+    "resolved_url": "https://amne.ubc.ca/research/projects/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/projects/kalavasos-and-maroni-built-environments-project-cyprus/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:30:56+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14027",
+    "resolved_url": "https://amne.ubc.ca/research/projects/"
+  },
+  {
+    "url": "https://amne.ubc.ca/research/publications/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-11-19T21:20:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40415",
+    "resolved_url": "https://amne.ubc.ca/research/publications/"
+  },
+  {
+    "url": "https://amne.ubc.ca/resources/amne-graduate-reading-room/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:31:38+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://amne.ubc.ca/graduate/opportunities/resources/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://amne.ubc.ca/roger-wilson-awarded-an-sshrc-insight-grant/",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2013-07-15T18:12:37Z",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://amne.ubc.ca/roger-wilson-awarded-an-sshrc-insight-grant/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://amne.ubc.ca/rsvp-creating-teaching-dossiers-including-teaching-statements-workshop/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-30T19:59:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40339",
+    "resolved_url": "https://amne.ubc.ca/rsvp-creating-teaching-dossiers-including-teaching-statements-workshop/"
+  },
+  {
+    "url": "https://amne.ubc.ca/rsvp-end-of-term-holiday-gathering-dec-6-400-to-530-pm-browns-crafthouse-copy-2/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-12T23:24:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40320",
+    "resolved_url": "https://amne.ubc.ca/rsvp-end-of-term-holiday-gathering-dec-6-400-to-530-pm-browns-crafthouse-copy-2/"
+  },
+  {
+    "url": "https://amne.ubc.ca/rsvp-end-of-term-holiday-gathering-dec-6-400-to-530-pm-browns-crafthouse-copy/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-12T23:23:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40319",
+    "resolved_url": "https://amne.ubc.ca/rsvp-end-of-term-holiday-gathering-dec-6-400-to-530-pm-browns-crafthouse-copy/"
+  },
+  {
+    "url": "https://amne.ubc.ca/rsvp-end-of-term-holiday-gathering-dec-6-400-to-530-pm-browns-crafthouse/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-12-01T23:34:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38913",
+    "resolved_url": "https://amne.ubc.ca/rsvp-end-of-term-holiday-gathering-dec-6-400-to-530-pm-browns-crafthouse/"
+  },
+  {
+    "url": "https://amne.ubc.ca/rsvp/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-30T20:02:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40321",
+    "resolved_url": "https://amne.ubc.ca/rsvp/"
+  },
+  {
+    "url": "https://amne.ubc.ca/sarah-iles-johnston/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-04T23:56:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38693",
+    "resolved_url": "https://amne.ubc.ca/sarah-iles-johnston/"
+  },
+  {
+    "url": "https://amne.ubc.ca/section/amne-101-2022w-001/",
+    "discovered_by": [
+      "https://amne.ubc.ca/section-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-06T22:48:10+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/section/amne-101-2022w-001/"
+  },
+  {
+    "url": "https://amne.ubc.ca/staff-group/departmental-staff/",
+    "discovered_by": [
+      "https://amne.ubc.ca/staff-group-sitemap.xml"
+    ],
+    "source_modified_at": "2024-11-29T23:00:42+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.cms.arts.ubc.ca/staff-group/departmental-staff/"
+  },
+  {
+    "url": "https://amne.ubc.ca/staff-group/program-contacts/",
+    "discovered_by": [
+      "https://amne.ubc.ca/staff-group-sitemap.xml"
+    ],
+    "source_modified_at": "2024-11-29T23:00:42+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.cms.arts.ubc.ca/staff-group/program-contacts/"
+  },
+  {
+    "url": "https://amne.ubc.ca/statement-of-support/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:28:15+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:14041",
+    "resolved_url": "https://amne.ubc.ca/about/statements/"
+  },
+  {
+    "url": "https://amne.ubc.ca/test/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-12-10T00:52:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39650",
+    "resolved_url": "https://amne.ubc.ca/test/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/arabic/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2025-07-25T20:05:44+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/arabic/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/archaeology/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2024-09-23T16:37:09+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/archaeology/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/digital-approaches/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:51:43+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/digital-approaches/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/early-christianity-and-new-testament/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-09-08T19:39:06+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/early-christianity-and-new-testament/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/enslavement/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:44:38+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/enslavement/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/greek/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-03T22:38:20+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/greek/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/hebrew-bible-and-judaism/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:55:09+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/hebrew-bible-and-judaism/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/hebrew/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:55:09+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/hebrew/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/history/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-16T23:03:57+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/history/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/latin/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-03T22:38:20+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/latin/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/law/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:44:38+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.cms.arts.ubc.ca/topics-research-area/law/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/migration/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:43:48+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.cms.arts.ubc.ca/topics-research-area/migration/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/philosophy/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-16T23:05:35+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.cms.arts.ubc.ca/topics-research-area/philosophy/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/reception-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T17:44:49+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/reception-studies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/space-and-place/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:51:43+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/space-and-place/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/theatre/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-08-05T18:41:01+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.cms.arts.ubc.ca/topics-research-area/theatre/"
+  },
+  {
+    "url": "https://amne.ubc.ca/topics-research-area/women-and-gender/",
+    "discovered_by": [
+      "https://amne.ubc.ca/topics-research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-09T16:44:38+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://amne.ubc.ca/topics-research-area/women-and-gender/"
+  },
+  {
+    "url": "https://amne.ubc.ca/uncategorized/logos-2019-2020-issue-no-05/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-12-10T20:06:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39631",
+    "resolved_url": "https://amne.ubc.ca/uncategorized/logos-2019-2020-issue-no-05/"
+  },
+  {
+    "url": "https://amne.ubc.ca/uncategorized/logos-2020-2021-issue-no-06/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-12-10T20:05:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39624",
+    "resolved_url": "https://amne.ubc.ca/uncategorized/logos-2020-2021-issue-no-06/"
+  },
+  {
+    "url": "https://amne.ubc.ca/uncategorized/logos-2021-2022-issue-no-07/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-12-10T20:04:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39620",
+    "resolved_url": "https://amne.ubc.ca/uncategorized/logos-2021-2022-issue-no-07/"
+  },
+  {
+    "url": "https://amne.ubc.ca/uncategorized/logos-2022-2023-issue-no-08/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-12-10T20:03:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39617",
+    "resolved_url": "https://amne.ubc.ca/uncategorized/logos-2022-2023-issue-no-08/"
+  },
+  {
+    "url": "https://amne.ubc.ca/uncategorized/sessional-lecturer-positions-2024-25-academic-year-copy/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-24T21:32:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39305",
+    "resolved_url": "https://amne.ubc.ca/uncategorized/sessional-lecturer-positions-2024-25-academic-year-copy/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate-program/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:44:02+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13960",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/",
+    "discovered_by": [
+      "https://amne.ubc.ca/post-sitemap.xml",
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/posts",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-03-06T22:46:33Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13960",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/advising/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-14T19:20:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13975",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/advising/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/archived-programs/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T18:21:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39819",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/archived-programs/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/archived-programs/cners-honours-streams/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T20:14:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39868",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/archived-programs/cners-honours-streams/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/archived-programs/cners-major-streams/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T20:16:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39871",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/archived-programs/cners-major-streams/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/archived-programs/cners-minor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T20:19:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39874",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/archived-programs/cners-minor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/archived-programs/cners-to-amne-course-equivalencies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T18:24:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:14862",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/archived-programs/cners-to-amne-course-equivalencies/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/ba-in-ancient-mediterranean-and-near-eastern-studies/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:28:24+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13960",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/ba-in-ancient-mediterranean-and-near-eastern-studies/honours/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:28:57+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13981",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/honours/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/ba-in-ancient-mediterranean-and-near-eastern-studies/major/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:28:49+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13979",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/major/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/ba-in-ancient-mediterranean-and-near-eastern-studies/minor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:29:05+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13983",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/minor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/2026odysseyelectives/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-08-05T17:32:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40601",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/2026odysseyelectives/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/2026odysseyelectives/#new_tab",
+    "discovered_by": [
+      "https://amne.ubc.ca/news-sitemap.xml"
+    ],
+    "source_modified_at": "2026-08-05T17:32:56+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:40601",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/2026odysseyelectives/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/2026wamneelectives/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/news-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages",
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-06-29T19:53:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40570",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/2026wamneelectives/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/2026wamneelectiveswithrestrictions/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-15T19:03:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39828",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/2026wamneelectiveswithrestrictions/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/amne-courses-that-fulfill-ways-of-knowing-breadth-requirements-copy/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:15:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39925",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/amne-courses-that-fulfill-ways-of-knowing-breadth-requirements-copy/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/amne-courses-that-fulfill-ways-of-knowing-breadth-requirements/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-15T23:07:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40515",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/amne-courses-that-fulfill-ways-of-knowing-breadth-requirements/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/course-themes/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-11-18T22:51:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:15011",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/course-themes/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/departmental-waitlist-policy-procedure/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-12T22:11:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:40053",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/departmental-waitlist-policy-procedure/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/how-to-register-for-our-courses-on-workday/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T18:34:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:39809",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/courses-old-undergraduate/how-to-register-for-our-courses-on-workday/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/courses/",
+    "discovered_by": [
+      "https://amne.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2022-10-26T20:28:41+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:37928",
+    "resolved_url": "https://amne.ubc.ca/courses/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/funding/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-03-06T23:29:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13977",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/funding/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/honours/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-27T16:30:42Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13981",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/honours/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/language-options/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-13T16:56:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13971",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/language-options/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/major/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-16T18:49:53Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13979",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/major/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/minor/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-16T18:50:13Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13983",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/minor/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/opportunities/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-10-21T19:13:44Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:amne.ubc.ca:13973",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/opportunities/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/opportunities/experiential-learning/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-13T22:43:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:13991",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/opportunities/experiential-learning/"
+  },
+  {
+    "url": "https://amne.ubc.ca/undergraduate/related-programs/",
+    "discovered_by": [
+      "https://amne.ubc.ca/page-sitemap.xml",
+      "https://amne.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-08-06T16:44:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:amne.ubc.ca:38053",
+    "resolved_url": "https://amne.ubc.ca/undergraduate/related-programs/"
+  },
+  {
+    "url": "https://cners.sites.olt.ubc.ca/congratulations-andrew-mcclellan-best-grad-student-paper-at-the-cac/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2013-07-12T23:16:06Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://cnrs.ubc.ca/2013/08/07/clst312/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-06-18T17:40:15Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://cnrs.ubc.ca/2013/08/07/clst317/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-09-23T17:03:54Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://cnrs.ubc.ca/2013/08/07/relg201/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-03-20T18:08:09Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://cnrs.ubc.ca/2019/05/15/relg317/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-06-17T22:18:41Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://cnrs.ubc.ca/about-cners/a-brief-history-of-classics-at-ubc/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2012-09-14T23:02:15Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://cnrs.ubc.ca/statement-of-support/2021-report/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-08-16T17:04:44Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://courses.students.ubc.ca/cs/courseschedule?pname=subjarea&#038;tname=subj-course&#038;dept=CNRS&#038;course=104",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2019-06-18T23:17:16Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://courses.students.ubc.ca/cs/courseschedule?pname=subjarea&#038;tname=subj-section&#038;dept=CLST&#038;course=360B&#038;section=001",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-11-25T17:41:52Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://courses.students.ubc.ca/cs/courseschedule?pname=subjarea&#038;tname=subj-section&#038;dept=RELG&#038;course=313&#038;section=001",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2020-07-20T21:56:06Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://global.oup.com/academic/product/ezra-and-the-second-wilderness-9780198791423?cc=ca&#038;lang=en&#038;",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-20T00:08:04Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://global.oup.com/academic/product/making-a-case-9780190911805?cc=ca&#038;lang=en&#038;",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-19T23:40:41Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/news/five-arts-faculty-members-elected-to-the-royal-society-of-canada/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2022-10-04T17:03:25Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/news/susanna-braund-elected-to-royal-society-of-canada/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2021-01-21T00:13:26Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.cambridge.org/core/books/religion-and-the-making-of-roman-africa/12735D982D34ABEB68ED4BB64E7E4C2F",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-19T23:36:38Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.cambridge.org/core/elements/abs/literate-workers-and-the-production-of-early-christian-literature/62051738DA0938D8308179085AC2D722",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-19T23:55:46Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.jstor.org/stable/j.ctv1q26jz8",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-19T23:35:57Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.jstor.org/stable/jj.3919361?turn_away=true",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-19T23:28:23Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://yalebooks.yale.edu/book/9780300284867/the-child-follows-the-womb/",
+    "discovered_by": [
+      "https://amne.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-20T00:04:48Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  }
+]

@@ -1,0 +1,1 @@
+UBC’s Forest Sciences Centre incorporates biophilic design, such as, natural light, greenery and mass timber\.

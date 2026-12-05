@@ -1,0 +1,47 @@
+Publications authored by CHSPR faculty and staff from 2009 to the present are listed here\. Older peer\-reviewed publications are usually available from individual journals and can be searched for using [PubMed](http://www.ncbi.nlm.nih.gov/pubmed)\. Older reports published by CHSPR \(from 1973\) are available from the UBC Library [cIRcle database](https://circle.ubc.ca/)\. If you cannot find a specific publication, please [contact us](https://chspr.sites.olt.ubc.ca/about/contact/)\.
+
+---
+
+Hastings KG, Liu G, Marchand K, Gadermann A, Sutherland JM, Jenkins E, Barbic SP\. Characteristics of youth reporting suicidal ideation in an integrated youth services initiative in British Columbia, Canada \(2018\-2023\): a retrospective cohort study\. BMC Pediatr\. 2026 Sep 15;26\(1\):870\. doi: 10\.1186/s12887\-026\-07543\-6\. [Read more](https://pubmed.ncbi.nlm.nih.gov/42745266/ "Read more")
+
+Hirani S, Balachandran S, Dev R, Lee K, Carter M\. Mapping the evidence on racialized mothers' postpartum mental health in Canada: A scoping review protocol\. PLoS One\. 2026 Aug 26;21\(8\):e0352132\. doi: 10\.1371/journal\.pone\.0352132\. eCollection 2026\. [Read more](https://pubmed.ncbi.nlm.nih.gov/42647516/ "Read more")
+
+Turuba R, Cameron V, Brasset C, Harper T, Stacey A, Scheuermeyer F, Lang E, Mondoux S, Marchand K, Dhillon A, Cormier R, Dimitropoulos G, Hews\-Girard J, Mathias S, Barbic S\. Toward a Quality Standard for Emergency Departments: A Commentary on Improving Mental Health and Substance Use Care for Youth in Canada\. Healthc Q\. 2026 Apr;29\(1\):62\-65\. doi: 10\.12927/hcq\.2026\.27865\. [Read more](https://pubmed.ncbi.nlm.nih.gov/42339636/ "Read more")
+
+Lougheed P, Wuerth K, Mallia E, Lawrence B, Fleming K, Wenger M, Marchand K, Tee K, Barbic S\. Understanding the Characteristics of a Large Cohort of Youths Accessing In\-Person and Virtual Peer Support Services\. Psychiatr Serv\. 2026 Feb 18:appips20240389\. doi: 10\.1176/appi\.ps\.20240389\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/41703680/ "Read more")
+
+Eekhoudt CR, Henry KJ, Friesen D, Marchand K, Barbic S, Turuba R, Moore E, Ignaszewski MJ, Carwana M, Fast D\. Reimagining recovery: a commentary centering youth and caregiver voices on substance use recovery and healing from across British Columbia, Canada\. Subst Abuse Treat Prev Policy\. 2026 Feb 5;21\(1\):9\. doi: 10\.1186/s13011\-025\-00688\-0\. [Read more](https://pubmed.ncbi.nlm.nih.gov/41645225/ "Read more")
+
+D'souza NA, Rao S, Marchand K, Davies M, Dryburgh NSJ, Radomski AD, Aggarwal P, Mulligan C, Stringer JE, Austin A, Edwards J, Leach MD\. Redesigning mental health research systems from within: the role of peer\-led co\-production\. Front Health Serv\. 2025 Dec 2;5:1712015\. doi: 10\.3389/frhs\.2025\.1712015\. eCollection 2025\. [Read more](https://pubmed.ncbi.nlm.nih.gov/41409412/ "Read more")
+
+Barbic SP, Warren C, Marchand K, Beggs T, Tsou S, Smit B, Lockhart L, Turuba R, Mathias S, Ben\-David S\. "My Day is Already Planned Out Before I Even Get to Choose it": Using Youth\-Oriented Research to Understand and Measure What Matters to Youth Aged 12\-15 Years and the Implications for Mental Health Services\. Child Psychiatry Hum Dev\. 2025 Nov 10\. doi: 10\.1007/s10578\-025\-01926\-z\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/41212405/ "Read more")
+
+Hu K, Desai R, Au S, Zhao B, Barbic S, Marchand K, Nicholls T, Schütz C, Samji H, Hu J, McKee G, Crabtree A, Palis H\. Trends of incident adult Attention\-deficit/hyperactivity disorder diagnoses before, during and after the pandemic provincial state of emergency in British Columbia \(2013\-2023\): a population\-based study\. Lancet Reg Health Am\. 2025 Sep 16;51:101223\. doi: 10\.1016/j\.lana\.2025\.101223\. eCollection 2025 Nov\. [Read more](https://pubmed.ncbi.nlm.nih.gov/41282502/ "Read more")
+
+Atchison K, Gruneir A, Sutherland J, Smith EE, Bruneau MA, Ismail Z, Ewa V, Fox L, Estabrooks CA, Watt JA, Knopp\-Sihota J, Holroyd\-Leduc J, Quail P, Hoben M, Seitz D, Goodarzi Z\. Creating a Clinical Care Pathway for Depressive Symptoms and Disorders in Long\-Term Care: A Modified Delphi Process\. J Am Med Dir Assoc\. 2025 Aug 8:105791\. doi: 10\.1016/j\.jamda\.2025\.105791\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/40789341/ "Read more")
+
+Phagau NN, Kaur P, Nitschke A, Law MR, Guhn M, Oberlander TF, Hanley GE\. Prenatal depression and child developmental vulnerability\. Pediatr Res\. 2025 Jan 24\. doi: 10\.1038/s41390\-025\-03846\-z\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/39856232/ "Read more")
+
+Vijh R, Waheed Z, Peterson S, Bunka M, Pang N, Edwards L, Ghanbarian S, Wong G, Cressman S, Riches L, Austin J, Bryan S, Hoens A, McGrail K\. Relationship between pharmacotherapy for major depressive disorder and healthcare utilisation in British Columbia, Canada: a retrospective population\-based cohort\. BMJ Open\. 2024 Dec 20;14\(12\):e078287\. doi: 10\.1136/bmjopen\-2023\-078287\. [Read more](https://pubmed.ncbi.nlm.nih.gov/39806661/ "Read more")
+
+Yusuf FLA, Karim ME, Gustafson P, Sutherland JM, Zhu F, Zhao Y, Marrie RA, Tremlett H\. The misclassification of depression and anxiety disorders in the multiple sclerosis prodrome: A probabilistic bias analysis\. Ann Epidemiol\. 2024 Dec 17;101:67\-73\. doi: 10\.1016/j\.annepidem\.2024\.12\.006\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/39701480/ "Read more")
+
+Lavoie JG, Clark W, McDonnell L, Toor J, Nickel N, Anang P, Kusugak MA, Evaluardjuk\-Palmer T, Brown N, Voisey Clark G, Wong S, Sanguins J\. Inuit mental health service utilisation in Manitoba: results from the qanuinngitsiarutiksait study\. Int J Circumpolar Health\. 2024 Dec;83\(1\):2413228\. doi: 10\.1080/22423982\.2024\.2413228\. Epub 2024 Oct 14\. [Read more](https://pubmed.ncbi.nlm.nih.gov/39402730/ "Read more")
+
+Gao C, Cho LL, Dhillon A, Kim S, McGrail K, Law MR, Sunderji N, Barbic S\. Understanding the factors related to how East and Southeast Asian immigrant youth and families access mental health and substance use services: A scoping review\. PLoS One\. 2024 Jul 15;19\(7\):e0304907\. doi: 10\.1371/journal\.pone\.0304907\. eCollection 2024\. [Read more](https://pubmed.ncbi.nlm.nih.gov/39008453/ "Read more")
+
+Ghanbarian S, Wong GWK, Bunka M, Edwards L, Cressman S, Conte T, Peterson S, Vijh R, Price M, Schuetz C, Erickson D, Riches L, Landry G, McGrail K, Austin J, Bryan S\. A Canadian Simulation Model for Major Depressive Disorder: Study Protocol\. Pharmacoecon Open\. 2024 Mar 26\. doi: 10\.1007/s41669\-024\-00481\-y\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/38528312/ "Read more")
+
+Morris E, McGrail K, Cressman S, Stewart SE, Austin J\. Assessing the impact of psychiatric genetic counseling on psychiatric hospitalizations\. Clin Genet\. 2024 Feb 11\. doi: 10\.1111/cge\.14493\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/38342854/ "Read more")
+
+Marquis S, Lunsky Y, McGrail KM, Baumbusch J\. Population Level Mental Health Diagnoses for Youth with Intellectual/Developmental Disabilities Compared to Youth without Intellectual/Developmental Disabilities\. Res Child Adolesc Psychopathol\. 2024 Feb 8\. doi: 10\.1007/s10802\-024\-01174\-0\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/38329685/ "Read more")
+
+Tang K, Sutherland JM, Liu G, Crump T, Bazzarelli A, Dingee C, Pao JS, Warburton R, McKevitt E\. Preoperative depression and anxiety associated with younger age and receipt of immediate breast reconstruction\. Am J Surg\. 2024 Feb 8:S0002\-9610\(24\)00101\-6\. doi: 10\.1016/j\.amjsurg\.2024\.02\.012\. Online ahead of print\. [Read more](https://pubmed.ncbi.nlm.nih.gov/38350745/ "Read more")
+
+Cressman S, Ghanbarian S, Edwards L, Peterson S, Bunka M, Hoens AM, Riches L, Austin J, Vijh R, McGrail K, Bryan S\. Costs of major depression covered / not covered in British Columbia, Canada\. BMC Health Serv Res\. 2023 Dec 20;23\(1\):1446\. doi: 10\.1186/s12913\-023\-10474\-y\. [Read more](https://pubmed.ncbi.nlm.nih.gov/38124043/ "Read more")
+
+Ghanbarian S, Wong GWK, Bunka M, Edwards L, Cressman S, Conte T, Price M, Schuetz C, Riches L, Landry G, Erickson D, McGrail K, Peterson S, Vijh R, Hoens AM, Austin J, Bryan S\. Cost\-effectiveness of pharmacogenomic\-guided treatment for major depression\. CMAJ\. 2023 Nov 14;195\(44\):E1499\-E1508\. doi: 10\.1503/cmaj\.221785\. [Read more](https://pubmed.ncbi.nlm.nih.gov/37963621/ "Read more")
+
+-   1
+-   [2](https://chspr.ubc.ca/wp-json/wp/v2/pages/?per_page=100&amp;page=2&amp;order=asc&amp;orderby=id&amp;_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt#038;page=2&amp;order=asc&amp;orderby=id&amp;_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt/page/2/)
+-   [Next](https://chspr.ubc.ca/wp-json/wp/v2/pages/?per_page=100&amp;page=2&amp;order=asc&amp;orderby=id&amp;_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt#038;page=2&amp;order=asc&amp;orderby=id&amp;_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt/page/2/)

@@ -1,0 +1,1 @@
+[Assessing YouTube science news’ credibility: The impact of web\-search on the role of video, source, and user attributes\.](https://doi.org/10.1177/0963662520905466) *Public Understanding of Science, 29*\(4\), 376\-391\.

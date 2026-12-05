@@ -1,0 +1,3 @@
+BC Books Online, a project that is supported by the Irving K\. Barber Learning Centre and UBC Library, is featured in the online publication *[The Tyee](http://thetyee.ca/Mediacheck/2010/06/04/BCBooksOnline/)*\. 
+
+BC Books Online is also featured in the *Globe and Mail*, the *[Nanaimo News Bulletin](http://www.bclocalnews.com/news/94961099.html)*, the *Harbour City Star*, the *Ladysmith Chronicle* and the [*Prince George Citizen*](http://www.princegeorgecitizen.com/article/20100513/PRINCEGEORGE0101/305139982/curl-up-with-an-e-book)\.

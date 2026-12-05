@@ -1,0 +1,3 @@
+[Image](https://icics2017.sites.olt.ubc.ca/files/2017/04/Comms-Workshop-2017-Poster-full-size-216x300.jpg)
+
+This May 12, 2017 workshop, co\-hosted by ICICS, the Department of Electrical and Computer Engineering, and the IEEE, will feature five industry speakers presenting their views on Connectivity for the Internet of Things \(IoT\) as well as a poster session during which UBC students and faculty present their ongoing research\. Don’t miss out, [**register now**\.](http://icics.webi.it.ubc.ca/workshops/index.php/free-registration/)

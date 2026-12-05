@@ -1,0 +1,3 @@
+The BC, Musqueam and UBC flags \(at the North Plaza of the [Life Building\)](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790) will be lowered Wednesday, January 13 in remembrance\.
+
+[Professor Emerita Anna Celler](https://ceremonies.sites.olt.ubc.ca/files/2021/01/In-Memoriam-ACeller.pdf) passed away on December 24, 2020\. Dr\. Celler taught in the Department of Radiology\.

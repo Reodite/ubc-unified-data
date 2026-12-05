@@ -1,0 +1,3 @@
+Check out [this article](https://medium.com/@racheltho/if-you-think-women-in-tech-is-just-a-pipeline-problem-you-haven-t-been-paying-attention-cb7a2073b996) written by math PhD and software developer Rachel Thomas, about gender bias in the workplace and solutions, based on both research and her personal experiences\.
+
+*According to the Harvard Business Review, 41% of women working in tech eventually end up leaving the field \(compared to just 17% of men\), and I can understand why…*

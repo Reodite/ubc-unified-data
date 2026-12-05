@@ -1,0 +1,1 @@
+**THURSDAY, Feb 6 \| 11:30\-1:00 PM \| AnSo 134** Pusan National University Professor Jeong Shin An will be presenting on **“Ambivalence in Korean Parent\-Child Relationship”** in the latest edition of our Colloquia speaker series\. More info

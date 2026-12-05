@@ -1,0 +1,3 @@
+[Image](https://med-fom-apt-2026.sites.olt.ubc.ca/files/2019/02/ubcapt_thumb.png)Thank you for taking a few minutes to go through this report\. This year the report highlights a few areas in our department, with the usual detailed information placed as appendices\. Please share with colleagues in your department, so they too can celebrate the successes of our colleagues as well as hopefully understand this diverse department a little better\.
+
+[Download Report](https://med-fom-apt-2026.sites.olt.ubc.ca/files/2019/02/APT-AnnualReport2017-Final-web.pdf)

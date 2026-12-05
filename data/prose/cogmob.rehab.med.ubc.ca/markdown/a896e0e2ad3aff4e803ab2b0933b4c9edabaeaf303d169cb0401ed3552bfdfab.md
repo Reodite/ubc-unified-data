@@ -1,0 +1,1 @@
+We made The New York Times again\! Read more about the benefits of resistance training, in an interview with our own Teresa Liu\-Ambrose, [here](http://well.blogs.nytimes.com/2015/10/21/lifting-weights-twice-a-week-may-aid-the-brain/?_r=3)\!

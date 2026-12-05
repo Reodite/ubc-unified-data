@@ -1,0 +1,1 @@
+[https://crg2\.sites\.olt\.ubc\.ca/files/2010/07/Resolution\.jpg](https://crg2.sites.olt.ubc.ca/files/2010/07/Resolution.jpg)[Image](https://crg2.sites.olt.ubc.ca/files/2010/07/Resolution.jpg)

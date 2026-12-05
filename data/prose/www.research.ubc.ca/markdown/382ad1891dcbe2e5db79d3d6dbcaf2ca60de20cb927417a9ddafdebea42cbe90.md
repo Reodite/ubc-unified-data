@@ -1,0 +1,7 @@
+Dr\. Torsten Nielsen is one of fifteen UBC faculty members [announced by the Royal Society of Canada](https://research.ubc.ca/node/20584) \(RSC\) as new Fellows and Members of the College of New Scholars, Artists and Scientists in September 2024\. Fellows and College Members are officially inducted into the RSC at the annual Celebration of Excellence and Engagement in November\. 
+
+[Embedded content: UC2335\_RoyalSociety\_TorstenNielsen\_V2](https://player.vimeo.com/video/1026247407?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479)
+
+**Torsten Nielsen** is a clinician\-scientist pathologist who is working to translate the vast amount of molecular information about cancer gained from new genomic technologies into practical advances that improve health\. In sarcomas he has developed new, faster and more accurate diagnostics and made discoveries that have led to new targeted therapies\. For breast cancer, he has developed tests that identify women who can safely avoid radiation and chemotherapy\.
+
+[See all of UBC's 2024 RSC Inductees](https://research.ubc.ca/fifteen-ubc-faculty-members-elected-royal-society-canada "Fifteen UBC Faculty Members Elected to the Royal Society of Canada")

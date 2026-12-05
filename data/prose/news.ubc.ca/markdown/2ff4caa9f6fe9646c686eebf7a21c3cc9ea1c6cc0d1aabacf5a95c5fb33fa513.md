@@ -1,0 +1,1 @@
+Philippe Tortell, a professor and head of UBC’s department of earth, ocean and atmospheric sciences, wrote about how Earth Day helped catalyze legislative changes to take action against climate change\.

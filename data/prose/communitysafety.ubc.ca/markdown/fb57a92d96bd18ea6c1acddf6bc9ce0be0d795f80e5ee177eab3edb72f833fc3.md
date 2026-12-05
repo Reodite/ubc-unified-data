@@ -1,0 +1,1 @@
+Campus Security is aware of three incidents in recent days where members of the UBC community have been financially scammed by a “fake taxi”\. If you are approached and asked to pay a fare for a taxi ride, please leave the area and call 9\-1\-1, then notify Campus Security at [604\-822\-2222](tel:6048222222)\.

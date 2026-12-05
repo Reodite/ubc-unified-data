@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-05T06:06:39Z",
+  "generated_at": "2026-12-05T15:30:49Z",
   "how_to_read": "All prose lives below prose/<subcategory>/. Read articles.json (array), articles.csv (same rows) or each row's markdown_path. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
   "tables": [
     {
@@ -247,7 +247,7 @@
       "subcategory": "journalism",
       "title": "School of Journalism, Writing and Media programs and research",
       "status": "complete_with_unavailable",
-      "records": 96,
+      "records": 97,
       "json": "prose/journalism/articles.json",
       "csv": "prose/journalism/articles.csv",
       "inventory": "prose/journalism/_inventory.json",
@@ -414,6 +414,26 @@
       "coverage": "prose/www.math.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.belkin.ubc.ca",
+      "title": "Morris and Helen Belkin Art Gallery",
+      "status": "complete_with_unavailable",
+      "records": 386,
+      "json": "prose/www.belkin.ubc.ca/articles.json",
+      "csv": "prose/www.belkin.ubc.ca/articles.csv",
+      "inventory": "prose/www.belkin.ubc.ca/_inventory.json",
+      "coverage": "prose/www.belkin.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "chem.ubc.ca",
+      "title": "UBC Department of Chemistry",
+      "status": "complete",
+      "records": 20,
+      "json": "prose/chem.ubc.ca/articles.json",
+      "csv": "prose/chem.ubc.ca/articles.csv",
+      "inventory": "prose/chem.ubc.ca/_inventory.json",
+      "coverage": "prose/chem.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.msl.ubc.ca",
       "title": "UBC Michael Smith Laboratories",
       "status": "complete",
@@ -476,10 +496,10 @@
     {
       "subcategory": "student-finances",
       "title": "Student-facing Finance guidance",
-      "status": "complete",
-      "records": 0,
+      "status": "complete_with_unavailable",
+      "records": 126,
       "json": "prose/student-finances/articles.json",
-      "csv": null,
+      "csv": "prose/student-finances/articles.csv",
       "inventory": "prose/student-finances/_inventory.json",
       "coverage": "prose/student-finances/_coverage.json"
     },
@@ -514,6 +534,46 @@
       "coverage": "prose/policies/_coverage.json"
     },
     {
+      "subcategory": "aaps.ubc.ca",
+      "title": "Public aaps.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/aaps.ubc.ca/articles.json",
+      "csv": "prose/aaps.ubc.ca/articles.csv",
+      "inventory": "prose/aaps.ubc.ca/_inventory.json",
+      "coverage": "prose/aaps.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "about.library.ubc.ca",
+      "title": "Public about.library.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1366,
+      "json": "prose/about.library.ubc.ca/articles.json",
+      "csv": "prose/about.library.ubc.ca/articles.csv",
+      "inventory": "prose/about.library.ubc.ca/_inventory.json",
+      "coverage": "prose/about.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "academic.ubc.ca",
+      "title": "Public academic.ubc.ca prose",
+      "status": "complete",
+      "records": 487,
+      "json": "prose/academic.ubc.ca/articles.json",
+      "csv": "prose/academic.ubc.ca/articles.csv",
+      "inventory": "prose/academic.ubc.ca/_inventory.json",
+      "coverage": "prose/academic.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "ahva.ubc.ca",
+      "title": "Public ahva.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 414,
+      "json": "prose/ahva.ubc.ca/articles.json",
+      "csv": "prose/ahva.ubc.ca/articles.csv",
+      "inventory": "prose/ahva.ubc.ca/_inventory.json",
+      "coverage": "prose/ahva.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "alli.arts.ubc.ca",
       "title": "Public alli.arts.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -522,6 +582,36 @@
       "csv": "prose/alli.arts.ubc.ca/articles.csv",
       "inventory": "prose/alli.arts.ubc.ca/_inventory.json",
       "coverage": "prose/alli.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "amne.ubc.ca",
+      "title": "Public amne.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 297,
+      "json": "prose/amne.ubc.ca/articles.json",
+      "csv": "prose/amne.ubc.ca/articles.csv",
+      "inventory": "prose/amne.ubc.ca/_inventory.json",
+      "coverage": "prose/amne.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "animalresearch.ubc.ca",
+      "title": "Public animalresearch.ubc.ca prose",
+      "status": "complete",
+      "records": 140,
+      "json": "prose/animalresearch.ubc.ca/articles.json",
+      "csv": "prose/animalresearch.ubc.ca/articles.csv",
+      "inventory": "prose/animalresearch.ubc.ca/_inventory.json",
+      "coverage": "prose/animalresearch.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "anth.ubc.ca",
+      "title": "Public anth.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 558,
+      "json": "prose/anth.ubc.ca/articles.json",
+      "csv": "prose/anth.ubc.ca/articles.csv",
+      "inventory": "prose/anth.ubc.ca/_inventory.json",
+      "coverage": "prose/anth.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "anthfilm.anth.ubc.ca",
@@ -534,6 +624,156 @@
       "coverage": "prose/anthfilm.anth.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "apt.med.ubc.ca",
+      "title": "Public apt.med.ubc.ca prose",
+      "status": "complete",
+      "records": 601,
+      "json": "prose/apt.med.ubc.ca/articles.json",
+      "csv": "prose/apt.med.ubc.ca/articles.csv",
+      "inventory": "prose/apt.med.ubc.ca/_inventory.json",
+      "coverage": "prose/apt.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "aquatics.ubc.ca",
+      "title": "Public aquatics.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/aquatics.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/aquatics.ubc.ca/_inventory.json",
+      "coverage": "prose/aquatics.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "arcese.forestry.ubc.ca",
+      "title": "Public arcese.forestry.ubc.ca prose",
+      "status": "complete",
+      "records": 14,
+      "json": "prose/arcese.forestry.ubc.ca/articles.json",
+      "csv": "prose/arcese.forestry.ubc.ca/articles.csv",
+      "inventory": "prose/arcese.forestry.ubc.ca/_inventory.json",
+      "coverage": "prose/arcese.forestry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "asia.ubc.ca",
+      "title": "Public asia.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1473,
+      "json": "prose/asia.ubc.ca/articles.json",
+      "csv": "prose/asia.ubc.ca/articles.csv",
+      "inventory": "prose/asia.ubc.ca/_inventory.json",
+      "coverage": "prose/asia.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "asian.library.ubc.ca",
+      "title": "Public asian.library.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 429,
+      "json": "prose/asian.library.ubc.ca/articles.json",
+      "csv": "prose/asian.library.ubc.ca/articles.csv",
+      "inventory": "prose/asian.library.ubc.ca/_inventory.json",
+      "coverage": "prose/asian.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "athletics.ubc.ca",
+      "title": "Public athletics.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/athletics.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/athletics.ubc.ca/_inventory.json",
+      "coverage": "prose/athletics.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "awp.landfood.ubc.ca",
+      "title": "Public awp.landfood.ubc.ca prose",
+      "status": "complete",
+      "records": 404,
+      "json": "prose/awp.landfood.ubc.ca/articles.json",
+      "csv": "prose/awp.landfood.ubc.ca/articles.csv",
+      "inventory": "prose/awp.landfood.ubc.ca/_inventory.json",
+      "coverage": "prose/awp.landfood.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "barber.library.ubc.ca",
+      "title": "Public barber.library.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/barber.library.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/barber.library.ubc.ca/_inventory.json",
+      "coverage": "prose/barber.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "barn.lsi.ubc.ca",
+      "title": "Public barn.lsi.ubc.ca prose",
+      "status": "complete",
+      "records": 57,
+      "json": "prose/barn.lsi.ubc.ca/articles.json",
+      "csv": "prose/barn.lsi.ubc.ca/articles.csv",
+      "inventory": "prose/barn.lsi.ubc.ca/_inventory.json",
+      "coverage": "prose/barn.lsi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "beatymuseum.ubc.ca",
+      "title": "Public beatymuseum.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 596,
+      "json": "prose/beatymuseum.ubc.ca/articles.json",
+      "csv": "prose/beatymuseum.ubc.ca/articles.csv",
+      "inventory": "prose/beatymuseum.ubc.ca/_inventory.json",
+      "coverage": "prose/beatymuseum.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "beg.forestry.ubc.ca",
+      "title": "Public beg.forestry.ubc.ca prose",
+      "status": "complete",
+      "records": 36,
+      "json": "prose/beg.forestry.ubc.ca/articles.json",
+      "csv": "prose/beg.forestry.ubc.ca/articles.csv",
+      "inventory": "prose/beg.forestry.ubc.ca/_inventory.json",
+      "coverage": "prose/beg.forestry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "biodiversity.ubc.ca",
+      "title": "Public biodiversity.ubc.ca prose",
+      "status": "complete",
+      "records": 155,
+      "json": "prose/biodiversity.ubc.ca/articles.json",
+      "csv": "prose/biodiversity.ubc.ca/articles.csv",
+      "inventory": "prose/biodiversity.ubc.ca/_inventory.json",
+      "coverage": "prose/biodiversity.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "biomet.landfood.ubc.ca",
+      "title": "Public biomet.landfood.ubc.ca prose",
+      "status": "complete",
+      "records": 20,
+      "json": "prose/biomet.landfood.ubc.ca/articles.json",
+      "csv": "prose/biomet.landfood.ubc.ca/articles.csv",
+      "inventory": "prose/biomet.landfood.ubc.ca/_inventory.json",
+      "coverage": "prose/biomet.landfood.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "bioteach.ubc.ca",
+      "title": "Public bioteach.ubc.ca prose",
+      "status": "complete",
+      "records": 115,
+      "json": "prose/bioteach.ubc.ca/articles.json",
+      "csv": "prose/bioteach.ubc.ca/articles.csv",
+      "inventory": "prose/bioteach.ubc.ca/_inventory.json",
+      "coverage": "prose/bioteach.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "birdcoop.ubc.ca",
+      "title": "Public birdcoop.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/birdcoop.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/birdcoop.ubc.ca/_inventory.json",
+      "coverage": "prose/birdcoop.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "bmlscpathology.med.ubc.ca",
       "title": "Public bmlscpathology.med.ubc.ca prose",
       "status": "complete",
@@ -542,6 +782,36 @@
       "csv": "prose/bmlscpathology.med.ubc.ca/articles.csv",
       "inventory": "prose/bmlscpathology.med.ubc.ca/_inventory.json",
       "coverage": "prose/bmlscpathology.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "bog.ubc.ca",
+      "title": "Public bog.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 143,
+      "json": "prose/bog.ubc.ca/articles.json",
+      "csv": "prose/bog.ubc.ca/articles.csv",
+      "inventory": "prose/bog.ubc.ca/_inventory.json",
+      "coverage": "prose/bog.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "bpi.ubc.ca",
+      "title": "Public bpi.ubc.ca prose",
+      "status": "complete",
+      "records": 2958,
+      "json": "prose/bpi.ubc.ca/articles.json",
+      "csv": "prose/bpi.ubc.ca/articles.csv",
+      "inventory": "prose/bpi.ubc.ca/_inventory.json",
+      "coverage": "prose/bpi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "brain.rehab.med.ubc.ca",
+      "title": "Public brain.rehab.med.ubc.ca prose",
+      "status": "complete",
+      "records": 70,
+      "json": "prose/brain.rehab.med.ubc.ca/articles.json",
+      "csv": "prose/brain.rehab.med.ubc.ca/articles.csv",
+      "inventory": "prose/brain.rehab.med.ubc.ca/_inventory.json",
+      "coverage": "prose/brain.rehab.med.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "broadcastemail.ubc.ca",
@@ -564,6 +834,56 @@
       "coverage": "prose/bullyingandharassment.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "calendar.ubc.ca",
+      "title": "Public calendar.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/calendar.ubc.ca/articles.json",
+      "csv": "prose/calendar.ubc.ca/articles.csv",
+      "inventory": "prose/calendar.ubc.ca/_inventory.json",
+      "coverage": "prose/calendar.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "campout.ubc.ca",
+      "title": "Public campout.ubc.ca prose",
+      "status": "complete",
+      "records": 50,
+      "json": "prose/campout.ubc.ca/articles.json",
+      "csv": "prose/campout.ubc.ca/articles.csv",
+      "inventory": "prose/campout.ubc.ca/_inventory.json",
+      "coverage": "prose/campout.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "camps.ubc.ca",
+      "title": "Public camps.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/camps.ubc.ca/articles.json",
+      "csv": "prose/camps.ubc.ca/articles.csv",
+      "inventory": "prose/camps.ubc.ca/_inventory.json",
+      "coverage": "prose/camps.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "campusmail.ubc.ca",
+      "title": "Public campusmail.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 80,
+      "json": "prose/campusmail.ubc.ca/articles.json",
+      "csv": "prose/campusmail.ubc.ca/articles.csv",
+      "inventory": "prose/campusmail.ubc.ca/_inventory.json",
+      "coverage": "prose/campusmail.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cap.arts.ubc.ca",
+      "title": "Public cap.arts.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 511,
+      "json": "prose/cap.arts.ubc.ca/articles.json",
+      "csv": "prose/cap.arts.ubc.ca/articles.csv",
+      "inventory": "prose/cap.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/cap.arts.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "cases.open.ubc.ca",
       "title": "Public cases.open.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -572,6 +892,66 @@
       "csv": "prose/cases.open.ubc.ca/articles.csv",
       "inventory": "prose/cases.open.ubc.ca/_inventory.json",
       "coverage": "prose/cases.open.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cawp.ubc.ca",
+      "title": "Public cawp.ubc.ca prose",
+      "status": "complete",
+      "records": 75,
+      "json": "prose/cawp.ubc.ca/articles.json",
+      "csv": "prose/cawp.ubc.ca/articles.csv",
+      "inventory": "prose/cawp.ubc.ca/_inventory.json",
+      "coverage": "prose/cawp.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cbd.lsi.ubc.ca",
+      "title": "Public cbd.lsi.ubc.ca prose",
+      "status": "complete",
+      "records": 45,
+      "json": "prose/cbd.lsi.ubc.ca/articles.json",
+      "csv": "prose/cbd.lsi.ubc.ca/articles.csv",
+      "inventory": "prose/cbd.lsi.ubc.ca/_inventory.json",
+      "coverage": "prose/cbd.lsi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cbr.ubc.ca",
+      "title": "Public cbr.ubc.ca prose",
+      "status": "complete",
+      "records": 880,
+      "json": "prose/cbr.ubc.ca/articles.json",
+      "csv": "prose/cbr.ubc.ca/articles.csv",
+      "inventory": "prose/cbr.ubc.ca/_inventory.json",
+      "coverage": "prose/cbr.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "ccdpm.med.ubc.ca",
+      "title": "Public ccdpm.med.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 36,
+      "json": "prose/ccdpm.med.ubc.ca/articles.json",
+      "csv": "prose/ccdpm.med.ubc.ca/articles.csv",
+      "inventory": "prose/ccdpm.med.ubc.ca/_inventory.json",
+      "coverage": "prose/ccdpm.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "ccfi.educ.ubc.ca",
+      "title": "Public ccfi.educ.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/ccfi.educ.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/ccfi.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/ccfi.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "celebratelearning.ubc.ca",
+      "title": "Public celebratelearning.ubc.ca prose",
+      "status": "complete",
+      "records": 455,
+      "json": "prose/celebratelearning.ubc.ca/articles.json",
+      "csv": "prose/celebratelearning.ubc.ca/articles.csv",
+      "inventory": "prose/celebratelearning.ubc.ca/_inventory.json",
+      "coverage": "prose/celebratelearning.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "celebrateresearch.ubc.ca",
@@ -584,6 +964,66 @@
       "coverage": "prose/celebrateresearch.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "celldevelopment.ubc.ca",
+      "title": "Public celldevelopment.ubc.ca prose",
+      "status": "complete",
+      "records": 29,
+      "json": "prose/celldevelopment.ubc.ca/articles.json",
+      "csv": "prose/celldevelopment.ubc.ca/articles.csv",
+      "inventory": "prose/celldevelopment.ubc.ca/_inventory.json",
+      "coverage": "prose/celldevelopment.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cenes.ubc.ca",
+      "title": "Public cenes.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/cenes.ubc.ca/articles.json",
+      "csv": "prose/cenes.ubc.ca/articles.csv",
+      "inventory": "prose/cenes.ubc.ca/_inventory.json",
+      "coverage": "prose/cenes.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "chaplains.students.ubc.ca",
+      "title": "Public chaplains.students.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/chaplains.students.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/chaplains.students.ubc.ca/_inventory.json",
+      "coverage": "prose/chaplains.students.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "chspr.ubc.ca",
+      "title": "Public chspr.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 235,
+      "json": "prose/chspr.ubc.ca/articles.json",
+      "csv": "prose/chspr.ubc.ca/articles.csv",
+      "inventory": "prose/chspr.ubc.ca/_inventory.json",
+      "coverage": "prose/chspr.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "chung.library.ubc.ca",
+      "title": "Public chung.library.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/chung.library.ubc.ca/articles.json",
+      "csv": "prose/chung.library.ubc.ca/articles.csv",
+      "inventory": "prose/chung.library.ubc.ca/_inventory.json",
+      "coverage": "prose/chung.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cirs.conference.sustain.ubc.ca",
+      "title": "Public cirs.conference.sustain.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/cirs.conference.sustain.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/cirs.conference.sustain.ubc.ca/_inventory.json",
+      "coverage": "prose/cirs.conference.sustain.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "cirtl.ubc.ca",
       "title": "Public cirtl.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -592,6 +1032,86 @@
       "csv": "prose/cirtl.ubc.ca/articles.csv",
       "inventory": "prose/cirtl.ubc.ca/_inventory.json",
       "coverage": "prose/cirtl.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "clf.ubc.ca",
+      "title": "Public clf.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/clf.ubc.ca/articles.json",
+      "csv": "prose/clf.ubc.ca/articles.csv",
+      "inventory": "prose/clf.ubc.ca/_inventory.json",
+      "coverage": "prose/clf.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "clp.ubc.ca",
+      "title": "Public clp.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/clp.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/clp.ubc.ca/_inventory.json",
+      "coverage": "prose/clp.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cmmt.ubc.ca",
+      "title": "Public cmmt.ubc.ca prose",
+      "status": "complete",
+      "records": 167,
+      "json": "prose/cmmt.ubc.ca/articles.json",
+      "csv": "prose/cmmt.ubc.ca/articles.csv",
+      "inventory": "prose/cmmt.ubc.ca/_inventory.json",
+      "coverage": "prose/cmmt.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cogmob.rehab.med.ubc.ca",
+      "title": "Public cogmob.rehab.med.ubc.ca prose",
+      "status": "complete",
+      "records": 132,
+      "json": "prose/cogmob.rehab.med.ubc.ca/articles.json",
+      "csv": "prose/cogmob.rehab.med.ubc.ca/articles.csv",
+      "inventory": "prose/cogmob.rehab.med.ubc.ca/_inventory.json",
+      "coverage": "prose/cogmob.rehab.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "collections.library.ubc.ca",
+      "title": "Public collections.library.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 90,
+      "json": "prose/collections.library.ubc.ca/articles.json",
+      "csv": "prose/collections.library.ubc.ca/articles.csv",
+      "inventory": "prose/collections.library.ubc.ca/_inventory.json",
+      "coverage": "prose/collections.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "communications.ubc.ca",
+      "title": "Public communications.ubc.ca prose",
+      "status": "complete",
+      "records": 32,
+      "json": "prose/communications.ubc.ca/articles.json",
+      "csv": "prose/communications.ubc.ca/articles.csv",
+      "inventory": "prose/communications.ubc.ca/_inventory.json",
+      "coverage": "prose/communications.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "communityengagement.ubc.ca",
+      "title": "Public communityengagement.ubc.ca prose",
+      "status": "complete",
+      "records": 263,
+      "json": "prose/communityengagement.ubc.ca/articles.json",
+      "csv": "prose/communityengagement.ubc.ca/articles.csv",
+      "inventory": "prose/communityengagement.ubc.ca/_inventory.json",
+      "coverage": "prose/communityengagement.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "communitysafety.ubc.ca",
+      "title": "Public communitysafety.ubc.ca prose",
+      "status": "complete",
+      "records": 71,
+      "json": "prose/communitysafety.ubc.ca/articles.json",
+      "csv": "prose/communitysafety.ubc.ca/articles.csv",
+      "inventory": "prose/communitysafety.ubc.ca/_inventory.json",
+      "coverage": "prose/communitysafety.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "coop.ubc.ca",
@@ -604,6 +1124,106 @@
       "coverage": "prose/coop.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "copyright.ubc.ca",
+      "title": "Public copyright.ubc.ca prose",
+      "status": "complete",
+      "records": 109,
+      "json": "prose/copyright.ubc.ca/articles.json",
+      "csv": "prose/copyright.ubc.ca/articles.csv",
+      "inventory": "prose/copyright.ubc.ca/_inventory.json",
+      "coverage": "prose/copyright.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cpd.pharmacy.ubc.ca",
+      "title": "Public cpd.pharmacy.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/cpd.pharmacy.ubc.ca/articles.json",
+      "csv": "prose/cpd.pharmacy.ubc.ca/articles.csv",
+      "inventory": "prose/cpd.pharmacy.ubc.ca/_inventory.json",
+      "coverage": "prose/cpd.pharmacy.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cpdjournalclub.med.ubc.ca",
+      "title": "Public cpdjournalclub.med.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/cpdjournalclub.med.ubc.ca/articles.json",
+      "csv": "prose/cpdjournalclub.med.ubc.ca/articles.csv",
+      "inventory": "prose/cpdjournalclub.med.ubc.ca/_inventory.json",
+      "coverage": "prose/cpdjournalclub.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cps.med.ubc.ca",
+      "title": "Public cps.med.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 301,
+      "json": "prose/cps.med.ubc.ca/articles.json",
+      "csv": "prose/cps.med.ubc.ca/articles.csv",
+      "inventory": "prose/cps.med.ubc.ca/_inventory.json",
+      "coverage": "prose/cps.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "cr.med.ubc.ca",
+      "title": "Public cr.med.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/cr.med.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/cr.med.ubc.ca/_inventory.json",
+      "coverage": "prose/cr.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "crg.lsi.ubc.ca",
+      "title": "Public crg.lsi.ubc.ca prose",
+      "status": "complete",
+      "records": 70,
+      "json": "prose/crg.lsi.ubc.ca/articles.json",
+      "csv": "prose/crg.lsi.ubc.ca/articles.csv",
+      "inventory": "prose/crg.lsi.ubc.ca/_inventory.json",
+      "coverage": "prose/crg.lsi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "csl.ubc.ca",
+      "title": "Public csl.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 9,
+      "json": "prose/csl.ubc.ca/articles.json",
+      "csv": "prose/csl.ubc.ca/articles.csv",
+      "inventory": "prose/csl.ubc.ca/_inventory.json",
+      "coverage": "prose/csl.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "css.ubc.ca",
+      "title": "Public css.ubc.ca prose",
+      "status": "complete",
+      "records": 144,
+      "json": "prose/css.ubc.ca/articles.json",
+      "csv": "prose/css.ubc.ca/articles.csv",
+      "inventory": "prose/css.ubc.ca/_inventory.json",
+      "coverage": "prose/css.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "ctbr.ubc.ca",
+      "title": "Public ctbr.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/ctbr.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/ctbr.ubc.ca/_inventory.json",
+      "coverage": "prose/ctbr.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "ctlt.ubc.ca",
+      "title": "Public ctlt.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 894,
+      "json": "prose/ctlt.ubc.ca/articles.json",
+      "csv": "prose/ctlt.ubc.ca/articles.csv",
+      "inventory": "prose/ctlt.ubc.ca/_inventory.json",
+      "coverage": "prose/ctlt.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "cwc.ubc.ca",
       "title": "Public cwc.ubc.ca prose",
       "status": "complete",
@@ -612,6 +1232,176 @@
       "csv": "prose/cwc.ubc.ca/articles.csv",
       "inventory": "prose/cwc.ubc.ca/_inventory.json",
       "coverage": "prose/cwc.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "dairycentre.landfood.ubc.ca",
+      "title": "Public dairycentre.landfood.ubc.ca prose",
+      "status": "complete",
+      "records": 56,
+      "json": "prose/dairycentre.landfood.ubc.ca/articles.json",
+      "csv": "prose/dairycentre.landfood.ubc.ca/articles.csv",
+      "inventory": "prose/dairycentre.landfood.ubc.ca/_inventory.json",
+      "coverage": "prose/dairycentre.landfood.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "data.library.ubc.ca",
+      "title": "Public data.library.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/data.library.ubc.ca/articles.json",
+      "csv": "prose/data.library.ubc.ca/articles.csv",
+      "inventory": "prose/data.library.ubc.ca/_inventory.json",
+      "coverage": "prose/data.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "democracy.arts.ubc.ca",
+      "title": "Public democracy.arts.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/democracy.arts.ubc.ca/articles.json",
+      "csv": "prose/democracy.arts.ubc.ca/articles.csv",
+      "inventory": "prose/democracy.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/democracy.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "democracy.network.arts.ubc.ca",
+      "title": "Public democracy.network.arts.ubc.ca prose",
+      "status": "complete",
+      "records": 63,
+      "json": "prose/democracy.network.arts.ubc.ca/articles.json",
+      "csv": "prose/democracy.network.arts.ubc.ca/articles.csv",
+      "inventory": "prose/democracy.network.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/democracy.network.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "derm.med.ubc.ca",
+      "title": "Public derm.med.ubc.ca prose",
+      "status": "complete",
+      "records": 75,
+      "json": "prose/derm.med.ubc.ca/articles.json",
+      "csv": "prose/derm.med.ubc.ca/articles.csv",
+      "inventory": "prose/derm.med.ubc.ca/_inventory.json",
+      "coverage": "prose/derm.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "design.engineering.ubc.ca",
+      "title": "Public design.engineering.ubc.ca prose",
+      "status": "complete",
+      "records": 23,
+      "json": "prose/design.engineering.ubc.ca/articles.json",
+      "csv": "prose/design.engineering.ubc.ca/articles.csv",
+      "inventory": "prose/design.engineering.ubc.ca/_inventory.json",
+      "coverage": "prose/design.engineering.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "diabetes.ubc.ca",
+      "title": "Public diabetes.ubc.ca prose",
+      "status": "complete",
+      "records": 30,
+      "json": "prose/diabetes.ubc.ca/articles.json",
+      "csv": "prose/diabetes.ubc.ca/articles.csv",
+      "inventory": "prose/diabetes.ubc.ca/_inventory.json",
+      "coverage": "prose/diabetes.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "diginit.library.ubc.ca",
+      "title": "Public diginit.library.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/diginit.library.ubc.ca/articles.json",
+      "csv": "prose/diginit.library.ubc.ca/articles.csv",
+      "inventory": "prose/diginit.library.ubc.ca/_inventory.json",
+      "coverage": "prose/diginit.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "distancelearning.ubc.ca",
+      "title": "Public distancelearning.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/distancelearning.ubc.ca/articles.json",
+      "csv": "prose/distancelearning.ubc.ca/articles.csv",
+      "inventory": "prose/distancelearning.ubc.ca/_inventory.json",
+      "coverage": "prose/distancelearning.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "diversity.ubc.ca",
+      "title": "Public diversity.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/diversity.ubc.ca/articles.json",
+      "csv": "prose/diversity.ubc.ca/articles.csv",
+      "inventory": "prose/diversity.ubc.ca/_inventory.json",
+      "coverage": "prose/diversity.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "dsi.ubc.ca",
+      "title": "Public dsi.ubc.ca prose",
+      "status": "complete",
+      "records": 93,
+      "json": "prose/dsi.ubc.ca/articles.json",
+      "csv": "prose/dsi.ubc.ca/articles.csv",
+      "inventory": "prose/dsi.ubc.ca/_inventory.json",
+      "coverage": "prose/dsi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "edcp.educ.ubc.ca",
+      "title": "Public edcp.educ.ubc.ca prose",
+      "status": "complete",
+      "records": 1359,
+      "json": "prose/edcp.educ.ubc.ca/articles.json",
+      "csv": "prose/edcp.educ.ubc.ca/articles.csv",
+      "inventory": "prose/edcp.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/edcp.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "edst.educ.ubc.ca",
+      "title": "Public edst.educ.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1199,
+      "json": "prose/edst.educ.ubc.ca/articles.json",
+      "csv": "prose/edst.educ.ubc.ca/articles.csv",
+      "inventory": "prose/edst.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/edst.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "eli.ubc.ca",
+      "title": "Public eli.ubc.ca prose",
+      "status": "complete",
+      "records": 72,
+      "json": "prose/eli.ubc.ca/articles.json",
+      "csv": "prose/eli.ubc.ca/articles.csv",
+      "inventory": "prose/eli.ubc.ca/_inventory.json",
+      "coverage": "prose/eli.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "emerituscollege.ubc.ca",
+      "title": "Public emerituscollege.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 144,
+      "json": "prose/emerituscollege.ubc.ca/articles.json",
+      "csv": "prose/emerituscollege.ubc.ca/articles.csv",
+      "inventory": "prose/emerituscollege.ubc.ca/_inventory.json",
+      "coverage": "prose/emerituscollege.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "engineering.ubc.ca",
+      "title": "Public engineering.ubc.ca prose",
+      "status": "complete",
+      "records": 363,
+      "json": "prose/engineering.ubc.ca/articles.json",
+      "csv": "prose/engineering.ubc.ca/articles.csv",
+      "inventory": "prose/engineering.ubc.ca/_inventory.json",
+      "coverage": "prose/engineering.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "enrolmentservices.ubc.ca",
+      "title": "Public enrolmentservices.ubc.ca prose",
+      "status": "complete",
+      "records": 2,
+      "json": "prose/enrolmentservices.ubc.ca/articles.json",
+      "csv": "prose/enrolmentservices.ubc.ca/articles.csv",
+      "inventory": "prose/enrolmentservices.ubc.ca/_inventory.json",
+      "coverage": "prose/enrolmentservices.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "enso.arts.ubc.ca",
@@ -624,6 +1414,136 @@
       "coverage": "prose/enso.arts.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "enterpriseriskassurance.ubc.ca",
+      "title": "Public enterpriseriskassurance.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/enterpriseriskassurance.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/enterpriseriskassurance.ubc.ca/_inventory.json",
+      "coverage": "prose/enterpriseriskassurance.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "entrepreneurship.ubc.ca",
+      "title": "Public entrepreneurship.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/entrepreneurship.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/entrepreneurship.ubc.ca/_inventory.json",
+      "coverage": "prose/entrepreneurship.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "enunciate.arts.ubc.ca",
+      "title": "Public enunciate.arts.ubc.ca prose",
+      "status": "complete",
+      "records": 262,
+      "json": "prose/enunciate.arts.ubc.ca/articles.json",
+      "csv": "prose/enunciate.arts.ubc.ca/articles.csv",
+      "inventory": "prose/enunciate.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/enunciate.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "environmental.engineering.ubc.ca",
+      "title": "Public environmental.engineering.ubc.ca prose",
+      "status": "complete",
+      "records": 29,
+      "json": "prose/environmental.engineering.ubc.ca/articles.json",
+      "csv": "prose/environmental.engineering.ubc.ca/articles.csv",
+      "inventory": "prose/environmental.engineering.ubc.ca/_inventory.json",
+      "coverage": "prose/environmental.engineering.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "eplt.educ.ubc.ca",
+      "title": "Public eplt.educ.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/eplt.educ.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/eplt.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/eplt.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "equity.ubc.ca",
+      "title": "Public equity.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 522,
+      "json": "prose/equity.ubc.ca/articles.json",
+      "csv": "prose/equity.ubc.ca/articles.csv",
+      "inventory": "prose/equity.ubc.ca/_inventory.json",
+      "coverage": "prose/equity.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "era.ubc.ca",
+      "title": "Public era.ubc.ca prose",
+      "status": "complete",
+      "records": 16,
+      "json": "prose/era.ubc.ca/articles.json",
+      "csv": "prose/era.ubc.ca/articles.csv",
+      "inventory": "prose/era.ubc.ca/_inventory.json",
+      "coverage": "prose/era.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "esm.ubc.ca",
+      "title": "Public esm.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/esm.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/esm.ubc.ca/_inventory.json",
+      "coverage": "prose/esm.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "ethics.ubc.ca",
+      "title": "Public ethics.ubc.ca prose",
+      "status": "complete",
+      "records": 15,
+      "json": "prose/ethics.ubc.ca/articles.json",
+      "csv": "prose/ethics.ubc.ca/articles.csv",
+      "inventory": "prose/ethics.ubc.ca/_inventory.json",
+      "coverage": "prose/ethics.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "facilities.lsi.ubc.ca",
+      "title": "Public facilities.lsi.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/facilities.lsi.ubc.ca/articles.json",
+      "csv": "prose/facilities.lsi.ubc.ca/articles.csv",
+      "inventory": "prose/facilities.lsi.ubc.ca/_inventory.json",
+      "coverage": "prose/facilities.lsi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "fairs.ubc.ca",
+      "title": "Public fairs.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/fairs.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/fairs.ubc.ca/_inventory.json",
+      "coverage": "prose/fairs.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "fnhl.ubc.ca",
+      "title": "Public fnhl.ubc.ca prose",
+      "status": "complete",
+      "records": 180,
+      "json": "prose/fnhl.ubc.ca/articles.json",
+      "csv": "prose/fnhl.ubc.ca/articles.csv",
+      "inventory": "prose/fnhl.ubc.ca/_inventory.json",
+      "coverage": "prose/fnhl.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "focusonpeople.ubc.ca",
+      "title": "Public focusonpeople.ubc.ca prose",
+      "status": "complete",
+      "records": 149,
+      "json": "prose/focusonpeople.ubc.ca/articles.json",
+      "csv": "prose/focusonpeople.ubc.ca/articles.csv",
+      "inventory": "prose/focusonpeople.ubc.ca/_inventory.json",
+      "coverage": "prose/focusonpeople.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "gic.geog.ubc.ca",
       "title": "Public gic.geog.ubc.ca prose",
       "status": "complete",
@@ -634,6 +1554,46 @@
       "coverage": "prose/gic.geog.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "gim.med.ubc.ca",
+      "title": "Public gim.med.ubc.ca prose",
+      "status": "complete",
+      "records": 149,
+      "json": "prose/gim.med.ubc.ca/articles.json",
+      "csv": "prose/gim.med.ubc.ca/articles.csv",
+      "inventory": "prose/gim.med.ubc.ca/_inventory.json",
+      "coverage": "prose/gim.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "give.ubc.ca",
+      "title": "Public give.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 634,
+      "json": "prose/give.ubc.ca/articles.json",
+      "csv": "prose/give.ubc.ca/articles.csv",
+      "inventory": "prose/give.ubc.ca/_inventory.json",
+      "coverage": "prose/give.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "giving.med.ubc.ca",
+      "title": "Public giving.med.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/giving.med.ubc.ca/articles.json",
+      "csv": "prose/giving.med.ubc.ca/articles.csv",
+      "inventory": "prose/giving.med.ubc.ca/_inventory.json",
+      "coverage": "prose/giving.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "globalhealth.pediatrics.ubc.ca",
+      "title": "Public globalhealth.pediatrics.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/globalhealth.pediatrics.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/globalhealth.pediatrics.ubc.ca/_inventory.json",
+      "coverage": "prose/globalhealth.pediatrics.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "grad.lsi.ubc.ca",
       "title": "Public grad.lsi.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -642,6 +1602,86 @@
       "csv": "prose/grad.lsi.ubc.ca/articles.csv",
       "inventory": "prose/grad.lsi.ubc.ca/_inventory.json",
       "coverage": "prose/grad.lsi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "greatreads.library.ubc.ca",
+      "title": "Public greatreads.library.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/greatreads.library.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/greatreads.library.ubc.ca/_inventory.json",
+      "coverage": "prose/greatreads.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "gss.ubc.ca",
+      "title": "Public gss.ubc.ca prose",
+      "status": "complete",
+      "records": 256,
+      "json": "prose/gss.ubc.ca/articles.json",
+      "csv": "prose/gss.ubc.ca/articles.csv",
+      "inventory": "prose/gss.ubc.ca/_inventory.json",
+      "coverage": "prose/gss.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "health.ubc.ca",
+      "title": "Public health.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 381,
+      "json": "prose/health.ubc.ca/articles.json",
+      "csv": "prose/health.ubc.ca/articles.csv",
+      "inventory": "prose/health.ubc.ca/_inventory.json",
+      "coverage": "prose/health.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "healthyaging.med.ubc.ca",
+      "title": "Public healthyaging.med.ubc.ca prose",
+      "status": "complete",
+      "records": 320,
+      "json": "prose/healthyaging.med.ubc.ca/articles.json",
+      "csv": "prose/healthyaging.med.ubc.ca/articles.csv",
+      "inventory": "prose/healthyaging.med.ubc.ca/_inventory.json",
+      "coverage": "prose/healthyaging.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "help.library.ubc.ca",
+      "title": "Public help.library.ubc.ca prose",
+      "status": "complete",
+      "records": 12,
+      "json": "prose/help.library.ubc.ca/articles.json",
+      "csv": "prose/help.library.ubc.ca/articles.csv",
+      "inventory": "prose/help.library.ubc.ca/_inventory.json",
+      "coverage": "prose/help.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "hkinstudents.ubc.ca",
+      "title": "Public hkinstudents.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/hkinstudents.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/hkinstudents.ubc.ca/_inventory.json",
+      "coverage": "prose/hkinstudents.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "hr.ubc.ca",
+      "title": "Public hr.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1133,
+      "json": "prose/hr.ubc.ca/articles.json",
+      "csv": "prose/hr.ubc.ca/articles.csv",
+      "inventory": "prose/hr.ubc.ca/_inventory.json",
+      "coverage": "prose/hr.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "hss.library.ubc.ca",
+      "title": "Public hss.library.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/hss.library.ubc.ca/articles.json",
+      "csv": "prose/hss.library.ubc.ca/articles.csv",
+      "inventory": "prose/hss.library.ubc.ca/_inventory.json",
+      "coverage": "prose/hss.library.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "humanities101.arts.ubc.ca",
@@ -664,6 +1704,16 @@
       "coverage": "prose/ics.nursing.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "ierg.forestry.ubc.ca",
+      "title": "Public ierg.forestry.ubc.ca prose",
+      "status": "complete",
+      "records": 151,
+      "json": "prose/ierg.forestry.ubc.ca/articles.json",
+      "csv": "prose/ierg.forestry.ubc.ca/articles.csv",
+      "inventory": "prose/ierg.forestry.ubc.ca/_inventory.json",
+      "coverage": "prose/ierg.forestry.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "iii.lsi.ubc.ca",
       "title": "Public iii.lsi.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -682,6 +1732,26 @@
       "csv": "prose/imaging.lsi.ubc.ca/articles.csv",
       "inventory": "prose/imaging.lsi.ubc.ca/_inventory.json",
       "coverage": "prose/imaging.lsi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "indigenous.ubc.ca",
+      "title": "Public indigenous.ubc.ca prose",
+      "status": "complete",
+      "records": 218,
+      "json": "prose/indigenous.ubc.ca/articles.json",
+      "csv": "prose/indigenous.ubc.ca/articles.csv",
+      "inventory": "prose/indigenous.ubc.ca/_inventory.json",
+      "coverage": "prose/indigenous.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "innovation.ubc.ca",
+      "title": "Public innovation.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 272,
+      "json": "prose/innovation.ubc.ca/articles.json",
+      "csv": "prose/innovation.ubc.ca/articles.csv",
+      "inventory": "prose/innovation.ubc.ca/_inventory.json",
+      "coverage": "prose/innovation.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "institute.ctlt.ubc.ca",
@@ -714,6 +1784,16 @@
       "coverage": "prose/intheclass.arts.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "intsci.ubc.ca",
+      "title": "Public intsci.ubc.ca prose",
+      "status": "complete",
+      "records": 110,
+      "json": "prose/intsci.ubc.ca/articles.json",
+      "csv": "prose/intsci.ubc.ca/articles.csv",
+      "inventory": "prose/intsci.ubc.ca/_inventory.json",
+      "coverage": "prose/intsci.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "io.ubc.ca",
       "title": "Public io.ubc.ca prose",
       "status": "complete",
@@ -742,6 +1822,16 @@
       "csv": "prose/ir.arts.ubc.ca/articles.csv",
       "inventory": "prose/ir.arts.ubc.ca/_inventory.json",
       "coverage": "prose/ir.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "ires.ubc.ca",
+      "title": "Public ires.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 903,
+      "json": "prose/ires.ubc.ca/articles.json",
+      "csv": "prose/ires.ubc.ca/articles.csv",
+      "inventory": "prose/ires.ubc.ca/_inventory.json",
+      "coverage": "prose/ires.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "isc.ubc.ca",
@@ -774,6 +1864,16 @@
       "coverage": "prose/isp.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "it.educ.ubc.ca",
+      "title": "Public it.educ.ubc.ca prose",
+      "status": "complete",
+      "records": 75,
+      "json": "prose/it.educ.ubc.ca/articles.json",
+      "csv": "prose/it.educ.ubc.ca/articles.csv",
+      "inventory": "prose/it.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/it.educ.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "japanese-canadian-student-tribute.ubc.ca",
       "title": "Public japanese-canadian-student-tribute.ubc.ca prose",
       "status": "complete",
@@ -792,6 +1892,16 @@
       "csv": "prose/joshilab.forestry.ubc.ca/articles.csv",
       "inventory": "prose/joshilab.forestry.ubc.ca/_inventory.json",
       "coverage": "prose/joshilab.forestry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "journalism.ubc.ca",
+      "title": "Public journalism.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/journalism.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/journalism.ubc.ca/_inventory.json",
+      "coverage": "prose/journalism.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "jps.arts.ubc.ca",
@@ -834,6 +1944,16 @@
       "coverage": "prose/keepteaching.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "kin.ubc.ca",
+      "title": "Public kin.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/kin.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/kin.ubc.ca/_inventory.json",
+      "coverage": "prose/kin.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "knowledgebase.arts.ubc.ca",
       "title": "Public knowledgebase.arts.ubc.ca prose",
       "status": "complete",
@@ -864,6 +1984,16 @@
       "coverage": "prose/ksaresearch.med.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "kus.ubc.ca",
+      "title": "Public kus.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/kus.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/kus.ubc.ca/_inventory.json",
+      "coverage": "prose/kus.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "lam.library.ubc.ca",
       "title": "Public lam.library.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -892,6 +2022,26 @@
       "csv": "prose/langelab.med.ubc.ca/articles.csv",
       "inventory": "prose/langelab.med.ubc.ca/_inventory.json",
       "coverage": "prose/langelab.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "languagesciences.ubc.ca",
+      "title": "Public languagesciences.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 343,
+      "json": "prose/languagesciences.ubc.ca/articles.json",
+      "csv": "prose/languagesciences.ubc.ca/articles.csv",
+      "inventory": "prose/languagesciences.ubc.ca/_inventory.json",
+      "coverage": "prose/languagesciences.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "las.arts.ubc.ca",
+      "title": "Public las.arts.ubc.ca prose",
+      "status": "complete",
+      "records": 790,
+      "json": "prose/las.arts.ubc.ca/articles.json",
+      "csv": "prose/las.arts.ubc.ca/articles.csv",
+      "inventory": "prose/las.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/las.arts.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "laso.arts.ubc.ca",
@@ -1014,6 +2164,16 @@
       "coverage": "prose/linguistics.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "lled.educ.ubc.ca",
+      "title": "Public lled.educ.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 2495,
+      "json": "prose/lled.educ.ubc.ca/articles.json",
+      "csv": "prose/lled.educ.ubc.ca/articles.csv",
+      "inventory": "prose/lled.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/lled.educ.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "loonlake.ubc.ca",
       "title": "Public loonlake.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -1022,6 +2182,16 @@
       "csv": "prose/loonlake.ubc.ca/articles.csv",
       "inventory": "prose/loonlake.ubc.ca/_inventory.json",
       "coverage": "prose/loonlake.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "lsi.ubc.ca",
+      "title": "Public lsi.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 229,
+      "json": "prose/lsi.ubc.ca/articles.json",
+      "csv": "prose/lsi.ubc.ca/articles.csv",
+      "inventory": "prose/lsi.ubc.ca/_inventory.json",
+      "coverage": "prose/lsi.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "ltic.ubc.ca",
@@ -1124,6 +2294,26 @@
       "coverage": "prose/med-fom-childspeech.sites.olt.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "med-fom-spph-internal.sites.olt.ubc.ca",
+      "title": "Public med-fom-spph-internal.sites.olt.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 290,
+      "json": "prose/med-fom-spph-internal.sites.olt.ubc.ca/articles.json",
+      "csv": "prose/med-fom-spph-internal.sites.olt.ubc.ca/articles.csv",
+      "inventory": "prose/med-fom-spph-internal.sites.olt.ubc.ca/_inventory.json",
+      "coverage": "prose/med-fom-spph-internal.sites.olt.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "medgen.med.ubc.ca",
+      "title": "Public medgen.med.ubc.ca prose",
+      "status": "complete",
+      "records": 292,
+      "json": "prose/medgen.med.ubc.ca/articles.json",
+      "csv": "prose/medgen.med.ubc.ca/articles.csv",
+      "inventory": "prose/medgen.med.ubc.ca/_inventory.json",
+      "coverage": "prose/medgen.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "mediamakers.sites.olt.ubc.ca",
       "title": "Public mediamakers.sites.olt.ubc.ca prose",
       "status": "complete",
@@ -1132,6 +2322,26 @@
       "csv": "prose/mediamakers.sites.olt.ubc.ca/articles.csv",
       "inventory": "prose/mediamakers.sites.olt.ubc.ca/_inventory.json",
       "coverage": "prose/mediamakers.sites.olt.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "mediastudies.arts.ubc.ca",
+      "title": "Public mediastudies.arts.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/mediastudies.arts.ubc.ca/articles.json",
+      "csv": "prose/mediastudies.arts.ubc.ca/articles.csv",
+      "inventory": "prose/mediastudies.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/mediastudies.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "medicine.med.ubc.ca",
+      "title": "Public medicine.med.ubc.ca prose",
+      "status": "complete",
+      "records": 795,
+      "json": "prose/medicine.med.ubc.ca/articles.json",
+      "csv": "prose/medicine.med.ubc.ca/articles.csv",
+      "inventory": "prose/medicine.med.ubc.ca/_inventory.json",
+      "coverage": "prose/medicine.med.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "mednet.med.ubc.ca",
@@ -1164,6 +2374,16 @@
       "coverage": "prose/meijiat150.arts.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "membrane.civil.ubc.ca",
+      "title": "Public membrane.civil.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/membrane.civil.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/membrane.civil.ubc.ca/_inventory.json",
+      "coverage": "prose/membrane.civil.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "mes.arts.ubc.ca",
       "title": "Public mes.arts.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -1194,6 +2414,16 @@
       "coverage": "prose/mfre.landfood.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "mhlp.ubc.ca",
+      "title": "Public mhlp.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/mhlp.ubc.ca/articles.json",
+      "csv": "prose/mhlp.ubc.ca/articles.csv",
+      "inventory": "prose/mhlp.ubc.ca/_inventory.json",
+      "coverage": "prose/mhlp.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "midterm.teacheval.ubc.ca",
       "title": "Public midterm.teacheval.ubc.ca prose",
       "status": "complete",
@@ -1212,6 +2442,16 @@
       "csv": "prose/midwifery.ubc.ca/articles.csv",
       "inventory": "prose/midwifery.ubc.ca/_inventory.json",
       "coverage": "prose/midwifery.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "migration.ubc.ca",
+      "title": "Public migration.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/migration.ubc.ca/articles.json",
+      "csv": "prose/migration.ubc.ca/articles.csv",
+      "inventory": "prose/migration.ubc.ca/_inventory.json",
+      "coverage": "prose/migration.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "mining.ubc.ca",
@@ -1314,6 +2554,16 @@
       "coverage": "prose/neuro.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "neurology.med.ubc.ca",
+      "title": "Public neurology.med.ubc.ca prose",
+      "status": "complete",
+      "records": 133,
+      "json": "prose/neurology.med.ubc.ca/articles.json",
+      "csv": "prose/neurology.med.ubc.ca/articles.csv",
+      "inventory": "prose/neurology.med.ubc.ca/_inventory.json",
+      "coverage": "prose/neurology.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "neurorehab.med.ubc.ca",
       "title": "Public neurorehab.med.ubc.ca prose",
       "status": "complete",
@@ -1332,6 +2582,26 @@
       "csv": "prose/neuroscience.ubc.ca/articles.csv",
       "inventory": "prose/neuroscience.ubc.ca/_inventory.json",
       "coverage": "prose/neuroscience.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "news.ubc.ca",
+      "title": "Public news.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 3563,
+      "json": "prose/news.ubc.ca/articles.json",
+      "csv": "prose/news.ubc.ca/articles.csv",
+      "inventory": "prose/news.ubc.ca/_inventory.json",
+      "coverage": "prose/news.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "ngdi.ubc.ca",
+      "title": "Public ngdi.ubc.ca prose",
+      "status": "complete",
+      "records": 254,
+      "json": "prose/ngdi.ubc.ca/articles.json",
+      "csv": "prose/ngdi.ubc.ca/articles.csv",
+      "inventory": "prose/ngdi.ubc.ca/_inventory.json",
+      "coverage": "prose/ngdi.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "nitep.educ.ubc.ca",
@@ -1364,6 +2634,16 @@
       "coverage": "prose/nursing-alumni.sites.olt.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "nursing.ubc.ca",
+      "title": "Public nursing.ubc.ca prose",
+      "status": "complete",
+      "records": 93,
+      "json": "prose/nursing.ubc.ca/articles.json",
+      "csv": "prose/nursing.ubc.ca/articles.csv",
+      "inventory": "prose/nursing.ubc.ca/_inventory.json",
+      "coverage": "prose/nursing.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "nvd.ubc.ca",
       "title": "Public nvd.ubc.ca prose",
       "status": "complete",
@@ -1374,6 +2654,16 @@
       "coverage": "prose/nvd.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "obgyn.ubc.ca",
+      "title": "Public obgyn.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 906,
+      "json": "prose/obgyn.ubc.ca/articles.json",
+      "csv": "prose/obgyn.ubc.ca/articles.csv",
+      "inventory": "prose/obgyn.ubc.ca/_inventory.json",
+      "coverage": "prose/obgyn.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "oceanleaders.ubc.ca",
       "title": "Public oceanleaders.ubc.ca prose",
       "status": "complete",
@@ -1382,6 +2672,16 @@
       "csv": "prose/oceanleaders.ubc.ca/articles.csv",
       "inventory": "prose/oceanleaders.ubc.ca/_inventory.json",
       "coverage": "prose/oceanleaders.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "oceans.ubc.ca",
+      "title": "Public oceans.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1053,
+      "json": "prose/oceans.ubc.ca/articles.json",
+      "csv": "prose/oceans.ubc.ca/articles.csv",
+      "inventory": "prose/oceans.ubc.ca/_inventory.json",
+      "coverage": "prose/oceans.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "oerfund.open.ubc.ca",
@@ -1434,6 +2734,26 @@
       "coverage": "prose/orientation.grad.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "orthopaedics.med.ubc.ca",
+      "title": "Public orthopaedics.med.ubc.ca prose",
+      "status": "complete",
+      "records": 498,
+      "json": "prose/orthopaedics.med.ubc.ca/articles.json",
+      "csv": "prose/orthopaedics.med.ubc.ca/articles.csv",
+      "inventory": "prose/orthopaedics.med.ubc.ca/_inventory.json",
+      "coverage": "prose/orthopaedics.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "osot.ubc.ca",
+      "title": "Public osot.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 332,
+      "json": "prose/osot.ubc.ca/articles.json",
+      "csv": "prose/osot.ubc.ca/articles.csv",
+      "inventory": "prose/osot.ubc.ca/_inventory.json",
+      "coverage": "prose/osot.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "outcomes.grad.ubc.ca",
       "title": "Public outcomes.grad.ubc.ca prose",
       "status": "complete",
@@ -1464,6 +2784,16 @@
       "coverage": "prose/outreach.phas.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "paf.engineering.ubc.ca",
+      "title": "Public paf.engineering.ubc.ca prose",
+      "status": "complete",
+      "records": 98,
+      "json": "prose/paf.engineering.ubc.ca/articles.json",
+      "csv": "prose/paf.engineering.ubc.ca/articles.csv",
+      "inventory": "prose/paf.engineering.ubc.ca/_inventory.json",
+      "coverage": "prose/paf.engineering.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "pair.ubc.ca",
       "title": "Public pair.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -1482,6 +2812,16 @@
       "csv": "prose/palliativecare.med.ubc.ca/articles.csv",
       "inventory": "prose/palliativecare.med.ubc.ca/_inventory.json",
       "coverage": "prose/palliativecare.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "park.forestry.ubc.ca",
+      "title": "Public park.forestry.ubc.ca prose",
+      "status": "complete",
+      "records": 16,
+      "json": "prose/park.forestry.ubc.ca/articles.json",
+      "csv": "prose/park.forestry.ubc.ca/articles.csv",
+      "inventory": "prose/park.forestry.ubc.ca/_inventory.json",
+      "coverage": "prose/park.forestry.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "parking.ubc.ca",
@@ -1524,6 +2864,16 @@
       "coverage": "prose/pediatrics.med.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "peerprograms.ubc.ca",
+      "title": "Public peerprograms.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/peerprograms.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/peerprograms.ubc.ca/_inventory.json",
+      "coverage": "prose/peerprograms.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "pharm-sci-fosteringscience-2021.sites.olt.ubc.ca",
       "title": "Public pharm-sci-fosteringscience-2021.sites.olt.ubc.ca prose",
       "status": "complete",
@@ -1532,6 +2882,16 @@
       "csv": "prose/pharm-sci-fosteringscience-2021.sites.olt.ubc.ca/articles.csv",
       "inventory": "prose/pharm-sci-fosteringscience-2021.sites.olt.ubc.ca/_inventory.json",
       "coverage": "prose/pharm-sci-fosteringscience-2021.sites.olt.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "philosophy.ubc.ca",
+      "title": "Public philosophy.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/philosophy.ubc.ca/articles.json",
+      "csv": "prose/philosophy.ubc.ca/articles.csv",
+      "inventory": "prose/philosophy.ubc.ca/_inventory.json",
+      "coverage": "prose/philosophy.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "physioclinic.med.ubc.ca",
@@ -1594,6 +2954,16 @@
       "coverage": "prose/pif.forestry.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "pitp.phas.ubc.ca",
+      "title": "Public pitp.phas.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/pitp.phas.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/pitp.phas.ubc.ca/_inventory.json",
+      "coverage": "prose/pitp.phas.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "plantcare.ubc.ca",
       "title": "Public plantcare.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -1622,6 +2992,16 @@
       "csv": "prose/pop-culture.arts.ubc.ca/articles.csv",
       "inventory": "prose/pop-culture.arts.ubc.ca/_inventory.json",
       "coverage": "prose/pop-culture.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "post-doc.lsi.ubc.ca",
+      "title": "Public post-doc.lsi.ubc.ca prose",
+      "status": "complete",
+      "records": 2,
+      "json": "prose/post-doc.lsi.ubc.ca/articles.json",
+      "csv": "prose/post-doc.lsi.ubc.ca/articles.csv",
+      "inventory": "prose/post-doc.lsi.ubc.ca/_inventory.json",
+      "coverage": "prose/post-doc.lsi.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "postgrad.familypractice.ubc.ca",
@@ -1674,6 +3054,16 @@
       "coverage": "prose/projectlab.engphys.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "promisingpractices.research.educ.ubc.ca",
+      "title": "Public promisingpractices.research.educ.ubc.ca prose",
+      "status": "complete",
+      "records": 5,
+      "json": "prose/promisingpractices.research.educ.ubc.ca/articles.json",
+      "csv": "prose/promisingpractices.research.educ.ubc.ca/articles.csv",
+      "inventory": "prose/promisingpractices.research.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/promisingpractices.research.educ.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "ps-ementoringbc-2023.sites.olt.ubc.ca",
       "title": "Public ps-ementoringbc-2023.sites.olt.ubc.ca prose",
       "status": "complete",
@@ -1692,6 +3082,26 @@
       "csv": "prose/psctc.educ.ubc.ca/articles.csv",
       "inventory": "prose/psctc.educ.ubc.ca/_inventory.json",
       "coverage": "prose/psctc.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "psychiatry.ubc.ca",
+      "title": "Public psychiatry.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1029,
+      "json": "prose/psychiatry.ubc.ca/articles.json",
+      "csv": "prose/psychiatry.ubc.ca/articles.csv",
+      "inventory": "prose/psychiatry.ubc.ca/_inventory.json",
+      "coverage": "prose/psychiatry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "qmi.ubc.ca",
+      "title": "Public qmi.ubc.ca prose",
+      "status": "complete",
+      "records": 191,
+      "json": "prose/qmi.ubc.ca/articles.json",
+      "csv": "prose/qmi.ubc.ca/articles.csv",
+      "inventory": "prose/qmi.ubc.ca/_inventory.json",
+      "coverage": "prose/qmi.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "radiology.med.ubc.ca",
@@ -1714,6 +3124,16 @@
       "coverage": "prose/rbsc.library.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "rbtlab.ubc.ca",
+      "title": "Public rbtlab.ubc.ca prose",
+      "status": "complete",
+      "records": 22,
+      "json": "prose/rbtlab.ubc.ca/articles.json",
+      "csv": "prose/rbtlab.ubc.ca/articles.csv",
+      "inventory": "prose/rbtlab.ubc.ca/_inventory.json",
+      "coverage": "prose/rbtlab.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "rcl.ece.ubc.ca",
       "title": "Public rcl.ece.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -1722,6 +3142,16 @@
       "csv": "prose/rcl.ece.ubc.ca/articles.csv",
       "inventory": "prose/rcl.ece.ubc.ca/_inventory.json",
       "coverage": "prose/rcl.ece.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "read.chcm.ubc.ca",
+      "title": "Public read.chcm.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/read.chcm.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/read.chcm.ubc.ca/_inventory.json",
+      "coverage": "prose/read.chcm.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "really.ubc.ca",
@@ -1762,6 +3192,16 @@
       "csv": "prose/renew.forestry.ubc.ca/articles.csv",
       "inventory": "prose/renew.forestry.ubc.ca/_inventory.json",
       "coverage": "prose/renew.forestry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "rerow.ubc.ca",
+      "title": "Public rerow.ubc.ca prose",
+      "status": "complete",
+      "records": 22,
+      "json": "prose/rerow.ubc.ca/articles.json",
+      "csv": "prose/rerow.ubc.ca/articles.csv",
+      "inventory": "prose/rerow.ubc.ca/_inventory.json",
+      "coverage": "prose/rerow.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "restech.med.ubc.ca",
@@ -1824,6 +3264,26 @@
       "coverage": "prose/rits.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "rms.ubc.ca",
+      "title": "Public rms.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/rms.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/rms.ubc.ca/_inventory.json",
+      "coverage": "prose/rms.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "robsonsquare.ubc.ca",
+      "title": "Public robsonsquare.ubc.ca prose",
+      "status": "complete",
+      "records": 27,
+      "json": "prose/robsonsquare.ubc.ca/articles.json",
+      "csv": "prose/robsonsquare.ubc.ca/articles.csv",
+      "inventory": "prose/robsonsquare.ubc.ca/_inventory.json",
+      "coverage": "prose/robsonsquare.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "rojas.chbe.ubc.ca",
       "title": "Public rojas.chbe.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -1832,6 +3292,16 @@
       "csv": "prose/rojas.chbe.ubc.ca/articles.csv",
       "inventory": "prose/rojas.chbe.ubc.ca/_inventory.json",
       "coverage": "prose/rojas.chbe.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "safetycommittees.ubc.ca",
+      "title": "Public safetycommittees.ubc.ca prose",
+      "status": "complete",
+      "records": 61,
+      "json": "prose/safetycommittees.ubc.ca/articles.json",
+      "csv": "prose/safetycommittees.ubc.ca/articles.csv",
+      "inventory": "prose/safetycommittees.ubc.ca/_inventory.json",
+      "coverage": "prose/safetycommittees.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "sal-lab.landfood.ubc.ca",
@@ -1864,6 +3334,16 @@
       "coverage": "prose/sbelab.forestry.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "sbsp.ubc.ca",
+      "title": "Public sbsp.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/sbsp.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/sbsp.ubc.ca/_inventory.json",
+      "coverage": "prose/sbsp.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "scholcomm.ubc.ca",
       "title": "Public scholcomm.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -1894,6 +3374,16 @@
       "coverage": "prose/sciencespo.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "scieng.library.ubc.ca",
+      "title": "Public scieng.library.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/scieng.library.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/scieng.library.ubc.ca/_inventory.json",
+      "coverage": "prose/scieng.library.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "scwrl.ubc.ca",
       "title": "Public scwrl.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -1912,6 +3402,26 @@
       "csv": "prose/sds.ubc.ca/articles.csv",
       "inventory": "prose/sds.ubc.ca/_inventory.json",
       "coverage": "prose/sds.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "security.ubc.ca",
+      "title": "Public security.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/security.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/security.ubc.ca/_inventory.json",
+      "coverage": "prose/security.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "senate.ubc.ca",
+      "title": "Public senate.ubc.ca prose",
+      "status": "complete",
+      "records": 131,
+      "json": "prose/senate.ubc.ca/articles.json",
+      "csv": "prose/senate.ubc.ca/articles.csv",
+      "inventory": "prose/senate.ubc.ca/_inventory.json",
+      "coverage": "prose/senate.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "seoi.ubc.ca",
@@ -1974,6 +3484,16 @@
       "coverage": "prose/speaking.arts.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "sportfacilities.ubc.ca",
+      "title": "Public sportfacilities.ubc.ca prose",
+      "status": "complete",
+      "records": 67,
+      "json": "prose/sportfacilities.ubc.ca/articles.json",
+      "csv": "prose/sportfacilities.ubc.ca/articles.csv",
+      "inventory": "prose/sportfacilities.ubc.ca/_inventory.json",
+      "coverage": "prose/sportfacilities.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "sportmedicine.med.ubc.ca",
       "title": "Public sportmedicine.med.ubc.ca prose",
       "status": "complete",
@@ -1982,6 +3502,16 @@
       "csv": "prose/sportmedicine.med.ubc.ca/articles.csv",
       "inventory": "prose/sportmedicine.med.ubc.ca/_inventory.json",
       "coverage": "prose/sportmedicine.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "srs.ubc.ca",
+      "title": "Public srs.ubc.ca prose",
+      "status": "complete",
+      "records": 266,
+      "json": "prose/srs.ubc.ca/articles.json",
+      "csv": "prose/srs.ubc.ca/articles.csv",
+      "inventory": "prose/srs.ubc.ca/_inventory.json",
+      "coverage": "prose/srs.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "star.ubc.ca",
@@ -2024,6 +3554,26 @@
       "coverage": "prose/strategicplan.apsc.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "strategicplan.library.ubc.ca",
+      "title": "Public strategicplan.library.ubc.ca prose",
+      "status": "complete",
+      "records": 2,
+      "json": "prose/strategicplan.library.ubc.ca/articles.json",
+      "csv": "prose/strategicplan.library.ubc.ca/articles.csv",
+      "inventory": "prose/strategicplan.library.ubc.ca/_inventory.json",
+      "coverage": "prose/strategicplan.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "stratplan-in-action.med.ubc.ca",
+      "title": "Public stratplan-in-action.med.ubc.ca prose",
+      "status": "complete",
+      "records": 37,
+      "json": "prose/stratplan-in-action.med.ubc.ca/articles.json",
+      "csv": "prose/stratplan-in-action.med.ubc.ca/articles.csv",
+      "inventory": "prose/stratplan-in-action.med.ubc.ca/_inventory.json",
+      "coverage": "prose/stratplan-in-action.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "stratplan.med.ubc.ca",
       "title": "Public stratplan.med.ubc.ca prose",
       "status": "complete",
@@ -2032,6 +3582,26 @@
       "csv": "prose/stratplan.med.ubc.ca/articles.csv",
       "inventory": "prose/stratplan.med.ubc.ca/_inventory.json",
       "coverage": "prose/stratplan.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "sts.arts.ubc.ca",
+      "title": "Public sts.arts.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 370,
+      "json": "prose/sts.arts.ubc.ca/articles.json",
+      "csv": "prose/sts.arts.ubc.ca/articles.csv",
+      "inventory": "prose/sts.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/sts.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "studentdirectedseminars.ubc.ca",
+      "title": "Public studentdirectedseminars.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/studentdirectedseminars.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/studentdirectedseminars.ubc.ca/_inventory.json",
+      "coverage": "prose/studentdirectedseminars.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "studentplan.ubc.ca",
@@ -2074,6 +3644,46 @@
       "coverage": "prose/sunderlandlab.forestry.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "support.library.ubc.ca",
+      "title": "Public support.library.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 505,
+      "json": "prose/support.library.ubc.ca/articles.json",
+      "csv": "prose/support.library.ubc.ca/articles.csv",
+      "inventory": "prose/support.library.ubc.ca/_inventory.json",
+      "coverage": "prose/support.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "surgery.med.ubc.ca",
+      "title": "Public surgery.med.ubc.ca prose",
+      "status": "complete",
+      "records": 597,
+      "json": "prose/surgery.med.ubc.ca/articles.json",
+      "csv": "prose/surgery.med.ubc.ca/articles.csv",
+      "inventory": "prose/surgery.med.ubc.ca/_inventory.json",
+      "coverage": "prose/surgery.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "sustain.forestry.ubc.ca",
+      "title": "Public sustain.forestry.ubc.ca prose",
+      "status": "complete",
+      "records": 23,
+      "json": "prose/sustain.forestry.ubc.ca/articles.json",
+      "csv": "prose/sustain.forestry.ubc.ca/articles.csv",
+      "inventory": "prose/sustain.forestry.ubc.ca/_inventory.json",
+      "coverage": "prose/sustain.forestry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "sutherland.library.ubc.ca",
+      "title": "Public sutherland.library.ubc.ca prose",
+      "status": "complete",
+      "records": 27,
+      "json": "prose/sutherland.library.ubc.ca/articles.json",
+      "csv": "prose/sutherland.library.ubc.ca/articles.csv",
+      "inventory": "prose/sutherland.library.ubc.ca/_inventory.json",
+      "coverage": "prose/sutherland.library.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "svpro.ubc.ca",
       "title": "Public svpro.ubc.ca prose",
       "status": "complete",
@@ -2092,6 +3702,26 @@
       "csv": null,
       "inventory": "prose/systopia.cs.ubc.ca/_inventory.json",
       "coverage": "prose/systopia.cs.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "teach.educ.ubc.ca",
+      "title": "Public teach.educ.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 336,
+      "json": "prose/teach.educ.ubc.ca/articles.json",
+      "csv": "prose/teach.educ.ubc.ca/articles.csv",
+      "inventory": "prose/teach.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/teach.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "teacheval.ubc.ca",
+      "title": "Public teacheval.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/teacheval.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/teacheval.ubc.ca/_inventory.json",
+      "coverage": "prose/teacheval.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "teachingsupport.forestry.ubc.ca",
@@ -2134,6 +3764,26 @@
       "coverage": "prose/tek.forestry.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "terreweb.ubc.ca",
+      "title": "Public terreweb.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/terreweb.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/terreweb.ubc.ca/_inventory.json",
+      "coverage": "prose/terreweb.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "theatrefilm.ubc.ca",
+      "title": "Public theatrefilm.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/theatrefilm.ubc.ca/articles.json",
+      "csv": "prose/theatrefilm.ubc.ca/articles.csv",
+      "inventory": "prose/theatrefilm.ubc.ca/_inventory.json",
+      "coverage": "prose/theatrefilm.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "thesismodules.edst.educ.ubc.ca",
       "title": "Public thesismodules.edst.educ.ubc.ca prose",
       "status": "complete",
@@ -2142,6 +3792,26 @@
       "csv": "prose/thesismodules.edst.educ.ubc.ca/articles.csv",
       "inventory": "prose/thesismodules.edst.educ.ubc.ca/_inventory.json",
       "coverage": "prose/thesismodules.edst.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "thrive.ubc.ca",
+      "title": "Public thrive.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/thrive.ubc.ca/articles.json",
+      "csv": "prose/thrive.ubc.ca/articles.csv",
+      "inventory": "prose/thrive.ubc.ca/_inventory.json",
+      "coverage": "prose/thrive.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "thunderbirdarena.ubc.ca",
+      "title": "Public thunderbirdarena.ubc.ca prose",
+      "status": "complete",
+      "records": 187,
+      "json": "prose/thunderbirdarena.ubc.ca/articles.json",
+      "csv": "prose/thunderbirdarena.ubc.ca/articles.csv",
+      "inventory": "prose/thunderbirdarena.ubc.ca/_inventory.json",
+      "coverage": "prose/thunderbirdarena.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "thunderbirds.ubc.ca",
@@ -2162,6 +3832,16 @@
       "csv": "prose/timeandplace.ubc.ca/articles.csv",
       "inventory": "prose/timeandplace.ubc.ca/_inventory.json",
       "coverage": "prose/timeandplace.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "tlef.ubc.ca",
+      "title": "Public tlef.ubc.ca prose",
+      "status": "complete",
+      "records": 139,
+      "json": "prose/tlef.ubc.ca/articles.json",
+      "csv": "prose/tlef.ubc.ca/articles.csv",
+      "inventory": "prose/tlef.ubc.ca/_inventory.json",
+      "coverage": "prose/tlef.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "treebiotech.forestry.ubc.ca",
@@ -2234,6 +3914,36 @@
       "coverage": "prose/undergrad.familypractice.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "undergraduatescholarships.ubc.ca",
+      "title": "Public undergraduatescholarships.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/undergraduatescholarships.ubc.ca/articles.json",
+      "csv": "prose/undergraduatescholarships.ubc.ca/articles.csv",
+      "inventory": "prose/undergraduatescholarships.ubc.ca/_inventory.json",
+      "coverage": "prose/undergraduatescholarships.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "uniforum.ubc.ca",
+      "title": "Public uniforum.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/uniforum.ubc.ca/articles.json",
+      "csv": "prose/uniforum.ubc.ca/articles.csv",
+      "inventory": "prose/uniforum.ubc.ca/_inventory.json",
+      "coverage": "prose/uniforum.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "unitedway.ubc.ca",
+      "title": "Public unitedway.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/unitedway.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/unitedway.ubc.ca/_inventory.json",
+      "coverage": "prose/unitedway.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "unpredictable-conf-2021.sites.olt.ubc.ca",
       "title": "Public unpredictable-conf-2021.sites.olt.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2264,6 +3974,26 @@
       "coverage": "prose/urban.forestry.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "urology.med.ubc.ca",
+      "title": "Public urology.med.ubc.ca prose",
+      "status": "complete",
+      "records": 210,
+      "json": "prose/urology.med.ubc.ca/articles.json",
+      "csv": "prose/urology.med.ubc.ca/articles.csv",
+      "inventory": "prose/urology.med.ubc.ca/_inventory.json",
+      "coverage": "prose/urology.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "urology.ubc.ca",
+      "title": "Public urology.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/urology.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/urology.ubc.ca/_inventory.json",
+      "coverage": "prose/urology.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "usstudies.arts.ubc.ca",
       "title": "Public usstudies.arts.ubc.ca prose",
       "status": "complete",
@@ -2272,6 +4002,16 @@
       "csv": "prose/usstudies.arts.ubc.ca/articles.csv",
       "inventory": "prose/usstudies.arts.ubc.ca/_inventory.json",
       "coverage": "prose/usstudies.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "utown.ubc.ca",
+      "title": "Public utown.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/utown.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/utown.ubc.ca/_inventory.json",
+      "coverage": "prose/utown.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "vascularsurgery.med.ubc.ca",
@@ -2344,6 +4084,16 @@
       "coverage": "prose/vpdevelopmentalumni.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "vpfo.ubc.ca",
+      "title": "Public vpfo.ubc.ca prose",
+      "status": "complete",
+      "records": 210,
+      "json": "prose/vpfo.ubc.ca/articles.json",
+      "csv": "prose/vpfo.ubc.ca/articles.csv",
+      "inventory": "prose/vpfo.ubc.ca/_inventory.json",
+      "coverage": "prose/vpfo.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "vsp.arts.ubc.ca",
       "title": "Public vsp.arts.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2372,6 +4122,26 @@
       "csv": "prose/walllegacyawards.ubc.ca/articles.csv",
       "inventory": "prose/walllegacyawards.ubc.ca/_inventory.json",
       "coverage": "prose/walllegacyawards.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "wcilcos.library.ubc.ca",
+      "title": "Public wcilcos.library.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/wcilcos.library.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/wcilcos.library.ubc.ca/_inventory.json",
+      "coverage": "prose/wcilcos.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "web.arts.ubc.ca",
+      "title": "Public web.arts.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/web.arts.ubc.ca/articles.json",
+      "csv": "prose/web.arts.ubc.ca/articles.csv",
+      "inventory": "prose/web.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/web.arts.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "wfrt.eoas.ubc.ca",
@@ -2414,6 +4184,16 @@
       "coverage": "prose/wildlife.forestry.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "wine.landfood.ubc.ca",
+      "title": "Public wine.landfood.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/wine.landfood.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/wine.landfood.ubc.ca/_inventory.json",
+      "coverage": "prose/wine.landfood.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "wine.ubc.ca",
       "title": "Public wine.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2444,6 +4224,26 @@
       "coverage": "prose/womenscentre.ams.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "wood.ubc.ca",
+      "title": "Public wood.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/wood.ubc.ca/articles.json",
+      "csv": "prose/wood.ubc.ca/articles.csv",
+      "inventory": "prose/wood.ubc.ca/_inventory.json",
+      "coverage": "prose/wood.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "wwest.mech.ubc.ca",
+      "title": "Public wwest.mech.ubc.ca prose",
+      "status": "complete",
+      "records": 1019,
+      "json": "prose/wwest.mech.ubc.ca/articles.json",
+      "csv": "prose/wwest.mech.ubc.ca/articles.csv",
+      "inventory": "prose/wwest.mech.ubc.ca/_inventory.json",
+      "coverage": "prose/wwest.mech.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.afrf.forestry.ubc.ca",
       "title": "Public www.afrf.forestry.ubc.ca prose",
       "status": "complete",
@@ -2452,6 +4252,46 @@
       "csv": "prose/www.afrf.forestry.ubc.ca/articles.csv",
       "inventory": "prose/www.afrf.forestry.ubc.ca/_inventory.json",
       "coverage": "prose/www.afrf.forestry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.alumni.ubc.ca",
+      "title": "Public www.alumni.ubc.ca prose",
+      "status": "complete",
+      "records": 220,
+      "json": "prose/www.alumni.ubc.ca/articles.json",
+      "csv": "prose/www.alumni.ubc.ca/articles.csv",
+      "inventory": "prose/www.alumni.ubc.ca/_inventory.json",
+      "coverage": "prose/www.alumni.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ampel.ubc.ca",
+      "title": "Public www.ampel.ubc.ca prose",
+      "status": "complete",
+      "records": 87,
+      "json": "prose/www.ampel.ubc.ca/articles.json",
+      "csv": "prose/www.ampel.ubc.ca/articles.csv",
+      "inventory": "prose/www.ampel.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ampel.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ams.ubc.ca",
+      "title": "Public www.ams.ubc.ca prose",
+      "status": "complete",
+      "records": 667,
+      "json": "prose/www.ams.ubc.ca/articles.json",
+      "csv": "prose/www.ams.ubc.ca/articles.csv",
+      "inventory": "prose/www.ams.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ams.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.biochem.ubc.ca",
+      "title": "Public www.biochem.ubc.ca prose",
+      "status": "complete",
+      "records": 730,
+      "json": "prose/www.biochem.ubc.ca/articles.json",
+      "csv": "prose/www.biochem.ubc.ca/articles.csv",
+      "inventory": "prose/www.biochem.ubc.ca/_inventory.json",
+      "coverage": "prose/www.biochem.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "www.bioimaging.ubc.ca",
@@ -2464,6 +4304,246 @@
       "coverage": "prose/www.bioimaging.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.bioinformatics.ubc.ca",
+      "title": "Public www.bioinformatics.ubc.ca prose",
+      "status": "complete",
+      "records": 138,
+      "json": "prose/www.bioinformatics.ubc.ca/articles.json",
+      "csv": "prose/www.bioinformatics.ubc.ca/articles.csv",
+      "inventory": "prose/www.bioinformatics.ubc.ca/_inventory.json",
+      "coverage": "prose/www.bioinformatics.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.biology.ubc.ca",
+      "title": "Public www.biology.ubc.ca prose",
+      "status": "complete",
+      "records": 23,
+      "json": "prose/www.biology.ubc.ca/articles.json",
+      "csv": "prose/www.biology.ubc.ca/articles.csv",
+      "inventory": "prose/www.biology.ubc.ca/_inventory.json",
+      "coverage": "prose/www.biology.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.bookstore.ubc.ca",
+      "title": "Public www.bookstore.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.bookstore.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.bookstore.ubc.ca/_inventory.json",
+      "coverage": "prose/www.bookstore.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.botany.ubc.ca",
+      "title": "Public www.botany.ubc.ca prose",
+      "status": "complete",
+      "records": 222,
+      "json": "prose/www.botany.ubc.ca/articles.json",
+      "csv": "prose/www.botany.ubc.ca/articles.csv",
+      "inventory": "prose/www.botany.ubc.ca/_inventory.json",
+      "coverage": "prose/www.botany.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.brain.ubc.ca",
+      "title": "Public www.brain.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.brain.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.brain.ubc.ca/_inventory.json",
+      "coverage": "prose/www.brain.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.brc.ubc.ca",
+      "title": "Public www.brc.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.brc.ubc.ca/articles.json",
+      "csv": "prose/www.brc.ubc.ca/articles.csv",
+      "inventory": "prose/www.brc.ubc.ca/_inventory.json",
+      "coverage": "prose/www.brc.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.careerframework.ubc.ca",
+      "title": "Public www.careerframework.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 36,
+      "json": "prose/www.careerframework.ubc.ca/articles.json",
+      "csv": "prose/www.careerframework.ubc.ca/articles.csv",
+      "inventory": "prose/www.careerframework.ubc.ca/_inventory.json",
+      "coverage": "prose/www.careerframework.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.careers.ubc.ca",
+      "title": "Public www.careers.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.careers.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.careers.ubc.ca/_inventory.json",
+      "coverage": "prose/www.careers.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cecilgreenpark.ubc.ca",
+      "title": "Public www.cecilgreenpark.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 50,
+      "json": "prose/www.cecilgreenpark.ubc.ca/articles.json",
+      "csv": "prose/www.cecilgreenpark.ubc.ca/articles.csv",
+      "inventory": "prose/www.cecilgreenpark.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cecilgreenpark.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cellbiology.ubc.ca",
+      "title": "Public www.cellbiology.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.cellbiology.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.cellbiology.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cellbiology.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cellphys.ubc.ca",
+      "title": "Public www.cellphys.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.cellphys.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.cellphys.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cellphys.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cerc.ubc.ca",
+      "title": "Public www.cerc.ubc.ca prose",
+      "status": "complete",
+      "records": 219,
+      "json": "prose/www.cerc.ubc.ca/articles.json",
+      "csv": "prose/www.cerc.ubc.ca/articles.csv",
+      "inventory": "prose/www.cerc.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cerc.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ceremonies.ubc.ca",
+      "title": "Public www.ceremonies.ubc.ca prose",
+      "status": "complete",
+      "records": 1450,
+      "json": "prose/www.ceremonies.ubc.ca/articles.json",
+      "csv": "prose/www.ceremonies.ubc.ca/articles.csv",
+      "inventory": "prose/www.ceremonies.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ceremonies.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.chbe.ubc.ca",
+      "title": "Public www.chbe.ubc.ca prose",
+      "status": "complete",
+      "records": 354,
+      "json": "prose/www.chbe.ubc.ca/articles.json",
+      "csv": "prose/www.chbe.ubc.ca/articles.csv",
+      "inventory": "prose/www.chbe.ubc.ca/_inventory.json",
+      "coverage": "prose/www.chbe.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.childcare.ubc.ca",
+      "title": "Public www.childcare.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 65,
+      "json": "prose/www.childcare.ubc.ca/articles.json",
+      "csv": "prose/www.childcare.ubc.ca/articles.csv",
+      "inventory": "prose/www.childcare.ubc.ca/_inventory.json",
+      "coverage": "prose/www.childcare.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.chinalinks.ubc.ca",
+      "title": "Public www.chinalinks.ubc.ca prose",
+      "status": "complete",
+      "records": 27,
+      "json": "prose/www.chinalinks.ubc.ca/articles.json",
+      "csv": "prose/www.chinalinks.ubc.ca/articles.csv",
+      "inventory": "prose/www.chinalinks.ubc.ca/_inventory.json",
+      "coverage": "prose/www.chinalinks.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.chspr.ubc.ca",
+      "title": "Public www.chspr.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 236,
+      "json": "prose/www.chspr.ubc.ca/articles.json",
+      "csv": "prose/www.chspr.ubc.ca/articles.csv",
+      "inventory": "prose/www.chspr.ubc.ca/_inventory.json",
+      "coverage": "prose/www.chspr.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.civil.ubc.ca",
+      "title": "Public www.civil.ubc.ca prose",
+      "status": "complete",
+      "records": 650,
+      "json": "prose/www.civil.ubc.ca/articles.json",
+      "csv": "prose/www.civil.ubc.ca/articles.csv",
+      "inventory": "prose/www.civil.ubc.ca/_inventory.json",
+      "coverage": "prose/www.civil.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.clip.ubc.ca",
+      "title": "Public www.clip.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.clip.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.clip.ubc.ca/_inventory.json",
+      "coverage": "prose/www.clip.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cmdr.ubc.ca",
+      "title": "Public www.cmdr.ubc.ca prose",
+      "status": "complete",
+      "records": 5,
+      "json": "prose/www.cmdr.ubc.ca/articles.json",
+      "csv": "prose/www.cmdr.ubc.ca/articles.csv",
+      "inventory": "prose/www.cmdr.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cmdr.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cmpe.ubc.ca",
+      "title": "Public www.cmpe.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.cmpe.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.cmpe.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cmpe.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cms.ubc.ca",
+      "title": "Public www.cms.ubc.ca prose",
+      "status": "complete",
+      "records": 243,
+      "json": "prose/www.cms.ubc.ca/articles.json",
+      "csv": "prose/www.cms.ubc.ca/articles.csv",
+      "inventory": "prose/www.cms.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cms.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cogsys.ubc.ca",
+      "title": "Public www.cogsys.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.cogsys.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.cogsys.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cogsys.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.crpd.ubc.ca",
+      "title": "Public www.crpd.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.crpd.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.crpd.ubc.ca/_inventory.json",
+      "coverage": "prose/www.crpd.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.crpid.ubc.ca",
       "title": "Public www.crpid.ubc.ca prose",
       "status": "complete",
@@ -2472,6 +4552,126 @@
       "csv": "prose/www.crpid.ubc.ca/articles.csv",
       "inventory": "prose/www.crpid.ubc.ca/_inventory.json",
       "coverage": "prose/www.crpid.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cs.ubc.ca",
+      "title": "Public www.cs.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.cs.ubc.ca/articles.json",
+      "csv": "prose/www.cs.ubc.ca/articles.csv",
+      "inventory": "prose/www.cs.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cs.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cshc.ubc.ca",
+      "title": "Public www.cshc.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.cshc.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.cshc.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cshc.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.cste.educ.ubc.ca",
+      "title": "Public www.cste.educ.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.cste.educ.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.cste.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/www.cste.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.democracy.arts.ubc.ca",
+      "title": "Public www.democracy.arts.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.democracy.arts.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.democracy.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/www.democracy.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.derm.ubc.ca",
+      "title": "Public www.derm.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.derm.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.derm.ubc.ca/_inventory.json",
+      "coverage": "prose/www.derm.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.digitalchannels.ubc.ca",
+      "title": "Public www.digitalchannels.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.digitalchannels.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.digitalchannels.ubc.ca/_inventory.json",
+      "coverage": "prose/www.digitalchannels.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.directory.ubc.ca",
+      "title": "Public www.directory.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.directory.ubc.ca/articles.json",
+      "csv": "prose/www.directory.ubc.ca/articles.csv",
+      "inventory": "prose/www.directory.ubc.ca/_inventory.json",
+      "coverage": "prose/www.directory.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.earlylearning.ubc.ca",
+      "title": "Public www.earlylearning.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 317,
+      "json": "prose/www.earlylearning.ubc.ca/articles.json",
+      "csv": "prose/www.earlylearning.ubc.ca/articles.csv",
+      "inventory": "prose/www.earlylearning.ubc.ca/_inventory.json",
+      "coverage": "prose/www.earlylearning.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ece.ubc.ca",
+      "title": "Public www.ece.ubc.ca prose",
+      "status": "complete",
+      "records": 625,
+      "json": "prose/www.ece.ubc.ca/articles.json",
+      "csv": "prose/www.ece.ubc.ca/articles.csv",
+      "inventory": "prose/www.ece.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ece.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.econ.ubc.ca",
+      "title": "Public www.econ.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.econ.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.econ.ubc.ca/_inventory.json",
+      "coverage": "prose/www.econ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ecps.educ.ubc.ca",
+      "title": "Public www.ecps.educ.ubc.ca prose",
+      "status": "complete",
+      "records": 1437,
+      "json": "prose/www.ecps.educ.ubc.ca/articles.json",
+      "csv": "prose/www.ecps.educ.ubc.ca/articles.csv",
+      "inventory": "prose/www.ecps.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ecps.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.english.ubc.ca",
+      "title": "Public www.english.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.english.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.english.ubc.ca/_inventory.json",
+      "coverage": "prose/www.english.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "www.engphys.ubc.ca",
@@ -2494,6 +4694,36 @@
       "coverage": "prose/www.enve.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.eoas.ubc.ca",
+      "title": "Public www.eoas.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.eoas.ubc.ca/articles.json",
+      "csv": "prose/www.eoas.ubc.ca/articles.csv",
+      "inventory": "prose/www.eoas.ubc.ca/_inventory.json",
+      "coverage": "prose/www.eoas.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.equity.ubc.ca",
+      "title": "Public www.equity.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 526,
+      "json": "prose/www.equity.ubc.ca/articles.json",
+      "csv": "prose/www.equity.ubc.ca/articles.csv",
+      "inventory": "prose/www.equity.ubc.ca/_inventory.json",
+      "coverage": "prose/www.equity.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.events.ubc.ca",
+      "title": "Public www.events.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.events.ubc.ca/articles.json",
+      "csv": "prose/www.events.ubc.ca/articles.csv",
+      "inventory": "prose/www.events.ubc.ca/_inventory.json",
+      "coverage": "prose/www.events.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.facultyassociation.ubc.ca",
       "title": "Public www.facultyassociation.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2504,6 +4734,116 @@
       "coverage": "prose/www.facultyassociation.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.fhis.ubc.ca",
+      "title": "Public www.fhis.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.fhis.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.fhis.ubc.ca/_inventory.json",
+      "coverage": "prose/www.fhis.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.fibrelab.ubc.ca",
+      "title": "Public www.fibrelab.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 2,
+      "json": "prose/www.fibrelab.ubc.ca/articles.json",
+      "csv": "prose/www.fibrelab.ubc.ca/articles.csv",
+      "inventory": "prose/www.fibrelab.ubc.ca/_inventory.json",
+      "coverage": "prose/www.fibrelab.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.food.ubc.ca",
+      "title": "Public www.food.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.food.ubc.ca/articles.json",
+      "csv": "prose/www.food.ubc.ca/articles.csv",
+      "inventory": "prose/www.food.ubc.ca/_inventory.json",
+      "coverage": "prose/www.food.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.geeringup.apsc.ubc.ca",
+      "title": "Public www.geeringup.apsc.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 126,
+      "json": "prose/www.geeringup.apsc.ubc.ca/articles.json",
+      "csv": "prose/www.geeringup.apsc.ubc.ca/articles.csv",
+      "inventory": "prose/www.geeringup.apsc.ubc.ca/_inventory.json",
+      "coverage": "prose/www.geeringup.apsc.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.geoeng.ubc.ca",
+      "title": "Public www.geoeng.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.geoeng.ubc.ca/articles.json",
+      "csv": "prose/www.geoeng.ubc.ca/articles.csv",
+      "inventory": "prose/www.geoeng.ubc.ca/_inventory.json",
+      "coverage": "prose/www.geoeng.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.geog.ubc.ca",
+      "title": "Public www.geog.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 519,
+      "json": "prose/www.geog.ubc.ca/articles.json",
+      "csv": "prose/www.geog.ubc.ca/articles.csv",
+      "inventory": "prose/www.geog.ubc.ca/_inventory.json",
+      "coverage": "prose/www.geog.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ghrp.ubc.ca",
+      "title": "Public www.ghrp.ubc.ca prose",
+      "status": "complete",
+      "records": 109,
+      "json": "prose/www.ghrp.ubc.ca/articles.json",
+      "csv": "prose/www.ghrp.ubc.ca/articles.csv",
+      "inventory": "prose/www.ghrp.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ghrp.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.governmentrelations.ubc.ca",
+      "title": "Public www.governmentrelations.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.governmentrelations.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.governmentrelations.ubc.ca/_inventory.json",
+      "coverage": "prose/www.governmentrelations.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.greencollege.ubc.ca",
+      "title": "Public www.greencollege.ubc.ca prose",
+      "status": "complete",
+      "records": 61,
+      "json": "prose/www.greencollege.ubc.ca/articles.json",
+      "csv": "prose/www.greencollege.ubc.ca/articles.csv",
+      "inventory": "prose/www.greencollege.ubc.ca/_inventory.json",
+      "coverage": "prose/www.greencollege.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.grsj.arts.ubc.ca",
+      "title": "Public www.grsj.arts.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.grsj.arts.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.grsj.arts.ubc.ca/_inventory.json",
+      "coverage": "prose/www.grsj.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.history.ubc.ca",
+      "title": "Public www.history.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.history.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.history.ubc.ca/_inventory.json",
+      "coverage": "prose/www.history.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.hli.ubc.ca",
       "title": "Public www.hli.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2512,6 +4852,66 @@
       "csv": "prose/www.hli.ubc.ca/articles.csv",
       "inventory": "prose/www.hli.ubc.ca/_inventory.json",
       "coverage": "prose/www.hli.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.housing.ubc.ca",
+      "title": "Public www.housing.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.housing.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.housing.ubc.ca/_inventory.json",
+      "coverage": "prose/www.housing.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.hr.ubc.ca",
+      "title": "Public www.hr.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1133,
+      "json": "prose/www.hr.ubc.ca/articles.json",
+      "csv": "prose/www.hr.ubc.ca/articles.csv",
+      "inventory": "prose/www.hr.ubc.ca/_inventory.json",
+      "coverage": "prose/www.hr.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.iam.ubc.ca",
+      "title": "Public www.iam.ubc.ca prose",
+      "status": "complete",
+      "records": 158,
+      "json": "prose/www.iam.ubc.ca/articles.json",
+      "csv": "prose/www.iam.ubc.ca/articles.csv",
+      "inventory": "prose/www.iam.ubc.ca/_inventory.json",
+      "coverage": "prose/www.iam.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.icics.ubc.ca",
+      "title": "Public www.icics.ubc.ca prose",
+      "status": "complete",
+      "records": 278,
+      "json": "prose/www.icics.ubc.ca/articles.json",
+      "csv": "prose/www.icics.ubc.ca/articles.csv",
+      "inventory": "prose/www.icics.ubc.ca/_inventory.json",
+      "coverage": "prose/www.icics.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.id.med.ubc.ca",
+      "title": "Public www.id.med.ubc.ca prose",
+      "status": "complete",
+      "records": 94,
+      "json": "prose/www.id.med.ubc.ca/articles.json",
+      "csv": "prose/www.id.med.ubc.ca/articles.csv",
+      "inventory": "prose/www.id.med.ubc.ca/_inventory.json",
+      "coverage": "prose/www.id.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ies.ubc.ca",
+      "title": "Public www.ies.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.ies.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.ies.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ies.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "www.igen.ubc.ca",
@@ -2534,6 +4934,36 @@
       "coverage": "prose/www.inspire.chem.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.interprofessional.ubc.ca",
+      "title": "Public www.interprofessional.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 337,
+      "json": "prose/www.interprofessional.ubc.ca/articles.json",
+      "csv": "prose/www.interprofessional.ubc.ca/articles.csv",
+      "inventory": "prose/www.interprofessional.ubc.ca/_inventory.json",
+      "coverage": "prose/www.interprofessional.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ires.ubc.ca",
+      "title": "Public www.ires.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.ires.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.ires.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ires.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.library.ubc.ca",
+      "title": "Public www.library.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.library.ubc.ca/articles.json",
+      "csv": "prose/www.library.ubc.ca/articles.csv",
+      "inventory": "prose/www.library.ubc.ca/_inventory.json",
+      "coverage": "prose/www.library.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.magic.ubc.ca",
       "title": "Public www.magic.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2542,6 +4972,56 @@
       "csv": "prose/www.magic.ubc.ca/articles.csv",
       "inventory": "prose/www.magic.ubc.ca/_inventory.json",
       "coverage": "prose/www.magic.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.maps.ubc.ca",
+      "title": "Public www.maps.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.maps.ubc.ca/articles.json",
+      "csv": "prose/www.maps.ubc.ca/articles.csv",
+      "inventory": "prose/www.maps.ubc.ca/_inventory.json",
+      "coverage": "prose/www.maps.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.mdru.ubc.ca",
+      "title": "Public www.mdru.ubc.ca prose",
+      "status": "complete",
+      "records": 132,
+      "json": "prose/www.mdru.ubc.ca/articles.json",
+      "csv": "prose/www.mdru.ubc.ca/articles.csv",
+      "inventory": "prose/www.mdru.ubc.ca/_inventory.json",
+      "coverage": "prose/www.mdru.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.medicine.ubc.ca",
+      "title": "Public www.medicine.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.medicine.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.medicine.ubc.ca/_inventory.json",
+      "coverage": "prose/www.medicine.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.mel.ubc.ca",
+      "title": "Public www.mel.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.mel.ubc.ca/articles.json",
+      "csv": "prose/www.mel.ubc.ca/articles.csv",
+      "inventory": "prose/www.mel.ubc.ca/_inventory.json",
+      "coverage": "prose/www.mel.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.microbiology.ubc.ca",
+      "title": "Public www.microbiology.ubc.ca prose",
+      "status": "complete",
+      "records": 33,
+      "json": "prose/www.microbiology.ubc.ca/articles.json",
+      "csv": "prose/www.microbiology.ubc.ca/articles.csv",
+      "inventory": "prose/www.microbiology.ubc.ca/_inventory.json",
+      "coverage": "prose/www.microbiology.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "www.mkrf.forestry.ubc.ca",
@@ -2554,6 +5034,76 @@
       "coverage": "prose/www.mkrf.forestry.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.moa.ubc.ca",
+      "title": "Public www.moa.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 479,
+      "json": "prose/www.moa.ubc.ca/articles.json",
+      "csv": "prose/www.moa.ubc.ca/articles.csv",
+      "inventory": "prose/www.moa.ubc.ca/_inventory.json",
+      "coverage": "prose/www.moa.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.my.science.ubc.ca",
+      "title": "Public www.my.science.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.my.science.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.my.science.ubc.ca/_inventory.json",
+      "coverage": "prose/www.my.science.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ombudsoffice.ubc.ca",
+      "title": "Public www.ombudsoffice.ubc.ca prose",
+      "status": "complete",
+      "records": 45,
+      "json": "prose/www.ombudsoffice.ubc.ca/articles.json",
+      "csv": "prose/www.ombudsoffice.ubc.ca/articles.csv",
+      "inventory": "prose/www.ombudsoffice.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ombudsoffice.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ophthalmology.ubc.ca",
+      "title": "Public www.ophthalmology.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.ophthalmology.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.ophthalmology.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ophthalmology.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ors.ubc.ca",
+      "title": "Public www.ors.ubc.ca prose",
+      "status": "complete",
+      "records": 52,
+      "json": "prose/www.ors.ubc.ca/articles.json",
+      "csv": "prose/www.ors.ubc.ca/articles.csv",
+      "inventory": "prose/www.ors.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ors.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.orthosurgery.ubc.ca",
+      "title": "Public www.orthosurgery.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.orthosurgery.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.orthosurgery.ubc.ca/_inventory.json",
+      "coverage": "prose/www.orthosurgery.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.pathology.ubc.ca",
+      "title": "Public www.pathology.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 856,
+      "json": "prose/www.pathology.ubc.ca/articles.json",
+      "csv": "prose/www.pathology.ubc.ca/articles.csv",
+      "inventory": "prose/www.pathology.ubc.ca/_inventory.json",
+      "coverage": "prose/www.pathology.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.pda.ubc.ca",
       "title": "Public www.pda.ubc.ca prose",
       "status": "complete",
@@ -2562,6 +5112,146 @@
       "csv": "prose/www.pda.ubc.ca/articles.csv",
       "inventory": "prose/www.pda.ubc.ca/_inventory.json",
       "coverage": "prose/www.pda.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.physicaltherapy.med.ubc.ca",
+      "title": "Public www.physicaltherapy.med.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 706,
+      "json": "prose/www.physicaltherapy.med.ubc.ca/articles.json",
+      "csv": "prose/www.physicaltherapy.med.ubc.ca/articles.csv",
+      "inventory": "prose/www.physicaltherapy.med.ubc.ca/_inventory.json",
+      "coverage": "prose/www.physicaltherapy.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.physics.ubc.ca",
+      "title": "Public www.physics.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.physics.ubc.ca/articles.json",
+      "csv": "prose/www.physics.ubc.ca/articles.csv",
+      "inventory": "prose/www.physics.ubc.ca/_inventory.json",
+      "coverage": "prose/www.physics.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.politics.ubc.ca",
+      "title": "Public www.politics.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 593,
+      "json": "prose/www.politics.ubc.ca/articles.json",
+      "csv": "prose/www.politics.ubc.ca/articles.csv",
+      "inventory": "prose/www.politics.ubc.ca/_inventory.json",
+      "coverage": "prose/www.politics.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ppc.ubc.ca",
+      "title": "Public www.ppc.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 144,
+      "json": "prose/www.ppc.ubc.ca/articles.json",
+      "csv": "prose/www.ppc.ubc.ca/articles.csv",
+      "inventory": "prose/www.ppc.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ppc.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.president.ubc.ca",
+      "title": "Public www.president.ubc.ca prose",
+      "status": "complete",
+      "records": 747,
+      "json": "prose/www.president.ubc.ca/articles.json",
+      "csv": "prose/www.president.ubc.ca/articles.csv",
+      "inventory": "prose/www.president.ubc.ca/_inventory.json",
+      "coverage": "prose/www.president.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.projectservices.ubc.ca",
+      "title": "Public www.projectservices.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.projectservices.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.projectservices.ubc.ca/_inventory.json",
+      "coverage": "prose/www.projectservices.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.psych.ubc.ca",
+      "title": "Public www.psych.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 2261,
+      "json": "prose/www.psych.ubc.ca/articles.json",
+      "csv": "prose/www.psych.ubc.ca/articles.csv",
+      "inventory": "prose/www.psych.ubc.ca/_inventory.json",
+      "coverage": "prose/www.psych.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.psychiatry.ubc.ca",
+      "title": "Public www.psychiatry.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1034,
+      "json": "prose/www.psychiatry.ubc.ca/articles.json",
+      "csv": "prose/www.psychiatry.ubc.ca/articles.csv",
+      "inventory": "prose/www.psychiatry.ubc.ca/_inventory.json",
+      "coverage": "prose/www.psychiatry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.publicaffairs.ubc.ca",
+      "title": "Public www.publicaffairs.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.publicaffairs.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.publicaffairs.ubc.ca/_inventory.json",
+      "coverage": "prose/www.publicaffairs.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.pwias.ubc.ca",
+      "title": "Public www.pwias.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.pwias.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.pwias.ubc.ca/_inventory.json",
+      "coverage": "prose/www.pwias.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.radiology.ubc.ca",
+      "title": "Public www.radiology.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.radiology.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.radiology.ubc.ca/_inventory.json",
+      "coverage": "prose/www.radiology.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.rec.ubc.ca",
+      "title": "Public www.rec.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.rec.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.rec.ubc.ca/_inventory.json",
+      "coverage": "prose/www.rec.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.research.ubc.ca",
+      "title": "Public www.research.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1726,
+      "json": "prose/www.research.ubc.ca/articles.json",
+      "csv": "prose/www.research.ubc.ca/articles.csv",
+      "inventory": "prose/www.research.ubc.ca/_inventory.json",
+      "coverage": "prose/www.research.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.resnet.ubc.ca",
+      "title": "Public www.resnet.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.resnet.ubc.ca/articles.json",
+      "csv": "prose/www.resnet.ubc.ca/articles.csv",
+      "inventory": "prose/www.resnet.ubc.ca/_inventory.json",
+      "coverage": "prose/www.resnet.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "www.rise.ubc.ca",
@@ -2584,6 +5274,96 @@
       "coverage": "prose/www.saravyc.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.science.ubc.ca",
+      "title": "Public www.science.ubc.ca prose",
+      "status": "complete",
+      "records": 77,
+      "json": "prose/www.science.ubc.ca/articles.json",
+      "csv": "prose/www.science.ubc.ca/articles.csv",
+      "inventory": "prose/www.science.ubc.ca/_inventory.json",
+      "coverage": "prose/www.science.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.sciencecoop.ubc.ca",
+      "title": "Public www.sciencecoop.ubc.ca prose",
+      "status": "complete",
+      "records": 61,
+      "json": "prose/www.sciencecoop.ubc.ca/articles.json",
+      "csv": "prose/www.sciencecoop.ubc.ca/articles.csv",
+      "inventory": "prose/www.sciencecoop.ubc.ca/_inventory.json",
+      "coverage": "prose/www.sciencecoop.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.security.ubc.ca",
+      "title": "Public www.security.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.security.ubc.ca/articles.json",
+      "csv": "prose/www.security.ubc.ca/articles.csv",
+      "inventory": "prose/www.security.ubc.ca/_inventory.json",
+      "coverage": "prose/www.security.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.soci.ubc.ca",
+      "title": "Public www.soci.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.soci.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.soci.ubc.ca/_inventory.json",
+      "coverage": "prose/www.soci.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.soeh.ubc.ca",
+      "title": "Public www.soeh.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.soeh.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.soeh.ubc.ca/_inventory.json",
+      "coverage": "prose/www.soeh.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.stat.ubc.ca",
+      "title": "Public www.stat.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.stat.ubc.ca/articles.json",
+      "csv": "prose/www.stat.ubc.ca/articles.csv",
+      "inventory": "prose/www.stat.ubc.ca/_inventory.json",
+      "coverage": "prose/www.stat.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.strategicplan.ubc.ca",
+      "title": "Public www.strategicplan.ubc.ca prose",
+      "status": "complete",
+      "records": 15,
+      "json": "prose/www.strategicplan.ubc.ca/articles.json",
+      "csv": "prose/www.strategicplan.ubc.ca/articles.csv",
+      "inventory": "prose/www.strategicplan.ubc.ca/_inventory.json",
+      "coverage": "prose/www.strategicplan.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.sustain.ubc.ca",
+      "title": "Public www.sustain.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.sustain.ubc.ca/articles.json",
+      "csv": "prose/www.sustain.ubc.ca/articles.csv",
+      "inventory": "prose/www.sustain.ubc.ca/_inventory.json",
+      "coverage": "prose/www.sustain.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.tec.ubc.ca",
+      "title": "Public www.tec.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.tec.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.tec.ubc.ca/_inventory.json",
+      "coverage": "prose/www.tec.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.technicalguidelines.ubc.ca",
       "title": "Public www.technicalguidelines.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2594,6 +5374,126 @@
       "coverage": "prose/www.technicalguidelines.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.terry.ubc.ca",
+      "title": "Public www.terry.ubc.ca prose",
+      "status": "complete",
+      "records": 1925,
+      "json": "prose/www.terry.ubc.ca/articles.json",
+      "csv": "prose/www.terry.ubc.ca/articles.csv",
+      "inventory": "prose/www.terry.ubc.ca/_inventory.json",
+      "coverage": "prose/www.terry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.thepoint.ubc.ca",
+      "title": "Public www.thepoint.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.thepoint.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.thepoint.ubc.ca/_inventory.json",
+      "coverage": "prose/www.thepoint.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.transportation.ubc.ca",
+      "title": "Public www.transportation.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.transportation.ubc.ca/articles.json",
+      "csv": "prose/www.transportation.ubc.ca/articles.csv",
+      "inventory": "prose/www.transportation.ubc.ca/_inventory.json",
+      "coverage": "prose/www.transportation.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.treasury.ubc.ca",
+      "title": "Public www.treasury.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.treasury.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.treasury.ubc.ca/_inventory.json",
+      "coverage": "prose/www.treasury.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ubc.ca",
+      "title": "Public www.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.ubc.ca/articles.json",
+      "csv": "prose/www.ubc.ca/articles.csv",
+      "inventory": "prose/www.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.uilo.ubc.ca",
+      "title": "Public www.uilo.ubc.ca prose",
+      "status": "complete",
+      "records": 0,
+      "json": "prose/www.uilo.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.uilo.ubc.ca/_inventory.json",
+      "coverage": "prose/www.uilo.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.universitycounsel.ubc.ca",
+      "title": "Public www.universitycounsel.ubc.ca prose",
+      "status": "complete",
+      "records": 64,
+      "json": "prose/www.universitycounsel.ubc.ca/articles.json",
+      "csv": "prose/www.universitycounsel.ubc.ca/articles.csv",
+      "inventory": "prose/www.universitycounsel.ubc.ca/_inventory.json",
+      "coverage": "prose/www.universitycounsel.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.upass.ubc.ca",
+      "title": "Public www.upass.ubc.ca prose",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/www.upass.ubc.ca/articles.json",
+      "csv": "prose/www.upass.ubc.ca/articles.csv",
+      "inventory": "prose/www.upass.ubc.ca/_inventory.json",
+      "coverage": "prose/www.upass.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.vpacademic.ubc.ca",
+      "title": "Public www.vpacademic.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.vpacademic.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.vpacademic.ubc.ca/_inventory.json",
+      "coverage": "prose/www.vpacademic.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.vpcommunications.ubc.ca",
+      "title": "Public www.vpcommunications.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.vpcommunications.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.vpcommunications.ubc.ca/_inventory.json",
+      "coverage": "prose/www.vpcommunications.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.vpstudents.ubc.ca",
+      "title": "Public www.vpstudents.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 0,
+      "json": "prose/www.vpstudents.ubc.ca/articles.json",
+      "csv": null,
+      "inventory": "prose/www.vpstudents.ubc.ca/_inventory.json",
+      "coverage": "prose/www.vpstudents.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.zoology.ubc.ca",
+      "title": "Public www.zoology.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 1,
+      "json": "prose/www.zoology.ubc.ca/articles.json",
+      "csv": "prose/www.zoology.ubc.ca/articles.csv",
+      "inventory": "prose/www.zoology.ubc.ca/_inventory.json",
+      "coverage": "prose/www.zoology.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "xwi7xwa.library.ubc.ca",
       "title": "Public xwi7xwa.library.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2602,6 +5502,16 @@
       "csv": "prose/xwi7xwa.library.ubc.ca/articles.csv",
       "inventory": "prose/xwi7xwa.library.ubc.ca/_inventory.json",
       "coverage": "prose/xwi7xwa.library.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "yip.lsi.ubc.ca",
+      "title": "Public yip.lsi.ubc.ca prose",
+      "status": "complete",
+      "records": 7,
+      "json": "prose/yip.lsi.ubc.ca/articles.json",
+      "csv": "prose/yip.lsi.ubc.ca/articles.csv",
+      "inventory": "prose/yip.lsi.ubc.ca/_inventory.json",
+      "coverage": "prose/yip.lsi.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "zero-waste-market.ubc.ca",

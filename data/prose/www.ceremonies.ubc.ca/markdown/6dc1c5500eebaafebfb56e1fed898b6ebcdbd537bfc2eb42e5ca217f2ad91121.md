@@ -1,0 +1,3 @@
+The BC, Musqueam and UBC flags \(at the North Plaza of the [Life Building](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790)\) will be lowered Thursday, December 9, 2021 in remembrance\.
+
+[Professor Emeritus \(Ernest\) Ross Labrie](https://vancouversunandprovince.remembering.ca/obituary/ross-labrie-1083869271) passed away on November 16, 2021\. Dr\. Labrie taught in the department of English for over 25 years and was inducted into the Quarter Century Club in 1996\.

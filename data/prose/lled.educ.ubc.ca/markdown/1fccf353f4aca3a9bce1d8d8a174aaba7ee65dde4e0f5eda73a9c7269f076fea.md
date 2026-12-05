@@ -1,0 +1,5 @@
+The Province newspaper yesterday, \(Sunday, March 17, p\. 12\) recommended [**Storybooks Canada**](http://storybookscanada.ca/) as one of four digital reading apps recommended by local librarians in time for spring break\.
+
+Read the [full article online](https://theprovince.com/entertainment/books/spring-break-reads-for-kids-and-teens-as-recommended-by-vancouver-area-librarians/wcm/46a1fd9f-a003-42ae-94ad-48e098a57d02), and scroll to the section “Digital Reading App recommendations” to see the other three recommended digital reading apps\.
+
+Storybooks Canada is a free open educational resource that promotes literacy and language learning in homes, schools, and communities\. It is a project led by LLED’s Dr\. Bonny Norton and other students\. Learn more about the project on their website at [storybookscanada\.ca](http://storybookscanada.ca/)\.

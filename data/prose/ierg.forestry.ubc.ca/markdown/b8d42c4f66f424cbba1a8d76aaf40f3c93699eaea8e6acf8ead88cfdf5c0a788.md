@@ -1,0 +1,1 @@
+PhD candidate Shaghayegh Akhtari received the Donald S\. McPhee scholarship in January, 2018\.

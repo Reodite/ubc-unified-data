@@ -1,0 +1,1 @@
+GIM Fellowship Program is undergoing a Royal College Accreditation Survey on Thursday, March 5th\. If Division members would like to be involved, please email Andrea\.Toker\[at\]ubc\.ca\.

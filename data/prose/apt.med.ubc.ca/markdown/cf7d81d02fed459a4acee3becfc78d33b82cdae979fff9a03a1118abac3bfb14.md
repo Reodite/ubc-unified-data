@@ -1,0 +1,1 @@
+Dr\. Norm Buckley’s lecture on November 6, 2019 recording is available [here](https://mediasite.audiovisual.ubc.ca/Mediasite/Play/8f0d240075604ef3877a41e34c1030651d)\.
