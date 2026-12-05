@@ -66,6 +66,9 @@ jobs:
       - name: Validate undergraduate facts
         run: npm run validate:undergrad
 
+      - name: Validate Vancouver faculty, program and study-level coverage
+        run: npm run validate:coverage
+
       - name: Lint
         run: npm run lint
 

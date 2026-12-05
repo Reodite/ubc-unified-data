@@ -1,0 +1,221 @@
+import { describe, expect, it } from "vitest";
+import { coverageReport, isOkanaganHost, type CoverageInputs, type CoverageRecord } from "./vancouver.ts";
+
+function term(name: string, alias: string, campus = "vancouver") {
+  return { name, alias, campus };
+}
+
+function program(overrides: CoverageRecord = {}): CoverageRecord {
+  const defaults: CoverageRecord = {
+    title: "Bachelor of Arts",
+    url: "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-arts/bachelor-arts",
+    alias: "/faculties-colleges-and-schools/faculty-arts/bachelor-arts",
+    level: "undergraduate",
+    kind: "degree_overview",
+    faculty: "Faculty of Arts",
+    text: "Program requirements in Physics and Astronomy.",
+  };
+  const merged = { ...defaults, ...overrides };
+  if (overrides.url && !overrides.alias) merged.alias = new URL(overrides.url).pathname;
+  return merged;
+}
+
+function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
+  return {
+    faculties: [term("Faculty of Arts", "/faculty/faculty-arts"), term("Peter A. Allard School of Law", "/faculty/law")],
+    schools: [term("School of Music", "/school/school-music")],
+    departments: [term("Physics and Astronomy", "/department/physics-and-astronomy")],
+    programs: [
+      program(),
+      program({
+        title: "Bachelor of Music",
+        url: "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/school-music/bachelor-music",
+        faculty: "School of Music",
+      }),
+      program({
+        title: "Master of Science",
+        url: "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-arts/master-science",
+        level: "masters",
+      }),
+      program({
+        title: "Doctor of Medicine",
+        url: "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-arts/doctor-medicine",
+        level: "doctoral",
+      }),
+      program({
+        title: "Diploma in Music Performance",
+        url: "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/school-music/diploma-music",
+        level: "certificate",
+        faculty: "School of Music",
+      }),
+      program({
+        title: "Undergraduate Certificate in Arts",
+        url: "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-arts/certificate-arts",
+        level: "certificate",
+      }),
+      program({
+        title: "Co-operative Education Program",
+        url: "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-arts/coop",
+        kind: "coop",
+      }),
+    ],
+    pages: [],
+    courses: [],
+    subjects: [],
+    prose: [
+      { key: "law", host: "allard.ubc.ca", articles: 5 },
+      { key: "postdocs.ubc.ca", host: "postdocs.ubc.ca", articles: 1 },
+      { key: "extended-learning", host: "extendedlearning.ubc.ca", articles: 3 },
+    ],
+    ...overrides,
+  };
+}
+
+describe("Vancouver coverage report", () => {
+  it("accepts a complete crawled surface with no gaps", () => {
+    const report = coverageReport(inputs());
+    expect(report.gaps).toEqual([]);
+    expect(report.programs).toEqual({ total: 7, withContent: 7 });
+    expect(report.departments).toEqual({ total: 1, withContent: 1 });
+    expect(report.units.map((unit) => unit.name)).toEqual([
+      "Faculty of Arts",
+      "Peter A. Allard School of Law",
+      "School of Music",
+    ]);
+    expect(report.studyLevels.map((level) => level.level)).toEqual([
+      "undergraduate",
+      "graduate",
+      "professional",
+      "diploma",
+      "certificate",
+      "co-op",
+      "postdoctoral",
+      "continuing",
+    ]);
+  });
+
+  it("reports a faculty with neither calendar programs nor prose", () => {
+    const report = coverageReport(
+      inputs({
+        faculties: [...inputs().faculties, term("Vantage College", "/faculty/vantage-college")],
+      }),
+    );
+    expect(report.gaps).toContain("Unit Vantage College names a missing prose source: vantage-college");
+    expect(report.gaps).toContain("Unit Vantage College has no crawled content");
+  });
+
+  it("reports a mapped prose source with no articles", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      prose: base.prose.map((source) => (source.key === "law" ? { ...source, articles: 0 } : source)),
+    });
+    expect(report.gaps).toContain("Unit Peter A. Allard School of Law has no crawled content");
+  });
+
+  it("reports a program without crawled body text", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      programs: base.programs.map((entry) =>
+        entry.title === "Bachelor of Music" ? { ...entry, text: "", body: "<p></p>" } : entry,
+      ),
+    });
+    expect(report.gaps).toContain(
+      "Program has no crawled body: https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/school-music/bachelor-music",
+    );
+    expect(report.programs).toEqual({ total: 7, withContent: 6 });
+  });
+
+  it("reports a program that is not attributed to a calendar unit", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      programs: [...base.programs, program({ title: "Unattributed", faculty: "", url: "https://vancouver.calendar.ubc.ca/unattributed" })],
+    });
+    expect(report.gaps).toContain("Program has no unit attribution: https://vancouver.calendar.ubc.ca/unattributed");
+  });
+
+  it("attributes a renamed program path to its taxonomy unit", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      schools: [...base.schools, term("School of Nursing", "/school/school-nursing")],
+      programs: [
+        ...base.programs,
+        program({
+          title: "Bachelor of Science in Nursing",
+          url: "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/macisaac-school-nursing/bachelor-science-nursing",
+          alias: "/faculties-colleges-and-schools/macisaac-school-nursing/bachelor-science-nursing",
+          faculty: "The MacIsaac School of Nursing",
+        }),
+      ],
+    });
+    expect(report.gaps).toEqual([]);
+    expect(report.units).toContainEqual({ name: "School of Nursing", programs: 1, proseArticles: 0 });
+  });
+
+  it("reports a duplicate program URL", () => {
+    const base = inputs();
+    const first = base.programs[0]!;
+    const report = coverageReport({
+      ...base,
+      programs: [...base.programs, program({ title: first.title ?? "", url: first.url ?? "" })],
+    });
+    expect(report.gaps).toContain(`Duplicate program URL: ${first.url}`);
+  });
+
+  it("reports a department no crawled calendar record references", () => {
+    const report = coverageReport(
+      inputs({
+        departments: [term("Physics and Astronomy", "/department/physics-and-astronomy"), term("Smart Grid", "/department/smart-grid")],
+      }),
+    );
+    expect(report.departments).toEqual({ total: 2, withContent: 1 });
+    expect(report.gaps).toContain("Department is not referenced by crawled calendar content: Smart Grid");
+  });
+
+  it("reports a study level with no crawled content", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      programs: base.programs.filter((entry) => entry.title !== "Doctor of Medicine"),
+    });
+    expect(report.gaps).toContain("Study level professional has no crawled content");
+  });
+
+  it("reports a study level that names a missing source", () => {
+    const base = inputs();
+    const report = coverageReport({ ...base, prose: base.prose.filter((source) => source.key !== "postdocs.ubc.ca") });
+    expect(report.gaps).toContain("Study level postdoctoral names a missing prose source: postdocs.ubc.ca");
+    expect(report.gaps).toContain("Study level postdoctoral has no crawled content");
+  });
+
+  it("reports an Okanagan prose source", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      prose: [...base.prose, { key: "some-source", host: "ihlcdp.ok.ubc.ca", articles: 4 }],
+    });
+    expect(report.gaps).toContain("Okanagan prose source admitted: ihlcdp.ok.ubc.ca");
+    expect(report.okanaganUrls).toEqual(["ihlcdp.ok.ubc.ca"]);
+  });
+
+  it("rejects non-Vancouver calendar pages and terms", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      schools: [...base.schools, term("Okanagan School", "/school/okanagan", "okanagan")],
+      programs: [...base.programs, program({ url: "https://okanagan.calendar.ubc.ca/program", faculty: "School of Music" })],
+    });
+    expect(report.gaps).toContain("Calendar term is not Vancouver: Okanagan School");
+    expect(report.gaps).toContain("Program is not on the Vancouver calendar: https://okanagan.calendar.ubc.ca/program");
+  });
+
+  it("detects Okanagan hosts without matching other UBC hosts", () => {
+    for (const host of ["ok.ubc.ca", "ihlcdp.ok.ubc.ca", "ubco.ca", "smp.med.ubc.ca", "OK.UBC.CA"])
+      expect(isOkanaganHost(host)).toBe(true);
+    for (const host of ["ubc.ca", "www.ubc.ca", "okanagan.calendar.ubc.ca", "vancouver.calendar.ubc.ca"])
+      expect(isOkanaganHost(host)).toBe(false);
+  });
+});
