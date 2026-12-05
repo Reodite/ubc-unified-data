@@ -14,9 +14,7 @@ Branding alone does not establish suitability. Honor the exclusions in
 [`HOST_REJECTIONS`](../src/host-crawl/hosts/category-routing.ts).
 
 Keep Vancouver and shared UBC content. Determine campus scope from source
-content, not the hostname suffix. Campus exceptions are `it.ok.ubc.ca`,
-`lilab.ok.ubc.ca`, `ors.ok.ubc.ca`, `principal.ok.ubc.ca`, `recreation.ok.ubc.ca`
-and `vems.ok.ubc.ca`.
+content, not the hostname suffix.
 
 Collect public HTML through unauthenticated requests on the exact HTTPS host.
 Exclude downloads, attachments, feeds and standalone Markdown; their links can
