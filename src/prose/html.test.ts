@@ -190,6 +190,7 @@ describe("public prose scope", () => {
     expect(publicProseScope("https://science.ubc.ca/events/seminar/")).toContain("Individual profile");
     expect(publicProseScope("https://pharmsci.ubc.ca/taxonomy/term/136/feed")).toContain("taxonomy");
     expect(publicProseScope("https://science.ubc.ca/files/guide.pdf")).toContain("attachment");
+    expect(publicProseScope("https://www.eoas.ubc.ca/courses/data/wrfout_vapor.nc")).toContain("attachment");
     expect(publicProseScope("https://science.ubc.ca/guide/", "Page not found")).toContain("interstitial");
     expect(publicProseScope("https://www.med.ubc.ca/news/cardiac-arrest\u200b/")).toContain("invisible");
   });
@@ -200,5 +201,13 @@ describe("public prose scope", () => {
     expect(scope("https://example.ubc.ca/admissions/requirements/")).toBeNull();
     expect(scope("https://example.ubc.ca/news/story/")).toBe("Outside the program collection.");
     expect(scope("https://example.ubc.ca/programs/files/guide.pdf")).toContain("attachment");
+  });
+
+  it("keeps named root pages on flat sites", () => {
+    const scope = pathSectionScope(["about"], "Outside the collection.", ["bachelor-of-music"]);
+    expect(scope("https://example.ubc.ca/bachelor-of-music")).toBeNull();
+    expect(scope("https://example.ubc.ca/about/faculty/")).toBeNull();
+    expect(scope("https://example.ubc.ca/unrelated-page")).toBe("Outside the collection.");
+    expect(scope("https://example.ubc.ca/bachelor-of-music/extra/")).toBe("Outside the collection.");
   });
 });

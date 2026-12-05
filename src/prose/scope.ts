@@ -5,7 +5,7 @@ export const PROSE_AUDIENCES = ["undergraduate_and_shared", "public_institutiona
 export type ProseAudience = (typeof PROSE_AUDIENCES)[number];
 
 const ASSET =
-  /\.(?:pdf|docx?|xlsx?|pptx?|zip|gz|png|jpe?g|gif|webp|svg|ico|mp[34]|mov|avi|ics|xml|json|csv|txt|woff2?|ttf)$/i;
+  /\.(?:pdf|docx?|xlsx?|pptx?|zip|gz|png|jpe?g|gif|webp|svg|ico|mp[34]|mov|avi|ics|xml|json|csv|txt|nc|vdc|woff2?|ttf)$/i;
 const PRIVATE_ROUTE =
   /^\/(?:wp-json|wp-admin|wp-login\.php|admin|user|login|login_required|signin|logout|saml|idp|auth|search|feed|tag|category|author|taxonomy)(?:\/|$)/i;
 const FEED_SUFFIX = /\/(?:feed|rss|atom)\/?$/i;
@@ -35,15 +35,24 @@ export function publicProseScope(value: string, title = ""): string | null {
   return null;
 }
 
-/** Keep a source's public prose to the top-level path sections that define its collection scope. */
-export function pathSectionScope(sections: readonly string[], outsideNote: string) {
+/**
+ * Keep a source's public prose to the top-level path sections that define its collection scope.
+ * Flat sites can also name individual root-level pages that carry program or admission content.
+ */
+export function pathSectionScope(
+  sections: readonly string[],
+  outsideNote: string,
+  rootPages: readonly string[] = [],
+) {
   const allowed = new Set(sections);
+  const pages = new Set(rootPages.map((page) => page.replace(/^\/|\/$/g, "").toLowerCase()));
   return (value: string, title = ""): string | null => {
     const exclusion = publicProseScope(value, title);
     if (exclusion) return exclusion;
     const pathname = new URL(value).pathname;
     if (pathname === "/") return null;
-    const section = pathname.split("/").filter(Boolean)[0]?.toLowerCase();
-    return section && allowed.has(section) ? null : outsideNote;
+    const [section, ...rest] = pathname.split("/").filter(Boolean);
+    if (section && rest.length === 0 && pages.has(section.toLowerCase())) return null;
+    return section && allowed.has(section.toLowerCase()) ? null : outsideNote;
   };
 }
