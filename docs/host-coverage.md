@@ -11,8 +11,9 @@ Discovery starts from the official
 [UBC Vancouver A-Z directory](https://www.ubc.ca/our-campuses/vancouver/directories/a-to-z.html).
 Admission rules are in [Host collection](hosts.md#admission-and-scope).
 
-This catalog covers UBC Vancouver and shared UBC-wide sources. It does not
-include campus-specific sources from other UBC campuses.
+This catalog is for UBC Vancouver only: Vancouver sources plus UBC-wide sources
+shared with Vancouver. Campus-specific sources from other UBC campuses,
+including UBC Okanagan, are out of scope.
 
 ## Data routes
 
