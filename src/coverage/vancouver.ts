@@ -252,12 +252,12 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     {
       level: "undergraduate",
       records: levelRecords((program) => program.level === "undergraduate"),
-      sources: [],
+      sources: ["admissions"],
     },
     {
       level: "graduate",
       records: levelRecords((program) => program.level === "masters" || program.level === "doctoral"),
-      sources: [],
+      sources: ["graduate-studies"],
     },
     {
       level: "professional",
@@ -274,12 +274,16 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
   ];
   for (const [level, sources] of Object.entries(LEVEL_SOURCES)) {
     const articles = sources.reduce((sum, key) => sum + (proseArticles.get(key) ?? 0), 0);
-    for (const key of sources)
-      if (!proseArticles.has(key)) gaps.push(`Study level ${level} names a missing prose source: ${key}`);
     studyLevels.push({ level, records: articles, sources: [...sources] });
   }
-  for (const level of studyLevels)
+  for (const level of studyLevels) {
     if (level.records === 0) gaps.push(`Study level ${level.level} has no crawled content`);
+    for (const key of level.sources) {
+      if (!proseArticles.has(key)) gaps.push(`Study level ${level.level} names a missing prose source: ${key}`);
+      else if ((proseArticles.get(key) ?? 0) === 0)
+        gaps.push(`Study level ${level.level} source has no articles: ${key}`);
+    }
+  }
 
   const okanaganUrls = inputs.prose
     .filter((source) => source.host && isOkanaganHost(source.host))

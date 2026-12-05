@@ -75,6 +75,8 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
       { key: "law", host: "allard.ubc.ca", articles: 5 },
       { key: "postdocs.ubc.ca", host: "postdocs.ubc.ca", articles: 1 },
       { key: "extended-learning", host: "extendedlearning.ubc.ca", articles: 3 },
+      { key: "admissions", host: "you.ubc.ca", articles: 12 },
+      { key: "graduate-studies", host: "www.grad.ubc.ca", articles: 20 },
     ],
     ...overrides,
   };
@@ -197,6 +199,15 @@ describe("Vancouver coverage report", () => {
       programs: base.programs.filter((entry) => entry.title !== "Doctor of Medicine"),
     });
     expect(report.gaps).toContain("Study level professional has no crawled content");
+  });
+
+  it("reports an official level source with no articles", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      prose: base.prose.map((source) => (source.key === "admissions" ? { ...source, articles: 0 } : source)),
+    });
+    expect(report.gaps).toContain("Study level undergraduate source has no articles: admissions");
   });
 
   it("reports a study level that names a missing source", () => {
