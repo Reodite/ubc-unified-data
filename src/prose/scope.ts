@@ -1,3 +1,5 @@
+import { rejectedPage } from "../host-crawl/hosts/page-rejections.ts";
+
 export const PROSE_AUDIENCES = ["undergraduate_and_shared", "public_institutional"] as const;
 
 export type ProseAudience = (typeof PROSE_AUDIENCES)[number];
@@ -15,6 +17,8 @@ const INTERSTITIAL_TITLE = /^(?:search|site search|log ?in|sign ?in|page not fou
  * taxonomy routes, non-HTML attachments and individual profile/event records.
  */
 export function publicProseScope(value: string, title = ""): string | null {
+  const rejected = rejectedPage(value);
+  if (rejected) return rejected;
   const url = new URL(value);
   let route = url.pathname.toLowerCase();
   try {

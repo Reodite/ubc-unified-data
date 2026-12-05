@@ -1,4 +1,5 @@
 import { REJECTED_HOSTS } from "../host-crawl/hosts/category-routing.ts";
+import { rejectedPage } from "../host-crawl/hosts/page-rejections.ts";
 import { facultyProseSources, type PublishedHost } from "./faculty.ts";
 import { MIRROR_PROSE_SOURCES } from "./mirrors.ts";
 import type { ProseSource } from "./model.ts";
@@ -15,9 +16,12 @@ export function proseSources(
   registered: readonly string[] = [],
 ): ProseSource[] {
   const curated = curatedProseSources();
-  // Rejected hosts stay out even when a registry or discovery run lists them again.
+  // Rejected hosts and hosts whose homepage is a rejected page stay out even when a
+  // registry or discovery run lists them again.
   const hosts = new Set(
-    [...published.map((entry) => entry.hostname), ...registered].filter((host) => !REJECTED_HOSTS.has(host)),
+    [...published.map((entry) => entry.hostname), ...registered].filter(
+      (host) => !REJECTED_HOSTS.has(host) && rejectedPage(`https://${host}/`) === null,
+    ),
   );
   const derived = [...hosts].sort().map((hostname) => ({ hostname }));
   return [...curated, ...facultyProseSources(derived, new Set(curated.map((source) => source.host)))].map(
