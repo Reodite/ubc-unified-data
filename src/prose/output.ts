@@ -126,6 +126,94 @@ export async function writeProseCategory(
   };
 }
 
+const BLOCKED_REASON = /403|429|too many requests|rate limit|robots|anti-bot|unusual activity|access interstitial|forbidden|timeout|timed out|blocked/i;
+
+function failureReason(reason: string | null): string {
+  return (reason ?? "Unknown failure").replace(/\s*https?:\/\/\S+$/, "").trim();
+}
+
+/**
+ * Record discovered URLs that could not be scraped, grouped by source and reason.
+ * `blocked` marks rate limits, access interstitials and timeouts that may clear later.
+ */
+export async function writeProseFailures(sources: ProseSource[], root = DATA_DIR): Promise<void> {
+  const hosts: Record<string, unknown>[] = [];
+  for (const source of sources) {
+    const folder = path.join(root, `prose/${source.key}`);
+    let coverage: Record<string, unknown> = {};
+    try {
+      coverage = object(JSON.parse(await readFile(path.join(folder, "_coverage.json"), "utf8")));
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    }
+    let inventory: unknown;
+    try {
+      inventory = JSON.parse(await readFile(path.join(folder, "_inventory.json"), "utf8"));
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+      hosts.push({
+        subcategory: source.key,
+        host: source.host,
+        status: "not_collected",
+        articles: 0,
+        failed: 0,
+        unavailable: 0,
+        blocked: false,
+        reasons: [{ reason: "No inventory produced", http_status: null, count: 0 }],
+        discovery_errors: [],
+        sample_urls: [`https://${source.host}/`],
+      });
+      continue;
+    }
+    if (!Array.isArray(inventory)) throw new Error(`Prose inventory must be an array: ${source.key}`);
+    const failures = inventory
+      .map((entry) => object(entry))
+      .filter((entry) => entry.status === "failed" || entry.status === "unavailable");
+    const discoveryErrors = Array.isArray(coverage.discovery_errors)
+      ? coverage.discovery_errors.map((entry) => string(entry))
+      : [];
+    if (!failures.length && !discoveryErrors.length) continue;
+
+    const groups = new Map<string, { reason: string; http_status: number | null; count: number }>();
+    for (const entry of failures) {
+      const reason = failureReason(entry.reason === null ? null : string(entry.reason));
+      const status = typeof entry.http_status === "number" ? entry.http_status : null;
+      const key = `${status ?? ""}|${reason}`;
+      const group = groups.get(key) ?? { reason, http_status: status, count: 0 };
+      group.count++;
+      groups.set(key, group);
+    }
+    const blocked =
+      failures.some(
+        (entry) =>
+          entry.http_status === 403 ||
+          entry.http_status === 429 ||
+          BLOCKED_REASON.test(String(entry.reason ?? "")),
+      ) || discoveryErrors.some((error) => BLOCKED_REASON.test(error));
+
+    hosts.push({
+      subcategory: source.key,
+      host: source.host,
+      status: typeof coverage.status === "string" ? coverage.status : "not_collected",
+      articles: typeof coverage.articles === "number" ? coverage.articles : 0,
+      failed: failures.filter((entry) => entry.status === "failed").length,
+      unavailable: failures.filter((entry) => entry.status === "unavailable").length,
+      blocked,
+      reasons: [...groups.values()].sort((a, b) => b.count - a.count),
+      discovery_errors: discoveryErrors,
+      sample_urls: failures.slice(0, 10).map((entry) => string(entry.url)),
+    });
+  }
+  await new Output("prose", root).json("_failures.json", {
+    category: "prose",
+    generated_at: utcnow(),
+    campus_scope: "UBC Vancouver and shared UBC-wide sources",
+    how_to_read:
+      "One row per source with discovered URLs that could not be scraped. `blocked` marks rate limits, access interstitials, robots restrictions and timeouts; `reasons` groups failures by HTTP status and message. `sample_urls` lists the first affected URLs.",
+    hosts,
+  });
+}
+
 export async function writeProseIndex(
   sources: ProseSource[],
   updated: Map<string, ProseCategorySummary>,
@@ -155,7 +243,7 @@ export async function writeProseIndex(
     category: "prose",
     generated_at: at,
     format: "markdown",
-    campus_scope: "Public UBC sites across campuses and shared sources",
+    campus_scope: "UBC Vancouver and shared UBC-wide sources",
     subcategories,
   });
   await out.json("_catalog.json", {
@@ -177,4 +265,5 @@ export async function writeProseIndex(
       };
     }),
   });
+  await writeProseFailures(sources, root);
 }

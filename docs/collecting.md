@@ -143,7 +143,10 @@ Missing mirror bodies can use public pages unless `--no-fill-missing`; preserve
 structured tables and original snapshot dates.
 
 Retain public article prose across campuses. Exclude profiles, student records,
-auth endpoints and binaries. Retain source dates; apply no article-count or date
+auth endpoints and binaries. `data/prose/_failures.json` records discovered URLs
+that could not be scraped, grouped by host and reason. Its `blocked` flag marks
+rate limits, access interstitials, robots restrictions and timeouts; check it
+before rerunning a host. Retain source dates; apply no article-count or date
 cutoff. Audience is declared per source: curated student sources publish
 `undergraduate_and_shared`, derived faculty sources publish
 `public_institutional`. Campus stays `null` unless the source declares it.
