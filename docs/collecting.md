@@ -230,11 +230,19 @@ npm run format:check
 npm run validate:hosts -- --require-categories
 npm run validate:prose
 npm run validate:undergrad
+npm run validate:coverage
 ```
 
 Validate citations, hashes, joins, export equality, counts/sizes, safe Markdown,
 body equality, inventory accounting and complete categorized host roots/article
 quality. Do not format data or canonical routing policies to satisfy style checks.
+
+`validate:coverage` reads the Vancouver calendar and every prose article envelope.
+It requires a crawled calendar program or a mapped prose source for each faculty and
+school, crawled references for each department, body content for each program, and
+content for every study level it declares. It exits non-zero when any of those is
+missing or when an Okanagan host is admitted. See
+[the coverage census](coverage-census.md#verification).
 
 ### Native qualification
 
