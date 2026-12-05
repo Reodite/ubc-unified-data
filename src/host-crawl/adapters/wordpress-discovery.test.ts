@@ -599,7 +599,7 @@ describe("reviewed Visit UBC search-control page", () => {
     expect(f.excluded).toEqual(new Set([search]));
   });
 
-  it.each(["changed form", "changed title", "changed date", "changed id", "changed query", "changed total"])(
+  it.each(["changed form", "changed title", "changed id", "changed query", "changed total"])(
     "refuses an unreviewed search control: %s",
     async (change) => {
       const f = setup();
@@ -615,6 +615,13 @@ describe("reviewed Visit UBC search-control page", () => {
     },
   );
 
+  it("does not treat a changed modification time as search-control identity", async () => {
+    const f = setup();
+    f.records[0]!.modified_gmt = "2025-01-01T12:00:00";
+    f.first.snapshot.body = JSON.stringify(f.records);
+    expect(await f.discover()).toHaveLength(67);
+  });
+
   it("requires fresh search evidence even when the caller reuses its exclusion set", async () => {
     const f = setup();
     await f.discover();
@@ -622,7 +629,7 @@ describe("reviewed Visit UBC search-control page", () => {
     f.records[0]!.id = 999;
     f.records[0]!.link = `${root}ordinary-page/`;
     f.first.snapshot.body = JSON.stringify(f.records);
-    await expect(f.discover()).rejects.toThrow("Reviewed search inventory changed");
+    await expect(f.discover()).rejects.toThrow("Reviewed CMS record inventory changed");
   });
 
   it("does not suppress a different host's search page", async () => {
@@ -706,12 +713,11 @@ describe("reviewed Visit UBC search-control page", () => {
     row.id = 324;
     row.link = `${root}ordinary-location/`;
     f.locationPage.snapshot.body = JSON.stringify(f.locationRows);
-    await expect(f.discover()).rejects.toThrow("Reviewed location inventory changed");
+    await expect(f.discover()).rejects.toThrow("Reviewed CMS record inventory changed");
   });
 
   it.each([
     "changed title",
-    "changed date",
     "changed id",
     "changed URL",
     "new root identity",
@@ -722,7 +728,6 @@ describe("reviewed Visit UBC search-control page", () => {
     const f = locationFixture();
     const record = f.locationRows.find(({ id }) => id === 323)!;
     if (change === "changed title") record.title.rendered = "Different location";
-    if (change === "changed date") record.modified_gmt = "2025-01-01T12:00:00";
     if (change === "changed id") record.id = 324;
     if (change === "changed URL") record.link = `${root}eat-drink-and-stay/accommodation/other-suites/`;
     if (change === "new root identity") f.locationRows[2]!.link = record.link;
@@ -817,13 +822,12 @@ describe("reviewed Advancing Health organizer identities", () => {
     expect(f.excluded).toEqual(new Set([`${f.origin}/organizer/`]));
   });
 
-  it.each(["changed name", "changed date", "changed identity", "new root identity", "changed type", "changed total"])(
+  it.each(["changed name", "changed identity", "new root identity", "changed type", "changed total"])(
     "refuses an unreviewed organizer inventory: %s",
     async (change) => {
       const f = setup();
       const record = f.records.find(({ id }) => id === 11041)!;
       if (change === "changed name") record.title.rendered = "Different organization";
-      if (change === "changed date") record.modified_gmt = "2026-01-01T12:00:00";
       if (change === "changed identity") record.link = `${f.origin}/organizer/new-location/`;
       if (change === "new root identity") f.records[0]!.link = `${f.origin}/organizer/`;
       if (change === "changed type") {
@@ -843,7 +847,7 @@ describe("reviewed Advancing Health organizer identities", () => {
     row.id = 11042;
     row.link = `${f.origin}/organizer/independent-organization/`;
     f.page.snapshot.body = JSON.stringify(f.records);
-    await expect(f.discover()).rejects.toThrow("Reviewed organizer inventory changed");
+    await expect(f.discover()).rejects.toThrow("Reviewed CMS record inventory changed");
   });
 
   it("does not exclude similarly shaped links on another host", async () => {
@@ -1138,7 +1142,7 @@ describe("reviewed Orthopaedics homepage inventory anomaly", () => {
     const [witness] = JSON.parse(f.pages.snapshot.body);
     witness.title.rendered = "Changed homepage";
     f.pages.snapshot.body = JSON.stringify([witness]);
-    await expect(f.discover()).rejects.toThrow("Invalid WordPress GMT modification time");
+    await expect(f.discover()).rejects.toThrow("Reviewed CMS record identity changed");
   });
 
   it("does not share homepage corroboration between concurrent discoveries", async () => {
@@ -1149,7 +1153,7 @@ describe("reviewed Orthopaedics homepage inventory anomaly", () => {
     invalid.pages.snapshot.body = JSON.stringify([witness]);
     const results = await Promise.allSettled([valid.discover(), invalid.discover()]);
     expect(results[0]!.status).toBe("fulfilled");
-    expect(results[1]).toEqual({ status: "rejected", reason: new Error("Invalid WordPress GMT modification time") });
+    expect(results[1]).toEqual({ status: "rejected", reason: new Error("Reviewed CMS record identity changed") });
   });
 
   it("keeps a genuinely dated homepage post visible to downstream conflict checks", async () => {

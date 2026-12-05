@@ -53,6 +53,22 @@ describe("exhaustive article collection", () => {
     expect(requested).not.toContain("/staff/private");
   });
 
+  it("merges every discovery strategy and notes absent optional CMS APIs", async () => {
+    const auto: ProseSource = { ...source, key: "auto", strategy: "auto" };
+    const result = await collectLiveSource(
+      auto,
+      client((url) => {
+        if (url.pathname === "/sitemap.xml")
+          return new Response(`<urlset><url><loc>https://example.ubc.ca/first</loc></url></urlset>`);
+        if (url.pathname === "/first") return page("First", "<p>Usable public instructions.</p>");
+        return new Response(null, { status: 404 });
+      }),
+    );
+    expect(result.discoveryErrors).toEqual([]);
+    expect(result.discoveryNotes.filter((note) => note.includes("Optional discovery endpoint"))).toHaveLength(2);
+    expect(result.articles).toHaveLength(1);
+  });
+
   it("records an inaccessible URL instead of dropping it", async () => {
     const result = await collectLiveSource(
       source,

@@ -1,8 +1,8 @@
 import { dirname, join } from "node:path";
 import { DOCUMENT_CATEGORIES as CATEGORIES } from "../categories.ts";
 import { digest, exactObject } from "../document-format.ts";
-import { HOST_LIST_PATH, registeredHostSet, type RegisteredHosts } from "../public-validation.ts";
 import { normalizeHost } from "../urls.ts";
+import { HOST_LIST_PATH, registeredHostSet, type RegisteredHosts } from "../validation/public-validation.ts";
 import { MAX_JOURNAL_BYTES, same } from "./files.ts";
 
 export interface FileReceipt {

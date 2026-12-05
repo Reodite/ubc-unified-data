@@ -1,0 +1,131 @@
+{
+  "hosts": {
+    "www.bioteach.ubc.ca": {
+      "nonDocumentTypes": {
+        "jp_pay_order": { "name": "Order", "hasArchive": false, "route": "required" }
+      }
+    },
+    "ires.ubc.ca": {
+      "nonDocumentTypes": {
+        "wpa-helper": { "name": "WordPress Archives Blocks", "hasArchive": false, "route": "forbidden" }
+      }
+    },
+    "korean.arts.ubc.ca": {
+      "nonDocumentTypes": {
+        "ubcvrpress": { "name": "Tours", "hasArchive": false, "route": "forbidden" }
+      }
+    },
+    "www.advancinghealth.ubc.ca": {
+      "types": {
+        "tribe_organizer": { "name": "Organizers", "hasArchive": false }
+      },
+      "records": [
+        {
+          "id": 11041,
+          "type": "tribe_organizer",
+          "url": "https://www.advancinghealth.ubc.ca/organizer/",
+          "title": "VCH Research Institute",
+          "decision": "non-document"
+        },
+        {
+          "id": 13325,
+          "type": "tribe_organizer",
+          "url": "https://www.advancinghealth.ubc.ca/organizer/",
+          "title": "Clinical Trials BC",
+          "decision": "non-document"
+        },
+        {
+          "id": 13956,
+          "type": "tribe_organizer",
+          "url": "https://www.advancinghealth.ubc.ca/organizer/",
+          "title": "Providence Health",
+          "decision": "non-document"
+        },
+        {
+          "id": 14109,
+          "type": "tribe_organizer",
+          "url": "https://www.advancinghealth.ubc.ca/organizer/",
+          "title": "Clinical Trials British Columbia",
+          "decision": "non-document"
+        },
+        {
+          "id": 14140,
+          "type": "tribe_organizer",
+          "url": "https://www.advancinghealth.ubc.ca/organizer/",
+          "title": "UBC Centre for Health Services and Policy Research (CHSPR)",
+          "decision": "non-document"
+        }
+      ]
+    },
+    "visit.ubc.ca": {
+      "types": {
+        "location": { "name": "Locations", "hasArchive": false },
+        "page": { "name": "Pages", "hasArchive": false, "restBase": "pages" }
+      },
+      "records": [
+        {
+          "id": 970,
+          "type": "page",
+          "url": "https://visit.ubc.ca/?s=search",
+          "title": "Search",
+          "decision": "search-control"
+        },
+        {
+          "id": 303,
+          "type": "location",
+          "url": "https://visit.ubc.ca/eat-drink-and-stay/restaurants/restaurants-lounges-and-pubs/biercraft/",
+          "title": "Sports Illustrated Clubhouse",
+          "decision": "missing-location"
+        },
+        {
+          "id": 323,
+          "type": "location",
+          "url": "https://visit.ubc.ca/eat-drink-and-stay/accommodation/standard-suites/",
+          "title": "Gage Suites",
+          "decision": "missing-location"
+        },
+        {
+          "id": 810,
+          "type": "location",
+          "url": "https://visit.ubc.ca/eat-drink-and-stay/accommodation/standard-suites/",
+          "title": "Standard Suites (Ponderosa Commons)",
+          "decision": "missing-location"
+        }
+      ]
+    },
+    "orthopaedics.med.ubc.ca": {
+      "records": [
+        {
+          "id": 133,
+          "type": "page",
+          "url": "https://orthopaedics.med.ubc.ca/",
+          "title": "UBC Orthopaedics",
+          "decision": "corroborate"
+        }
+      ],
+      "omit": [
+        {
+          "id": 5444,
+          "type": "post",
+          "url": "https://orthopaedics.med.ubc.ca/",
+          "title": "",
+          "modified": "-0001-11-30T07:00:00",
+          "requires": 133
+        }
+      ]
+    }
+  },
+  "recurringEvents": {
+    "hosts": [
+      "ischool.ubc.ca",
+      "mediastudies.arts.ubc.ca",
+      "migration.ubc.ca",
+      "music.ubc.ca",
+      "politics.ubc.ca",
+      "psych.ubc.ca",
+      "sppga.ubc.ca",
+      "theatrefilm.ubc.ca"
+    ],
+    "type": { "name": "Events", "slug": "event", "hasArchive": "events/event", "restBase": "events" }
+  }
+}

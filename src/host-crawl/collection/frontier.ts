@@ -1,11 +1,11 @@
 import { reviewedGalleryAttachments } from "../../host-scrapers/policies/gallery.ts";
-import { discoverReviewedMslUnavailableLinks } from "../../host-scrapers/policies/msl-unavailable-citations.ts";
+import { discoverReviewedCitationLinks } from "../../host-scrapers/policies/unavailable-citations.ts";
 import { discoverReviewedUnavailableLinks } from "../../host-scrapers/policies/unavailable-link-policy.ts";
 import { publicViewUrl } from "../adapters/html-discovery.ts";
 import type { HostArchive, HostScraper, Observation } from "../contracts.ts";
 import { pageLinks } from "../discovery/links.ts";
-import { discoverMachineLinks } from "../machine-links.ts";
 import { hostUrl, inventoryUrl, nonDocumentInventoryUrl, pageUrlPolicy } from "../urls.ts";
+import { discoverMachineLinks } from "./machine-links.ts";
 
 export const isPdfUrl = (value: string) => /\.pdf$/i.test(decodeURIComponent(new URL(value).pathname));
 
@@ -174,7 +174,7 @@ export class CollectionFrontier {
     if (this.exactHost) {
       for (const url of [
         ...discoverReviewedUnavailableLinks(observation, this.hostname),
-        ...discoverReviewedMslUnavailableLinks(observation, this.hostname),
+        ...discoverReviewedCitationLinks(observation, this.hostname),
       ]) {
         if (this.conflictsWithCitation(url))
           throw new Error(`Reviewed unavailable citation conflicts with a required page: ${url}`);

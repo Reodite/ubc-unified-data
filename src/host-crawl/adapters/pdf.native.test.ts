@@ -5,7 +5,6 @@ import { join } from "node:path";
 import { createInterface } from "node:readline";
 import MarkdownIt from "markdown-it";
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
-import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
 import {
   capturePdfProfile,
   PDF_EXECUTABLES,
@@ -14,12 +13,13 @@ import {
   PdfEvidenceError,
   requirePdfProfile,
   runPdfNative,
-} from "../pdf-profile.ts";
-import { readRegularFile } from "../public-validation.ts";
+} from "../markdown/pdf-profile.ts";
+import { DEFAULT_EXTERNAL_ROOT } from "../paths.ts";
+import { readRegularFile } from "../validation/public-validation.ts";
 import { extractPdf } from "./pdf.ts";
 
-vi.mock("../pdf-profile.ts", async (original) => {
-  const module = await original<typeof import("../pdf-profile.ts")>();
+vi.mock("../markdown/pdf-profile.ts", async (original) => {
+  const module = await original<typeof import("../markdown/pdf-profile.ts")>();
   return {
     ...module,
     runPdfNative: vi.fn(module.runPdfNative),
@@ -27,7 +27,7 @@ vi.mock("../pdf-profile.ts", async (original) => {
   };
 });
 
-const native = await vi.importActual<typeof import("../pdf-profile.ts")>("../pdf-profile.ts");
+const native = await vi.importActual<typeof import("../markdown/pdf-profile.ts")>("../markdown/pdf-profile.ts");
 const testRoot = join(DEFAULT_EXTERNAL_ROOT, "test-pdf-native");
 let workspace: string;
 let profile: Awaited<ReturnType<typeof capturePdfProfile>>;

@@ -1,11 +1,17 @@
 import { load } from "cheerio";
+import { htmlBaseUrl } from "../../host-crawl/collection/html-base.ts";
 import type { Observation } from "../../host-crawl/contracts.ts";
-import { htmlBaseUrl } from "../../host-crawl/html-base.ts";
 import { inventoryUrl } from "../../host-crawl/urls.ts";
+import { declaredHosts } from "./declared-hosts.ts";
+
+const declarations = new URL("./declarations/reviewed-galleries.json", import.meta.url);
+const WORDPRESS_ATTACHMENT = declaredHosts(declarations, "wordpressAttachment");
+const DEFINITION_LIST = declaredHosts(declarations, "definitionList");
+const ATTACHMENT_NAVIGATION = declaredHosts(declarations, "attachmentNavigation");
 
 export function reviewedGalleryAttachments(observation: Observation, hostname: string): Set<string> {
   const links = new Set<string>();
-  if (hostname === "www.msl.ubc.ca") {
+  if (WORDPRESS_ATTACHMENT.has(hostname)) {
     if (
       observation.snapshot.requested_url !== observation.snapshot.url ||
       !observation.snapshot.body.includes("wp-att-")
@@ -46,7 +52,7 @@ export function reviewedGalleryAttachments(observation: Observation, hostname: s
     });
     return links;
   }
-  if (hostname !== "rbsc.library.ubc.ca" && hostname !== "smp.med.ubc.ca" && hostname !== "mech.ubc.ca") return links;
+  if (!DEFINITION_LIST.has(hostname)) return links;
   const $ = load(observation.snapshot.body);
   const base = htmlBaseUrl(observation.snapshot.body, hostname, observation.snapshot.url, true);
   $("dt.gallery-icon > a[href]").each((_, node) => {
@@ -70,7 +76,7 @@ export function reviewedGalleryAttachments(observation: Observation, hostname: s
       return;
     }
   });
-  if (hostname === "smp.med.ubc.ca" && observation.snapshot.requested_url === observation.snapshot.url) {
+  if (ATTACHMENT_NAVIGATION.has(hostname) && observation.snapshot.requested_url === observation.snapshot.url) {
     const entry = $("body.singular-attachment.attachment-image .entry-content");
     const photo = entry.find("> p.attachment-image > img[src]");
     const navigation = entry.find("> nav#image-navigation");

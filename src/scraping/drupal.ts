@@ -1,5 +1,5 @@
 import { InvalidValueError, type Http, type Params } from "../core/http.ts";
-import { document, object, records, string, uniqueRows, type Row, type SourceDocument } from "../source-documents.ts";
+import { document, object, records, string, uniqueRows, type Row, type SourceDocument } from "../documents/source.ts";
 import { collectPageBatches, isUnvisitedCollectionPage, nextLink } from "./pagination.ts";
 
 /** Drop editorial/revision metadata; promote `path.alias` to its own column. */

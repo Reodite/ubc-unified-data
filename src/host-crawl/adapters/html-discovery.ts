@@ -29,7 +29,7 @@ export async function verifyHtmlDiscovery(
 }
 
 /** Enumerate only declared finite GET views after validating the publisher's actual form. */
-export function discoverPublicViews(scraper: HostScraper, snapshot: Snapshot): string[] {
+export function discoverPublicViews(scraper: Pick<HostScraper, "hostname" | "adapter">, snapshot: Snapshot): string[] {
   const source = new URL(hostUrl(snapshot.url, scraper.hostname));
   const result: string[] = [];
   const $ = load(snapshot.body);

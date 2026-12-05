@@ -11,7 +11,7 @@ format, see [Querying](querying.md#prose-article-contract).
 Review the homepage for official UBC identity and useful public articles. Reject
 login portals, duplicate sites, thin promotion and credential-bearing sources.
 Branding alone does not establish suitability. Honor the exclusions in
-[`HOST_REJECTIONS`](../src/host-crawl/category-routing.ts).
+[`HOST_REJECTIONS`](../src/host-crawl/hosts/category-routing.ts).
 
 Keep Vancouver and shared UBC content. Determine campus scope from source
 content, not the hostname suffix. Campus exceptions are `it.ok.ubc.ca`,
@@ -30,7 +30,7 @@ entry does not establish whole-site unavailability.
 ## Discovery
 
 Use the generic scraper and sorted
-[`generic-hosts.json`](../src/host-scrapers/generic-hosts.json) list unless the
+[`generic-hosts.json`](../src/host-scrapers/declarations/generic-hosts.json) list unless the
 source needs a [specialized definition](collecting.md#specialized-html-host).
 Registration does not replace admission review.
 
@@ -55,8 +55,9 @@ claims, links, table labels and footnotes together during extraction.
 ## Routing
 
 Save the reviewed classification in
-`src/host-scrapers/routing/<hostname>.json`, including authority, evidence,
-ordered path/title rules and a fallback. Choose from `support`, `academics`,
+`src/host-scrapers/routing/<prefix>/<hostname>.json`, including authority, evidence,
+ordered path/title rules and a fallback. Files are sharded by the first character
+of the hostname after a leading `www.`; the shared path helper owns the layout. Choose from `support`, `academics`,
 `opportunities`, `research`, `news` and `stories`.
 
 Reuse the saved policy and the assignment of each existing physical URL. Apply
@@ -180,7 +181,7 @@ including [native qualification](collecting.md#native-qualification) where requi
 
 ## Queue and file operations
 
-[`src/host-queue.ts`](../src/host-queue.ts) provides `seed`, `claim`, `homepage`,
+[`src/cli/host-queue.ts`](../src/cli/host-queue.ts) provides `seed`, `claim`, `homepage`,
 `decide`, `collect`, `publish`, `get`, `block` and `stats`. Use a private `--state`
 directory and worker identities `w1` through `w5`. Claims persist across
 restarts; do not reassign an uncertain claim. Collect from the configuration's

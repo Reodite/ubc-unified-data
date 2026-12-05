@@ -5,9 +5,9 @@ import type { DatabaseSync } from "node:sqlite";
 import type { Observation, Snapshot } from "../contracts.ts";
 import { RecordingError } from "../errors.ts";
 import { assertExternalPath } from "../paths.ts";
-import { readRegularFile } from "../public-validation.ts";
-import { decodeRecordedText } from "../text-decoding.ts";
-import type { RecordingOptions } from "./contracts.ts";
+import { readRegularFile } from "../validation/public-validation.ts";
+import type { RecordingOptions } from "./model.ts";
+import { decodeRecordedText } from "./text-decoding.ts";
 
 const hash = (bytes: string | Uint8Array) => createHash("sha256").update(bytes).digest("hex");
 

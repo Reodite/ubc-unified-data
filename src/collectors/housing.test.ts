@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { document } from "../source-documents.ts";
+import { document } from "../documents/source.ts";
 import { housingFeeTables, housingPage, housingSitemap, housingUrlKey, undergraduateResidence } from "./housing.ts";
 
 const URL = "https://vancouver.housing.ubc.ca/residences/totem-park/";

@@ -2,30 +2,17 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { DATA_DIR } from "../core/output.ts";
 import { compareStrings } from "../core/utils.ts";
-import { object, plainText, string, webUrl, type Row } from "../source-documents.ts";
+import { object, plainText, string, webUrl, type Row } from "../documents/source.ts";
 import { fetchDisposition, ProseFetchError, type ProseClient } from "./client.ts";
 import { extractArticle, needsRenderedHtml, NonArticleError } from "./html.ts";
 import { makeArticle, urlKey, type CollectionResult, type InventoryEntry, type ProseSource } from "./model.ts";
-import { commonExclusion } from "./sources.ts";
+import { publicProseScope } from "./scope.ts";
 import { normalizedHref, secureUbcLink } from "./urls.ts";
 
 export interface MirrorDefinition {
   source: ProseSource;
   files: string[];
   exclude?: (row: Row) => string | null;
-}
-
-function calendarScope(url: string, title = ""): string | null {
-  const route = new URL(url).pathname;
-  if (/\/(?:academic-staff|faculty-membership)(?:\/|$)/.test(route))
-    return "Staff membership directory rather than a prose article.";
-  if (/\/(?:redirect-error|404)(?:\/|$)/.test(route)) return "Navigation error page rather than an article.";
-  const common = commonExclusion(url, title);
-  if (common) return common;
-  if (/undergraduate|bachelor/i.test(`${route} ${title}`)) return null;
-  if (/\/(?:master-|doctor-philosophy|doctor-education|doctor-musical|professional-masters-degrees)/.test(route))
-    return "Graduate degree program subtree outside undergraduate scope.";
-  return null;
 }
 
 export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
@@ -36,7 +23,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "vancouver.calendar.ubc.ca",
       campus: "vancouver",
       strategy: "mirror",
-      scope: calendarScope,
+      scope: publicProseScope,
       selectors: ["#unit-content > main", "article", "main"],
     },
     files: ["academic-calendar/vancouver/pages.json", "academic-calendar/vancouver/landing_pages.json"],
@@ -49,11 +36,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "you.ubc.ca",
       campus: null,
       strategy: "mirror",
-      scope: (url, title) =>
-        commonExclusion(url, title) ??
-        (/^\/counsellors(?:\/|$)/.test(new URL(url).pathname)
-          ? "School counsellor/representative-only section."
-          : null),
+      scope: publicProseScope,
       selectors: ["#container", ".admissions-content", ".pagebuilder", "main", ".entry-content", "article"],
     },
     files: ["admissions/pages.json"],
@@ -65,7 +48,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "students.ubc.ca",
       campus: "vancouver",
       strategy: "mirror",
-      scope: commonExclusion,
+      scope: publicProseScope,
     },
     files: ["campus-services/student_services_pages.json"],
   },
@@ -76,13 +59,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "recreation.ubc.ca",
       campus: "vancouver",
       strategy: "mirror",
-      scope: (url, title) =>
-        commonExclusion(url, title) ??
-        (/\/(?:pm-feed(?:-staffview)?|program-listing(?:-[^/]+)?)(?:\/|$)/.test(new URL(url).pathname)
-          ? "Program/feed service endpoint rather than an explanatory article."
-          : /\/(?:camps?|youth|children|birthday)(?:\/|$)/.test(new URL(url).pathname)
-            ? "Child/youth-only recreation outside undergraduate/shared-service scope."
-            : null),
+      scope: publicProseScope,
     },
     files: ["campus-services/recreation_pages.json"],
   },
@@ -93,11 +70,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "facilities.ubc.ca",
       campus: "vancouver",
       strategy: "mirror",
-      scope: (url, title) =>
-        commonExclusion(url, title) ??
-        (/\/(?:our-people|employee|employees|staff|working-here|employment)(?:\/|$)/.test(new URL(url).pathname)
-          ? "Employee-only operations or staff directory."
-          : null),
+      scope: publicProseScope,
     },
     files: ["reports/facilities/pages.json"],
   },
@@ -108,11 +81,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "finance.ubc.ca",
       campus: null,
       strategy: "mirror",
-      scope: (url, title) =>
-        commonExclusion(url, title) ??
-        (/student|tuition|scholarship|bursar|financial-assistance/i.test(`${url} ${title}`)
-          ? null
-          : "Finance staff/vendor material without an explicit student topic."),
+      scope: publicProseScope,
     },
     files: ["reports/finance/pages.json", "reports/finance/posts.json"],
   },
@@ -123,7 +92,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "it.ubc.ca",
       campus: null,
       strategy: "mirror",
-      scope: commonExclusion,
+      scope: publicProseScope,
       selectors: ["#unit-content > main", ".region-content", "article", "main"],
     },
     files: ["student-support/it_services.json"],
@@ -135,7 +104,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "wellbeing.ubc.ca",
       campus: null,
       strategy: "mirror",
-      scope: commonExclusion,
+      scope: publicProseScope,
       selectors: ["#unit-content > main", ".region-content", "article", "main"],
     },
     files: ["student-support/wellbeing_resources.json"],
@@ -147,7 +116,7 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
       host: "universitycounsel.ubc.ca",
       campus: null,
       strategy: "mirror",
-      scope: commonExclusion,
+      scope: publicProseScope,
       selectors: ["#unit-content > main", ".region-content", "article", "main"],
     },
     files: ["policies/index.json"],

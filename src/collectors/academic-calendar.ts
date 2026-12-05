@@ -8,23 +8,23 @@
  * `field_course_co_requistite`, `field_course_vector` and
  * `field_course_equivalency` fields exist in the schema but are empty on every
  * record sampled. UBC writes all of that into `field_course_description` as prose,
- * which is also how its own pages render it. `coursetext.parseCourseText` splits
+ * which is also how its own pages render it. `parseCourseText` splits
  * it back out into `prerequisite`, `corequisite`, `equivalency`,
  * `credit_exclusion` and `hours_vector` columns; the raw description is kept.
  *
  * The calendar is more than courses, though. Everything else it publishes --
  * degree and specialization requirements, faculty and school overviews, admission
  * rules, academic regulations, the dates-and-deadlines tables -- is a `ubc_page`
- * node with a body of HTML. Those come down here too, and `calendarpages` works
- * out what each one is and where it sits in the hierarchy.
+ * node with a body of HTML. Those come down here too, and the calendar helpers
+ * work out what each one is and where it sits in the hierarchy.
  */
 
-import * as calendarpages from "../calendarpages.ts";
 import { wants } from "../core/campus.ts";
 import type { Http } from "../core/http.ts";
 import type { Output } from "../core/output.ts";
 import { register } from "../core/registry.ts";
-import { enrich as enrichCourseText } from "../coursetext.ts";
+import * as calendarpages from "../documents/calendars.ts";
+import { enrich as enrichCourseText } from "../documents/course-text.ts";
 import { jsonapiCollection, jsonapiIndex } from "../scraping/drupal.ts";
 import * as cogsmodules from "./cogsmodules.ts";
 

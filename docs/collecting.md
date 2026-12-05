@@ -123,6 +123,18 @@ Defaults: `--workers 3` (allowed: 1–8), `--timeout 30` seconds,
 Allow ten seconds for myBCom; do not run simultaneous crawlers against one host.
 Limits: 25 MB per response, ten visited URLs per redirect chain. Violations fail.
 
+Curated sources cover student and shared-service hosts from their declared
+WordPress, Drupal or sitemap inventories. Every host in
+`data/official-hosts.json` also contributes one derived source, so collecting a
+faculty host publishes its prose without another source definition. Derived
+sources use the `auto` strategy: they exhaust sitemap, WordPress and Drupal
+discovery and record absent optional CMS APIs as notes rather than failures.
+
+`publicProseScope` in `src/prose/scope.ts` is the only content policy: it excludes
+attachments, authentication/administration/search/taxonomy routes, individual
+profile and event records, and navigation interstitials. Do not add per-host path
+rules; when a route category is wrong for every host, change the scope.
+
 Keep private caches at `$UBC_TMP_ROOT/ubc-unified-data/state/source-prose/cache/`.
 Use an absolute external parent without symlinks; the default parent is
 `$HOME/Projects/ubc-tmp`. Reuse lasts 24 hours and retains retrieval timestamps;
@@ -130,9 +142,11 @@ Use an absolute external parent without symlinks; the default parent is
 Missing mirror bodies can use public pages unless `--no-fill-missing`; preserve
 structured tables and original snapshot dates.
 
-Collect Vancouver/shared undergraduate guidance, including graduation and shared
-eligibility. Exclude profiles, student records, graduate/staff-only pages, auth
-endpoints and binaries. Retain source dates; apply no article-count or date cutoff.
+Retain public article prose across campuses. Exclude profiles, student records,
+auth endpoints and binaries. Retain source dates; apply no article-count or date
+cutoff. Audience is declared per source: curated student sources publish
+`undergraduate_and_shared`, derived faculty sources publish
+`public_institutional`. Campus stays `null` unless the source declares it.
 
 Validate WordPress totals, JSON:API cursors/identities and sitemaps. Prose Drupal
 pagination follows advancing cursors through short/empty permission-filtered
@@ -152,7 +166,7 @@ Implement a `CollectorDescriptor` class in `src/collectors/`, call `register` fr
 `src/core/registry.ts`, and import the module once in `src/collectors/index.ts`.
 Use `collect(http, out)` with `Http` and `Output` from `src/core/`.
 Import shared mechanics from `src/core/`, CMS/DOM helpers from `src/scraping/`,
-and document shaping from `src/source-documents.ts`; importing another collector
+and document shaping from `src/documents/source.ts`; importing another collector
 can register unrelated sources. Use `scraping/javascript.ts` for inline datasets
 without executing publisher scripts.
 
@@ -160,28 +174,29 @@ Write through `Output.table`, `.json`, `.csv` or `.raw` for manifest accounting.
 Call `out.describe(stem, { grain, columns, joins })` with the table's stem for both
 exports. Preserve source fields beside derivations; require evidence for joins.
 
-### Specialized HTML host
+### Declared host scrapers
 
-Use `src/host-scrapers/generic-hosts.json` for hosts without special extraction;
+Use `src/host-scrapers/declarations/generic-hosts.json` for hosts without special extraction;
 keep it sorted and unique. For distinct boundaries, normalization or evidence,
-add `src/host-scrapers/<hostname>/index.ts`; use the
-[BMLSc definition](../src/host-scrapers/bmlscpathology.med.ubc.ca/index.ts) as a model.
+add an entry to `src/host-scrapers/declarations/hosts.json`. The registry builds it from the
+declared `engine` (`wordpress` or `drupal-faq`). Shared normalizers live in
+`src/host-scrapers/normalizers/`; shared extractors live in
+`src/host-scrapers/engines/`.
 
-Use wrappers from `src/host-crawl/scraper.ts`.
-`defineWordpressHost` requires selectors and `officialHomepage`, checks exact-host
-identity, discovers pages/posts and excludes recognized post indexes. Require
-substantive homepage evidence beyond branding. Missing selectors must fail rather
-than fall back to chrome. `defineHtmlHost` supports HTML-link discovery and
-`excludePage`, `validateSnapshot`, `extractPage`, `normalizeArticle` hooks.
+Shared engines use `defineWordpressHost` and `defineHtmlHost` from
+`src/host-crawl/hosts/scraper.ts`. A declaration selects an engine and supplies the
+host's selectors, scope and branding. Extend a shared engine or normalizer when a
+group of hosts needs new behavior; do not add a module for one host.
 Preserve claims/links under the [text contract](hosts.md#text-and-provenance).
 Use `pageUrlPolicy`/`urlExclusion` from `src/host-crawl/urls.ts`; `excludeUrl` returns
 `null` or `{ code, reason }`. Branch on stable codes, not diagnostic text.
 
-1. Register once in `src/host-crawl/registry.ts`; omit specialized hosts from the
-   generic list. Do not duplicate the registry in the batch publisher.
+1. Add the host to `src/host-scrapers/declarations/hosts.json` for a specialized declaration, or
+   to `generic-hosts.json` for generic extraction. The registry loads both lists;
+   do not edit the registry or duplicate it in the batch publisher.
 2. Review official identity, public article scope, campus restrictions, rejections
    and access controls. Save authority, rationale and source evidence in
-   `src/host-scrapers/routing/`. Registration grants no admission; missing policy
+   `src/host-scrapers/routing/<prefix>/`. Registration grants no admission; missing policy
    blocks publication. Keep source discovery/exclusion evidence in
    `src/host-scrapers/policies/`.
 3. Test content boundaries, homepage evidence, exclusions and transformations.

@@ -12,7 +12,7 @@ import { errorMessage, errorName, type Http } from "../core/http.ts";
 import type { Output } from "../core/output.ts";
 import { register } from "../core/registry.ts";
 import { compareStrings } from "../core/utils.ts";
-import { unescapeHtml } from "../htmldoc.ts";
+import { unescapeHtml } from "../documents/html.ts";
 import { wpCollection } from "../scraping/wordpress.ts";
 
 export const SITES: Record<string, [string, string[]]> = {

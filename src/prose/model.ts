@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
-import { plainText } from "../source-documents.ts";
+import { plainText } from "../documents/source.ts";
 import { publicUbcUrl } from "./client.ts";
 import { toSafeMarkdown } from "./markdown.ts";
+import type { ProseAudience } from "./scope.ts";
 import { secureUbcLink } from "./urls.ts";
 
 export interface ProseSource {
@@ -9,7 +10,10 @@ export interface ProseSource {
   title: string;
   host: string;
   campus: "vancouver" | null;
-  strategy: "wordpress" | "drupal" | "sitemap" | "mirror";
+  /** "auto" exhausts every discovery strategy, so a host needs no declared strategy. */
+  strategy: "wordpress" | "drupal" | "sitemap" | "mirror" | "auto";
+  /** Defaults to undergraduate_and_shared for curated student sources. */
+  audience?: ProseAudience;
   roots?: string[];
   wordpressTypes?: string[];
   drupalTypes?: string[];
@@ -44,7 +48,7 @@ export interface ProseArticle extends Record<string, unknown> {
   content_markdown: string;
   content_sha256: string;
   campus: "vancouver" | null;
-  audience: "undergraduate_and_shared";
+  audience: ProseAudience;
   source_modified_at: string | null;
   retrieved_at: string;
   source_records: Array<{ path: string; id: string | number | null }>;
@@ -119,7 +123,7 @@ export function makeArticle(source: ProseSource, input: ArticleInput): ProseArti
     content_markdown: converted.markdown,
     content_sha256: contentHash(title, converted.markdown),
     campus: source.campus,
-    audience: "undergraduate_and_shared",
+    audience: source.audience ?? "undergraduate_and_shared",
     source_modified_at: input.sourceModifiedAt ?? null,
     retrieved_at: input.retrievedAt,
     source_records: input.sourceRecords ?? [],

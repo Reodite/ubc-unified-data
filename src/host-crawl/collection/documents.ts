@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { plainText } from "../../documents/source.ts";
 import {
   assertMarkdownIdentity,
   discoverMarkdownAlternates,
@@ -6,7 +7,6 @@ import {
   type MarkdownSourceDeclaration,
   type MarkdownWitness,
 } from "../../host-scrapers/policies/markdown-source-policy.ts";
-import { plainText } from "../../source-documents.ts";
 import type {
   HostArchive,
   HostScraper,
@@ -16,7 +16,7 @@ import type {
   SearchDocument,
 } from "../contracts.ts";
 import { validateSearchDocument } from "../document-format.ts";
-import type { MarkdownInspection } from "../markdown-contract.mjs";
+import type { MarkdownInspection } from "../markdown/markdown-contract.mjs";
 import { hostUrl } from "../urls.ts";
 
 const sha256 = (value: string | Uint8Array) => createHash("sha256").update(value).digest("hex");

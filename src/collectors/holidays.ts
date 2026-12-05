@@ -22,8 +22,8 @@
  */
 
 import type { Http } from "../core/http.ts";
-import type { Heading } from "../htmldoc.ts";
-import { blocks } from "../htmldoc.ts";
+import type { Heading } from "../documents/html.ts";
+import { blocks } from "../documents/html.ts";
 
 export const URL = "https://hr.ubc.ca/working-ubc/statutory-holidays";
 

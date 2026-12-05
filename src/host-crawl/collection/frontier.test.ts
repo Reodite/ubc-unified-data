@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from "vitest";
-import { collectRecordedHost } from "../collect.ts";
 import type { HostArchive, Observation, ProducerContext } from "../contracts.ts";
 import { sha256 } from "../document-format.ts";
-import { createGenericScraper } from "../generic.ts";
+import { createGenericScraper } from "../hosts/generic.ts";
+import { collectRecordedHost } from "./collect.ts";
 
 const producer: ProducerContext = {
   inputs_sha256: sha256("frontier producer"),

@@ -38,7 +38,7 @@ import type { Http } from "../core/http.ts";
 import type { Output } from "../core/output.ts";
 import { register } from "../core/registry.ts";
 import { utcnow } from "../core/utils.ts";
-import { unescapeHtml } from "../htmldoc.ts";
+import { unescapeHtml } from "../documents/html.ts";
 
 export const HOST = "libcal.library.ubc.ca";
 export const BASE = `https://${HOST}`;

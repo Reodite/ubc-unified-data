@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { load } from "cheerio";
+import { htmlBaseUrl } from "../../host-crawl/collection/html-base.ts";
 import type { Observation, Snapshot } from "../../host-crawl/contracts.ts";
-import { htmlBaseUrl } from "../../host-crawl/html-base.ts";
 
 export interface MarkdownSourceDeclaration {
   readonly hostname: string;
@@ -18,18 +19,11 @@ export interface MarkdownWitness {
 }
 
 const DECLARATIONS: readonly MarkdownSourceDeclaration[] = Object.freeze(
-  [
-    ["manufacturing.engineering.ubc.ca", "1"],
-    ["macisaacnursing.ubc.ca", "2421"],
-    ["mining.ubc.ca", "1"],
-    ["scarp.ubc.ca", "1"],
-  ].map(([hostname, node]) =>
-    Object.freeze({
-      hostname: hostname!,
-      source_url: `https://${hostname}/`,
-      target_url: `https://${hostname}/node/${node}.md`,
-    }),
-  ),
+  (
+    JSON.parse(
+      readFileSync(new URL("./declarations/reviewed-markdown-sources.json", import.meta.url), "utf8"),
+    ) as MarkdownSourceDeclaration[]
+  ).map((entry) => Object.freeze(entry)),
 );
 const EMPTY: readonly never[] = Object.freeze([]);
 const MAX_HTML_BYTES = 4 * 1024 * 1024;

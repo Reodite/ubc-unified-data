@@ -1,5 +1,5 @@
 import { InvalidValueError, type Http, type Params } from "../core/http.ts";
-import { document, object, records, string, uniqueRows, type Row, type SourceDocument } from "../source-documents.ts";
+import { document, object, records, string, uniqueRows, type Row, type SourceDocument } from "../documents/source.ts";
 import { collectNumberedPages, pageTotalsAgree } from "./pagination.ts";
 
 /** Fetch every page of a WP REST collection using X-WP-TotalPages. */

@@ -1,0 +1,69 @@
+{
+  "hosts": [
+    {
+      "hostname": "bmlscpathology.med.ubc.ca",
+      "engine": "wordpress",
+      "title": "UBC Bachelor of Medical Laboratory Science (BMLSc) Program",
+      "scope": "Public BMLSc program, curriculum, admissions, prerequisite, laboratory training and student guidance prose.",
+      "selectors": ["#content > .hentry > .entry-content"],
+      "normalizer": "pura",
+      "branding": {
+        "unit": "Bachelor of Medical Laboratory Science (BMLSc) Program",
+        "faculty": "Faculty of Medicine"
+      }
+    },
+    {
+      "hostname": "bullyingandharassment.ubc.ca",
+      "engine": "wordpress",
+      "title": "Bullying and Harassment Prevention at UBC",
+      "scope": "Public UBC workplace bullying and harassment definitions, reporting, supervisor procedures, training and resources for faculty, staff and student employees.",
+      "selectors": ["#content > .hentry > .entry-content"],
+      "branding": {
+        "unit": "Bullying and Harassment Prevention at UBC",
+        "footer": "Human Resources"
+      }
+    },
+    {
+      "hostname": "coop.ubc.ca",
+      "engine": "drupal-faq",
+      "title": "UBC Co-op Programs",
+      "scope": "Public Co-op program information, employer and student guidance, FAQs, announcements, testimonials and posting instructions.",
+      "selectors": ["main#main-content"],
+      "main": "main#main-content",
+      "contacts": ["#unit-content #sidebar-second .view-program-views"],
+      "regions": [
+        "#unit-content #sidebar-second .view-program-views",
+        "#unit-content #sidebar-second .view-testimonials"
+      ],
+      "homepageRegions": [
+        "#featured .view-homepage-carousel figcaption",
+        "#unit-content > .programs",
+        "#unit-content > section:has(.view-announcements)"
+      ],
+      "homepageBodyClass": "page-node-type-homepage",
+      "faqResults": ".view-faqs > .view-content",
+      "branding": {
+        "unit": "UBC Co-op Programs",
+        "footer": "UBC Co-op Programs: Vancouver & Okanagan",
+        "allowHttpWordmark": true
+      },
+      "adapter": {
+        "views": [
+          {
+            "path": "/about-us/faqs",
+            "parameter": "field_faq_type_value",
+            "values": ["Employer Section", "Student Section"],
+            "placeholder": "All"
+          }
+        ],
+        "optionalAbsent": ["/jsonapi"],
+        "sitemaps": [
+          {
+            "path": "/sitemap.xml",
+            "rootOnlyLocation": "https://master-7rqtwti-d5a7pezenil4q.ca-1.platformsh.site//"
+          }
+        ]
+      }
+    }
+  ]
+}
