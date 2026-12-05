@@ -22,7 +22,10 @@ function program(overrides: CoverageRecord = {}): CoverageRecord {
 
 function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
   return {
-    faculties: [term("Faculty of Arts", "/faculty/faculty-arts"), term("Peter A. Allard School of Law", "/faculty/law")],
+    faculties: [
+      term("Faculty of Arts", "/faculty/faculty-arts"),
+      term("Peter A. Allard School of Law", "/faculty/law"),
+    ],
     schools: [term("School of Music", "/school/school-music")],
     departments: [term("Physics and Astronomy", "/department/physics-and-astronomy")],
     programs: [
@@ -131,7 +134,10 @@ describe("Vancouver coverage report", () => {
     const base = inputs();
     const report = coverageReport({
       ...base,
-      programs: [...base.programs, program({ title: "Unattributed", faculty: "", url: "https://vancouver.calendar.ubc.ca/unattributed" })],
+      programs: [
+        ...base.programs,
+        program({ title: "Unattributed", faculty: "", url: "https://vancouver.calendar.ubc.ca/unattributed" }),
+      ],
     });
     expect(report.gaps).toContain("Program has no unit attribution: https://vancouver.calendar.ubc.ca/unattributed");
   });
@@ -168,7 +174,10 @@ describe("Vancouver coverage report", () => {
   it("reports a department no crawled calendar record references", () => {
     const report = coverageReport(
       inputs({
-        departments: [term("Physics and Astronomy", "/department/physics-and-astronomy"), term("Smart Grid", "/department/smart-grid")],
+        departments: [
+          term("Physics and Astronomy", "/department/physics-and-astronomy"),
+          term("Smart Grid", "/department/smart-grid"),
+        ],
       }),
     );
     expect(report.departments).toEqual({ total: 2, withContent: 1 });
@@ -206,7 +215,10 @@ describe("Vancouver coverage report", () => {
     const report = coverageReport({
       ...base,
       schools: [...base.schools, term("Okanagan School", "/school/okanagan", "okanagan")],
-      programs: [...base.programs, program({ url: "https://okanagan.calendar.ubc.ca/program", faculty: "School of Music" })],
+      programs: [
+        ...base.programs,
+        program({ url: "https://okanagan.calendar.ubc.ca/program", faculty: "School of Music" }),
+      ],
     });
     expect(report.gaps).toContain("Calendar term is not Vancouver: Okanagan School");
     expect(report.gaps).toContain("Program is not on the Vancouver calendar: https://okanagan.calendar.ubc.ca/program");

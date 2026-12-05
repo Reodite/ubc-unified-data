@@ -166,7 +166,8 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
   const programs = inputs.programs.filter((program) => hasContent(program));
 
   const unitNames = new Map<string, string>();
-  for (const term of [...inputs.faculties, ...inputs.schools]) unitNames.set(categoryOf(term), normalizeName(term.name));
+  for (const term of [...inputs.faculties, ...inputs.schools])
+    unitNames.set(categoryOf(term), normalizeName(term.name));
 
   for (const term of [...inputs.faculties, ...inputs.schools, ...inputs.departments]) {
     if (!term.name.trim()) gaps.push(`Calendar term has no name: ${term.alias ?? "(no alias)"}`);
@@ -261,9 +262,7 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     { level: "diploma", records: levelRecords((program) => DIPLOMA_DEGREE.test(program.title ?? "")), sources: [] },
     {
       level: "certificate",
-      records: levelRecords(
-        (program) => program.level === "certificate" || /certificate/i.test(program.title ?? ""),
-      ),
+      records: levelRecords((program) => program.level === "certificate" || /certificate/i.test(program.title ?? "")),
       sources: [],
     },
     { level: "co-op", records: levelRecords((program) => program.kind === "coop"), sources: [] },
