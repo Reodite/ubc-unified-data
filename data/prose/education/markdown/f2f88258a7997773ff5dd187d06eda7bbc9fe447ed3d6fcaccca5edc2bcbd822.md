@@ -1,0 +1,3 @@
+Home economics teachers are in high demand in BC and Canada\. Whether you are a home economics teacher who wishes to further your specialization expertise, or you are a qualified teacher who wishes to add a specialization in home economics, the Home Economics Diploma in Education program can assist you\.
+
+The Diploma in Education is a 30 credit post\-degree program designed to help teachers extend and deepen their knowledge of theory and pedagogy related to the teaching of home economics in schools\. Teachers who complete their diploma may apply to the Teacher Qualification Service for a qualification upgrade\.

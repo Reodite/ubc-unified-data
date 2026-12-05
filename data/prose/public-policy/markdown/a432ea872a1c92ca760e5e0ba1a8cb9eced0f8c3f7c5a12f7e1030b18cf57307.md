@@ -1,0 +1,15 @@
+### **The Global Liberal Order Under Threat**
+
+The future of the liberal order hangs in the balance – but what comes next?  
+Virtually everyone agrees that the [global liberal order](https://www.weforum.org/agenda/2018/04/can-the-global-liberal-order-be-salvaged) is in trouble\. The rise of reactionary nationalism, protectionism and anti\-globalization are undeniable\. If current trends are any guide of what´s to come, the new world order emerging in its place will most likely be shaped by regional spheres of influence rather than a single superpower\. It seems that history has returned with a vengeance\.  
+Is it too late for the West – including the US, EU countries and others – to reform the seven decade old liberal order? If the global liberal order dies, will the new world order be led by emerging powers – China, India, Russia, Indonesia, Turkey and [Brazil](https://www.project-syndicate.org/commentary/brazil-liberal-international-order-by-arminio-fraga-and-robert-muggah-2018-02) chief among them? Will the shift be accompanied by violent conflict, or can the transition be managed peaceably?
+
+|  |
+| --- |
+| [Global Growth](https://sppga.ubc.ca/wp-content/uploads/sites/5/2018/04/Global-Growth-for-WEF-announcement-298x300.png) |
+
+These are just some of the questions we ask in this [new series](https://www.weforum.org/focus/the-future-of-global-liberal-order) launched in partnership with the World Economic Forum and the Phil Lind Initiative at the University of British Columbia\. Led by the Lind Visiting Fellow, Robert Muggah \(Igarapé Institute\), and UBC School of Public Policy and Global Affairs Professor Taylor Owen, the series invited some of the world’s leading public intellectuals to drill down on some of the most challenging topics of our era\.  
+The series featured public events, a Lind seminar, and articles by [Steven Pinker](https://www.weforum.org/agenda/2018/04/is-liberal-democracy-in-retreat), [Francis Fukuyama](https://www.weforum.org/agenda/2018/02/how-populism-is-poisoning-the-global-liberal-order), [Anne\-Marie Slaughter](https://www.weforum.org/agenda/2018/02/webcraft-and-the-global-liberal-order), [Misha Glenny](https://www.weforum.org/agenda/2018/04/partners-in-crime-why-mafia-groups-and-cybercriminals-are-joining-forces), and others on the causes and consequences of the decline of the global liberal order\. In the coming weeks, new guests, podcasts and videos will be added to the platform\. Come join the debate\!  
+**To read more about the series, visit [the WEF website](https://www.weforum.org/agenda/2018/04/can-the-global-liberal-order-be-salvaged) and [the Phil Lind Initiative 2018 Series website](https://lindinitiative.ubc.ca/series/spring-2018/)\.**  
+**To access individual articles, visit [the WEF webpage on the *Future of the Global Liberal Order*](https://www.weforum.org/focus/the-future-of-global-liberal-order)\.  
+**

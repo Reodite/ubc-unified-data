@@ -1,0 +1,1 @@
+Congratulations to Matthew Laing, our Advanced Master of Social Work \(MSW\) student who will be studying at UBC’s Department of Medicine effective September 2016\.

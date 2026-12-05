@@ -1,0 +1,19 @@
+[Image](https://forestry-2022.sites.olt.ubc.ca/files/2026/05/55171813763_31070eedf5_k.jpg)
+
+## Faculty of Forestry &amp; Environmental Stewardship’s new Bachelor of Indigenous Land Stewardship
+
+In September 2024, the Faculty of Forestry &amp; Environmental Stewardship \(FES\) launched the new [Bachelor of Indigenous Land Stewardship \(BILS\)](https://forestry.ubc.ca/future-students/undergraduate/indigenous-land-stewardship/) degree program, marking a pivotal moment in the Faculty’s ongoing efforts to collaborate with the First Peoples of Canada and other parts of the world\. The interdisciplinary BILS program draws from the profound wisdom of Indigenous knowledge and culture, teaching students how to become leaders in the reclamation and revitalization of Indigenous lands\.  
+
+Program visionaries from FES include Dr\. [**Garry Merkel** **\(nadi’ denezā\)**](https://forestry.ubc.ca/garry-merkel/) \(PhD\(Hon\.\)’21\), Director of the [Centre of Indigenous Land Stewardship](https://forestry.ubc.ca/centre-of-indigenous-land-stewardship/); **[Carlos Ormond](https://forestry.ubc.ca/carlos-ormond/)**, Director of Indigenous and Intercultural Initiatives and BILS Program Director; and **[William Nikolakis](https://bpi.ubc.ca/people/william-nikolakis)**, Asst\. Prof\. of Indigenous Land and Natural Resources Governance\. 
+
+“BILS is the only program of its kind,” states William, who has worked with Indigenous communities for over 24 years\. “It offers a multi\-access approach integrating online and in\-person learning that connects FES directly to Indigenous students\. Our goal is to support as many Indigenous learners as we can through the BILS program\.”  
+
+> “A great deal of work went into listening to and collaborating with Indigenous communities to ensure that BILS is truly moving the dial on reconciliation\.” — William Nikolakis
+
+Program curricula were co\-developed with Indigenous experts and community members, William shares\. “The program reflects the goals and actions set out in the *United Nations Declaration on the Rights of Indigenous Peoples*, the Truth and Reconciliation Commission’s Calls to Action and the BC Government’s *Declaration on the Rights of Indigenous Peoples Act*\. These documents have all created new avenues for Indigenous peoples to play a greater role in stewarding their territories\.”  
+
+BILS students learn about legal and governance considerations related to Indigenous rights outlined in international, national and local laws and directives, as well as community development initiatives, business management, economics, ecology, communications and community capacity building\. Another key element of the program is hands\-on and experiential learning in each of its four years\.  
+
+“BILS students learn the skills to effectively run a business and support economic activity in Indigenous communities in a way that adheres to community cultural values,” says UBC Forestry Asst\. Prof\. **[Tara Atleo \(hahuuła\)](https://forestry.ubc.ca/faculty-profile/tara-atleo/)** from the Ahousaht First Nation, house of ƛaqišpiił\. Tara joined UBC Forestry in 2024 following years of leading projects with Indigenous communities, including through her community’s economic development corporation\. The BILS professor now teaches concepts surrounding business and economic development through an Indigenous lens — from accounting and finance to marketing, management and human resources\. 
+
+“I want students to feel empowered and hopefully excited about pursuing careers in Indigenous communities after graduation,” says Tara\. “There are incredible opportunities for professionals in all facets of business and from administration to leadership roles\.”

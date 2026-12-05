@@ -1,0 +1,3 @@
+[Image](https://educ.ubc.ca/files/2018/05/mona-gleason-300x300-300x300-300x300.jpg)
+
+Dr\. Gleason’s article “Avoiding the Agency Trap: Caveats for Historians of Children, Youth, and Education”, published in *History of Education* won the  won the **2018 Neil Sutherland Prize for Best Article** from the History of Children and Youth Group\. Her article “‘Knowing Something I Was Not Meant to Know’: Exploring Vulnerability, Sexuality, and Childhood, 1900\-1950”, published in *Canadian Historical Review,* won the **2018** **Best Article** **Award** from the Canadian Committee on the History of Sexuality\.

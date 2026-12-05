@@ -1,0 +1,3 @@
+We are all feeling the impact of COVID\-19, including UBC students\. Our students are now facing challenges that they could never have anticipated\. Students, like many others, are dealing with the loss of part\-time jobs, adjusting to online learning, and unplanned trips home\. A gift now to the [President’s Student Emergency Fund \(Vancouver\)](https://crowdfundraising.ubc.ca/projects/support-ubc-students-during-covid-19/) will provide immediate financial assistance to a student—today, tomorrow, or in the future\.
+
+[SUPPORT](https://donate.support.ubc.ca/page/58012/donate/1)

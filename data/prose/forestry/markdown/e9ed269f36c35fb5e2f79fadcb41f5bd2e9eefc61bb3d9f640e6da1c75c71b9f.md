@@ -1,0 +1,3 @@
+The UBC Faculty of Forestry &amp; Environmental Stewardship’s Student Services is hiring Forestry PASS Leaders for the 2024\-25 academic year\. Please see the job description attached\.
+
+[Embedded object \(view source\)](https://forestry.ubc.ca/files/2024/08/Forestry-PASS-Leader-Job-Description-2024-25-1.pdf)[Forestry\-PASS\-Leader\-Job\-Description\-2024\-25\-1](https://forestry.ubc.ca/files/2024/08/Forestry-PASS-Leader-Job-Description-2024-25-1.pdf)[Download](https://forestry.ubc.ca/files/2024/08/Forestry-PASS-Leader-Job-Description-2024-25-1.pdf)
