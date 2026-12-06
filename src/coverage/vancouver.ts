@@ -36,6 +36,13 @@ export interface ProseCoverage {
   articles: number;
 }
 
+export interface ProseArticleRef {
+  source: string;
+  url: string;
+  title?: string | null;
+  campus?: string | null;
+}
+
 export interface HostCoverage {
   host: string;
   registered: boolean;
@@ -82,6 +89,7 @@ export interface CoverageInputs {
   graduateDirectoryPages: readonly GraduateDirectoryPage[];
   pgmePrograms: readonly PgmeProgramCoverage[];
   pgmeAfcPrograms: readonly PgmeProgramCoverage[];
+  articleRefs: readonly ProseArticleRef[];
 }
 
 export interface UnitCoverage {
@@ -106,6 +114,7 @@ export interface CoverageReport {
   hosts: { registered: number; withContent: number; explained: number; byReason: Record<string, number> };
   studyLevels: StudyLevelCoverage[];
   okanaganUrls: string[];
+  nonVancouverArticles: string[];
   gaps: string[];
 }
 
@@ -127,7 +136,7 @@ const PROSE_ONLY_UNITS: Record<string, readonly string[]> = {
 /** Study levels proven by prose sources rather than calendar program pages. */
 const LEVEL_SOURCES: Record<string, readonly string[]> = {
   postdoctoral: ["postdocs.ubc.ca"],
-  continuing: ["extended-learning"],
+  continuing: ["extended-learning", "workplace-learning", "professional-learning"],
   residency: ["postgrad.med.ubc.ca", "emresidency.med.ubc.ca"],
   exchange: ["go-global"],
 };
@@ -137,16 +146,39 @@ const VANCOUVER_CALENDAR = "vancouver.calendar.ubc.ca";
 /** Professional degrees exclude research master's degrees and the PhD. */
 const PROFESSIONAL_DEGREE = /^(?:Doctor of (?!Philosophy\b)|Master of (?!Science\b|Arts\b|Applied Science\b))/;
 const DIPLOMA_DEGREE = /^Diploma\b/;
-const OKANAGAN_HOST = /^(?:[a-z0-9-]+\.)*ok\.ubc\.ca$|^(?:[a-z0-9-]+\.)*ubco\.ca$|^smp\.med\.ubc\.ca$/i;
+const OKANAGAN_HOST =
+  /^(?:[a-z0-9-]+\.)*ok\.ubc\.ca$|^(?:[a-z0-9-]+\.)*ubco\.ca$|^smp\.med\.ubc\.ca$|^okanagan\.ubc\.ca$/i;
+const OKANAGAN_LABEL = /(?:^|\.)okanagan\./i;
+const OKANAGAN_PATH = /(?:^|[/._-])(?:okanagan|ubco)(?=$|[/._-])/i;
+const OKANAGAN_TITLE = /\b(?:UBC\s+)?Okanagan\b|\bUBCO\b/i;
 
 /** True when an official host or URL belongs to UBC Okanagan. */
 export function isOkanaganHost(hostname: string): boolean {
-  return OKANAGAN_HOST.test(hostname);
+  return OKANAGAN_HOST.test(hostname) || OKANAGAN_LABEL.test(hostname);
 }
 
 /** True for ubc.ca and its subdomains. */
 export function isOfficialUbcHost(hostname: string): boolean {
   return hostname === "ubc.ca" || hostname.endsWith(".ubc.ca");
+}
+
+/**
+ * Name why a crawled article belongs outside Vancouver coverage. Hosts, paths and titles are
+ * checked so a UBC-wide feed cannot reintroduce Okanagan material through a Vancouver URL.
+ */
+export function nonVancouverReason(article: ProseArticleRef): string | null {
+  let url: URL;
+  try {
+    url = new URL(article.url);
+  } catch {
+    return "invalid article URL";
+  }
+  if (isOkanaganHost(url.hostname)) return "UBC Okanagan host";
+  if (!isOfficialUbcHost(url.hostname)) return "non-UBC host";
+  if (OKANAGAN_PATH.test(url.pathname)) return "UBC Okanagan path";
+  if (OKANAGAN_TITLE.test(article.title ?? "")) return "UBC Okanagan title";
+  if ((article.campus ?? "").toLowerCase() === "okanagan") return "UBC Okanagan campus";
+  return null;
 }
 
 function normalizeName(value: string): string {
@@ -386,15 +418,23 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     {
       level: "professional",
       records: levelRecords((program) => PROFESSIONAL_DEGREE.test(program.title ?? "")),
-      sources: [],
+      sources: ["sauder", "law", "medicine", "dentistry", "workplace-learning", "professional-learning"],
     },
-    { level: "diploma", records: levelRecords((program) => DIPLOMA_DEGREE.test(program.title ?? "")), sources: [] },
+    {
+      level: "diploma",
+      records: levelRecords((program) => DIPLOMA_DEGREE.test(program.title ?? "")),
+      sources: ["education"],
+    },
     {
       level: "certificate",
       records: levelRecords((program) => program.level === "certificate" || /certificate/i.test(program.title ?? "")),
-      sources: [],
+      sources: ["extended-learning"],
     },
-    { level: "co-op", records: levelRecords((program) => program.kind === "coop"), sources: [] },
+    {
+      level: "co-op",
+      records: levelRecords((program) => program.kind === "coop"),
+      sources: ["coop.ubc.ca", "science-coop", "applied-science-coop"],
+    },
   ];
   for (const [level, sources] of Object.entries(LEVEL_SOURCES)) {
     const articles = sources.reduce((sum, key) => sum + (proseArticles.get(key) ?? 0), 0);
@@ -417,6 +457,14 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     if (source.host && !isOfficialUbcHost(source.host.toLowerCase()))
       gaps.push(`Non-UBC prose source admitted: ${source.host}`);
 
+  const nonVancouverArticles: string[] = [];
+  for (const article of inputs.articleRefs) {
+    const reason = nonVancouverReason(article);
+    if (!reason) continue;
+    nonVancouverArticles.push(`${article.source}: ${article.url} (${reason})`);
+    gaps.push(`Non-Vancouver article admitted: ${article.source}: ${article.url} (${reason})`);
+  }
+
   return {
     units,
     programs: { total: inputs.programs.length, withContent: programsWithContent },
@@ -432,6 +480,7 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     },
     studyLevels,
     okanaganUrls: [...new Set(okanaganUrls)].sort(),
+    nonVancouverArticles,
     gaps,
   };
 }

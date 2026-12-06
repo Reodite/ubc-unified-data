@@ -3,6 +3,7 @@ import {
   coverageReport,
   isOfficialUbcHost,
   isOkanaganHost,
+  nonVancouverReason,
   type CoverageInputs,
   type CoverageRecord,
 } from "./vancouver.ts";
@@ -80,9 +81,21 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
       { key: "postgrad.med.ubc.ca", host: "postgrad.med.ubc.ca", articles: 5 },
       { key: "emresidency.med.ubc.ca", host: "emresidency.med.ubc.ca", articles: 2 },
       { key: "go-global", host: "goglobal.ubc.ca", articles: 5 },
+      { key: "sauder", host: "sauder.ubc.ca", articles: 4 },
+      { key: "medicine", host: "medicine.med.ubc.ca", articles: 4 },
+      { key: "dentistry", host: "dentistry.ubc.ca", articles: 4 },
+      { key: "education", host: "educ.ubc.ca", articles: 4 },
+      { key: "coop.ubc.ca", host: "coop.ubc.ca", articles: 4 },
+      { key: "science-coop", host: "sciencecoop.ubc.ca", articles: 4 },
+      { key: "workplace-learning", host: "wpl.ubc.ca", articles: 4 },
+      { key: "professional-learning", host: "opl.educ.ubc.ca", articles: 4 },
+      { key: "applied-science-coop", host: "coop.apsc.ubc.ca", articles: 4 },
+      { key: "irshdc", host: "irshdc.ubc.ca", articles: 4 },
+      { key: "writing-centre", host: "writing.library.ubc.ca", articles: 4 },
     ],
     hosts: [],
     hostExplanations: {},
+    articleRefs: [],
     graduatePrograms: [
       {
         url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-anthropology",
@@ -271,7 +284,35 @@ describe("Vancouver coverage report", () => {
       ],
     });
     expect(report.gaps).toContain("Calendar term is not Vancouver: Okanagan School");
-    expect(report.gaps).toContain("Program is not on the Vancouver calendar: https://okanagan.calendar.ubc.ca/program");
+    expect(report.gaps).toContain("Okanagan program URL admitted: https://okanagan.calendar.ubc.ca/program");
+  });
+
+  it("rejects Okanagan articles admitted through a Vancouver-wide feed", () => {
+    const base = inputs();
+    const report = coverageReport({
+      ...base,
+      articleRefs: [
+        { source: "news", url: "https://news.ubc.ca/2025/ubco-research/", title: "Research update" },
+        { source: "news", url: "https://news.ubc.ca/2025/campus/ubc-okanagan-growth/", title: "Campus growth" },
+        { source: "news", url: "https://news.ubc.ca/2025/campus/story/", title: "UBC Okanagan students win award" },
+        { source: "news", url: "https://news.ubc.ca/2025/campus/story/", title: "Vancouver story", campus: "okanagan" },
+        { source: "news", url: "https://example.com/story/", title: "Vancouver story" },
+      ],
+    });
+    expect(report.nonVancouverArticles).toHaveLength(5);
+    for (const gap of report.nonVancouverArticles)
+      expect(report.gaps).toContain(`Non-Vancouver article admitted: ${gap}`);
+  });
+
+  it("accepts Vancouver articles that mention another campus only in their body", () => {
+    expect(
+      nonVancouverReason({
+        source: "news",
+        url: "https://news.ubc.ca/2025/campus/story/",
+        title: "Vancouver story",
+        campus: "vancouver",
+      }),
+    ).toBeNull();
   });
 
   it("reports a prose source outside ubc.ca", () => {
@@ -446,10 +487,16 @@ describe("Vancouver coverage report", () => {
   });
 
   it("detects Okanagan hosts without matching other UBC hosts", () => {
-    for (const host of ["ok.ubc.ca", "ihlcdp.ok.ubc.ca", "ubco.ca", "smp.med.ubc.ca", "OK.UBC.CA"])
+    for (const host of [
+      "ok.ubc.ca",
+      "ihlcdp.ok.ubc.ca",
+      "ubco.ca",
+      "smp.med.ubc.ca",
+      "okanagan.calendar.ubc.ca",
+      "OK.UBC.CA",
+    ])
       expect(isOkanaganHost(host)).toBe(true);
-    for (const host of ["ubc.ca", "www.ubc.ca", "okanagan.calendar.ubc.ca", "vancouver.calendar.ubc.ca"])
-      expect(isOkanaganHost(host)).toBe(false);
+    for (const host of ["ubc.ca", "www.ubc.ca", "vancouver.calendar.ubc.ca"]) expect(isOkanaganHost(host)).toBe(false);
     for (const host of ["ubc.ca", "www.ubc.ca", "vancouver.calendar.ubc.ca"])
       expect(isOfficialUbcHost(host)).toBe(true);
     for (const host of ["example.com", "ubc.ca.example.com", "notubc.ca"]) expect(isOfficialUbcHost(host)).toBe(false);

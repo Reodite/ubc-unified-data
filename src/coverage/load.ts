@@ -12,6 +12,7 @@ import type {
   GraduateProgramCoverage,
   HostCoverage,
   PgmeProgramCoverage,
+  ProseArticleRef,
   ProseCoverage,
 } from "./vancouver.ts";
 
@@ -107,6 +108,7 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
   if (!Array.isArray(tables)) throw new Error(`Prose catalog has no table array: ${catalogFile}`);
 
   const prose: ProseCoverage[] = [];
+  const articleRefs: ProseArticleRef[] = [];
   const articlesByKey = new Map<string, number>();
   const articleKeys = new Set<string>();
   let graduateArticles: Array<{ source_url: string; links: Array<{ url: string }>; content_markdown?: string }> = [];
@@ -116,6 +118,8 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     const articleFile = path.join(root, "prose", key, "articles.json");
     const articles = await readRows<{
       source_url?: unknown;
+      title?: unknown;
+      campus?: unknown;
       links?: Array<{ url: string }>;
       content_markdown?: string;
     }>(articleFile).catch((error: NodeJS.ErrnoException) => {
@@ -124,7 +128,15 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     });
     const host = articles.length ? hostOf(articles[0]?.source_url) : /^[a-z0-9.-]+$/i.test(key) ? key : "";
     for (const article of articles)
-      if (typeof article.source_url === "string") articleKeys.add(articleKey(article.source_url));
+      if (typeof article.source_url === "string") {
+        articleKeys.add(articleKey(article.source_url));
+        articleRefs.push({
+          source: key,
+          url: article.source_url,
+          title: typeof article.title === "string" ? article.title : null,
+          campus: typeof article.campus === "string" ? article.campus : null,
+        });
+      }
     prose.push({ key, host, articles: articles.length });
     articlesByKey.set(key, articles.length);
     if (key === "graduate-studies")
@@ -225,5 +237,6 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     graduateDirectoryPages,
     pgmePrograms,
     pgmeAfcPrograms,
+    articleRefs,
   };
 }
