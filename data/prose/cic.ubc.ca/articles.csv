@@ -6023,51 +6023,6 @@ For the rest of my co\-op term with the CIC, I was given multiple opportunities 
   
 Reflecting back on my experience, I did not anticipate the professional and personal growth opportunities that the CIC would offer me, and this impacted my career trajectory\.  After completing my program in December, I was motivated to start a Business Analysis diploma\.   
 It was clear from the beginning of my co\-op that success for the full\-time CIC staff meant student development\. Now I have come back to work at the UBC CIC as a full\-time staff in a Project Coordinator position\. Being surrounded by those that encourage personal growth creates a motivating and innovative environment\. I am thrilled that I am now in a position that can support co\-op students joining the CIC and give them opportunities to take pride in the work they do\.",d9d7fda25344fb0afea37bf4d4ca0c0acfe429dd896d11991c371087e8adafc0,vancouver,public_institutional,2023-08-02T21:15:52Z,2026-12-05T15:45:36.747Z,[],"[{""text"": ""A picture of the post's author, Nicole Pereyaslavsky."", ""url"": ""https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/07/Screenshot-2021-01-12-180902.png""}]",[],prose/cic.ubc.ca/markdown/f5bbef749b3e38440e9abc9d89d379e8fc035b5dd3ddc38b782aeee1ddac58d0.md
-prose:cic.ubc.ca:4009,prose,cic.ubc.ca,cic.ubc.ca,https://cic.ubc.ca/project/ubc-okanagan-student-connect-application/,https://cic.ubc.ca/wp-json/wp/v2/cicprojects/4009,4009,UBC Okanagan: Student Connect Application,"[A group of students sitting inside a room around a table engaged in a discussion\.](https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/07/26746499912_7eee554acb_k-940x626.jpg)
-
-## Project phases
-
-[View All Projects](https://cic.ubc.ca/projects/)
-
-The University of British Columbia Okanagan \(UBCO\) builds a prototype that can connect first\-year university students to their preferred activities, clubs, and campus news feeds, tailored to each student’s interest\.
-
-Today first\-year university students are often overwhelmed by information overload, adding to the challenge of adapting and connecting at UBC\. Large volumes of information and scattered information sources can create a barrier to engagement and connection\. Student Affairs and IT Services at UBC Okanagan have teamed up in partnership with the UBC Cloud Innovation Centre \(UBC CIC\) and have developed a proof of concept \(PoC\) web application which personalizes information about UBCO events, student life, and clubs according to individual preferences based on responses to a questionnaire\.
-
-The PoC pulls information from many sources, including the UBCO Events page, UBCO student life blogs, UBC Students Union Okanagan Clubs and presents the information in a personalized dashboard\.  
-
-## Approach
-
-The solution works by asking students to fill out a questionnaire about their interests and content preferences\. The application then uses the information provided by each student to present personalized information that corresponds to their interest in campus activities, events, and UBCO news\. The platform gives each student the ability to change their preferences anytime and allows the users to choose what information they want allowing them to control their level of engagement\.
-
-[Screenshot of the Student App For You tab inside the Home page\. There are two news stories on the page that the user can click into and read more about\.](https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/07/HomePage-940x459.png)
-
-Different types of content recommended to them based on interests
-
-## Supporting Artifacts
-
-### Architecture Diagram
-
-[The solution prototype's architecture diagram illustrates the technical resources used and the processes that happen between the frontend and backend of the prototype\. The diagram has arrows that connect each AWS resource, as represented by their respective icons\.](https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/07/ArchitectureDiagram-940x470.jpg)
-
-### Technical Details
-
-This prototype builds a centralised data aggregation and recommendation platform of relevant events, clubs and articles for students according to their interests\. Users sign up using a secured login through Amazon Cognito into a ReactJS Progressive Web Application hosted via AWS Amplify \(through desktop or mobile\) and answer a one\-time survey to identify their interests as category tags and demographic information\.
-
-The backend uses AWS Lambda functions orchestrated with AWS Step Functions to collect data from various categorised data sources, and persist them into:
-
-Amazon DynamoDB \(marked with blue 1 on the diagram\) – for viewing all content from a specific data source such as the events, news, etc\.  
-Amazon Elasticsearch Service – to query specific website data \(events, news, etc\) from using the interests students marked as their subscribed category tags  
-Amazon S3 – Website data \(events, news etc\) is saved into an S3 for the long term so that any future analytics chains can be built on top of it in a Data Lake architecture
-
-Link to solution on GitHub: [https://github\.com/UBC\-CIC/Student\-Connect\-App](https://github.com/UBC-CIC/Student-Connect-App)
-
-## About the University of British Columbia Cloud Innovation Centre \(UBC CIC\)
-
-The UBC CIC is a public\-private collaboration between UBC and Amazon Web Services \(AWS\)\. A CIC identifies digital transformation challenges, the problems or opportunities that matter to the community, and provides subject matter expertise and CIC leadership\.
-
-Using Amazon’s innovation methodology, dedicated UBC and AWS CIC staff work with students, staff and faculty, as well as community, government or not\-for\-profit organizations to define challenges, to engage with subject matter experts, to identify a solution, and to build a Proof of Concept \(PoC\)\. Through co\-op and work\-integrated learning, students also have an opportunity to learn new skills which they will later be able to apply in the workforce\.
-
-[CIC logo](https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/03/Screenshot-2026-07-29-103830.png)",fb33e287efbf5eb5d4d20b21c2ba360b5752da05fa501b35042bbe16d43f540e,vancouver,public_institutional,2023-08-04T22:18:30Z,2026-12-05T15:45:40.196Z,[],"[{""text"": ""A group of students sitting inside a room around a table engaged in a discussion."", ""url"": ""https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/07/26746499912_7eee554acb_k-940x626.jpg""}, {""text"": ""View All Projects"", ""url"": ""https://cic.ubc.ca/projects/""}, {""text"": ""Screenshot of the Student App For You tab inside the Home page. There are two news stories on the page that the user can click into and read more about."", ""url"": ""https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/07/HomePage-940x459.png""}, {""text"": ""The solution prototype's architecture diagram illustrates the technical resources used and the processes that happen between the frontend and backend of the prototype. The diagram has arrows that connect each AWS resource, as represented by their respective icons."", ""url"": ""https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/07/ArchitectureDiagram-940x470.jpg""}, {""text"": ""https://github.com/UBC-CIC/Student-Connect-App"", ""url"": ""https://github.com/UBC-CIC/Student-Connect-App""}, {""text"": ""CIC logo"", ""url"": ""https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/03/Screenshot-2026-07-29-103830.png""}]",[],prose/cic.ubc.ca/markdown/6455ee83892fa6e4b52c8eb92fa63b7d95dba150c2ffe8ace1ace84c47f9bcdc.md
 prose:cic.ubc.ca:4050,prose,cic.ubc.ca,cic.ubc.ca,https://cic.ubc.ca/project/the-sea-around-us-in-the-cloud/,https://cic.ubc.ca/wp-json/wp/v2/cicprojects/4050,4050,The Sea Around Us In The Cloud,"[An image of people walking on a beach with digitally added text that says True Catch 45 million metric tons and Reported Catch 11 million metric tons\.](https://sandbox-cic-2021.sites.olt.ubc.ca/files/2021/08/An-Ocean-Mystery-true-catch-Senegal.png)
 
 ## Project phases

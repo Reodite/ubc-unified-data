@@ -24,6 +24,6 @@ Academic scholarships are awarded to undertake graduate studies that lead to a d
 
 Government of Canada scholarships website has [further information about eligibility, requirements, and application process](http://www.scholarships-bourses.gc.ca/scholarships-bourses/can/oas-oea.aspx?lang=eng&amp;view=d)\.
 
- ### Planning to do a research degree? Use our expert search to find a potential supervisor\!
+ ### Sign up for an information session to connect with students, advisors and faculty from across UBC and gain application advice and insight\.
 
-[Browse Faculty Members](https://www.grad.ubc.ca/prospective-students/research-supervisors "Research Supervisors")
+[View upcoming sessions](https://www.grad.ubc.ca/prospective-students/info-sessions "Info Sessions")

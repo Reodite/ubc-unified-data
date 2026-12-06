@@ -1,17 +1,17 @@
 {
   "source": "isp.ubc.ca",
-  "status": "complete_with_unavailable",
+  "status": "complete",
   "mode": "auto",
   "format": "markdown",
-  "inventory_urls": 66,
-  "articles": 54,
+  "inventory_urls": 56,
+  "articles": 51,
   "dispositions": {
-    "collected": 54,
-    "excluded": 4,
-    "unavailable": 1,
+    "collected": 51,
+    "excluded": 5,
+    "unavailable": 0,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 6
+    "duplicate": 0,
+    "no_prose": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,7 +19,6 @@
     "Inventory: https://isp.ubc.ca/wp-sitemap.xml",
     "Inventory: https://isp.ubc.ca/post-sitemap.xml",
     "Inventory: https://isp.ubc.ca/page-sitemap.xml",
-    "Inventory: https://isp.ubc.ca/category-sitemap.xml",
     "Inventory: https://isp.ubc.ca/author-sitemap.xml",
     "https://isp.ubc.ca/wp-json/wp/v2/posts: 25 advertised records, 25 identified, 0 unexposed placeholders.",
     "https://isp.ubc.ca/wp-json/wp/v2/pages: 29 advertised records, 29 identified, 0 unexposed placeholders.",

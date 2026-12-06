@@ -501,8 +501,6 @@ If you have reviewed the information on this program page and understand the req
 
 Departments/Programs may update graduate degree program details through the [Faculty &amp; Staff](https://faculty-staff.grad.ubc.ca/degree-program-updates) portal\. To update contact details for application inquiries, please use this [form](https://faculty-staff.grad.ubc.ca/administration/program-administration)\.
 
-[Picture for Curious about life in Vancouver? 6](https://www.grad.ubc.ca/sites/default/files/feature-image-bottom/full/stanleypark.jpg)
+[Picture for Start calling Vancouver “Home”](https://www.grad.ubc.ca/sites/default/files/feature-image-bottom/full/vancouver_music.jpg)
 
-Find out how Vancouver enhances your graduate student experience—from the beautiful mountains and city landscapes, to the arts and culture scene, we have it all\. Study\-life balance at its best\!
-
-[Learn more about life in Vancouver](https://www.grad.ubc.ca/campus-community/life-vancouver)
+The metropolitan area is known for its diversity and UBC is one of the most international universities in Canada\. This multicultural community means we have a wide range of restaurants, grocery stores, and events to provide a sense of belonging\.

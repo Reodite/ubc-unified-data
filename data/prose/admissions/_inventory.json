@@ -27,7 +27,7 @@
     "source_modified_at": "2026-04-30T17:01:21",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/ambassador/",
@@ -45,9 +45,9 @@
       "admissions/pages.json"
     ],
     "source_modified_at": "2025-04-03T02:35:37",
-    "status": "collected",
-    "article_id": "prose:admissions:569905",
-    "reason": null
+    "status": "excluded",
+    "article_id": null,
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/apply/",
@@ -107,7 +107,7 @@
     "source_modified_at": "2026-02-26T18:26:54",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/applying-ubc/admitted/explore-academics/",
@@ -127,7 +127,7 @@
     "source_modified_at": "2026-03-06T00:05:53",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/applying-ubc/admitted/find-housing/",
@@ -147,7 +147,7 @@
     "source_modified_at": "2025-04-02T16:21:59",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/applying-ubc/admitted/get-ready/",
@@ -287,7 +287,7 @@
     "source_modified_at": "2026-07-23T23:23:11",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/applying-ubc/applied/first-year-credit/",
@@ -457,7 +457,7 @@
     "source_modified_at": "2025-04-24T19:22:25",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/applying-ubc/requirements/canadian-high-schools/",
@@ -477,7 +477,7 @@
     "source_modified_at": "2026-01-22T17:53:17",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
@@ -527,7 +527,7 @@
     "source_modified_at": "2025-04-24T18:48:35",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/applying-ubc/requirements/international-baccalaureate/",
@@ -547,7 +547,7 @@
     "source_modified_at": "2025-04-24T18:47:43",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/",
@@ -587,7 +587,7 @@
     "source_modified_at": "2025-11-13T16:22:53",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/arts-vancouver/",
@@ -627,7 +627,7 @@
     "source_modified_at": "2025-10-15T18:21:29",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/commerce/",
@@ -637,7 +637,7 @@
     "source_modified_at": "2025-11-13T16:22:11",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/connectubc/",
@@ -645,9 +645,10 @@
       "admissions/pages.json"
     ],
     "source_modified_at": "2025-04-03T01:27:55",
-    "status": "collected",
-    "article_id": "prose:admissions:570095",
-    "reason": null
+    "status": "unavailable",
+    "article_id": null,
+    "reason": "ProseFetchError: HTTP 404: https://you.ubc.ca/connectubc/",
+    "http_status": 404
   },
   {
     "url": "https://you.ubc.ca/contact-us/",
@@ -665,9 +666,9 @@
       "admissions/pages.json"
     ],
     "source_modified_at": "2026-05-13T20:57:53",
-    "status": "excluded",
-    "article_id": null,
-    "reason": "School counsellor/representative-only section."
+    "status": "collected",
+    "article_id": "prose:admissions:563985",
+    "reason": null
   },
   {
     "url": "https://you.ubc.ca/counsellors/counsellor-updates/",
@@ -675,9 +676,9 @@
       "admissions/pages.json"
     ],
     "source_modified_at": "2026-04-22T18:21:20",
-    "status": "excluded",
-    "article_id": null,
-    "reason": "School counsellor/representative-only section."
+    "status": "collected",
+    "article_id": "prose:admissions:575864",
+    "reason": null
   },
   {
     "url": "https://you.ubc.ca/counsellors/events-for-canadian-counsellors/",
@@ -685,9 +686,9 @@
       "admissions/pages.json"
     ],
     "source_modified_at": "2026-08-10T21:07:38",
-    "status": "excluded",
-    "article_id": null,
-    "reason": "School counsellor/representative-only section."
+    "status": "collected",
+    "article_id": "prose:admissions:575863",
+    "reason": null
   },
   {
     "url": "https://you.ubc.ca/counsellors/ubc-degrees/",
@@ -695,9 +696,9 @@
       "admissions/pages.json"
     ],
     "source_modified_at": "2026-01-24T00:16:14",
-    "status": "excluded",
-    "article_id": null,
-    "reason": "School counsellor/representative-only section."
+    "status": "collected",
+    "article_id": "prose:admissions:575865",
+    "reason": null
   },
   {
     "url": "https://you.ubc.ca/destination-ubc/",
@@ -717,7 +718,7 @@
     "source_modified_at": "2025-04-01T19:48:56",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/destination-ubc/getting-to-ubc-vancouver/",
@@ -747,7 +748,7 @@
     "source_modified_at": "2025-09-24T18:15:08",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/engineering/",
@@ -1068,7 +1069,7 @@
     "source_modified_at": "2025-12-01T19:40:43",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/plan-for-ubc/",
@@ -1118,7 +1119,7 @@
     "source_modified_at": "2026-06-16T23:05:13",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/shapeyourfuture/",
@@ -1157,10 +1158,9 @@
       "admissions/pages.json"
     ],
     "source_modified_at": "2025-10-15T19:38:08",
-    "status": "unavailable",
-    "article_id": null,
-    "reason": "ProseFetchError: HTTP 500: https://you.ubc.ca/sustainability-2/",
-    "http_status": 500
+    "status": "collected",
+    "article_id": "prose:admissions:575359",
+    "reason": null
   },
   {
     "url": "https://you.ubc.ca/sustainability/",
@@ -1170,7 +1170,7 @@
     "source_modified_at": "2025-11-06T19:13:36",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/thank-you/",
@@ -1190,7 +1190,7 @@
     "source_modified_at": "2025-04-02T21:10:30",
     "status": "excluded",
     "article_id": null,
-    "reason": "Individual profile or event record; these are not prose article collections.",
+    "reason": "Individual profile or event record rather than a prose article.",
     "resolved_url": "https://account.you.ubc.ca/s/events"
   },
   {
@@ -1241,7 +1241,7 @@
     "source_modified_at": "2026-02-25T23:35:00",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/tours-events/student-experience/",
@@ -1401,7 +1401,7 @@
     "source_modified_at": "2026-07-30T22:27:33",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/ubc-life/okanagan/living-off-campus-ok/",
@@ -1411,7 +1411,7 @@
     "source_modified_at": "2025-04-03T02:23:24",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/ubc-life/okanagan/residence-ok/",
@@ -1421,7 +1421,7 @@
     "source_modified_at": "2025-04-03T02:22:53",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/ubc-life/sports-recreation/",
@@ -1471,7 +1471,7 @@
     "source_modified_at": "2026-03-17T17:02:28",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/ubcokanagancampus/",
@@ -1481,7 +1481,7 @@
     "source_modified_at": "2025-12-11T18:09:13",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/ubcokanagancampus/chat-student-ambassador-okanagan/",
@@ -1491,7 +1491,7 @@
     "source_modified_at": "2026-07-30T22:50:30",
     "status": "excluded",
     "article_id": null,
-    "reason": "Okanagan-specific content outside this Vancouver corpus."
+    "reason": "UBC Okanagan content is outside Vancouver scope."
   },
   {
     "url": "https://you.ubc.ca/ubcplan/",

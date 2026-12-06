@@ -24,6 +24,8 @@ Graduate Research Awards for Disarmament, Arms Control and Non\-Proliferation ar
 
 The Simons Foundation website has further information, including eligibility requirements and application procedures: [https://www\.thesimonsfoundation\.ca/highlights/graduate\-research\-awards\-…](https://www.thesimonsfoundation.ca/highlights/graduate-research-awards-disarmament-arms-control-and-non-proliferation-2021-2022)
 
- ### Planning to do a research degree? Use our expert search to find a potential supervisor\!
+[Image](https://www.grad.ubc.ca/sites/default/files/image/pane/ebook-thumb.jpg)
 
-[Browse Faculty Members](https://www.grad.ubc.ca/prospective-students/research-supervisors "Research Supervisors")
+### Read tips on applying, reference letters, statement of interest, reaching out to prospective supervisors, interviews and more in our Application Guide\!
+
+[Request your copy](https://www.grad.ubc.ca/form/webform-19211)

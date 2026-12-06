@@ -1,21 +1,21 @@
 {
   "source": "ubctoday.ubc.ca",
-  "status": "complete_with_unavailable",
+  "status": "complete",
   "mode": "auto",
   "format": "markdown",
-  "inventory_urls": 3284,
-  "articles": 2987,
+  "inventory_urls": 3012,
+  "articles": 2730,
   "dispositions": {
-    "collected": 2987,
-    "excluded": 13,
-    "unavailable": 2,
+    "collected": 2730,
+    "excluded": 267,
+    "unavailable": 0,
     "failed": 0,
-    "duplicate": 265,
-    "no_prose": 17
+    "duplicate": 1,
+    "no_prose": 14
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://ubctoday.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://ubctoday.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://ubctoday.ubc.ca/wp-sitemap.xml",
     "Inventory: https://ubctoday.ubc.ca/sitemap.xml",
     "Inventory: https://ubctoday.ubc.ca/sitemap.xml?page=1",
     "Inventory: https://ubctoday.ubc.ca/sitemap.xml?page=2",

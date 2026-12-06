@@ -156,9 +156,9 @@
     ],
     "source_modified_at": "2019-04-03T20:39:39+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/about/alumni/",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/alumni/",
     "article_id": null,
-    "http_status": 404
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/author/ematve01/",
@@ -187,9 +187,9 @@
     ],
     "source_modified_at": "2019-04-03T20:39:05+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/about/awards/",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/awards/",
     "article_id": null,
-    "http_status": 404
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/community/",
@@ -198,9 +198,9 @@
     ],
     "source_modified_at": "2019-04-03T20:40:21+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/undergraduate/opportunities/",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/community/",
     "article_id": null,
-    "http_status": 404
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/donate/",
@@ -264,9 +264,9 @@
     ],
     "source_modified_at": "2019-04-03T20:43:17+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/graduate/",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/graduate-program/",
     "article_id": null,
-    "http_status": 404
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/news",
@@ -396,10 +396,9 @@
       "https://climatejustice.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2025-04-11T21:13:06Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:climatejustice.ubc.ca:17323",
-    "resolved_url": "https://climatejustice.ubc.ca/news/ccj-statement-of-solidarity-with-the-chiefs-of-the-syilx-okanagan-nation/"
+    "status": "excluded",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
+    "article_id": null
   },
   {
     "url": "https://climatejustice.ubc.ca/news/ccj-statement-of-solidarity-with-the-peoples-university-for-gaza-encampment-at-ubc/",
@@ -937,10 +936,9 @@
       "https://climatejustice.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2024-06-05T00:37:14Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:climatejustice.ubc.ca:16622",
-    "resolved_url": "https://climatejustice.ubc.ca/news/recap-ubcv-ubco-exchange/"
+    "status": "excluded",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
+    "article_id": null
   },
   {
     "url": "https://climatejustice.ubc.ca/news/rethinking-sustainability-through-indigenous-language-futures-bernard-perley-henrietta-black/",
@@ -1429,10 +1427,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:56:06+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:climatejustice.ubc.ca:14027",
-    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/climate-just-housing-transport-and-infrastructure/",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/climate-just-housing-transport-energy-and-infrastructure/",
@@ -1464,10 +1462,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:50:56+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:climatejustice.ubc.ca:14027",
-    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/debt-and-reparations/",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/emergent-climate-response-research/",
@@ -1475,10 +1473,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:47:57+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:climatejustice.ubc.ca:14027",
-    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/emergent-climate-response-research/",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/indigenous-climate-research-and-action/",
@@ -1499,9 +1497,9 @@
     ],
     "source_modified_at": "2025-04-15T19:45:25+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/research/research-streams/indigenous-led-c%E2%80%A6ion-and-planning/",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/indigenous-led-c%E2%80%A6ion-and-planning/",
     "article_id": null,
-    "http_status": 404
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/labour-of-climate-adaptation-and-mitigation/",
@@ -1509,10 +1507,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:49:50+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:climatejustice.ubc.ca:14027",
-    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/labour-of-climate-adaptation-and-mitigation/",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/narratives-visions-and-vocabularies-of-climate-justice/",
@@ -1520,10 +1518,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:58:23+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:climatejustice.ubc.ca:14027",
-    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/narratives-visions-and-vocabularies-of-climate-justice/",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/reparative-green-economies-democracies-and-solidarity/",
@@ -1555,10 +1553,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:59:50+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:climatejustice.ubc.ca:14027",
-    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/transforming-institutions-and-governance-for-climate-justice/",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/resources/",
@@ -1719,9 +1717,9 @@
     ],
     "source_modified_at": "2019-04-03T20:44:02+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/undergraduate/",
+    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/undergraduate-program/",
     "article_id": null,
-    "http_status": 404
+    "http_status": 403
   },
   {
     "url": "https://climatejustice.ubc.ca/urban-climate-justice-from-below/",

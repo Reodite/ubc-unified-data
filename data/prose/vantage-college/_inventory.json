@@ -2,12 +2,14 @@
   {
     "url": "https://vantagecollege.ubc.ca/",
     "discovered_by": [
-      "https://vantagecollege.ubc.ca/sitemap.xml"
+      "https://vantagecollege.ubc.ca/sitemap.xml",
+      "Declared public source root"
     ],
     "source_modified_at": "2026-10-01T13:42:09-07:00",
     "status": "excluded",
     "reason": "Outside Vantage College's program, admission and student-information sections.",
-    "article_id": null
+    "article_id": null,
+    "resolved_url": "https://vantagecollege.ubc.ca/node/736"
   },
   {
     "url": "https://vantagecollege.ubc.ca/about-ubc",
@@ -911,10 +913,9 @@
       "https://vantagecollege.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2024-08-27T14:10:23-07:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:vantage-college:4f4c56919cd3775c5bba108b",
-    "resolved_url": "https://vantagecollege.ubc.ca/blog/ubc-vantage-360-okanagan-tour"
+    "status": "excluded",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
+    "article_id": null
   },
   {
     "url": "https://vantagecollege.ubc.ca/blog/ubc-vantage-college-moving",
@@ -2193,16 +2194,6 @@
     "source_modified_at": "2020-11-20T21:52:20+00:00",
     "status": "excluded",
     "reason": "Outside Vantage College's program, admission and student-information sections.",
-    "article_id": null
-  },
-  {
-    "url": "https://www.vantagecollege.ubc.ca/",
-    "discovered_by": [
-      "Declared public source root"
-    ],
-    "source_modified_at": null,
-    "status": "excluded",
-    "reason": "Different source host; not traversed from this inventory.",
     "article_id": null
   }
 ]

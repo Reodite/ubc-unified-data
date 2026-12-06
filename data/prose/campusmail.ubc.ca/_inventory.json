@@ -511,10 +511,9 @@
       "https://campusmail.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2017-03-31T22:23:02Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:campusmail.ubc.ca:171",
-    "resolved_url": "https://campusmail.ubc.ca/central-receiving-and-mail-services-okanagan-campus/"
+    "status": "excluded",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
+    "article_id": null
   },
   {
     "url": "https://campusmail.ubc.ca/central-receiving/",
@@ -895,10 +894,9 @@
       "https://campusmail.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2017-04-04T19:28:07Z",
-    "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://campusmail.ok.ubc.ca/welcome.html",
-    "article_id": null,
-    "http_status": null
+    "status": "excluded",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
+    "article_id": null
   },
   {
     "url": "https://campusmail.ubc.ca/view-delivery-status/",

@@ -3,10 +3,10 @@
   "status": "complete",
   "mode": "auto",
   "format": "markdown",
-  "inventory_urls": 206,
-  "articles": 94,
+  "inventory_urls": 205,
+  "articles": 93,
   "dispositions": {
-    "collected": 94,
+    "collected": 93,
     "excluded": 111,
     "unavailable": 0,
     "failed": 0,
@@ -15,7 +15,7 @@
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at conventional endpoint: https://vantagecollege.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://vantagecollege.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://vantagecollege.ubc.ca/wp-sitemap.xml",
     "Inventory: https://vantagecollege.ubc.ca/sitemap.xml",
     "Optional discovery endpoint unavailable: HTTP 404: https://vantagecollege.ubc.ca/wp-json/wp/v2/types",
     "https://vantagecollege.ubc.ca/jsonapi/node/ubc_page: 51 accessible records across 2 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

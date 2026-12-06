@@ -1,17 +1,17 @@
 {
   "source": "recreation",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "mirror",
   "format": "markdown",
   "inventory_urls": 382,
-  "articles": 236,
+  "articles": 265,
   "dispositions": {
-    "collected": 236,
-    "excluded": 116,
-    "unavailable": 0,
+    "collected": 265,
+    "excluded": 62,
+    "unavailable": 49,
     "failed": 0,
-    "duplicate": 7,
-    "no_prose": 23
+    "duplicate": 2,
+    "no_prose": 4
   },
   "discovery_errors": [],
   "discovery_notes": [
