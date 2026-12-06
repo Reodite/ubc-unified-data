@@ -5,13 +5,13 @@ for sources and refresh commands and [hosts](hosts.md) for host-document coverag
 
 ## Catalogs and formats
 
-| Index                                                | Use                                                     |
-| ---------------------------------------------------- | ------------------------------------------------------- |
-| [catalog.json](../data/catalog.json)                 | Table paths, grain, columns and declared joins          |
-| [manifest.json](../data/manifest.json)               | File sizes, counts, sources, refresh times and status   |
-| [prose/_catalog.json](../data/prose/_catalog.json)   | Article-table paths                                     |
-| [prose/_manifest.json](../data/prose/_manifest.json) | Prose exports and coverage                              |
-| [official-hosts.json](../data/official-hosts.json)   | Host collections and category-specific `document_roots` |
+| Index                                                        | Use                                                           |
+| ------------------------------------------------------------ | ------------------------------------------------------------- |
+| [catalog.json](../data/catalog.json)                         | Table paths, grain, columns and declared joins                |
+| [manifest.json](../data/manifest.json)                       | File sizes, counts, sources, refresh times and status         |
+| [prose/_catalog.json](../data/prose/_catalog.json)           | Article-table paths                                           |
+| [prose/_manifest.001.json](../data/prose/_manifest.001.json) | Prose exports and coverage, split across `_manifest.NNN.json` |
+| [official-hosts.json](../data/official-hosts.json)           | Host collections and category-specific `document_roots`       |
 
 Paths below are relative to `data/`. Read `_source.json`, `_sources.json`,
 `_sites.json`, `_snapshot.json` and `_unmatched.json` where present for provenance,

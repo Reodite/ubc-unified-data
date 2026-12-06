@@ -6,6 +6,7 @@ import { object, string, type Row } from "../documents/source.ts";
 import { ProseFetchError, publicUbcUrl } from "../prose/client.ts";
 import { markdownLinks } from "../prose/markdown.ts";
 import { contentHash, PROSE_CAMPUSES, type InventoryStatus } from "../prose/model.ts";
+import { readProseManifest } from "../prose/output.ts";
 import { PROSE_AUDIENCES, type ProseAudience } from "../prose/scope.ts";
 
 function check(condition: unknown, message: string): asserts condition {
@@ -23,7 +24,7 @@ function localPath(root: string, relative: string, prefix: string): string {
 
 /** Verify article safety, provenance, Markdown/CSV bytes and exhaustive inventory accounting without network access. */
 export async function validateProseData(root = DATA_DIR, selected?: string[]): Promise<Row> {
-  const manifest = object(JSON.parse(await readFile(path.join(root, "prose/_manifest.json"), "utf8")));
+  const manifest = await readProseManifest(root);
   const catalog = object(JSON.parse(await readFile(path.join(root, "prose/_catalog.json"), "utf8")));
   check(manifest.category === "prose" && catalog.category === "prose", "Missing top-level prose category");
   check(manifest.format === "markdown", "Unexpected prose format");
