@@ -60,6 +60,13 @@ export interface GraduateDirectoryPage {
   hasContent: boolean;
 }
 
+export interface PgmeProgramCoverage {
+  name: string;
+  url: string;
+  article: string;
+  hasContent: boolean;
+}
+
 export interface CoverageInputs {
   faculties: readonly CoverageTerm[];
   schools: readonly CoverageTerm[];
@@ -73,6 +80,7 @@ export interface CoverageInputs {
   hostExplanations: Readonly<Record<string, HostExplanation>>;
   graduatePrograms: readonly GraduateProgramCoverage[];
   graduateDirectoryPages: readonly GraduateDirectoryPage[];
+  pgmePrograms: readonly PgmeProgramCoverage[];
 }
 
 export interface UnitCoverage {
@@ -92,6 +100,7 @@ export interface CoverageReport {
   programs: { total: number; withContent: number };
   departments: { total: number; withContent: number };
   graduatePrograms: { total: number; withContent: number };
+  pgmePrograms: { total: number; withContent: number };
   hosts: { registered: number; withContent: number; explained: number; byReason: Record<string, number> };
   studyLevels: StudyLevelCoverage[];
   okanaganUrls: string[];
@@ -117,6 +126,7 @@ const PROSE_ONLY_UNITS: Record<string, readonly string[]> = {
 const LEVEL_SOURCES: Record<string, readonly string[]> = {
   postdoctoral: ["postdocs.ubc.ca"],
   continuing: ["extended-learning"],
+  residency: ["postgrad.med.ubc.ca", "emresidency.med.ubc.ca"],
 };
 
 const CALENDAR_LEVELS = new Set(["undergraduate", "masters", "doctoral", "certificate"]);
@@ -326,6 +336,24 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     if (!page.hasContent) gaps.push(`Graduate directory page has no crawled article: ${page.url}`);
   if (inputs.graduateDirectoryPages.length === 0) gaps.push("Graduate program directory has no crawled pages");
 
+  let pgmeWithContent = 0;
+  for (const program of inputs.pgmePrograms) {
+    if (program.hasContent) pgmeWithContent++;
+    else gaps.push(`PGME program has no crawled article: ${program.name} (${program.article})`);
+    for (const value of [program.url, program.article]) {
+      let host = "";
+      try {
+        host = new URL(value).hostname;
+      } catch {
+        host = "";
+      }
+      if (!host) gaps.push(`PGME program has an invalid URL: ${program.name}`);
+      else if (isOkanaganHost(host)) gaps.push(`Okanagan PGME program admitted: ${program.name}`);
+      else if (!isOfficialUbcHost(host)) gaps.push(`Non-UBC PGME program admitted: ${program.name}`);
+    }
+  }
+  if (inputs.pgmePrograms.length === 0) gaps.push("PGME program directory has no recorded programs");
+
   const calendarRecords = [...inputs.programs, ...inputs.pages, ...inputs.courses, ...inputs.subjects];
   let departmentsWithContent = 0;
   for (const department of inputs.departments) {
@@ -385,6 +413,7 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     programs: { total: inputs.programs.length, withContent: programsWithContent },
     departments: { total: inputs.departments.length, withContent: departmentsWithContent },
     graduatePrograms: { total: inputs.graduatePrograms.length, withContent: graduateWithContent },
+    pgmePrograms: { total: inputs.pgmePrograms.length, withContent: pgmeWithContent },
     hosts: {
       registered: inputs.hosts.filter((row) => row.registered).length,
       withContent: hostsWithContent,

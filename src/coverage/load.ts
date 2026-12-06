@@ -3,6 +3,7 @@ import path from "node:path";
 import { DATA_DIR } from "../core/output.ts";
 import { registeredHostnames } from "../host-crawl/registry.ts";
 import { proseSources } from "../prose/catalog.ts";
+import { PGME_PROGRAMS } from "./pgme.ts";
 import type {
   CoverageInputs,
   CoverageRecord,
@@ -10,6 +11,7 @@ import type {
   GraduateDirectoryPage,
   GraduateProgramCoverage,
   HostCoverage,
+  PgmeProgramCoverage,
   ProseCoverage,
 } from "./vancouver.ts";
 
@@ -34,6 +36,15 @@ const NON_PROGRAM_PAGES = new Set(["unit", "specialization", "part-time-doctoral
 
 function trimmedPath(value: string): string {
   return value.replace(/\/+$/, "");
+}
+
+/** Compare article identities without transport, query or trailing-slash differences. */
+function articleKey(value: string): string {
+  const url = new URL(value);
+  url.protocol = "https:";
+  url.hash = "";
+  url.search = "";
+  return trimmedPath(url.href);
 }
 
 /** Directory pages are the unpaginated list plus its numbered pages and the faculty list. */
@@ -97,6 +108,7 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
 
   const prose: ProseCoverage[] = [];
   const articlesByKey = new Map<string, number>();
+  const articleKeys = new Set<string>();
   let graduateArticles: Array<{ source_url: string; links: Array<{ url: string }>; content_markdown?: string }> = [];
   for (const raw of tables) {
     const key = (raw as { subcategory?: unknown }).subcategory;
@@ -111,6 +123,8 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
       throw error;
     });
     const host = articles.length ? hostOf(articles[0]?.source_url) : /^[a-z0-9.-]+$/i.test(key) ? key : "";
+    for (const article of articles)
+      if (typeof article.source_url === "string") articleKeys.add(articleKey(article.source_url));
     prose.push({ key, host, articles: articles.length });
     articlesByKey.set(key, articles.length);
     if (key === "graduate-studies")
@@ -187,6 +201,11 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
       };
     });
 
+  const pgmePrograms: PgmeProgramCoverage[] = PGME_PROGRAMS.map((program) => ({
+    ...program,
+    hasContent: articleKeys.has(articleKey(program.article)),
+  }));
+
   return {
     faculties,
     schools,
@@ -200,5 +219,6 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     hostExplanations: {},
     graduatePrograms,
     graduateDirectoryPages,
+    pgmePrograms,
   };
 }

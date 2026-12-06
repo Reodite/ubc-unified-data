@@ -1,6 +1,6 @@
 # UBC Vancouver coverage census
 
-Last audited: 2026-12-05. Scope is UBC Vancouver plus UBC-wide sources shared with
+Last audited: 2026-12-06. Scope is UBC Vancouver plus UBC-wide sources shared with
 Vancouver. UBC Okanagan sources (`ok.ubc.ca`, `ubco.ca`, `*.ok.ubc.ca`) are out of
 scope.
 
@@ -20,12 +20,13 @@ Three independent censuses are cross-referenced:
   lists 13 faculties, 11 schools, 83 departments, 595 program pages, 264 subjects,
   9,491 courses and 1,453 calendar pages.
 - **Official hosts**: the [UBC Vancouver A-Z directory](https://www.ubc.ca/our-campuses/vancouver/directories/a-to-z.html)
-  links 353 distinct `ubc.ca` hostnames. The generic registry holds 677 hostnames
-  after dead and duplicate aliases were removed and canonical hosts added; 675
-  have a prose source and 2 are owner-rejected declared hosts.
-- **Collected prose**: 687 curated and derived sources, one per registered host
+  links 353 distinct `ubc.ca` hostnames. The generic registry holds 688 hostnames
+  after dead and duplicate aliases were removed and canonical hosts added; three
+  declared hosts bring the registered total to 691, of which 689 have a prose source
+  and 2 are owner-rejected.
+- **Collected prose**: 701 curated and derived sources, one per registered host
   unless a curated source covers it, each with an inventory, coverage file and
-  Markdown articles. 33 sources produce no articles; each has a recorded,
+  Markdown articles. 35 sources produce no articles; each has a recorded,
   evidence-backed disposition in
   [`host-zeroes.ts`](../src/prose/host-zeroes.ts).
 
@@ -109,6 +110,7 @@ Colleges and shared academic programs publish outside the faculty tables:
 | Undergraduate programs and requirements | `calendar.ubc.ca`, faculty hosts                                    | 595 program pages, 9,491 courses, degree requirements                             |
 | Graduate programs and admission         | `www.grad.ubc.ca`, `isgp.ubc.ca`, faculty hosts                     | `prose:graduate-studies`, `prose:interdisciplinary-graduate`, `academic-calendar` |
 | Postdoctoral appointments               | `www.grad.ubc.ca`, `postdocs.ubc.ca`                                | Prose and `academic-calendar`                                                     |
+| Post-MD residency and fellowship        | `postgrad.med.ubc.ca`, `emresidency.med.ubc.ca`, program hosts      | All 66 programs linked from the PGME directory, each with a crawled article      |
 | Professional and continuing studies     | `extendedlearning.ubc.ca`, `apscpp.ubc.ca`, faculty hosts           | `prose:extended-learning`, `prose:health-leadership`, `academic-calendar`         |
 | Co-operative education                  | `coop.ubc.ca`, faculty hosts                                        | `prose:coop.ubc.ca`, `prose:arts-advising`, `prose:applied-science`               |
 | Non-degree, visiting and exchange study | `calendar.ubc.ca`, `you.ubc.ca`, `www.grad.ubc.ca`                  | `academic-calendar` pages and dates                                               |
@@ -131,6 +133,7 @@ with a reason.
 
 | Gap                                           | Evidence                                                                                                                                                  | Resolution                                                                                                                                                                                                                               |
 | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Postgraduate medical residency programs       | The PGME training-programs page links 66 specialty and sub-specialty program pages. Seventeen linked programs had no prose source; Emergency Medicine and Geriatrics needed new hosts or crawl rules. | Closed: registered 14 hosts, added a curated Geriatrics source and 1,615 articles. The roster lives in [`pgme.ts`](../src/coverage/pgme.ts); every linked program resolves to a crawled article. |
 | Graduate program catalogue                    | `www.grad.ubc.ca` scope matched three exact paths; 10,883 excluded URLs included every graduate degree program page.                                      | Closed: scope covers program, admission, funding, supervision, current-student and awards sections; 1,372 articles collected, including the three paginated directory pages. All 356 programs linked from the directory have an article. |
 | Music program and audition pages              | 39 program URLs excluded because they sit outside `programs`; `/degree-programs/`, `/diplomas`, `/dual-degrees` and root program pages were dropped.      | Closed: added sections and named root pages; 83 articles.                                                                                                                                                                                |
 | Nursing admission and program pages           | Flat site kept 81 of 991 URLs; BSN, MSN and PhD admission pages are root slugs outside the section list.                                                  | Closed: named root pages added; 106 articles.                                                                                                                                                                                            |
@@ -160,6 +163,8 @@ CI. It reads `data/academic-calendar/vancouver/`, every prose article envelope a
   registered;
 - a program linked from the graduate degree directory has no crawled article or sits
   outside `www.grad.ubc.ca`;
+- a residency program linked from the PGME directory has no crawled article, or its
+  program or article URL sits on a non-UBC or Okanagan host;
 - a prose host belongs to UBC Okanagan or outside `ubc.ca`, or a calendar page is not on the Vancouver calendar.
 
 Law and Vantage College publish no calendar program pages; the report maps them to
@@ -200,6 +205,7 @@ run; article files, `_inventory.json`, `_coverage.json` and `articles.json` do n
 
 Program counts come from published calendar pages, not from an admissions
 catalogue, and a handful of units publish program requirements only in
-departmental PDFs. Authenticated applications, JavaScript-only search and
+departmental PDFs. The PGME page text counts 74 specialty programs; its directory
+links 66 unique program pages, which the residency check tracks. Authenticated applications, JavaScript-only search and
 unlinked pages are not covered. Match a source's `_coverage.json` against its
 declared inventory before treating an article count as exhaustive.

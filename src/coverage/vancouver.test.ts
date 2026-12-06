@@ -77,6 +77,8 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
       { key: "extended-learning", host: "extendedlearning.ubc.ca", articles: 3 },
       { key: "admissions", host: "you.ubc.ca", articles: 12 },
       { key: "graduate-studies", host: "www.grad.ubc.ca", articles: 20 },
+      { key: "postgrad.med.ubc.ca", host: "postgrad.med.ubc.ca", articles: 5 },
+      { key: "emresidency.med.ubc.ca", host: "emresidency.med.ubc.ca", articles: 2 },
     ],
     hosts: [],
     hostExplanations: {},
@@ -89,6 +91,14 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
     ],
     graduateDirectoryPages: [
       { url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs", hasContent: true },
+    ],
+    pgmePrograms: [
+      {
+        name: "Anesthesiology",
+        url: "https://apt.med.ubc.ca/anesthesiology-residency-program/",
+        article: "https://apt.med.ubc.ca/education/residents/anesthesiology-residency-program/",
+        hasContent: true,
+      },
     ],
     ...overrides,
   };
@@ -114,6 +124,7 @@ describe("Vancouver coverage report", () => {
       "co-op",
       "postdoctoral",
       "continuing",
+      "residency",
     ]);
   });
 
@@ -368,6 +379,41 @@ describe("Vancouver coverage report", () => {
       }),
     );
     expect(report.gaps).toContain("Okanagan graduate program admitted: https://www.grad.ok.ubc.ca/program");
+  });
+
+  it("reports a residency program without a crawled article", () => {
+    const report = coverageReport(
+      inputs({
+        pgmePrograms: [
+          {
+            name: "Urology",
+            url: "https://urology.ubc.ca/residency-program/",
+            article: "https://urology.med.ubc.ca/education/residency-program/",
+            hasContent: false,
+          },
+        ],
+      }),
+    );
+    expect(report.pgmePrograms).toEqual({ total: 1, withContent: 0 });
+    expect(report.gaps).toContain(
+      "PGME program has no crawled article: Urology (https://urology.med.ubc.ca/education/residency-program/)",
+    );
+  });
+
+  it("reports an Okanagan residency program", () => {
+    const report = coverageReport(
+      inputs({
+        pgmePrograms: [
+          {
+            name: "Okanagan Medicine",
+            url: "https://medicine.ok.ubc.ca/residency/",
+            article: "https://medicine.ok.ubc.ca/residency/",
+            hasContent: true,
+          },
+        ],
+      }),
+    );
+    expect(report.gaps).toContain("Okanagan PGME program admitted: Okanagan Medicine");
   });
 
   it("detects Okanagan hosts without matching other UBC hosts", () => {
