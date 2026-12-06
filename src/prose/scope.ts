@@ -11,6 +11,7 @@ const PRIVATE_ROUTE =
 const FEED_SUFFIX = /\/(?:feed|rss|atom)\/?$/i;
 const RECORD_ROUTE = /\/(?:profile|profiles|people|alumni-profile|alumni-profiles|event|events)(?:\/|$)/i;
 const INTERSTITIAL_TITLE = /^(?:search|site search|log ?in|sign ?in|page not found|404)\b/i;
+const OKANAGAN_HOST = /(?:^|\.)(?:ok\.ubc\.ca|ubco\.ca)$/i;
 
 /**
  * Accept public article prose on any UBC host and reject access controls, administration,
@@ -20,6 +21,7 @@ export function publicProseScope(value: string, title = ""): string | null {
   const rejected = rejectedPage(value);
   if (rejected) return rejected;
   const url = new URL(value);
+  if (OKANAGAN_HOST.test(url.hostname)) return "UBC Okanagan host is outside Vancouver scope.";
   let route = url.pathname.toLowerCase();
   try {
     route = decodeURIComponent(route);

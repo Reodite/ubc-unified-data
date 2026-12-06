@@ -73,6 +73,8 @@ Article counts below come from each source's `_coverage.json`.
 | Professional and continuing studies         | `extendedlearning.ubc.ca`, `apscpp.ubc.ca`, faculty hosts                    | `prose:extended-learning`, `prose:health-leadership`, `academic-calendar`                  |
 | Academic calendar, courses and requirements | `calendar.ubc.ca`                                                            | `academic-calendar`, `courses`, `derived`                                                  |
 | Enrolment, tuition and awards               | `enrolmentservices.ubc.ca`, `you.ubc.ca`, `undergraduatescholarships.ubc.ca` | `admissions`, `finances`                                                                   |
+| Convocation and graduation                  | `graduation.ubc.ca`, `ceremonies.ubc.ca`                                     | `prose:graduation` (113)                                                                   |
+| Alumni features and magazine                | `magazine.alumni.ubc.ca`, `www.alumni.ubc.ca`                                | `prose:alumni-magazine` (1,534), `prose:www.alumni.ubc.ca` (220)                           |
 
 ## Blocked source
 

@@ -217,6 +217,19 @@ describe("public prose scope", () => {
     expect(publicProseScope("https://you.ubc.ca/programs/biology-okanagan/")).toBeNull();
   });
 
+  it("excludes Okanagan stories from the alumni magazine", () => {
+    const magazine = LIVE_PROSE_SOURCES.find((source) => source.key === "alumni-magazine")!;
+    expect(magazine.scope("https://magazine.alumni.ubc.ca/2025/campus/ubc-okanagan-growth", "Campus growth")).toContain(
+      "Okanagan",
+    );
+    expect(
+      magazine.scope("https://magazine.alumni.ubc.ca/podcasts/20-years-ubc-okanagan", "From Here Forward"),
+    ).toContain("Okanagan");
+    expect(
+      magazine.scope("https://magazine.alumni.ubc.ca/2025/campus/ubc-vancouver-story", "A Vancouver story"),
+    ).toBeNull();
+  });
+
   it("excludes access routes, record pages, attachments and interstitials", () => {
     expect(publicProseScope("https://science.ubc.ca/user/login")).toContain("Authentication");
     expect(publicProseScope("https://science.ubc.ca/search?q=awards")).toContain("Authentication");
@@ -226,6 +239,8 @@ describe("public prose scope", () => {
     expect(publicProseScope("https://www.eoas.ubc.ca/courses/data/wrfout_vapor.nc")).toContain("attachment");
     expect(publicProseScope("https://science.ubc.ca/guide/", "Page not found")).toContain("interstitial");
     expect(publicProseScope("https://www.med.ubc.ca/news/cardiac-arrest\u200b/")).toContain("invisible");
+    expect(publicProseScope("https://news.ok.ubc.ca/2021/01/27/ubco-launches-new-program/")).toContain("Okanagan");
+    expect(publicProseScope("https://library.ok.ubc.ca/")).toContain("Okanagan");
   });
 
   it("keeps a section-scoped source inside its declared top-level sections", () => {

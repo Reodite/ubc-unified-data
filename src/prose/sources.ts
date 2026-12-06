@@ -170,6 +170,34 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     selectors: [".s-la-faq-answer"],
   },
   {
+    key: "graduation",
+    title: "Graduation at UBC: convocation, eligibility and ceremony guidance",
+    host: "graduation.ubc.ca",
+    campus: "vancouver",
+    strategy: "wordpress",
+    wordpressTypes: ["pages", "posts"],
+    audience: "public_institutional",
+    scope: publicProseScope,
+    roots: ["https://graduation.ubc.ca/"],
+    sitemaps: ["https://graduation.ubc.ca/sitemap_index.xml"],
+  },
+  {
+    key: "alumni-magazine",
+    title: "UBC Magazine: alumni features, research stories and university life",
+    host: "magazine.alumni.ubc.ca",
+    campus: "vancouver",
+    strategy: "auto",
+    audience: "public_institutional",
+    followLinks: false,
+    scope: (url, title) =>
+      publicProseScope(url, title) ??
+      (/(?:UBC\s+)?Okanagan|UBCO/i.test(title ?? "") || /okanagan|ubco/i.test(new URL(url).pathname)
+        ? "UBC Okanagan story is outside Vancouver scope."
+        : null),
+    roots: ["https://magazine.alumni.ubc.ca/"],
+    sitemaps: ["https://magazine.alumni.ubc.ca/sitemap.xml"],
+  },
+  {
     key: "earth-ocean-atmospheric-sciences",
     title: "Department of Earth, Ocean and Atmospheric Sciences programs and research",
     host: "www.eoas.ubc.ca",

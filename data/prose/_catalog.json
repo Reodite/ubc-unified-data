@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-06T02:52:10Z",
+  "generated_at": "2026-12-06T04:01:49Z",
   "how_to_read": "All prose lives below prose/<subcategory>/. Read articles.json (array), articles.csv (same rows) or each row's markdown_path. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
   "tables": [
     {
@@ -112,6 +112,26 @@
       "csv": "prose/library/articles.csv",
       "inventory": "prose/library/_inventory.json",
       "coverage": "prose/library/_coverage.json"
+    },
+    {
+      "subcategory": "graduation",
+      "title": "Graduation at UBC: convocation, eligibility and ceremony guidance",
+      "status": "complete_with_unavailable",
+      "records": 113,
+      "json": "prose/graduation/articles.json",
+      "csv": "prose/graduation/articles.csv",
+      "inventory": "prose/graduation/_inventory.json",
+      "coverage": "prose/graduation/_coverage.json"
+    },
+    {
+      "subcategory": "alumni-magazine",
+      "title": "UBC Magazine: alumni features, research stories and university life",
+      "status": "complete_with_unavailable",
+      "records": 1534,
+      "json": "prose/alumni-magazine/articles.json",
+      "csv": "prose/alumni-magazine/articles.csv",
+      "inventory": "prose/alumni-magazine/_inventory.json",
+      "coverage": "prose/alumni-magazine/_coverage.json"
     },
     {
       "subcategory": "earth-ocean-atmospheric-sciences",

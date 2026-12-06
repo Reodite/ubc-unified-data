@@ -20,11 +20,11 @@ Three independent censuses are cross-referenced:
   lists 13 faculties, 11 schools, 83 departments, 595 program pages, 264 subjects,
   9,491 courses and 1,453 calendar pages.
 - **Official hosts**: the [UBC Vancouver A-Z directory](https://www.ubc.ca/our-campuses/vancouver/directories/a-to-z.html)
-  links 353 distinct `ubc.ca` hostnames. The generic registry holds 688 hostnames
+  links 343 distinct `ubc.ca` hostnames. The generic registry holds 690 hostnames
   after dead and duplicate aliases were removed and canonical hosts added; three
-  declared hosts bring the registered total to 691, of which 689 have a prose source
+  declared hosts bring the registered total to 693, of which 691 have a prose source
   and 2 are owner-rejected.
-- **Collected prose**: 700 curated and derived sources, one per registered host
+- **Collected prose**: 702 curated and derived sources, one per registered host
   unless a curated source covers it, each with an inventory, coverage file and
   Markdown articles. 35 sources produce no articles; each has a recorded,
   evidence-backed disposition in
@@ -54,6 +54,22 @@ The remaining hosts are not public information sources:
 | `www.broadcastemail.ubc.ca`, `www.campusmail.ubc.ca` | Broadcast and mail tooling.                                 |
 | `about.canvas.ubc.ca`                                | Learning-management product site.                           |
 | `www.itunes.ubc.ca`                                  | Retired iTunes U channel.                                   |
+
+### Discovery audit
+
+The A-Z page linked 343 distinct `ubc.ca` hostnames at this audit. The 64 absent
+from the registry are all accounted for:
+
+| Category                | Hosts | Explanation                                                                                                           |
+| ----------------------- | ----: | --------------------------------------------------------------------------------------------------------------------- |
+| Defunct or dropped      |    36 | DNS failure, TLS failure, HTTP 410, or a redirect to the CMS request form; recorded as `dropped` in `host-zeroes.ts`. |
+| Duplicate aliases       |    20 | Same content as a named canonical host, such as `kin.ubc.ca` to `kin.educ.ubc.ca`.                                    |
+| Non-UBC redirect        |     1 | `brain.ubc.ca` serves `centreforbrainhealth.ca`, which is outside `ubc.ca`.                                           |
+| UBC Okanagan            |     2 | `ok.ubc.ca` and `ihlcdp.ok.ubc.ca`; out of scope.                                                                     |
+| Infrastructure or alias |     5 | `about.canvas`, `blogs`, `cdn`, `itunes` and the `www3.botany` alias.                                                 |
+
+`graduation.ubc.ca` and `magazine.alumni.ubc.ca` are official Vancouver sites
+that the A-Z page does not list. Both are now registered and collected.
 
 ## Academic units
 
@@ -91,6 +107,18 @@ curated sources; derived department sources are listed in
 | School of Community and Regional Planning         |                                1 |                3 | `prose:planning` (149), `prose:scarp` (294)                                                              |
 | School of Creative Writing                        |                                1 |                1 | `prose:creativewriting` (578)                                                                            |
 
+### Credential families
+
+| Family                             | Evidence                                                                                                                                               |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Bachelor's degrees                 | BA, BSc, BCom, BEd, BFA, BMus, BSN, BSc(Pharm), BMLSc, BSW and BKin program pages; 464 undergraduate programs.                                         |
+| Professional doctorates            | MD, DMD and JD; 36 professional programs.                                                                                                              |
+| Master's degrees                   | MA, MSc, MEd, MFA, MMus, MSW, MBA, MM, MPPGA, MArch, MLA, MRP, MDS and MHLP; 93 master's program pages and 356 graduate-directory programs.            |
+| Doctoral degrees                   | PhD; 20 doctoral program pages and the graduate-directory programs.                                                                                    |
+| Diplomas and certificates          | 9 diploma and 42 certificate program pages.                                                                                                            |
+| Residency and clinical fellowships | 66 PGME residency programs and 7 Area of Focused Competence fellowships, each with a crawled article.                                                  |
+| Continuing and exchange study      | `prose:extended-learning` (250), `prose:health-leadership` (7) and `prose:go-global` (560), validated as the `continuing` and `exchange` study levels. |
+
 Colleges and shared academic programs publish outside the faculty tables:
 
 | Unit                         | Public data                                           |
@@ -104,27 +132,29 @@ Colleges and shared academic programs publish outside the faculty tables:
 
 ## Study levels
 
-| Study level                             | Official sources                                                    | Public data                                                                           |
-| --------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Undergraduate admission                 | `you.ubc.ca`, `calendar.ubc.ca`, `undergraduatescholarships.ubc.ca` | `admissions`, `academic-calendar`, `finances`                                         |
-| Undergraduate programs and requirements | `calendar.ubc.ca`, faculty hosts                                    | 595 program pages, 9,491 courses, degree requirements                                 |
-| Graduate programs and admission         | `www.grad.ubc.ca`, `isgp.ubc.ca`, faculty hosts                     | `prose:graduate-studies`, `prose:interdisciplinary-graduate`, `academic-calendar`     |
-| Postdoctoral appointments               | `www.grad.ubc.ca`, `postdocs.ubc.ca`                                | Prose and `academic-calendar`                                                         |
-| Post-MD residency and fellowship        | `postgrad.med.ubc.ca`, `emresidency.med.ubc.ca`, program hosts      | All 66 residency programs and all 7 AFC fellowship pages, each with a crawled article |
-| Professional and continuing studies     | `extendedlearning.ubc.ca`, `apscpp.ubc.ca`, faculty hosts           | `prose:extended-learning`, `prose:health-leadership`, `academic-calendar`             |
-| Co-operative education                  | `coop.ubc.ca`, faculty hosts                                        | `prose:coop.ubc.ca`, `prose:arts-advising`, `prose:applied-science`                   |
-| Non-degree, visiting and exchange study | `calendar.ubc.ca`, `you.ubc.ca`, `www.grad.ubc.ca`                  | `academic-calendar` pages and dates                                                   |
+| Study level                             | Official sources                                                      | Public data                                                                                     |
+| --------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Undergraduate admission                 | `you.ubc.ca`, `calendar.ubc.ca`, `undergraduatescholarships.ubc.ca`   | `admissions`, `academic-calendar`, `finances`                                                   |
+| Undergraduate programs and requirements | `calendar.ubc.ca`, faculty hosts                                      | 595 program pages, 9,491 courses, degree requirements                                           |
+| Graduate programs and admission         | `www.grad.ubc.ca`, `isgp.ubc.ca`, faculty hosts                       | `prose:graduate-studies`, `prose:interdisciplinary-graduate`, `academic-calendar`               |
+| Postdoctoral appointments               | `www.grad.ubc.ca`, `postdocs.ubc.ca`                                  | Prose and `academic-calendar`                                                                   |
+| Post-MD residency and fellowship        | `postgrad.med.ubc.ca`, `emresidency.med.ubc.ca`, program hosts        | All 66 residency programs and all 7 AFC fellowship pages, each with a crawled article           |
+| Professional and continuing studies     | `extendedlearning.ubc.ca`, `apscpp.ubc.ca`, faculty hosts             | `prose:extended-learning`, `prose:health-leadership`, `academic-calendar`                       |
+| Co-operative education                  | `coop.ubc.ca`, faculty hosts                                          | `prose:coop.ubc.ca`, `prose:arts-advising`, `prose:applied-science`                             |
+| Non-degree, visiting and exchange study | `calendar.ubc.ca`, `you.ubc.ca`, `www.grad.ubc.ca`, `goglobal.ubc.ca` | `academic-calendar` pages and dates; `prose:go-global` (560), validated as the `exchange` level |
 
 ## Services, admissions and institutional data
 
-| Surface                                 | Official sources                                                                           | Public data                                                    |
-| --------------------------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------------------------------- |
-| Admissions and registration             | `you.ubc.ca`, `students.ubc.ca`, `calendar.ubc.ca`                                         | `admissions`, `academic-calendar`, `prose:student-services`    |
-| Tuition, fees, awards and financial aid | `students.ubc.ca`, `undergraduatescholarships.ubc.ca`, `www.grad.ubc.ca`, `finance.ubc.ca` | `finances`, `prose:student-services`, `prose:graduate-studies` |
-| Library                                 | `library.ubc.ca`, branch library hosts, `answers.library.ubc.ca`                           | `libraries`, `prose:library`                                   |
-| Student services and wellbeing          | `students.ubc.ca`, `health.ubc.ca`, `thrive.ubc.ca`                                        | `prose:student-services`, `student-support`                    |
-| Housing and campus services             | `vancouver.housing.ubc.ca`, `food.ubc.ca`, `parking.ubc.ca`                                | `housing`, `campus-services`                                   |
-| Governance and policy                   | `senate.ubc.ca`, `bog.ubc.ca`, `www.universitycounsel.ubc.ca`, `president.ubc.ca`          | Host prose collections, `policies`                             |
+| Surface                                 | Official sources                                                                           | Public data                                                      |
+| --------------------------------------- | ------------------------------------------------------------------------------------------ | ---------------------------------------------------------------- |
+| Admissions and registration             | `you.ubc.ca`, `students.ubc.ca`, `calendar.ubc.ca`                                         | `admissions`, `academic-calendar`, `prose:student-services`      |
+| Tuition, fees, awards and financial aid | `students.ubc.ca`, `undergraduatescholarships.ubc.ca`, `www.grad.ubc.ca`, `finance.ubc.ca` | `finances`, `prose:student-services`, `prose:graduate-studies`   |
+| Library                                 | `library.ubc.ca`, branch library hosts, `answers.library.ubc.ca`                           | `libraries`, `prose:library`                                     |
+| Student services and wellbeing          | `students.ubc.ca`, `health.ubc.ca`, `thrive.ubc.ca`                                        | `prose:student-services`, `student-support`                      |
+| Housing and campus services             | `vancouver.housing.ubc.ca`, `food.ubc.ca`, `parking.ubc.ca`                                | `housing`, `campus-services`                                     |
+| Governance and policy                   | `senate.ubc.ca`, `bog.ubc.ca`, `www.universitycounsel.ubc.ca`, `president.ubc.ca`          | Host prose collections, `policies`                               |
+| Convocation and graduation              | `graduation.ubc.ca`, `ceremonies.ubc.ca`                                                   | `prose:graduation` (113)                                         |
+| UBC Magazine and alumni features        | `magazine.alumni.ubc.ca`, `www.alumni.ubc.ca`                                              | `prose:alumni-magazine` (1,534), `prose:www.alumni.ubc.ca` (220) |
 
 ## Gap register
 
@@ -143,6 +173,11 @@ with a reason.
 | Zoology                                       | Sitemap served `http://www.zoology.ubc.ca/...`; 6,172 rows were unavailable and one article was collected. The host now serves `https://zoology.ubc.ca/`.                                             | Closed: canonical host registered and curated source added; 2,185 articles; `www` entry marked retired.                                                                                                                                  |
 | Library main site                             | `www.library.ubc.ca` returns an anti-bot page to unauthenticated requests.                                                                                                                            | Deferred: structured `libraries` data and `prose:library` cover branch catalogues and Ask Us answers; the main site's prose requires access the collector does not have.                                                                 |
 | Crawl-delayed and blocked hosts               | `HOST_REJECTIONS` records hosts that refuse automated collection or declare crawl delays that make public collection impractical.                                                                     | Deferred by policy: hostname, scope rule and reason are committed, so re-crawls stay deterministic.                                                                                                                                      |
+| UBC Magazine                                  | The alumni magazine at `magazine.alumni.ubc.ca` was linked from the UBC homepage but absent from the A-Z directory and registry.                                                                      | Closed: host registered, `prose:alumni-magazine` crawled 1,534 Vancouver-scoped articles. Okanagan titles and paths are excluded by the source scope.                                                                                    |
+| Graduation and convocation                    | `graduation.ubc.ca` serves eligibility, ceremony and deadline guidance but was absent from the A-Z directory and registry.                                                                            | Closed: host registered, `prose:graduation` crawled 113 articles.                                                                                                                                                                        |
+| Okanagan links from UBC-wide sources          | A magazine crawl followed two links to `news.ok.ubc.ca`; broader UBC-wide sources already mention Okanagan research in passing.                                                                       | Closed at the source boundary: `publicProseScope` rejects `ok.ubc.ca` and `ubco.ca` hosts. The magazine scope also excludes 47 Okanagan-titled or Okanagan-path stories.                                                                 |
+| UBC Bookstore                                 | `bookstore.ubc.ca` serves a JavaScript connection-verification page to automated requests; no article text is reachable.                                                                              | Deferred: the public storefront requires browser verification, so it has no prose source.                                                                                                                                                |
+| Live at UBC                                   | `liveatubc.ca` is an official student-housing site outside `ubc.ca` and returns a Cloudflare challenge to automated requests.                                                                         | Deferred: outside the `ubc.ca` host rule and not collectable without browser verification.                                                                                                                                               |
 | UBC Okanagan                                  | `ok.ubc.ca` and `*.ok.ubc.ca` appear in the A-Z directory and cross-link from UBC-wide pages.                                                                                                         | Out of scope: filtered by `HOST_REJECTIONS` and the catalog campus rule.                                                                                                                                                                 |
 | Infrastructure hosts                          | `cdn`, `canvas`, broadcast mail, iTunes U and blogs.                                                                                                                                                  | Not public unit information; no collection.                                                                                                                                                                                              |
 | Authenticated applications and dynamic search | Course registration, Workday tasks and program search tools require a session or JavaScript interaction.                                                                                              | Not collected: the dataset keeps public HTML and structured calendar/course exports.                                                                                                                                                     |
@@ -166,7 +201,8 @@ CI. It reads `data/academic-calendar/vancouver/`, every prose article envelope a
   outside `www.grad.ubc.ca`;
 - a residency program or AFC fellowship linked from its PGME directory has no
   crawled article, or its program or article URL sits on a non-UBC or Okanagan host;
-- a prose host belongs to UBC Okanagan or outside `ubc.ca`, or a calendar page is not on the Vancouver calendar.
+- a prose host belongs to UBC Okanagan or outside `ubc.ca`, or a calendar page is not on the Vancouver calendar;
+- the `exchange` level loses its `go-global` articles or the `continuing` level loses `extended-learning`.
 
 Law and Vantage College publish no calendar program pages; the report maps them to
 `law` and `vantage-college` prose. Postdoctoral and continuing studies map to
