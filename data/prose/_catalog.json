@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-06T01:07:24Z",
+  "generated_at": "2026-12-06T02:02:28Z",
   "how_to_read": "All prose lives below prose/<subcategory>/. Read articles.json (array), articles.csv (same rows) or each row's markdown_path. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
   "tables": [
     {
@@ -542,16 +542,6 @@
       "csv": "prose/admissions/articles.csv",
       "inventory": "prose/admissions/_inventory.json",
       "coverage": "prose/admissions/_coverage.json"
-    },
-    {
-      "subcategory": "student-services",
-      "title": "Student Services guidance",
-      "status": "complete",
-      "records": 464,
-      "json": "prose/student-services/articles.json",
-      "csv": "prose/student-services/articles.csv",
-      "inventory": "prose/student-services/_inventory.json",
-      "coverage": "prose/student-services/_coverage.json"
     },
     {
       "subcategory": "recreation",

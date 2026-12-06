@@ -11,6 +11,11 @@ describe("prose source catalog", () => {
     expect(keys).toContain("bmlscpathology.med.ubc.ca");
   });
 
+  it("registers each prose source key once", () => {
+    const keys = proseSources([], ["science.ubc.ca", "www.arts.ubc.ca"]).map((source) => source.key);
+    expect(keys.filter((key) => keys.indexOf(key) !== keys.lastIndexOf(key))).toEqual([]);
+  });
+
   it("keeps curated sources that a registry would otherwise duplicate", () => {
     const keys = proseSources([], ["science.ubc.ca", "www.arts.ubc.ca"]).map((source) => source.key);
     expect(keys.filter((key) => key === "science.ubc.ca")).toEqual([]);

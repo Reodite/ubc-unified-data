@@ -24,7 +24,7 @@ Three independent censuses are cross-referenced:
   after dead and duplicate aliases were removed and canonical hosts added; three
   declared hosts bring the registered total to 691, of which 689 have a prose source
   and 2 are owner-rejected.
-- **Collected prose**: 701 curated and derived sources, one per registered host
+- **Collected prose**: 700 curated and derived sources, one per registered host
   unless a curated source covers it, each with an inventory, coverage file and
   Markdown articles. 35 sources produce no articles; each has a recorded,
   evidence-backed disposition in

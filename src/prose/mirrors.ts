@@ -43,17 +43,6 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
   },
   {
     source: {
-      key: "student-services",
-      title: "Student Services guidance",
-      host: "students.ubc.ca",
-      campus: "vancouver",
-      strategy: "mirror",
-      scope: publicProseScope,
-    },
-    files: ["campus-services/student_services_pages.json"],
-  },
-  {
-    source: {
       key: "recreation",
       title: "Student and shared recreation guidance",
       host: "recreation.ubc.ca",
