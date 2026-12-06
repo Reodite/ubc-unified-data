@@ -45,7 +45,11 @@ const ROBOTS: readonly string[] = [
   "cste.educ.ubc.ca",
 ];
 
-const OWNER_REJECTED: readonly string[] = ["democracy.network.arts.ubc.ca", "med-fom-spph-internal.sites.olt.ubc.ca"];
+const OWNER_REJECTED: Readonly<Record<string, string>> = {
+  "democracy.network.arts.ubc.ca": "The owner excludes this hostname; robots.txt also disallows all crawlers.",
+  "med-fom-spph-internal.sites.olt.ubc.ca":
+    "The owner excludes this hostname; the homepage returns HTTP 404 and robots.txt disallows all crawlers.",
+};
 
 const BLOCKED: readonly string[] = [
   "english.ubc.ca",
@@ -156,12 +160,12 @@ function build(): Record<string, HostZeroExplanation> {
   for (const host of ROBOTS)
     entries[host] = retained(
       "restricted",
-      "robots.txt disallows all crawlers; the host cannot be collected.",
+      "robots.txt disallows all crawlers; the site is otherwise live.",
       host,
       `https://${host}/robots.txt`,
     );
-  for (const host of OWNER_REJECTED)
-    entries[host] = retained("restricted", "The owner rejected this hostname; it is excluded from collection.", host);
+  for (const [host, detail] of Object.entries(OWNER_REJECTED))
+    entries[host] = retained("restricted", detail, host, `https://${host}/robots.txt`);
   for (const host of BLOCKED)
     entries[host] = retained(
       "restricted",
@@ -212,9 +216,10 @@ function build(): Record<string, HostZeroExplanation> {
     "givingday.ubc.ca",
   );
   entries["dtesresearchaccess.ubc.ca"] = retained(
-    "no-content",
-    "The host is a JavaScript research portal with no institutional prose; its records are outside the prose lane.",
+    "restricted",
+    "The portal serves its homepage but returns a UBC IT activity block page for article requests.",
     "dtesresearchaccess.ubc.ca",
+    "https://dtesresearchaccess.ubc.ca/object/ext.6865",
   );
   return entries;
 }
