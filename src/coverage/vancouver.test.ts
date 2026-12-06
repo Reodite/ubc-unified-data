@@ -79,6 +79,7 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
       { key: "graduate-studies", host: "www.grad.ubc.ca", articles: 20 },
       { key: "postgrad.med.ubc.ca", host: "postgrad.med.ubc.ca", articles: 5 },
       { key: "emresidency.med.ubc.ca", host: "emresidency.med.ubc.ca", articles: 2 },
+      { key: "go-global", host: "goglobal.ubc.ca", articles: 5 },
     ],
     hosts: [],
     hostExplanations: {},
@@ -133,6 +134,7 @@ describe("Vancouver coverage report", () => {
       "postdoctoral",
       "continuing",
       "residency",
+      "exchange",
     ]);
   });
 

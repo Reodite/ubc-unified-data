@@ -129,6 +129,7 @@ const LEVEL_SOURCES: Record<string, readonly string[]> = {
   postdoctoral: ["postdocs.ubc.ca"],
   continuing: ["extended-learning"],
   residency: ["postgrad.med.ubc.ca", "emresidency.med.ubc.ca"],
+  exchange: ["go-global"],
 };
 
 const CALENDAR_LEVELS = new Set(["undergraduate", "masters", "doctoral", "certificate"]);
