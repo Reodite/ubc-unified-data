@@ -50,16 +50,28 @@ jobs:
         run: npm run test:inventory
 
       - name: Validate hosts
-        run: npm run validate:hosts -- --require-categories
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run validate:hosts -- --require-categories --summary | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Validate prose
-        run: npm run validate:prose
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run validate:prose -- --summary | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Validate undergraduate data
-        run: npm run validate:undergrad
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run validate:undergrad -- --summary | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Validate coverage
-        run: npm run validate:coverage
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run validate:coverage -- --summary | tee -a "$GITHUB_STEP_SUMMARY"
 
       # Native tests are qualified separately; see docs/collecting.md#native-qualification.
       - name: Tests

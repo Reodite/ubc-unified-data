@@ -1,8 +1,10 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
+import { parseArgs } from "node:util";
 import { readChunkedArray } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
 import { stringifyCsv } from "../core/serialization.ts";
+import { proseSummary } from "../core/summary.ts";
 import { object, string, type Row } from "../documents/source.ts";
 import { ProseFetchError, publicUbcUrl } from "../prose/client.ts";
 import { markdownLinks } from "../prose/markdown.ts";
@@ -190,8 +192,23 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
 }
 
 if (import.meta.main) {
-  validateProseData(DATA_DIR, process.argv.slice(2))
-    .then((result) => console.log(JSON.stringify(result, null, 2)))
+  const { values, positionals } = parseArgs({
+    options: { summary: { type: "boolean", default: false } },
+    strict: true,
+    allowPositionals: true,
+  });
+  validateProseData(DATA_DIR, positionals)
+    .then(async (result) => {
+      if (!values.summary) {
+        console.log(JSON.stringify(result, null, 2));
+        return;
+      }
+      const manifest = await readProseManifest(DATA_DIR);
+      const titles = Object.fromEntries(
+        Object.entries(manifest.subcategories).map(([key, raw]) => [key, string(object(raw).title)]),
+      );
+      console.log(proseSummary(result, titles));
+    })
     .catch((error) => {
       console.error(error instanceof ProseFetchError ? error.message : error);
       process.exitCode = 1;

@@ -1,8 +1,10 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
+import { parseArgs } from "node:util";
 import { readChunkedRecord } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
 import { stringifyCsv } from "../core/serialization.ts";
+import { undergradSummary } from "../core/summary.ts";
 import { assertPublicFacts, PUBLIC_FIELDS, type PublicTable } from "../documents/public-facts.ts";
 import { object, type Row } from "../documents/source.ts";
 
@@ -177,8 +179,13 @@ export async function validateUndergradData(root = DATA_DIR, groups = UNDERGRAD_
 }
 
 if (import.meta.main) {
+  const { values } = parseArgs({
+    options: { summary: { type: "boolean", default: false } },
+    strict: true,
+    allowPositionals: false,
+  });
   validateUndergradData()
-    .then((result) => console.log(JSON.stringify(result, null, 2)))
+    .then((result) => console.log(values.summary ? undergradSummary(result) : JSON.stringify(result, null, 2)))
     .catch((error: unknown) => {
       console.error(error instanceof Error ? error.message : error);
       process.exitCode = 1;

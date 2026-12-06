@@ -234,6 +234,9 @@ npm run validate:undergrad
 npm run validate:coverage
 ```
 
+Add `--summary` to a validator to print a Markdown summary instead of JSON. GitHub
+CI appends that output to the workflow run summary.
+
 Validate citations, hashes, joins, export equality, counts/sizes, safe Markdown,
 body equality, inventory accounting and complete categorized host roots/article
 quality. Do not format data or canonical routing policies to satisfy style checks.
