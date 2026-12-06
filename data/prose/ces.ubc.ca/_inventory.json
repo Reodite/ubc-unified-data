@@ -1,0 +1,1547 @@
+[
+  {
+    "url": "https://ces.air.arts.ubc.ca/",
+    "discovered_by": [
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-04-08T22:31:26Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.air.arts.ubc.ca/share-your-research-news/",
+    "discovered_by": [
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-04-07T22:16:22Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.cms.arts.ubc.ca/about/opportunities/",
+    "discovered_by": [
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-06-20T21:43:58Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.cms.arts.ubc.ca/research/",
+    "discovered_by": [
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-06-23T23:16:47Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2026-03-18T23:51:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:13932",
+    "resolved_url": "https://ces.ubc.ca/"
+  },
+  {
+    "url": "https://ces.ubc.ca/2026-2/worldmaking-projects-and-the-infrastructural-nexus-an-interdisciplinary-exploration-by-mathias-albert-heidi-tworek-tobias-werron-eds/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-06-01T23:13:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16733",
+    "resolved_url": "https://ces.ubc.ca/2026-2/worldmaking-projects-and-the-infrastructural-nexus-an-interdisciplinary-exploration-by-mathias-albert-heidi-tworek-tobias-werron-eds/"
+  },
+  {
+    "url": "https://ces.ubc.ca/about-us/governance/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-08T18:27:21+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:13966",
+    "resolved_url": "https://ces.ubc.ca/about/"
+  },
+  {
+    "url": "https://ces.ubc.ca/about/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-08T19:12:33Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:13966",
+    "resolved_url": "https://ces.ubc.ca/about/"
+  },
+  {
+    "url": "https://ces.ubc.ca/about/contact-us/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:17:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:14049",
+    "resolved_url": "https://ces.ubc.ca/about/contact-us/"
+  },
+  {
+    "url": "https://ces.ubc.ca/about/donate/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:16:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:14047",
+    "resolved_url": "https://ces.ubc.ca/about/donate/"
+  },
+  {
+    "url": "https://ces.ubc.ca/alumni/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:39+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/about/alumni/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ces.ubc.ca/author/bradruss/",
+    "discovered_by": [
+      "https://ces.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2025-11-05T23:52:26+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/author/brownc23/",
+    "discovered_by": [
+      "https://ces.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-20T17:43:09+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/author/chuangca/",
+    "discovered_by": [
+      "https://ces.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2021-01-29T00:15:47+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/author/ewalla03/",
+    "discovered_by": [
+      "https://ces.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2024-10-02T17:24:37+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/awards/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:05+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/about/awards/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ces.ubc.ca/ces-newsletter-spring-2022/newsletter-spring-2025/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-08T18:13:07+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:14035",
+    "resolved_url": "https://ces.ubc.ca/news-events/newsletter/"
+  },
+  {
+    "url": "https://ces.ubc.ca/community/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:21+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: Repeated or excessive redirects: https://ces.ubc.ca/community/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://ces.ubc.ca/events",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2023-05-18T23:47:42+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/events/event",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:19:48Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/graduate-program/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:43:17+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/graduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-event/conferences/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-25T23:27:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15510",
+    "resolved_url": "https://ces.ubc.ca/ies-event/conferences/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-event/research-colloquium/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-25T21:37:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15487",
+    "resolved_url": "https://ces.ubc.ca/ies-event/research-colloquium/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-event/speaker-series/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-25T21:32:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15475",
+    "resolved_url": "https://ces.ubc.ca/ies-event/speaker-series/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-event/talks/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-25T23:24:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15494",
+    "resolved_url": "https://ces.ubc.ca/ies-event/talks/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-project/from-austerity-to-mutual-spending-the-frugal-four-and-the-fiscal-policy-regime-of-the-eu/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-16T18:22:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15467",
+    "resolved_url": "https://ces.ubc.ca/ies-project/from-austerity-to-mutual-spending-the-frugal-four-and-the-fiscal-policy-regime-of-the-eu/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-project/intergenerational-occupational-mobility-and-far-right-party-support-in-europe/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-30T22:28:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15471",
+    "resolved_url": "https://ces.ubc.ca/ies-project/intergenerational-occupational-mobility-and-far-right-party-support-in-europe/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-project/material-culture-between-italy-and-china-food-fashion-and-architecture/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-28T20:19:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15464",
+    "resolved_url": "https://ces.ubc.ca/ies-project/material-culture-between-italy-and-china-food-fashion-and-architecture/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-project/near-eu-the-europeanization-of-higher-education/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-05-02T18:58:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15452",
+    "resolved_url": "https://ces.ubc.ca/ies-project/near-eu-the-europeanization-of-higher-education/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-project/open-access-dostoevsky-scholarship/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-28T20:19:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15460",
+    "resolved_url": "https://ces.ubc.ca/ies-project/open-access-dostoevsky-scholarship/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-project/the-comparative-politics-of-immigration-policy-choice-in-germany-canada-switzerland-usa/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-30T22:31:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15594",
+    "resolved_url": "https://ces.ubc.ca/ies-project/the-comparative-politics-of-immigration-policy-choice-in-germany-canada-switzerland-usa/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-project/the-comparative-study-of-campaigns/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-05-02T18:58:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15462",
+    "resolved_url": "https://ces.ubc.ca/ies-project/the-comparative-study-of-campaigns/"
+  },
+  {
+    "url": "https://ces.ubc.ca/ies-project/the-ethics-of-immigrant-admission/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-04-28T20:19:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15448",
+    "resolved_url": "https://ces.ubc.ca/ies-project/the-ethics-of-immigrant-admission/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:19:26Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ces.ubc.ca/news/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news-events/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:20:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:13947",
+    "resolved_url": "https://ces.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news-events/newsletter/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-09-21T19:33:51Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:14035",
+    "resolved_url": "https://ces.ubc.ca/news-events/newsletter/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news-events/tobin-distinguished-lecture-series/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-04T00:04:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15642",
+    "resolved_url": "https://ces.ubc.ca/news-events/tobin-distinguished-lecture-series/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/2024-speaker-series-recordings-available-now/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-07-16T20:33:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15698",
+    "resolved_url": "https://ces.ubc.ca/news/2024-speaker-series-recordings-available-now/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/7-ces-affiliates-win-sshrc-research-funding/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-10-03T00:57:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16118",
+    "resolved_url": "https://ces.ubc.ca/news/7-ces-affiliates-win-sshrc-research-funding/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/apply-for-the-w2026-student-research-fellowship-copy/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-11-24T22:04:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16938",
+    "resolved_url": "https://ces.ubc.ca/news/apply-for-the-w2026-student-research-fellowship-copy/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/apply-for-the-w2026-student-research-fellowship/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-07T22:07:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16093",
+    "resolved_url": "https://ces.ubc.ca/news/apply-for-the-w2026-student-research-fellowship/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/call-for-applications-jmc-seed-grant-for-a-collaborative-project-on-east-west-critical-infrastructure-studies-2/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-07T22:07:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16283",
+    "resolved_url": "https://ces.ubc.ca/news/call-for-applications-jmc-seed-grant-for-a-collaborative-project-on-east-west-critical-infrastructure-studies-2/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/call-for-applications-jmc-seed-grant-for-a-collaborative-project-on-east-west-critical-infrastructure-studies-copy/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-05T21:50:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16280",
+    "resolved_url": "https://ces.ubc.ca/news/call-for-applications-jmc-seed-grant-for-a-collaborative-project-on-east-west-critical-infrastructure-studies-copy/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/ces-affiliate-dr-gaohang-zhang-publishes-two-monographs/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-10-03T02:17:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16108",
+    "resolved_url": "https://ces.ubc.ca/news/ces-affiliate-dr-gaohang-zhang-publishes-two-monographs/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/ces-co-sponsors-international-workshop-thinking-with-lauren-berlant/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-07-16T18:01:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15708",
+    "resolved_url": "https://ces.ubc.ca/news/ces-co-sponsors-international-workshop-thinking-with-lauren-berlant/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/ces-launches-new-podcast/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-05-04T18:31:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16764",
+    "resolved_url": "https://ces.ubc.ca/news/ces-launches-new-podcast/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/ces-spring-2026-speaker-series/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-01-09T00:45:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16445",
+    "resolved_url": "https://ces.ubc.ca/news/ces-spring-2026-speaker-series/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/ces-student-research-feature-selin-berktas/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-22T20:37:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16365",
+    "resolved_url": "https://ces.ubc.ca/news/ces-student-research-feature-selin-berktas/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/check-out-these-courses/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-08-19T23:47:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15929",
+    "resolved_url": "https://ces.ubc.ca/news/check-out-these-courses/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/katherine-bowers-and-heidi-tworek-awarded-gcrc-funding-for-new-sovereignty-in-a-fractious-age-research-excellence-cluster/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-10T20:14:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16720",
+    "resolved_url": "https://ces.ubc.ca/news/katherine-bowers-and-heidi-tworek-awarded-gcrc-funding-for-new-sovereignty-in-a-fractious-age-research-excellence-cluster/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/meet-the-w2025-ces-student-research-fellows/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-01-22T19:36:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16501",
+    "resolved_url": "https://ces.ubc.ca/news/meet-the-w2025-ces-student-research-fellows/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/mimi-khuc-mini-residency-2024/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-07-16T17:10:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15200",
+    "resolved_url": "https://ces.ubc.ca/news/mimi-khuc-mini-residency-2024/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/new-articles-by-ces-affiliates/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-07-16T17:06:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15885",
+    "resolved_url": "https://ces.ubc.ca/news/new-articles-by-ces-affiliates/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/past-ces-student-fellow-publishes/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-12T20:39:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15689",
+    "resolved_url": "https://ces.ubc.ca/news/past-ces-student-fellow-publishes/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-interview-byron-arthur-clark/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-12T20:35:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15700",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-byron-arthur-clark/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-interview-lance-pederson/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-12T20:35:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15704",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-lance-pederson/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-interview-nancy-ofori/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-07-16T17:08:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15875",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-nancy-ofori/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-interview-psyfun-mustary/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-12T20:35:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15694",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-psyfun-mustary/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-interview-ryan-sun/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-12T20:36:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15706",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-ryan-sun/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-interview-sarah-revilla-sanchez/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-07-07T20:26:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15687",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-sarah-revilla-sanchez/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-interview-selin-berktas/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-07-16T17:08:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15880",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-selin-berktas/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-interview-susanna-cassisa/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-12T20:35:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15692",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-susanna-cassisa/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-reflection-essay-alicia-barker-astrom/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-12T20:35:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15696",
+    "resolved_url": "https://ces.ubc.ca/news/project-reflection-essay-alicia-barker-astrom/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/project-reflection-essay-sriharsha-madireddy/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-12T20:35:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15702",
+    "resolved_url": "https://ces.ubc.ca/news/project-reflection-essay-sriharsha-madireddy/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/research-spotlight-alexander-fisher/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-04T01:00:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16347",
+    "resolved_url": "https://ces.ubc.ca/news/research-spotlight-alexander-fisher/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/research-spotlight-amini-and-kemple/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-26T00:54:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15784",
+    "resolved_url": "https://ces.ubc.ca/news/research-spotlight-amini-and-kemple/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/research-spotlight-disaster-governance-infrastructural-development-and-migration-between-nepal-and-europe/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-10-01T16:48:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16900",
+    "resolved_url": "https://ces.ubc.ca/news/research-spotlight-disaster-governance-infrastructural-development-and-migration-between-nepal-and-europe/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/research-spotlight-dr-bonnie-effros-2/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-10T21:45:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16399",
+    "resolved_url": "https://ces.ubc.ca/news/research-spotlight-dr-bonnie-effros-2/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/research-spotlight-dr-bonnie-effros/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-26T00:40:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15684",
+    "resolved_url": "https://ces.ubc.ca/news/research-spotlight-dr-bonnie-effros/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/research-spotlight-ibrahim-muradov/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-22T20:37:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16420",
+    "resolved_url": "https://ces.ubc.ca/news/research-spotlight-ibrahim-muradov/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/research-spotlight-michael-goddard/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-05T22:04:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16357",
+    "resolved_url": "https://ces.ubc.ca/news/research-spotlight-michael-goddard/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/research-spotlight-visual-storytelling-in-the-indigenous-north/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-05-22T17:04:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16783",
+    "resolved_url": "https://ces.ubc.ca/news/research-spotlight-visual-storytelling-in-the-indigenous-north/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/save-the-date-for-these-upcoming-ces-spring-2026-colloquia-events/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-03-11T22:16:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16515",
+    "resolved_url": "https://ces.ubc.ca/news/save-the-date-for-these-upcoming-ces-spring-2026-colloquia-events/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/student-research-fellowship/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-07T22:08:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15550",
+    "resolved_url": "https://ces.ubc.ca/news/student-research-fellowship/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/susan-m-hicks-award-for-graduate-research-on-eurasia/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-07T22:07:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16626",
+    "resolved_url": "https://ces.ubc.ca/news/susan-m-hicks-award-for-graduate-research-on-eurasia/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/ukraine-in-focus-dr-nataliia-ivchyk-the-bridge-over-the-chasm-of-oblivion/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-08-20T18:06:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16019",
+    "resolved_url": "https://ces.ubc.ca/news/ukraine-in-focus-dr-nataliia-ivchyk-the-bridge-over-the-chasm-of-oblivion/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/visiting-scholar-research-feature-dr-renata-faizova/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-05T22:17:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16561",
+    "resolved_url": "https://ces.ubc.ca/news/visiting-scholar-research-feature-dr-renata-faizova/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/welcome-our-new-ces-visiting-international-research-student-victoria/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-09-09T20:57:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16872",
+    "resolved_url": "https://ces.ubc.ca/news/welcome-our-new-ces-visiting-international-research-student-victoria/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/welcome-to-our-new-website/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-08-12T00:23:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15859",
+    "resolved_url": "https://ces.ubc.ca/news/welcome-to-our-new-website/"
+  },
+  {
+    "url": "https://ces.ubc.ca/opportunities/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-04-07T22:18:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16680",
+    "resolved_url": "https://ces.ubc.ca/opportunities/"
+  },
+  {
+    "url": "https://ces.ubc.ca/opportunities/apply-as-a-visiting-scholar/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-04-07T22:15:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16684",
+    "resolved_url": "https://ces.ubc.ca/opportunities/apply-as-a-visiting-scholar/"
+  },
+  {
+    "url": "https://ces.ubc.ca/opportunities/become-an-affiliate-member/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-04-07T22:14:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16686",
+    "resolved_url": "https://ces.ubc.ca/opportunities/become-an-affiliate-member/"
+  },
+  {
+    "url": "https://ces.ubc.ca/opportunities/study-in-europe/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-04-07T22:15:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16128",
+    "resolved_url": "https://ces.ubc.ca/opportunities/study-in-europe/"
+  },
+  {
+    "url": "https://ces.ubc.ca/people/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-07-10T18:12:21Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/people/faculty/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:42:38+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/people/staff/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-08T18:14:41+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ces.ubc.ca/podcast/disaster_governance_infrastructural_development_and_migration/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-07-09T23:51:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16773",
+    "resolved_url": "https://ces.ubc.ca/podcast/disaster_governance_infrastructural_development_and_migration/"
+  },
+  {
+    "url": "https://ces.ubc.ca/podcast/eurowhiteness_and_the_european_project/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-08-04T16:42:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16780",
+    "resolved_url": "https://ces.ubc.ca/podcast/eurowhiteness_and_the_european_project/"
+  },
+  {
+    "url": "https://ces.ubc.ca/podcast/football_star_on_the_rugby_field/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-07-13T19:29:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16756",
+    "resolved_url": "https://ces.ubc.ca/podcast/football_star_on_the_rugby_field/"
+  },
+  {
+    "url": "https://ces.ubc.ca/podcast/green_colonialism_and_sami_activism/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-07-09T23:47:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16777",
+    "resolved_url": "https://ces.ubc.ca/podcast/green_colonialism_and_sami_activism/"
+  },
+  {
+    "url": "https://ces.ubc.ca/podcast/infrastructure_and_the_not-quite-west/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-07-09T23:50:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16715",
+    "resolved_url": "https://ces.ubc.ca/podcast/infrastructure_and_the_not-quite-west/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/%d1%81%d0%b5%d0%ba%d1%81-%d0%bb%d1%8e%d0%b1%d0%be%d0%b2%d1%8c-%d0%b8-%d0%bc%d0%b8%d0%b3%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%bf%d0%be%d1%81%d1%82%d1%81%d0%be%d1%86%d0%b8%d0%b0%d0%bb%d0%b8%d0%b7%d0%bc/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-30T19:15:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16932",
+    "resolved_url": "https://ces.ubc.ca/publication/%d1%81%d0%b5%d0%ba%d1%81-%d0%bb%d1%8e%d0%b1%d0%be%d0%b2%d1%8c-%d0%b8-%d0%bc%d0%b8%d0%b3%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%bf%d0%be%d1%81%d1%82%d1%81%d0%be%d1%86%d0%b8%d0%b0%d0%bb%d0%b8%d0%b7%d0%bc/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/anders-als-die-andern-by-dr-ervin-malakaj-copy/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:33:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15803",
+    "resolved_url": "https://ces.ubc.ca/publication/anders-als-die-andern-by-dr-ervin-malakaj-copy/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/anders-als-die-andern-by-dr-ervin-malakaj/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:32:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15262",
+    "resolved_url": "https://ces.ubc.ca/publication/anders-als-die-andern-by-dr-ervin-malakaj/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/bilingual-legacies-father-figures-in-self-writing-from-barcelona-by-dr-anna-casas-aguilar/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:31:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15259",
+    "resolved_url": "https://ces.ubc.ca/publication/bilingual-legacies-father-figures-in-self-writing-from-barcelona-by-dr-anna-casas-aguilar/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/cartografias-in-justas-representaciones-culturales-del-espacio-urbano-y-rural-en-la-espana-contemporanea-ed-by-dr-monica-lopez-lerma/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:31:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15256",
+    "resolved_url": "https://ces.ubc.ca/publication/cartografias-in-justas-representaciones-culturales-del-espacio-urbano-y-rural-en-la-espana-contemporanea-ed-by-dr-monica-lopez-lerma/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/cosmopolitan-and-vernacular-in-the-world-of-wen-reading-sheldon-pollock-from-the-sinographic-cosmopolis-ed-by-dr-ross-king/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:30:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15253",
+    "resolved_url": "https://ces.ubc.ca/publication/cosmopolitan-and-vernacular-in-the-world-of-wen-reading-sheldon-pollock-from-the-sinographic-cosmopolis-ed-by-dr-ross-king/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/culture-work-folklore-for-the-public-good-ed-by-dr-tim-frandy-and-dr-b-marcus-cederstrom/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:29:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15250",
+    "resolved_url": "https://ces.ubc.ca/publication/culture-work-folklore-for-the-public-good-ed-by-dr-tim-frandy-and-dr-b-marcus-cederstrom/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/fashion-communications-between-italy-and-china-by-dr-gaoheng-zhang/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-09T17:41:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16158",
+    "resolved_url": "https://ces.ubc.ca/publication/fashion-communications-between-italy-and-china-by-dr-gaoheng-zhang/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/grounds-for-exclusion-race-health-and-disability-in-argentine-immigration-policy-1876-1932-by-benjamin-bryce/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-30T19:00:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16929",
+    "resolved_url": "https://ces.ubc.ca/publication/grounds-for-exclusion-race-health-and-disability-in-argentine-immigration-policy-1876-1932-by-benjamin-bryce/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/italian-dumplings-and-chinese-pizzas-transcultural-food-mobilities-by-dr-gaoheng-zhang/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-09T21:37:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16150",
+    "resolved_url": "https://ces.ubc.ca/publication/italian-dumplings-and-chinese-pizzas-transcultural-food-mobilities-by-dr-gaoheng-zhang/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/marxs-wager-das-kapital-and-classical-sociology-by-dr-thomas-kemple/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:29:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15246",
+    "resolved_url": "https://ces.ubc.ca/publication/marxs-wager-das-kapital-and-classical-sociology-by-dr-thomas-kemple/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/navigating-from-the-white-anthropocene-to-the-black-chthulucene-by-dr-william-brown/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:28:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15242",
+    "resolved_url": "https://ces.ubc.ca/publication/navigating-from-the-white-anthropocene-to-the-black-chthulucene-by-dr-william-brown/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/preparing-teachers-to-work-with-multilingual-learners-by-meike-wernicke-et-al/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:27:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15236",
+    "resolved_url": "https://ces.ubc.ca/publication/preparing-teachers-to-work-with-multilingual-learners-by-meike-wernicke-et-al/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/presents-and-futures-of-catalan-studies-a-north-american-perspective-ed-by-dr-anna-casas-aguilar-et-al/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:27:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15233",
+    "resolved_url": "https://ces.ubc.ca/publication/presents-and-futures-of-catalan-studies-a-north-american-perspective-ed-by-dr-anna-casas-aguilar-et-al/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/sovereignty-in-german-history-ed-by-dr-rudiger-graf-and-dr-heidi-tworek/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:26:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15226",
+    "resolved_url": "https://ces.ubc.ca/publication/sovereignty-in-german-history-ed-by-dr-rudiger-graf-and-dr-heidi-tworek/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/subject-object-and-beyond-women-in-early-modern-france-essays-in-honour-of-colette-h-winn-ed-by-dr-nancy-frelick-and-dr-edith-benkov/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:25:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15222",
+    "resolved_url": "https://ces.ubc.ca/publication/subject-object-and-beyond-women-in-early-modern-france-essays-in-honour-of-colette-h-winn-ed-by-dr-nancy-frelick-and-dr-edith-benkov/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/sungkyun-journal-of-east-asian-studies-232-ed-by-dr-ross-king/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:25:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15219",
+    "resolved_url": "https://ces.ubc.ca/publication/sungkyun-journal-of-east-asian-studies-232-ed-by-dr-ross-king/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/the-crimean-war-and-cultural-memory-the-war-france-won-and-forgot-by-dr-sima-godfrey/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:24:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15215",
+    "resolved_url": "https://ces.ubc.ca/publication/the-crimean-war-and-cultural-memory-the-war-france-won-and-forgot-by-dr-sima-godfrey/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/the-interwar-world-ed-by-dr-andrew-denning-and-dr-heidi-j-s-tworek/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:24:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15212",
+    "resolved_url": "https://ces.ubc.ca/publication/the-interwar-world-ed-by-dr-andrew-denning-and-dr-heidi-j-s-tworek/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/writing-fear-russian-realism-and-the-gothic-by-dr-katherine-bowers/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-14T20:21:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15206",
+    "resolved_url": "https://ces.ubc.ca/publication/writing-fear-russian-realism-and-the-gothic-by-dr-katherine-bowers/"
+  },
+  {
+    "url": "https://ces.ubc.ca/publication/year/2025/the-oxford-handbook-of-global-realisms-by-katherine-bowers-and-margarita-vaysman/",
+    "discovered_by": [
+      "https://ces.ubc.ca/post-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-15T20:31:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16195",
+    "resolved_url": "https://ces.ubc.ca/publication/year/2025/the-oxford-handbook-of-global-realisms-by-katherine-bowers-and-margarita-vaysman/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research-resources/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:55+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:13964",
+    "resolved_url": "https://ces.ubc.ca/research/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-01T21:21:34Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:13964",
+    "resolved_url": "https://ces.ubc.ca/research/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/affiliate-bookshelf/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-08T18:44:07+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:14033",
+    "resolved_url": "https://ces.ubc.ca/research/publications/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/affiliate-news/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-08T18:44:30+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ces.ubc.ca/news/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/past-projects/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:27:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15164",
+    "resolved_url": "https://ces.ubc.ca/research/past-projects/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/past-projects/institute-for-european-studies/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:27:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15634",
+    "resolved_url": "https://ces.ubc.ca/research/past-projects/institute-for-european-studies/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/podcast/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-01T21:20:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16645",
+    "resolved_url": "https://ces.ubc.ca/research/podcast/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/projects/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-14T17:57:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:14031",
+    "resolved_url": "https://ces.ubc.ca/research/projects/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/projects/eurasia-research-cluster/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-02T23:25:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15162",
+    "resolved_url": "https://ces.ubc.ca/research/projects/eurasia-research-cluster/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/projects/jean-monnet-center-for-excellence-in-critical-infrastructure-studies/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-03-02T19:21:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15160",
+    "resolved_url": "https://ces.ubc.ca/research/projects/jean-monnet-center-for-excellence-in-critical-infrastructure-studies/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/projects/student-fellow-projects/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-11-12T20:40:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:15748",
+    "resolved_url": "https://ces.ubc.ca/research/projects/student-fellow-projects/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/publications/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-10T22:22:04Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:14033",
+    "resolved_url": "https://ces.ubc.ca/research/publications/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/research-clusters-and-projects/jean-monnet-center-of-excellence-in-critical-infrastructure-studies/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-08T18:10:21+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:15160",
+    "resolved_url": "https://ces.ubc.ca/research/projects/jean-monnet-center-for-excellence-in-critical-infrastructure-studies/"
+  },
+  {
+    "url": "https://ces.ubc.ca/research/the-robert-d-tobin-distinguished-lecture-in-queer-and-trans-german-studies/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-08T18:11:04+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:15642",
+    "resolved_url": "https://ces.ubc.ca/news-events/tobin-distinguished-lecture-series/"
+  },
+  {
+    "url": "https://ces.ubc.ca/staff-group/ces-staff/",
+    "discovered_by": [
+      "https://ces.ubc.ca/staff-group-sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-10T18:37:14+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ces.ubc.ca/staff-group/ces-staff/"
+  },
+  {
+    "url": "https://ces.ubc.ca/test-page-unposted/",
+    "discovered_by": [
+      "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-06-23T20:27:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:16804",
+    "resolved_url": "https://ces.ubc.ca/test-page-unposted/"
+  },
+  {
+    "url": "https://ces.ubc.ca/undergraduate-program/",
+    "discovered_by": [
+      "https://ces.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:44:02+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/undergraduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://democracy.ubc.ca/policy-report/democratic-health-communications-during-covid-19-a-rapid-response/",
+    "discovered_by": [
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-05-02T18:58:19Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://ubc-csm.symplicity.com/students/app/jobs/detail/4f76ef87838ccc4802326fbd6ae68b6c",
+    "discovered_by": [
+      "https://ces.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-09-17T21:00:47Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/news/beyond-east-and-west-ubc-launches-new-center-for-critical-infrastructure-studies/",
+    "discovered_by": [
+      "https://ces.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-08-27T21:59:29Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  }
+]

@@ -1,0 +1,1 @@
+Reenvisioning space, mobilities and public engagement with young adult literature\. *English Teaching: Practice &amp; Critique, 20* \(1\), 64\-77\. [https://www\.emerald\.com/insight/content/doi/10\.1108/ETPC\-06\-2020\-0055/full/html](https://www.emerald.com/insight/content/doi/10.1108/ETPC-06-2020-0055/full/html)

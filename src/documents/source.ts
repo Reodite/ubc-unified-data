@@ -114,17 +114,3 @@ export function records(value: unknown, source: string): Row[] {
   }
   return value as Row[];
 }
-
-export const DOCUMENT_COLUMNS = {
-  id: "Stable source-prefixed upstream identifier; use as the ingestion/upsert key",
-  source_url: "Canonical official UBC page to cite; not an API or a mirrored copy",
-  api_url: "Public record endpoint, when the source exposes one",
-  content_text: "Derived plain text in reading order for search and retrieval",
-  content_html: "Source content fragment, with scripts/forms/embeds removed; not safe to render as trusted HTML",
-  content_sha256: "SHA-256 of title plus content_html, excluding retrieval timestamps",
-  source_modified_at: "Publisher modification timestamp, or null when unavailable; not the collection time",
-  retrieved_at: "UTC time this snapshot was collected",
-  campus: "vancouver, okanagan, or null for university-wide/unlabelled content",
-  tables: "Source table headers and rows as text; currency, eligibility and date qualifiers remain unparsed",
-  links: "Deduplicated public HTTP(S) links resolved against source_url; linked files are not downloaded",
-};

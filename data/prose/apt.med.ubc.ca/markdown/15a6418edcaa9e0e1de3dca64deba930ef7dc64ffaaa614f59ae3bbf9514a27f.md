@@ -1,0 +1,3 @@
+We are very pleased to announce that Dr\. John \(Kip\) Kramer will be officially joining the Department of Anesthesiology, Pharmacology &amp; Therapeutics on September 1, 2020 as an Assistant Professor \(tenure track\)\. We are already discussing teaching contributions, establishing some non\-lab space at Med C, and will be inviting Dr\. Kramer to sit on one of our governance committees\.
+
+Welcome Kip\!

@@ -1,0 +1,3 @@
+[Read More](https://educ.ubc.ca/raising-nisgaa-language-cultural-sovereignty-and-land-based-education-with-traditional-carving-knowledge/?login)
+
+[https://educ\.ubc\.ca/raising\-nisgaa\-language\-cultural\-sovereignty\-and\-land\-based\-education\-with\-traditional\-carving\-knowledge/?login](https://educ.ubc.ca/raising-nisgaa-language-cultural-sovereignty-and-land-based-education-with-traditional-carving-knowledge/?login)[Image](https://edst-educ.sites.olt.ubc.ca/files/2021/12/RNL_featured.jpg)

@@ -1,0 +1,3 @@
+# [https://nitep\-educ\.sites\.olt\.ubc\.ca/files/2015/11/NITEP\-40th\-032\.jpg](https://nitep-educ.sites.olt.ubc.ca/files/2015/11/NITEP-40th-032.jpg)[NITEP 40th 032](https://nitep-educ.sites.olt.ubc.ca/files/2015/11/NITEP-40th-032-360x240.jpg)We value **wellbeing**\.
+
+#### The Mental Health and Wellness Program is here to support you\. NITEP Wellness Peers and the Wellness Liaison are trained to offer relevant and culturally appropriate support to help NITEP students live well and achieve success\.

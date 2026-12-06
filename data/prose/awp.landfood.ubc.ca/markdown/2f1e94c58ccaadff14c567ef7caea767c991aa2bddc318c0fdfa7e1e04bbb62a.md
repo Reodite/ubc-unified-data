@@ -1,0 +1,3 @@
+The 2017 UBC Animal Welfare Conference \(AWC\) aims to provide students and members of the public with a comprehensive introduction to current animal welfare issues surrounding animals within our food industry\. Conference topics are presented by experts representing academic, policy, industry, and consumer perspective\.
+
+To view recordings of each of the four speakers, [click here](https://www.youtube.com/playlist?list=PLZVvSPcgZbtn2tT2rO9Tlh9itOuPfJFYo)\.

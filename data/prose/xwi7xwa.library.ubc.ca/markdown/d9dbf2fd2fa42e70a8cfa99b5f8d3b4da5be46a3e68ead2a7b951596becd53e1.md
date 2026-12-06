@@ -1,0 +1,7 @@
+[Image](https://xwi7xwa-library-10nov2016.sites.olt.ubc.ca/files/2017/11/IMG_1377-300x225.jpg)You probably know that November 11\[th\] is Remembrance Day\. Xwi7xwa Library will be closed on Monday November 13\[th\] to commemorate this and to honour members of the armed forces who died in the line of duty\.
+
+November 8\[th\] is not a federal holiday and but the date is still important\. This is Aboriginal Veterans Day, a date set aside to mark the thousand of Indigenous, Metis and Inuit people who fought and died for this land\. Indigenous voices are too easily lost amidst the poppies and parades, yet one Veterans group estimates that 12,000 Indigenous people served in the First and Second World Wars and the Korean War\.[\[1\]](https://xwi7xwa.library.ubc.ca/2017/11/07/lest-we-forget/#_ftn1)
+
+We’re proud to hold some of these stories in our collection and to be able to highlight them this week\.  Please visit Xwi7xwa Library to discover further titles and find out more\.
+
+[\[1\] ‘*Indigenous Veterans’\.*](http://www.veterans.gc.ca/eng/remembrance/those-who-served/indigenous-veterans) [*Veteran Affairs Canada\.*](http://www.veterans.gc.ca/eng/remembrance/those-who-served/indigenous-veterans) [Retrieved from http://www\.veterans\.gc\.ca/eng/remembrance/those\-who\-served/indigenous\-veterans](http://www.veterans.gc.ca/eng/remembrance/those-who-served/indigenous-veterans)

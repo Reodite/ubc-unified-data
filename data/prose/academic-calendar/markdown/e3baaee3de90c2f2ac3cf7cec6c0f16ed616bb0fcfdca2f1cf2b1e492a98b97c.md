@@ -18,7 +18,7 @@
 16.  [Journalism, Writing, and Media](https://vancouver.calendar.ubc.ca/node/15171)
 17.  [Kinesiology](https://vancouver.calendar.ubc.ca/node/15153)
 18.  [Land and Food Systems](https://vancouver.calendar.ubc.ca/node/14406)
-19.  [Peter A\. Allard School of Law](https://vancouver.calendar.ubc.ca/node/15179)
+19.  [Law](https://vancouver.calendar.ubc.ca/node/15179)
 20.  [Medicine](https://vancouver.calendar.ubc.ca/node/15216)
 21.  [Music](https://vancouver.calendar.ubc.ca/node/15290)
 22.  [Nursing](https://vancouver.calendar.ubc.ca/node/15314)

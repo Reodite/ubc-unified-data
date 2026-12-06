@@ -1,0 +1,49 @@
+{
+  "source": "journalism",
+  "status": "complete_with_unavailable",
+  "mode": "auto",
+  "format": "markdown",
+  "inventory_urls": 1033,
+  "articles": 97,
+  "dispositions": {
+    "collected": 97,
+    "excluded": 916,
+    "unavailable": 5,
+    "failed": 0,
+    "duplicate": 15,
+    "no_prose": 0
+  },
+  "discovery_errors": [],
+  "discovery_notes": [
+    "Inventory: https://jwam.ubc.ca/sitemap.xml",
+    "Inventory: https://jwam.ubc.ca/wp-sitemap.xml",
+    "Inventory: https://jwam.ubc.ca/post-sitemap.xml",
+    "Inventory: https://jwam.ubc.ca/page-sitemap.xml",
+    "Inventory: https://jwam.ubc.ca/redirect_rule-sitemap.xml",
+    "Inventory: https://jwam.ubc.ca/section-sitemap.xml",
+    "Inventory: https://jwam.ubc.ca/news-sitemap.xml",
+    "Inventory: https://jwam.ubc.ca/research-area-sitemap.xml",
+    "Inventory: https://jwam.ubc.ca/author-sitemap.xml",
+    "https://jwam.ubc.ca/wp-json/wp/v2/posts: 137 advertised records, 137 identified, 0 unexposed placeholders.",
+    "https://jwam.ubc.ca/wp-json/wp/v2/pages: 68 advertised records, 68 identified, 0 unexposed placeholders.",
+    "https://jwam.ubc.ca/wp-json/wp/v2/news: 719 advertised records, 719 identified, 0 unexposed placeholders.",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/news?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/news?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/news?per_page=100&page=3&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/news?per_page=100&page=4&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/news?per_page=100&page=5&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/news?per_page=100&page=6&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/news?per_page=100&page=7&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://jwam.ubc.ca/wp-json/wp/v2/news?per_page=100&page=8&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Optional discovery endpoint unavailable: HTTP 404: https://jwam.ubc.ca/jsonapi"
+  ],
+  "definitions": {
+    "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
+    "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
+    "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
+  }
+}

@@ -1,0 +1,7 @@
+**[Image](https://anth.ubc.ca/wp-content/uploads/sites/30/2021/05/postdocs-4-e1621037584170-1024x437.jpg)**
+
+**Gregory Gan** \(PhD 2019\) was awarded a SSHRC postdoctoral fellowship for his project “Picturing Postsocialism: A Visual Anthropology Study on the Affective Dimensions of “Renovation” of Five\-Storey Panel Homes in Moscow and Berlin\.” The postdoc will be held with CRC 1171 Affective Societies: Dynamics of Social Coexistence in Mobile Worlds at Freie Universität Berlin, supervised by Univ\. Prof\. Dr\. Birgitt Röttger\-Rössler, and during his time in Berlin Greg will also be affiliated with the Centre for Anthropological Research on Museums and Heritage at Humboldt\-Universität\.
+
+**Anastasia Rogova** \(PhD 2020\) has received a post\-doctoral fellowship from the University of Houston, Department of Psychological, Health, &amp; Learning Sciences\. She will be working at Social Determinants / Health Disparities Lab on a variety of research projects focusing on social determinants of health behavior and health disparities among minority and underserved populations\.
+
+**Dada Docot** \(PhD 2018\) was awarded a postdoctoral research fellowship at [Tokyo College, the University of Tokyo](https://www.tc.u-tokyo.ac.jp/en/), which will allow her to focus on her first book project on migration and intimacy in the hometown while on academic leave as an Assistant Professor of anthropology at Purdue University*\.*

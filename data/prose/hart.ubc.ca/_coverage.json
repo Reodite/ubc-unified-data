@@ -1,0 +1,49 @@
+{
+  "source": "hart.ubc.ca",
+  "status": "complete",
+  "mode": "auto",
+  "format": "markdown",
+  "inventory_urls": 163,
+  "articles": 147,
+  "dispositions": {
+    "collected": 147,
+    "excluded": 1,
+    "unavailable": 0,
+    "failed": 0,
+    "duplicate": 1,
+    "no_prose": 14
+  },
+  "discovery_errors": [],
+  "discovery_notes": [
+    "Inventory: https://hart.ubc.ca/sitemap_index.xml",
+    "Inventory: https://hart.ubc.ca/post-sitemap.xml",
+    "Inventory: https://hart.ubc.ca/page-sitemap.xml",
+    "Inventory: https://hart.ubc.ca/our-resources-sitemap.xml",
+    "Inventory: https://hart.ubc.ca/our-events-sitemap.xml",
+    "Inventory: https://hart.ubc.ca/our-publications-sitemap.xml",
+    "Inventory: https://hart.ubc.ca/foundry_comp_block-sitemap.xml",
+    "https://hart.ubc.ca/wp-json/wp/v2/posts: 35 advertised records, 35 identified, 0 unexposed placeholders.",
+    "https://hart.ubc.ca/wp-json/wp/v2/pages: 35 advertised records, 35 identified, 0 unexposed placeholders.",
+    "https://hart.ubc.ca/wp-json/wp/v2/blockmeister_pattern: 2 advertised records, 2 identified, 0 unexposed placeholders.",
+    "https://hart.ubc.ca/wp-json/wp/v2/our-resources: 33 advertised records, 33 identified, 0 unexposed placeholders.",
+    "https://hart.ubc.ca/wp-json/wp/v2/our-events: 22 advertised records, 22 identified, 0 unexposed placeholders.",
+    "https://hart.ubc.ca/wp-json/wp/v2/our-publications: 3 advertised records, 3 identified, 0 unexposed placeholders.",
+    "https://hart.ubc.ca/wp-json/wp/v2/foundry_comp_block: 33 advertised records, 33 identified, 0 unexposed placeholders.",
+    "https://hart.ubc.ca/wp-json/wp/v2/dlm_download: 0 advertised records, 0 identified, 0 unexposed placeholders.",
+    "Inventory: https://hart.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://hart.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://hart.ubc.ca/wp-json/wp/v2/blockmeister_pattern?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://hart.ubc.ca/wp-json/wp/v2/our-resources?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://hart.ubc.ca/wp-json/wp/v2/our-events?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://hart.ubc.ca/wp-json/wp/v2/our-publications?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://hart.ubc.ca/wp-json/wp/v2/foundry_comp_block?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://hart.ubc.ca/wp-json/wp/v2/dlm_download?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Optional discovery endpoint unavailable: HTTP 404: https://hart.ubc.ca/jsonapi"
+  ],
+  "definitions": {
+    "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
+    "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
+    "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
+  }
+}

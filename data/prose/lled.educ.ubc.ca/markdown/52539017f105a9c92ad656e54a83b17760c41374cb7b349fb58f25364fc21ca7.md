@@ -1,0 +1,1 @@
+Studying up, down, or across?: Selecting who to research\. Studying up, down, or across?: Selecting who to research\. In McKinley, J\., &amp; Rose, H\. \(Eds\.\), *Doing research in applied linguistics: Realities, dilemmas, and solutions* \(pp\. 17\-26\)\. Abingdon, UK: Routledge\.

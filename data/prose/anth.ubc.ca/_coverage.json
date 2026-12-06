@@ -1,0 +1,48 @@
+{
+  "source": "anth.ubc.ca",
+  "status": "complete_with_unavailable",
+  "mode": "auto",
+  "format": "markdown",
+  "inventory_urls": 722,
+  "articles": 558,
+  "dispositions": {
+    "collected": 558,
+    "excluded": 120,
+    "unavailable": 1,
+    "failed": 0,
+    "duplicate": 15,
+    "no_prose": 28
+  },
+  "discovery_errors": [],
+  "discovery_notes": [
+    "Inventory: https://anth.ubc.ca/sitemap.xml",
+    "Inventory: https://anth.ubc.ca/wp-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/post-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/page-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/redirect_rule-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/section-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/news-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/profile_type-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/research-area-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/research-stream-sitemap.xml",
+    "Inventory: https://anth.ubc.ca/author-sitemap.xml",
+    "https://anth.ubc.ca/wp-json/wp/v2/posts: 84 advertised records, 84 identified, 0 unexposed placeholders.",
+    "https://anth.ubc.ca/wp-json/wp/v2/pages: 63 advertised records, 63 identified, 0 unexposed placeholders.",
+    "https://anth.ubc.ca/wp-json/wp/v2/news: 534 advertised records, 534 identified, 0 unexposed placeholders.",
+    "Inventory: https://anth.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://anth.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://anth.ubc.ca/wp-json/wp/v2/news?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://anth.ubc.ca/wp-json/wp/v2/news?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://anth.ubc.ca/wp-json/wp/v2/news?per_page=100&page=3&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://anth.ubc.ca/wp-json/wp/v2/news?per_page=100&page=4&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://anth.ubc.ca/wp-json/wp/v2/news?per_page=100&page=5&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://anth.ubc.ca/wp-json/wp/v2/news?per_page=100&page=6&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Optional discovery endpoint unavailable: HTTP 404: https://anth.ubc.ca/jsonapi"
+  ],
+  "definitions": {
+    "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
+    "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
+    "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
+  }
+}

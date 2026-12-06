@@ -1,0 +1,3 @@
+UBC Library is required by law to follow the terms and conditions set forth in the licenses we negotiate with Publishers and Vendors\. Most licenses allow walk\-in access on campus\.
+
+Licenses usually state that only current students, staff, and faculty are permitted to have remote access to electronic resources from off campus\. To use licensed resources from off campus, you must use OpenAthens\. See [Connect to Library Resources](https://services.library.ubc.ca/electronic-access/connect/) for further information\. Where possible, UBC Library does negotiate access for Alumni and you can find [those resources listed here](https://guides.library.ubc.ca/alumniresources)\.

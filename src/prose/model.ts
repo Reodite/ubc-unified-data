@@ -5,16 +5,26 @@ import { toSafeMarkdown } from "./markdown.ts";
 import type { ProseAudience } from "./scope.ts";
 import { secureUbcLink } from "./urls.ts";
 
+export const PROSE_CAMPUSES = ["vancouver", "okanagan"] as const;
+
+export type ProseCampus = (typeof PROSE_CAMPUSES)[number] | null;
+
 export interface ProseSource {
   key: string;
   title: string;
   host: string;
-  campus: "vancouver" | null;
-  /** "auto" exhausts every discovery strategy, so a host needs no declared strategy. */
-  strategy: "wordpress" | "drupal" | "sitemap" | "mirror" | "auto";
+  campus: ProseCampus;
+  /** "auto" exhausts every discovery strategy; "links" crawls only the declared roots. */
+  strategy: "wordpress" | "drupal" | "sitemap" | "links" | "mirror" | "auto";
   /** Defaults to undergraduate_and_shared for curated student sources. */
   audience?: ProseAudience;
   roots?: string[];
+  /** Follow in-page links beyond discovered inventories; defaults to true. */
+  followLinks?: boolean;
+  /** Declared host no longer serves its own prose; the note names where its content lives instead. */
+  retired?: string;
+  /** Exact paths whose nonzero page query survives a canonical that omits it. */
+  preservePage?: readonly string[];
   wordpressTypes?: string[];
   drupalTypes?: string[];
   sitemaps?: string[];
@@ -47,7 +57,7 @@ export interface ProseArticle extends Record<string, unknown> {
   title: string;
   content_markdown: string;
   content_sha256: string;
-  campus: "vancouver" | null;
+  campus: ProseCampus;
   audience: ProseAudience;
   source_modified_at: string | null;
   retrieved_at: string;
@@ -110,7 +120,9 @@ export function makeArticle(source: ProseSource, input: ArticleInput): ProseArti
   if (!Number.isFinite(Date.parse(input.retrievedAt))) throw new Error(`Invalid retrieval time: ${sourceUrl}`);
   const converted = toSafeMarkdown(input.html, sourceUrl);
   if (!converted.markdown.trim()) return null;
-  const identity = input.upstreamId ?? createHash("sha256").update(urlKey(sourceUrl)).digest("hex").slice(0, 24);
+  const baseIdentity = input.upstreamId ?? createHash("sha256").update(urlKey(sourceUrl)).digest("hex").slice(0, 24);
+  const listingPage = new URL(sourceUrl).searchParams.get("page");
+  const identity = listingPage && listingPage !== "0" ? `${baseIdentity}-page-${listingPage}` : baseIdentity;
   return {
     id: `prose:${source.key}:${identity}`,
     category: "prose",

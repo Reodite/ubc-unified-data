@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { articleLinks, extractArticle, needsRenderedHtml } from "./html.ts";
 import { makeArticle } from "./model.ts";
-import { publicProseScope } from "./scope.ts";
+import { pathSectionScope, publicProseScope } from "./scope.ts";
 import { LIVE_PROSE_SOURCES } from "./sources.ts";
 
 const source = LIVE_PROSE_SOURCES.find((item) => item.key === "science-coop")!;
@@ -28,6 +28,17 @@ describe("whole article extraction", () => {
     expect(article.content_markdown).toContain("Retain this additional requirement");
     expect(article.content_markdown).toContain("During your work term");
     expect(article.content_markdown).not.toMatch(/Global chrome|Site menu|Global legal footer/);
+  });
+
+  it("uses the article heading rather than a hidden search heading ahead of it", () => {
+    const input = extractArticle(
+      response(
+        `<html><head><title>Walking tour | Belkin</title></head><body><div class="collections-search"><h1>Search Results</h1></div><main><h1>Walking tour</h1><p>House posts guide.</p></main></body></html>`,
+      ),
+      source,
+    );
+    expect(input.title).toBe("Walking tour");
+    expect(makeArticle(source, input)!.content_markdown).toContain("House posts guide");
   });
 
   it("preserves supporting fields and every collapsed FAQ answer", () => {
@@ -61,6 +72,40 @@ describe("whole article extraction", () => {
     );
     expect(input.html).toContain("Registration exceptions");
     expect(input.html).toContain("Fee qualifications");
+  });
+
+  it("uses the document title when the heading contains only an image", () => {
+    const input = extractArticle(
+      response(
+        '<title>About the retreat | Loon Lake</title><main><h1><img src="/logo.png" alt="Loon Lake"></h1><p>Retreat guidance.</p></main>',
+      ),
+      source,
+    );
+    expect(input.title).toBe("About the retreat");
+    expect(input.warnings).toEqual([]);
+  });
+
+  it("uses a Drupal region content container when the page has no article element", () => {
+    const input = extractArticle(
+      response(
+        '<title>Admissions | UBC Chemistry</title><div class="region-content"><div class="panel-pane"><p>Admission requirements apply.</p></div></div>',
+      ),
+      source,
+    );
+    expect(input.html).toContain("Admission requirements apply");
+    expect(input.title).toBe("Admissions");
+  });
+
+  it("derives a title when the page has prose but no heading", () => {
+    const input = extractArticle(
+      {
+        ...response("<title></title><main><h1></h1><p>Planted hedgerows reduce wind erosion.</p></main>"),
+        url: "https://sciencecoop.ubc.ca/projects/planted-hedgerow1",
+      },
+      source,
+    );
+    expect(input.title).toBe("planted hedgerow1");
+    expect(input.warnings).toContain("Title derived from the source URL; the page exposes no usable title.");
   });
 
   it("rejects access interstitials and soft error pages", () => {
@@ -113,6 +158,39 @@ describe("whole article extraction", () => {
     expect(article.content_markdown).toContain("Keep every condition");
   });
 
+  it("keeps listing pagination only when the source opts in", () => {
+    const html = (page: number) =>
+      `<title>Programs</title><link rel="canonical" href="https://grad.ubc.ca/programs"><div class="region-content"><h1>Programs</h1><p>Listing ${page}.</p></div>`;
+    const paged = { ...source, preservePage: ["/programs"] };
+    const first = extractArticle(
+      {
+        ...response(html(1)),
+        url: "https://grad.ubc.ca/programs?page=1",
+        requested_url: "https://grad.ubc.ca/programs?page=1",
+      },
+      paged,
+    );
+    expect(first.url).toBe("https://grad.ubc.ca/programs?page=1");
+    const zero = extractArticle(
+      {
+        ...response(html(0)),
+        url: "https://grad.ubc.ca/programs?page=0",
+        requested_url: "https://grad.ubc.ca/programs?page=0",
+      },
+      paged,
+    );
+    expect(zero.url).toBe("https://grad.ubc.ca/programs");
+    const plain = extractArticle(
+      {
+        ...response(html(1)),
+        url: "https://grad.ubc.ca/programs?page=1",
+        requested_url: "https://grad.ubc.ca/programs?page=1",
+      },
+      source,
+    );
+    expect(plain.url).toBe("https://grad.ubc.ca/programs");
+  });
+
   it("recognizes empty and unrendered shortcode bodies", () => {
     expect(needsRenderedHtml("")).toBe(true);
     expect(needsRenderedHtml("[vc_row][vc_column_text]Instructions[/vc_column_text][/vc_row]")).toBe(true);
@@ -136,14 +214,56 @@ describe("public prose scope", () => {
     ).toBeNull();
     expect(publicProseScope("https://science.ubc.ca/graduate-students/awards", "Graduate students")).toBeNull();
     expect(publicProseScope("https://goglobal.ubc.ca/go-global/faculty-staff-resources/help")).toBeNull();
-    expect(publicProseScope("https://you.ubc.ca/programs/biology-okanagan/")).toBeNull();
+  });
+
+  it("excludes Okanagan paths and titles on Vancouver-wide hosts", () => {
+    expect(publicProseScope("https://you.ubc.ca/programs/biology-okanagan/")).toContain("Okanagan");
+    expect(publicProseScope("https://apsc.ubc.ca/news/2025/ubco-design-program")).toContain("Okanagan");
+    expect(publicProseScope("https://news.ubc.ca/2025/campus/story/", "UBC Okanagan students win award")).toContain(
+      "Okanagan",
+    );
+    expect(publicProseScope("https://news.ubc.ca/2025/campus/story/", "Vancouver story")).toBeNull();
+  });
+
+  it("excludes Okanagan stories from the alumni magazine", () => {
+    const magazine = LIVE_PROSE_SOURCES.find((source) => source.key === "alumni-magazine")!;
+    expect(magazine.scope("https://magazine.alumni.ubc.ca/2025/campus/ubc-okanagan-growth", "Campus growth")).toContain(
+      "Okanagan",
+    );
+    expect(
+      magazine.scope("https://magazine.alumni.ubc.ca/podcasts/20-years-ubc-okanagan", "From Here Forward"),
+    ).toContain("Okanagan");
+    expect(
+      magazine.scope("https://magazine.alumni.ubc.ca/2025/campus/ubc-vancouver-story", "A Vancouver story"),
+    ).toBeNull();
   });
 
   it("excludes access routes, record pages, attachments and interstitials", () => {
     expect(publicProseScope("https://science.ubc.ca/user/login")).toContain("Authentication");
     expect(publicProseScope("https://science.ubc.ca/search?q=awards")).toContain("Authentication");
     expect(publicProseScope("https://science.ubc.ca/events/seminar/")).toContain("Individual profile");
+    expect(publicProseScope("https://pharmsci.ubc.ca/taxonomy/term/136/feed")).toContain("taxonomy");
     expect(publicProseScope("https://science.ubc.ca/files/guide.pdf")).toContain("attachment");
+    expect(publicProseScope("https://www.eoas.ubc.ca/courses/data/wrfout_vapor.nc")).toContain("attachment");
     expect(publicProseScope("https://science.ubc.ca/guide/", "Page not found")).toContain("interstitial");
+    expect(publicProseScope("https://www.med.ubc.ca/news/cardiac-arrest\u200b/")).toContain("invisible");
+    expect(publicProseScope("https://news.ok.ubc.ca/2021/01/27/ubco-launches-new-program/")).toContain("Okanagan");
+    expect(publicProseScope("https://library.ok.ubc.ca/")).toContain("Okanagan");
+  });
+
+  it("keeps a section-scoped source inside its declared top-level sections", () => {
+    const scope = pathSectionScope(["programs", "admissions"], "Outside the program collection.");
+    expect(scope("https://example.ubc.ca/programs/biology/")).toBeNull();
+    expect(scope("https://example.ubc.ca/admissions/requirements/")).toBeNull();
+    expect(scope("https://example.ubc.ca/news/story/")).toBe("Outside the program collection.");
+    expect(scope("https://example.ubc.ca/programs/files/guide.pdf")).toContain("attachment");
+  });
+
+  it("keeps named root pages on flat sites", () => {
+    const scope = pathSectionScope(["about"], "Outside the collection.", ["bachelor-of-music"]);
+    expect(scope("https://example.ubc.ca/bachelor-of-music")).toBeNull();
+    expect(scope("https://example.ubc.ca/about/faculty/")).toBeNull();
+    expect(scope("https://example.ubc.ca/unrelated-page")).toBe("Outside the collection.");
+    expect(scope("https://example.ubc.ca/bachelor-of-music/extra/")).toBe("Outside the collection.");
   });
 });

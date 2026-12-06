@@ -1,0 +1,3 @@
+[Image](https://edcp.educ.ubc.ca/files/2015/06/L-Langill-150x150.jpg)
+
+Lindsay Langill \(MA, 1993\) is Dean of the School of Technology and Trades at Thompson Rivers University\. He served the British Columbia Ministry of Education in leading the development of trades curricula for the K–12 system\. At the Ministry, he strengthened the Secondary School Apprenticeship \(SSA\) program and then went on to develop the Accelerated Credit Enrolment in Industry Training \(ACE IT\) program\. Shortly thereafter, he left the Ministry of Education to join the Industry Training Authority as Director of Red Seal Programs\. Most recently, Lindsay and colleagues introduced a series of far ranging equity initiatives to support women in technology and trades in British Columbia\. \\

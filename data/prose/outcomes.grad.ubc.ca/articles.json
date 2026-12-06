@@ -1,0 +1,444 @@
+[
+  {
+    "id": "prose:outcomes.grad.ubc.ca:4197bb46a6536326aa396337",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/geographic-movement.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Geographic Movement",
+    "content_markdown": "This Sankey diagram shows the relationship between graduates’ citizenship at the time of their admission to the PhD program \\(on the left\\) to their geographic location in 2016 \\(on the right\\)\\. The width of the pathway between left and right is proportional to the number of people who have made that geographic move\\. Hover over the left, centre and right columns to see tooltips showing the exact number of people represented\\. You may view an [alternative visualization](https://outcomes.grad.ubc.ca/geographic-movement-chord.html) as Chord diagram as well\\.\n\n**Note:** Dual citizenship is not accounted for in this graph\\. For the graduates who answered our survey, their 2016 location is based on the physical location they indicated on the survey\\. For the graduates we researched, their location is based on the location of their employer\\. The location of 11 graduates at the time of admission was unknown, and these were excluded\\.",
+    "content_sha256": "13dfe3f9b482c951b3295b49c3ad144a2b7e2da53b3f1c2c784d3b9f54da292d",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:51.225Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "alternative visualization",
+        "url": "https://outcomes.grad.ubc.ca/geographic-movement-chord.html"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/084f53fd7fc1bc384faa93830384108151a1b7f8be0a045b178c3f6c793454e8.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:44619f445e808d803cfcc7d6",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/methodology.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Methodology",
+    "content_markdown": "#### Approach\n\nEmployment information was sought for all UBC PhD alumni who obtained their degree between 2005 and 2013 from UBC Vancouver\\. The study was designed to capture a snapshot of current employment information, and anticipated to be repeated at regular intervals \\(e\\.g\\., every 5 years\\) for the equivalent cohorts of graduates, i\\.e\\., 3 to 11 years after graduation\\.\n\nGraduates were asked to complete an online survey, and internet searches were completed for all those who were not reached or did not respond to the survey\\. Data were collected in the spring of 2016, with the exception of those obtained through a pilot study in 2015 for the Interdisciplinary Studies Graduate Program \\(ISGP\\)\\. Data for the philosophy and English programs were obtained through the national TRaCE project \\(with additional information sought for non\\-overlapping cohorts of the two studies\\) and were subject to the same data cleaning procedures outlined below\\.\n\nThe primary information sought was employment status, employer, job title, academic job category \\(if appropriate\\), and location\\. The survey allowed for both primary and secondary employers, and included the question: \"Is your job a useful step along a desired career pathway?\" with potential responses of yes, no, and unsure \\(leading to an answer field allowing free text\\)\\. A final question asked for any additional comments, and allowed free text responses\\.\n\n#### Survey population and response rates\n\nBetween 2005 and 2013, 3805 PhD degrees were granted by UBC\\. As data for the philosophy and English programs \\(72 graduates\\) were collected through the [TRaCE](http://iplaitrace.com/about-trace/) project, the survey was designed to reach 3733 alumni\\. Of the 3733 graduates in these cohorts, there were 139 for whom email addresses were unavailable, and 444 whose email addresses were reported by the survey tool as invalid\\. Of the unavailable emails, 58 were successfully obtained, and of the invalid emails, 145 addresses were obtained through other means\\.\n\nThus, 3,358 survey invitations were delivered to recipients\\. Response rates varied by program and invitation letter \\(see below\\), with an overall rate of 55\\.6% \\(1866 responses\\)\\.\n\n#### Survey design and implementation\n\nIn an attempt to maximize response rates, the survey was designed to minimize the time it would take to complete\\. The questions were purposely limited, the entire survey was branched on the same page to avoid page reloading delays, and the survey was optimized for mobile devices\\.\n\nInvitations included a survey URL with an anonymized token that allowed data to be linked in the back end\\. Thus, we did not request information already in the UBC Student Information System\\. It should be noted that the Student Information System only allows students to identify as male or female\\.\n\nThe data linking was reviewed by the Privacy Office at UBC, and was determined to be appropriate for this purpose, given that the publicly released dataset would be anonymized\\. The UBC Behavioural Research Ethics Board concurred that the survey qualified as a quality assurance/improvement and program evaluation study and hence did not require review\\.\n\nThe survey questions can be viewed at [outcomes\\.grad\\.ubc\\.ca/docs/2016\\-UBCPhDCareerSurvey\\.pdf](http://outcomes.grad.ubc.ca/docs/2016-UBCPhDCareerSurvey.pdf)\\.\n\nThe survey for both the ISGP pilot and the main study were the same, and were conducted similarly, although the survey branching on the main study was slightly different, based on feedback we received\\.\n\n#### Data collection\n\nThe survey was distributed through the UBC enterprise edition of FluidSurveys\\. Email addresses for all graduates were retrieved from the UBC Student Information System and the alumni database, with preference given to those in the alumni system\\. Graduates were grouped by program, with smaller programs within a faculty grouped together\\. Units with more than 35 graduates in the study time frame were invited to write a customized invitation to the survey \\(both text and sender name\\)\\.\n\nThere were 52 separate invitations: 39 were customized by programs/faculties, and a generic group invitation was sent for the faculties of arts and medicine for very small programs\\. Otherwise, invitations came from the dean of Graduate and Postdoctoral Studies\\. The invitations were sent in phases over several months\\. The first survey \\(other than ISGP which opened on May 4, 2015\\) opened on February 16, 2016 and the last, on April 11, 2016\\. Depending on the wishes of departments, recipients were given deadlines of one to two weeks to complete the survey\\. However, deadlines were not strictly enforced, and surveys remained open even after the advertised deadline\\. Two to four days before each deadline, a reminder was sent to all those who had not yet completed the survey\\. Data collection concluded on April 20, 2016, and all surveys were taken offline at that time\\.\n\n#### Internet research\n\nFor the second phase of the project \\(April 28 to June 27, 2016\\), two temporary staff conducted internet searches to retrieve employment position information for all graduates in the cohorts who had not completed the survey \\(1900 records\\)\\. Instructions were provided to the staff, and the results they obtained from one program each were reviewed by G\\+PS staff for accuracy and adherence to the instructions\\. A training session was held to address any questions and ensure consistency between their approaches before work resumed\\.\n\nThe researchers were asked to ensure as much as possible that the individual identified online was also identified as having a UBC PhD degree, and preferably also identified with the correct program\\. They were also instructed to seek an institutional source for information \\(e\\.g\\., university websites\\)\\. When institutional sources were unavailable, other sources, such as LinkedIn, personal websites, or publications, were used\\. Confirmation that the identified individuals had been granted a UBC PhD was not always possible; in those cases other information was considered, such as field of study, linkage with UBC individuals, etc\\. The results were categorized by reliability: high \\(e\\.g\\., data from institutional websites, confirmation of UBC PhD degree\\), medium \\(e\\.g\\., no primary source confirmation, but multiple sources confirming the same details\\), low \\(e\\.g\\., LinkedIn or social media account only\\), and unsuccessful \\(no results or an unsatisfactory level of reliability\\)\\. 1127 results were categorized as meeting a high level of reliability, 130 as medium, 221 as low, and 343 as unsuccessful\\.\n\nMany graduates were employed in multiple institutions and activities\\. In these cases, a judgment was made to identify an appointment or activity as primary, generally using defined criteria as noted below\\.\n\n#### Criteria for determining the primary employment\n\nA consistent approach was sought for the determination of primary employment titles and employers for all graduates with multiple occupations, both for those surveyed and those identified through internet searches\\. Sessional faculty appointments were generally considered to be primary employment positions, with the exception of those for which there was evidence of substantial engagement in a different occupation \\(e\\.g\\., the primary employment of an individual employed as a nurse who also teaches one course as a sessional would be \"nurse\"\\)\\. A clinical faculty stream appointment was generally not considered to be the primary employment, as many or most such positions are non\\-salaried, and most clinical faculty are employed full\\-time as health professionals\\. Likewise, adjunct positions were not generally considered to be primary employment\\. If no significant alternate employment for clinical, adjunct, or other non\\-tenured faculty was identified, their primary appointment was considered a term faculty appointment\\.\n\nTenure\\-track and other apparently permanent academic appointments were always considered to be primary employment positions\\. For those with multiple occupations other than academic appointments, a judgment was made as to which was most likely the predominant one in terms of time and commitment\\. \\(For example, the primary employment of a graduate who worked both as a research manager and yoga instructor would be considered to be primarily employed as a research manager\\.\\)\n\nThe primary employment identified by survey respondents was normally left as such\\. Clarification was sometimes needed, and in those cases, internet searches were performed\\. A small number of changes were made for consistency both within the survey and between the survey and internet search approaches\\. This was relevant for both primary job titles and categorization \\(sector, academic level\\), as described further below\\. For individuals who identified more than one primary job title, the above criteria were used to determine a single title\\.\n\n#### TRaCE\n\nGraduates from the philosophy and English programs were tracked through the national TRaCE project, which used internet searches only \\(with subsequent interviews of selected individuals, not included in this report\\)\\. An overview of the project may be found at [iplaitrace\\.com/about\\-trace/](http://iplaitrace.com/about-trace/), and methodological details are included at [iplaitrace\\.com/wp\\-content/uploads/2017/01/Stage1\\_SUMMARY\\_final\\.pdf](http://iplaitrace.com/wp-content/uploads/2017/01/Stage1_SUMMARY_final.pdf)\\.\n\n#### Statistical analyses\n\nStatistical analyses were performed only where indicated, and used the Chi Square test, with a significance level of p &lt; 0\\.05\\.\n\n#### Data cleaning\n\nAll data, whether obtained through the survey or through internet searches, were reviewed by at least two people who had not participated in the retrieval of public data, and all were subject to the same data cleaning procedures\\. In addition to the identification of graduates' primary employment as described above, the main alterations were as follows:\n\n**General:** Clarity was sought on all job titles and institutions, and attempts to obtain information missing from either the survey response or internet search were made\\. As an example of the former, the single word \"professor\" was often used as a job title, and follow up searches on these were made to clarify the precise title and role\\.\n\n**Sector:** All employment data was categorized into one of four sectors as defined below\\. Some survey respondents were judged to have misclassified or inconsistently classified their sector \\(e\\.g\\., both \"public sector\" and \"not\\-for\\-profit\" sectors were selected among graduates working for local hospitals\\), and some sectors in the manually searched results were judged to have been misclassified\\. Also, the responses for sectors identified as \"other\" or \"self\\-employed\" \\(which shouldn't, in retrospect, have been offered as options\\) were categorized into one of the other sectors according to the criteria below and the comments provided by the respondents\\. Institutional attributes \\(e\\.g\\., whether publicly or privately owned\\) were identified through internet searches as necessary\\.\n\n**Employer names:** These were standardized as much as possible, using identical names for the same employer \\(e\\.g\\., Google Inc\\. standardized as Google\\), and decoding most acronyms\\. If submissions included specific units or affiliated entities to a parent employer, this information was rolled up into the parent employer and the original submission was kept as a secondary classification \\(e\\.g\\., Department of Physics at University X would have become University X with secondary entry as Department of Physics\\)\\.\n\n**Academic roles:** There was substantial inconsistency in the assignment of academic roles to job titles, in data obtained both by survey and by internet search \\(including the TRaCE derived data\\)\\. In retrospect, this was due, in part, to insufficiently clear definitions of roles provided to the respondents and researchers, and to the vast array of academic positions found world\\-wide\\. All academic roles were ultimately classified as consistently as possible after identifying further information on employer institutions as described in the Definitions section on page 6, and following the criteria and definitions listed there\\.\n\n**Unusual or unexpected data \\(internet search only\\):** The occasional highly unusual or unexpected result was identified \\(e\\.g\\., a graduate with no medical education identified as being a physician\\), and these were followed up and corrected as necessary through internet searches\\.\n\n**Typographical errors:** These were corrected\\.\n\n#### Definitions\n\n**Associate researcher:** Permanent positions with a primary focus on research carried out under the oversight of faculty members \\(e\\.g\\., research associate, research assistant\\)\\.\n\n**Disciplinary groupings:** [Programs were grouped](https://outcomes.grad.ubc.ca/methodology.html#disgroup) according to the Statistics Canada Classification of Instructional Programs 2000, the categorization system used for sharing U15 university data\\.\n\n**Higher education:** All post\\-secondary institutions\\. Note that these may fall under different economic sectors \\(public, private or non\\-for\\-profit\\), but all were categorized only as higher education\\.\n\n**Not\\-for\\-profit sector:** All entities of the economy owned by the private \\(i\\.e\\., non\\-government\\) sector, but that are not geared to making profits\\.\n\n**Other, Higher Education:** All other occupations within higher education\\. These include staff administrative and research management positions, service positions, and postgraduate medical training positions\\.\n\n**Postdoctoral fellow \\(PDF\\):** All positions identified as such or as variants thereof \\(postdoctoral researcher, postdoctoral associate, research fellow, etc\\.\\)\\. These are expected to be temporary research training positions for individuals who obtained their degree within the previous few years\\.\n\n**Private sector:** All entities of the economy that are owned by the private \\(i\\.e\\., non\\-government\\) sector, and geared to making profits\\. In general, self\\-employment \\(e\\.g\\., as a consultant or entrepreneur\\) was classified in this category, with exceptions including publicly funded health care providers in private practice\\.\n\n**Public sector:** All units of the government sector and all publicly controlled non\\-financial and financial government business enterprises\\. This includes publicly funded hospitals and research institutes, public schools, Crown corporations, etc\\.\n\n**Research\\-intensive \\(RI\\) faculty:** All positions titled assistant professor, associate professor, or professor, or the equivalent terms in non\\-Canadian countries \\(e\\.g\\., lecturer and its variants in many countries\\), employed by a PhD\\-granting institution\\. The latter stipulation is quite conservative, and was chosen mainly because it was too difficult to differentiate colleges from some universities, and the associated differences in faculty work and responsibilities\\. The expectation is that these individuals are independent researchers with teaching responsibilities, and generally have the opportunity to gain tenure\\. Not all appointments in this category, however, were tenure\\-track, and because the distinction could not usually be made, all positions with the relevant title were included\\. RI faculty who also held academic administrative positions, such as dean or associate dean, were included in this category\\.\n\n**Teaching\\-intensive \\(TI\\) faculty:** Permanent faculty positions at higher education institutions that do not grant PhD degrees, and permanent faculty in PhD\\-granting institutions with responsibilities primarily for teaching \\(e\\.g\\., instructor stream\\)\\.\n\n**Term faculty:** All faculty positions in term appointments, such as sessional lecturers, as well as those in clinical or adjunct appointments for whom no significant other occupation was identified\\.\n\n#### Programs by Disciplinary Group\n\nUBC programs were grouped into the following disciplines for the purposes of this study\\.\n\n##### Business\n\nBusiness Administration\n\n##### Education\n\nCentre for Cross\\-Faculty Inquiry in Education; Educational and Counselling Psychology and Special Education; Curriculum and Pedagogy; Educational Studies; Language and Literacy Education\n\n##### Engineering\n\nBiomedical Engineering; Chemical and Biological Engineering; Civil Engineering; Electrical and Computer Engineering; Mechanical Engineering; Mining Engineering; Materials Engineering\n\n##### Health Sciences\n\nAnatomy and Cell Biology; Audiology and Speech Sciences; Biochemistry and Molecular Biology; Bioinformatics; Dentistry; Genetics; Kinesiology; MD/PhD Program; Medical Genetics; Experimental Medicine; Neuroscience; Nursing; Reproductive and Developmental Sciences; Interdisciplinary Oncology; Pharmacology and Therapeutics; Pathology and Laboratory Medicine; Pharmaceutical Sciences; Physiology; Rehabilitation Sciences; Population and Public Health\n\n##### Humanities\n\nArt History, Visual Art and Theory; Asian Studies; Classical, Near Eastern and Religious Studies; Central, Eastern and North European Studies; Comparative Literature; English; French, Hispanic and Italian Studies; History; Linguistics; Music; Philosophy; Theatre and Film\n\n##### Sciences\n\nAgricultural Sciences; Animal Science; Botany; Cell and Developmental Biology; Chemistry; Computer Science; Earth, Ocean and Atmospheric Sciences; Food Science; Forestry; Human Nutrition; Mathematics; Microbiology and Immunology; Physics and Astronomy; Plant Science; Resources, Environment and Sustainability; Soil Science; Statistics; Zoology\n\n##### Social Sciences\n\nAnthropology; Economics; Geography; Interdisciplinary Studies Graduate Program; Political Science; Psychology; Sociology; Gender, Race, Sexuality and Social Justice\n\n##### Other Professional\n\nLaw; Library, Archival and Information Studies; Community and Regional Planning; Social Work",
+    "content_sha256": "2215fade0bacf2ea0eca965c1fd2d0796f2aa4e6ef2e8cec0eba5a1fb6aed040",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:50.720Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "TRaCE",
+        "url": "http://iplaitrace.com/about-trace/"
+      },
+      {
+        "text": "outcomes.grad.ubc.ca/docs/2016-UBCPhDCareerSurvey.pdf",
+        "url": "http://outcomes.grad.ubc.ca/docs/2016-UBCPhDCareerSurvey.pdf"
+      },
+      {
+        "text": "iplaitrace.com/about-trace/",
+        "url": "http://iplaitrace.com/about-trace/"
+      },
+      {
+        "text": "iplaitrace.com/wp-content/uploads/2017/01/Stage1_SUMMARY_final.pdf",
+        "url": "http://iplaitrace.com/wp-content/uploads/2017/01/Stage1_SUMMARY_final.pdf"
+      },
+      {
+        "text": "Programs were grouped",
+        "url": "https://outcomes.grad.ubc.ca/methodology.html#disgroup"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/e231ede1b91d01daf327fffb4561190b24eb7f930bb3f92d06782c58396e9d74.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:4d27b67c9bb631804617fe8f",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/comp-source.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Compare: Information Sources",
+    "content_markdown": "Cohort reset\n\nInformation Source reset\n\n  \n\nNumber of graduates by employment outcome reset\n\nProportion of graduates by employment outcome reset\n\nNumber of graduates by academic position reset\n\nProportion of graduates by academic position reset\n\nNumber of graduates by discipline of study at UBC reset\n\nProportion of graduates by discipline of study at UBC reset\n\n##### Print/Save graphs\n\nThere are a variety of ways to save the graphs as images: as screenshots, by [printing the entire page](https://outcomes.grad.ubc.ca/comp-source.html# \"Print this page\") into a PDF, or by using the options below to select and save individual graphs as image files\\.",
+    "content_sha256": "8b368ac40b9076b750903da9327af51138aac5021125587f14c0a66e7a3c7961",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:54:01.442Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "printing the entire page",
+        "url": "https://outcomes.grad.ubc.ca/comp-source.html#"
+      }
+    ],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL.",
+      "Removed executable markup, form controls, or event attributes."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/9f350c1b9954bffc85f924e06f98d6b2fbfc82557ec1062e6bda669daaabd0f2.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:52add91588fb58a64ad88eb4",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/index.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Home",
+    "content_markdown": "## UBC PhD Career Outcome Survey 2016\n\nThe research PhD was created to support the development of individuals able to use the power of rigorous scholarly inquiry to advance society\\. If the academy is committed to ensuring the relevance of the degree for the 21\\[st\\] century, we need to understand how our graduates are, or could be, contributing to the world today\\. This information will help tremendously in raising awareness of and increasing the transparency about potential careers, and in informing our educational endeavours\\.\n\nFor the first time, UBC Graduate &amp; Postdoctoral Studies has taken on the challenge of systematically tracking these outcomes, starting with the 3805 students who graduated between 2005\\-13\\. Using a combination of survey and internet searches, information was obtained for 91% of these graduates\\. This approach, and the ability to link the outcomes to student data, allowed a more comprehensive and richer analysis of student outcomes than most studies of this kind\\. The data have been distributed to all programs, and summaries posted for all prospective students\\.\n\nWe are also making the data available to all, through the [Explore](https://outcomes.grad.ubc.ca/explore.html) and [Compare](https://outcomes.grad.ubc.ca/comp-faculties.html) sections on this website, and encourage you to draw your own conclusions about our results\\.\n\n\"It's fascinating to see the many career paths that PhD graduates take, and the many paths they take to get there\\. This survey showed us the diversity of PhD career outcomes, and the many ways PhDs contribute to the world\\. Receiving a PhD indicates profound intellectual growth and abilities in critical and synthetic thinking, essential attributes for the 21st century\\. As we continue to watch the ways in which doctoral graduates contribute to society, and continue to enhance their formation as scholars who are well equipped for today’s world, we envision even more diverse and impactful outcomes in the future,\" says Dean Susan Porter\\.\n\nOur conclusions on this data are available in this [UBC PhD Career Outcomes Report &gt;](http://outcomes.grad.ubc.ca/docs/UBC_PhD_Career_Outcomes_April2017.pdf)\\. We hope that you find the report and this website valuable\\.\n\n#### Report prepared by\n\nSusan Porter, Dean and Vice\\-Provost  \nLouise Mol, Systems and Data Analysis Manager  \nJens Locher, Assistant Dean, Strategic Technologies and Business Initiatives  \nMelinda Johnston, Communications Manager  \n\nWith sincere thanks to the many individuals and units for their invaluable assistance in making this project possible, including: Matthew Smithdeal, Sarah King, Kelli Kadokawa, alumni UBC, [TRaCE project](http://iplaitrace.com/), UBC graduate program directors and department heads, and UBC Public Affairs\\. We thank UBC IT Web Services, Lars Kotthoff and Tamara Munzner for their support with the website visualizations\\.\n\n#### Contact us\n\nFor questions or more information about this project, please contact us at: [graduate\\.communications@ubc\\.ca](mailto:graduate.communications@ubc.ca)",
+    "content_sha256": "1a74fb2379d520784f723948a8b537224d1ed7922ac94ec19c3418eee2df6f2f",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:50.543Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Explore",
+        "url": "https://outcomes.grad.ubc.ca/explore.html"
+      },
+      {
+        "text": "Compare",
+        "url": "https://outcomes.grad.ubc.ca/comp-faculties.html"
+      },
+      {
+        "text": "UBC PhD Career Outcomes Report >",
+        "url": "http://outcomes.grad.ubc.ca/docs/UBC_PhD_Career_Outcomes_April2017.pdf"
+      },
+      {
+        "text": "TRaCE project",
+        "url": "http://iplaitrace.com/"
+      },
+      {
+        "text": "graduate.communications@ubc.ca",
+        "url": "mailto:graduate.communications@ubc.ca"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/9bed6fe5481379a6921541127cb9256ea8f8f2fc7aadc8cb3a13a334825f8656.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:536798d0ff14a106981e90bc",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/career-pathways.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Career Pathways",
+    "content_markdown": "This Sankey diagram shows the relationship between the graduates’ discipline of study \\(on the left\\) and the sector they worked in as of 2016 \\(on the right\\)\\. The width of the pathway between left and right is proportional to the number of people from each discipline who now work in the indicated sector\\. Hover over the left, centre and right columns to see tooltips showing the exact number of people represented\\.",
+    "content_sha256": "39547d4fe2e8a581cafbc1849bef8843d4805020496ccf461f07cfc489faeed4",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:57.991Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/e9302734adf6466ba9b6faf30a6da4a2f62577677c4510cc2084cf760a85dc93.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:7855b407d7a8b99d1fd3e89a",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/comp-gender.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Compare: Gender",
+    "content_markdown": "Gender reset\n\nCohort reset\n\nInformation Source reset\n\n  \n\nNumber of graduates by employment outcome reset\n\nProportion of graduates by employment outcome reset\n\nNumber of graduates by academic position reset\n\nProportion of graduates by academic position reset\n\nNumber of graduates by discipline of study at UBC reset\n\nProportion of graduates by discipline of study at UBC reset\n\n##### Print/Save graphs\n\nThere are a variety of ways to save the graphs as images: as screenshots, by [printing the entire page](https://outcomes.grad.ubc.ca/comp-gender.html# \"Print this page\") into a PDF, or by using the options below to select and save individual graphs as image files\\.",
+    "content_sha256": "21e1e9a3f24036b2b2f8f12d5ff1d30de9b9bea3205eb73260bfd4fa87554623",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:54:06.090Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "printing the entire page",
+        "url": "https://outcomes.grad.ubc.ca/comp-gender.html#"
+      }
+    ],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL.",
+      "Removed executable markup, form controls, or event attributes."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/eb2ad7640a59f8c7070e50eae05ad93607406c2aa8d3d382ab2fd0b5496f183a.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:7bbdf801dda5033d227d399a",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/geographic-movement-chord.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Geographic Movement",
+    "content_markdown": "This graph shows graduates' geographic movement after completing their degrees, based on their citizenship at the time of their admission to the PhD program and their geographic location in 2016\\. Hover over the chart to see tooltips indicating how many came from a location to Canada for school \\(first line of tooltip\\) and how many returned to that location after school \\(second line of tooltip\\)\\.\n\n**Note:** Dual citizenship is not accounted for in this graph\\. For the graduates who answered our survey, their 2016 location is based on the physical location they indicated on the survey\\. For the graduates we researched, their location is based on the location of their employer\\. The location of 11 graduates at the time of admission was unknown, and these were excluded\\.",
+    "content_sha256": "0115f39730e57019215a58cb0b655ecb1a54d824accb88e6050cda962758b0fb",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:54:06.415Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/44a23909f8f771d200fa95b73849b9708cba28549acf8e4b6628dd7038ab8749.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:846e5029516306b3df5bae76",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/employers.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Employers",
+    "content_markdown": "Employer Name reset\n\nClick an employer to see from which discipline graduates were hired\\.\n\nNumber of graduates by discipline of study at UBC reset\n\nClick to restrict top employers to specific disciplines\\.\n\n  \n\nEmployment Sector reset\n\nClick to restrict top employers to specific sectors\\.",
+    "content_sha256": "c852e3b9e88ca3671a646751a7cd507c3828208c5a11ae7fd787c01a53c00981",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:58.336Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/41326d8b2cc49db74cab7136f056e54a05f38e0f6299b3d9b96f0065b7d039c2.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:8a46b2bf07b48f722b3502d9",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/map.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Maps",
+    "content_markdown": "These maps show the approximate location of graduates as of 2016 based on the survey and internet research\\.\n\nFor Canada and the United States, the following logic was used: if survey respondents indicated their province or state, that was used\\. If they didn’t indicate their location but they did indicate location of their employer, that location was used\\. Otherwise, we conducted further research\\.\n\nThe depth of colour indicates the relative number of graduates in that area\\. Dark red indicates the greatest number of graduates, pale yellow the fewest, and grey, zero\\.\n\n## World\n\n##### Total number of graduates for which we have data: 3,440\\.\n\n## Canada\n\n##### Total number of graduates in Canada for which we have data: 2,103\\.\n\n## United States\n\n##### Total number of graduates in the US for which we have data: 694\\.",
+    "content_sha256": "e23f3901517daeeb15976d39f058f8cd9f74df8b09b332185b0718cf69f57ad7",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:53.792Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/0b5574c1b7e039854b826c229ba6c3a7ef8ae8618620fbf64fcde5489e434b77.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:8c63e199d73a11b8dcd60b11",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/comp-domintl.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Compare: Domestic vs. International",
+    "content_markdown": "Domestic/International reset\n\nCohort reset\n\nInformation Source reset\n\n  \n\nNumber of graduates by employment outcome reset\n\nProportion of graduates by employment outcome reset\n\nNumber of graduates by academic position reset\n\nProportion of graduates by academic position reset\n\nNumber of graduates by discipline of study at UBC reset\n\nProportion of graduates by discipline of study at UBC reset\n\n##### Print/Save graphs\n\nThere are a variety of ways to save the graphs as images: as screenshots, by [printing the entire page](https://outcomes.grad.ubc.ca/comp-domintl.html# \"Print this page\") into a PDF, or by using the options below to select and save individual graphs as image files\\.",
+    "content_sha256": "d39e6446efdd33f9d7b5ad8d5abcaa61e27a5f28f6f928b287933ff873e930a6",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:54:06.294Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "printing the entire page",
+        "url": "https://outcomes.grad.ubc.ca/comp-domintl.html#"
+      }
+    ],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL.",
+      "Removed executable markup, form controls, or event attributes."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/34a5a2c2ccc515e17e521678555e29801a64e15e640e461e381d25a2e3c28418.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:92737fbb5d32e6d1af9ff28e",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/job-titles.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Job Titles",
+    "content_markdown": "The full list shows the 3,327 job titles we found through our survey and research\\. Explore job titles by discipline of study and sector by selecting items in the right\\-hand sidebar\\.\n\nJob Title reset\n\nClick a job title to see from which discipline graduates were hired\\.\n\nNumber of graduates by discipline of study at UBC reset\n\nClick to restrict top job titles to specific disciplines\\.\n\n  \n\nEmployment Sector reset\n\nClick to restrict top job titles to specific sectors\\.",
+    "content_sha256": "16a8570e688c42e0018e9889a04fa9957f1762ee3c42c8249dc839d56a093088",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:58.527Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/550fc175431907e1161caea904e9e0a04045ed350dfbe98879bff6d863c63062.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:95b6f96fae66b9691380375d",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/sector-discipline.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Sectors by Discipline of Study",
+    "content_markdown": "These graphs show the sectors in which graduates worked as of 2016, broken down by their discipline of study\\. The top graph shows absolute numbers, and the bottom graph shows the percentage of graduates in each sector, by discipline\\.\n\nReset All Filters\n\nAbsolute Values reset\n\nRelative Values reset",
+    "content_sha256": "8c195b6cfff1449a9e5463e8e4028c4a13fb70e6a8b01e191615b0aebdb7f5ee",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:58.162Z",
+    "source_records": [],
+    "links": [],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/320335f09cd345ec6eb5ed9dfd1e8be72196d5ef214229b2fd7321a516d06626.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:9abad09bd4d6c82d27d2f186",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/comp-faculties.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Compare: Faculties",
+    "content_markdown": "Faculty reset\n\nCohort reset\n\nInformation Source reset\n\n  \n\nNumber of graduates by employment outcome reset\n\nProportion of graduates by employment outcome reset\n\nNumber of graduates by academic position reset\n\nProportion of graduates by academic position reset\n\n##### Print/Save graphs\n\nThere are a variety of ways to save the graphs as images: as screenshots, by [printing the entire page](https://outcomes.grad.ubc.ca/comp-faculties.html# \"Print this page\") into a PDF, or by using the options below to select and save individual graphs as image files\\.",
+    "content_sha256": "013aadb1982187bf36117f59e1cc1c6ce51c356077ff9cf87cce5fef6ebc3ff3",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:58.727Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "printing the entire page",
+        "url": "https://outcomes.grad.ubc.ca/comp-faculties.html#"
+      }
+    ],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL.",
+      "Removed executable markup, form controls, or event attributes."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/7b635b10624071fe746d987e935d380d68f8e7a038ba6a0b2df7b1f4a4449db9.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:9c38b85165478dd143059647",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Home",
+    "content_markdown": "## UBC PhD Career Outcome Survey 2016\n\nThe research PhD was created to support the development of individuals able to use the power of rigorous scholarly inquiry to advance society\\. If the academy is committed to ensuring the relevance of the degree for the 21\\[st\\] century, we need to understand how our graduates are, or could be, contributing to the world today\\. This information will help tremendously in raising awareness of and increasing the transparency about potential careers, and in informing our educational endeavours\\.\n\nFor the first time, UBC Graduate &amp; Postdoctoral Studies has taken on the challenge of systematically tracking these outcomes, starting with the 3805 students who graduated between 2005\\-13\\. Using a combination of survey and internet searches, information was obtained for 91% of these graduates\\. This approach, and the ability to link the outcomes to student data, allowed a more comprehensive and richer analysis of student outcomes than most studies of this kind\\. The data have been distributed to all programs, and summaries posted for all prospective students\\.\n\nWe are also making the data available to all, through the [Explore](https://outcomes.grad.ubc.ca/explore.html) and [Compare](https://outcomes.grad.ubc.ca/comp-faculties.html) sections on this website, and encourage you to draw your own conclusions about our results\\.\n\n\"It's fascinating to see the many career paths that PhD graduates take, and the many paths they take to get there\\. This survey showed us the diversity of PhD career outcomes, and the many ways PhDs contribute to the world\\. Receiving a PhD indicates profound intellectual growth and abilities in critical and synthetic thinking, essential attributes for the 21st century\\. As we continue to watch the ways in which doctoral graduates contribute to society, and continue to enhance their formation as scholars who are well equipped for today’s world, we envision even more diverse and impactful outcomes in the future,\" says Dean Susan Porter\\.\n\nOur conclusions on this data are available in this [UBC PhD Career Outcomes Report &gt;](http://outcomes.grad.ubc.ca/docs/UBC_PhD_Career_Outcomes_April2017.pdf)\\. We hope that you find the report and this website valuable\\.\n\n#### Report prepared by\n\nSusan Porter, Dean and Vice\\-Provost  \nLouise Mol, Systems and Data Analysis Manager  \nJens Locher, Assistant Dean, Strategic Technologies and Business Initiatives  \nMelinda Johnston, Communications Manager  \n\nWith sincere thanks to the many individuals and units for their invaluable assistance in making this project possible, including: Matthew Smithdeal, Sarah King, Kelli Kadokawa, alumni UBC, [TRaCE project](http://iplaitrace.com/), UBC graduate program directors and department heads, and UBC Public Affairs\\. We thank UBC IT Web Services, Lars Kotthoff and Tamara Munzner for their support with the website visualizations\\.\n\n#### Contact us\n\nFor questions or more information about this project, please contact us at: [graduate\\.communications@ubc\\.ca](mailto:graduate.communications@ubc.ca)",
+    "content_sha256": "1a74fb2379d520784f723948a8b537224d1ed7922ac94ec19c3418eee2df6f2f",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:50.391Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "Explore",
+        "url": "https://outcomes.grad.ubc.ca/explore.html"
+      },
+      {
+        "text": "Compare",
+        "url": "https://outcomes.grad.ubc.ca/comp-faculties.html"
+      },
+      {
+        "text": "UBC PhD Career Outcomes Report >",
+        "url": "http://outcomes.grad.ubc.ca/docs/UBC_PhD_Career_Outcomes_April2017.pdf"
+      },
+      {
+        "text": "TRaCE project",
+        "url": "http://iplaitrace.com/"
+      },
+      {
+        "text": "graduate.communications@ubc.ca",
+        "url": "mailto:graduate.communications@ubc.ca"
+      }
+    ],
+    "warnings": [],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/3ea33fcd28ccaf43289da84acc00ee551106e5e880895769e7fc9b9cc8d240cb.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:b3f3700c7709604272af1350",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/explore.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Explore",
+    "content_markdown": "Information Source reset\n\nCohort reset\n\n  \n\nNumber of graduates by employment outcome reset\n\nProportion of graduates by employment outcome reset\n\nNumber of graduates by academic position reset\n\nNumber of graduates by discipline of study at UBC reset\n\nGraduations by Year range: reset\n\nSlide left/right to select graduation year ranges\\.\n\n##### Print/Save graphs\n\nThere are a variety of ways to save the graphs as images: as screenshots, by [printing the entire page](https://outcomes.grad.ubc.ca/explore.html# \"Print this page\") into a PDF, or by using the options below to select and save individual graphs as image files\\.",
+    "content_sha256": "8f607903ba2221e96ddef57cbd3ebafcb14bed158f4ee521541dd01100db133a",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:51.036Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "printing the entire page",
+        "url": "https://outcomes.grad.ubc.ca/explore.html#"
+      }
+    ],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL.",
+      "Removed executable markup, form controls, or event attributes."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/383ff2023f69a0aef7cd1c6d131a77da5aaa9ffc0c3972f9b6e5264101aa5e94.md"
+  },
+  {
+    "id": "prose:outcomes.grad.ubc.ca:c662646349629d028f666ef2",
+    "category": "prose",
+    "subcategory": "outcomes.grad.ubc.ca",
+    "source_id": "outcomes.grad.ubc.ca",
+    "source_url": "https://outcomes.grad.ubc.ca/comp-cohorts.html",
+    "api_url": null,
+    "upstream_id": null,
+    "title": "Compare: Cohorts",
+    "content_markdown": "Cohort reset\n\nInformation Source reset\n\n  \n\nNumber of graduates by employment outcome reset\n\nProportion of graduates by employment outcome reset\n\nNumber of graduates by academic position reset\n\nProportion of graduates by academic position reset\n\nNumber of graduates by discipline of study at UBC reset\n\nProportion of graduates by discipline of study at UBC reset\n\n##### Print/Save graphs\n\nThere are a variety of ways to save the graphs as images: as screenshots, by [printing the entire page](https://outcomes.grad.ubc.ca/comp-cohorts.html# \"Print this page\") into a PDF, or by using the options below to select and save individual graphs as image files\\.",
+    "content_sha256": "6e83237184134e7a1581ac7447e9890bd2a2e947632f0b73ad22970aa4fff757",
+    "campus": null,
+    "audience": "public_institutional",
+    "source_modified_at": null,
+    "retrieved_at": "2026-12-05T03:53:58.934Z",
+    "source_records": [],
+    "links": [
+      {
+        "text": "printing the entire page",
+        "url": "https://outcomes.grad.ubc.ca/comp-cohorts.html#"
+      }
+    ],
+    "warnings": [
+      "Removed an unsafe or unsupported link URL.",
+      "Removed executable markup, form controls, or event attributes."
+    ],
+    "markdown_path": "prose/outcomes.grad.ubc.ca/markdown/eacbe60cf8337294ca0205dc5842d15b2f5b79c82080d0161c29b98a307d46c8.md"
+  }
+]

@@ -1,9 +1,10 @@
 import { execFile } from "node:child_process";
-import { chmod, mkdir, mkdtemp, rm, stat } from "node:fs/promises";
+import { chmod, mkdir, mkdtemp, readdir, rm, stat } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
 import { afterEach, describe, expect, it } from "vitest";
+import { MANIFEST_CHUNK_BYTES, readProseManifest, writeProseIndex, type ProseCategorySummary } from "./output.ts";
 
 const execute = promisify(execFile);
 const directories: string[] = [];
@@ -43,7 +44,7 @@ async function exportWithUmask(root: string, mask: number): Promise<string[]> {
     }, root);
     await writeProseIndex([source], new Map([[source.key, summary]]), root);
     console.log(JSON.stringify([
-      ...summary.datasets.map((dataset) => dataset.path), "prose/_catalog.json", "prose/_manifest.json",
+      ...summary.datasets.map((dataset) => dataset.path), "prose/_catalog.json", "prose/_manifest.001.json",
     ]));
   `;
   const { stdout } = await execute(
@@ -84,5 +85,50 @@ describe.skipIf(process.platform === "win32")("prose export filesystem permissio
     await chmod(directory, 0o750);
     await exportWithUmask(root, 0o022);
     expect(await mode(directory)).toBe(0o750);
+  }, 15_000);
+});
+
+describe("prose manifest chunks", () => {
+  it("splits a large manifest into numbered chunks, merges it, and removes stale chunks", async () => {
+    const root = await temporaryRoot();
+    const sources = Array.from({ length: 20 }, (_, index) => ({
+      key: `source-${String(index).padStart(2, "0")}`,
+      title: `Source ${index}`,
+      host: `source-${index}.ubc.ca`,
+      campus: "vancouver" as const,
+      strategy: "sitemap" as const,
+      scope: () => null,
+    }));
+    const summaries = new Map<string, ProseCategorySummary>(
+      sources.map((source) => [
+        source.key,
+        {
+          title: source.title,
+          status: "complete" as const,
+          mode: source.strategy,
+          folder: `prose/${source.key}`,
+          articles: 0,
+          inventory_urls: 0,
+          dispositions: { collected: 0, excluded: 0, unavailable: 0, failed: 0, duplicate: 0, no_prose: 0 },
+          discovery_errors: [],
+          updated_at: "2026-01-01T00:00:00Z",
+          datasets: [],
+          padding: "x".repeat(600_000),
+        },
+      ]),
+    );
+    await writeProseIndex(sources, summaries, root);
+    const folder = path.join(root, "prose");
+    const chunks = (await readdir(folder)).filter((name) => /^_manifest\.\d{3}\.json$/.test(name)).sort();
+    expect(chunks.length).toBeGreaterThan(1);
+    expect(chunks).not.toContain("_manifest.json");
+    for (const chunk of chunks)
+      expect((await stat(path.join(folder, chunk))).size).toBeLessThanOrEqual(MANIFEST_CHUNK_BYTES);
+    expect(Object.keys((await readProseManifest(root)).subcategories)).toHaveLength(sources.length);
+
+    await writeProseIndex([sources[0]!], new Map(), root);
+    expect((await readdir(folder)).filter((name) => /^_manifest\.\d{3}\.json$/.test(name))).toEqual([
+      "_manifest.001.json",
+    ]);
   }, 15_000);
 });

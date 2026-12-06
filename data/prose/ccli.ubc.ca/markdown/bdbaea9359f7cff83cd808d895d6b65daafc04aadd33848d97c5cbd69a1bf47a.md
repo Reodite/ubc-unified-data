@@ -1,0 +1,16 @@
+Colombie\-Britannique
+
+Avocate\-conseil, Haida Nation
+
+[Image](https://ccli.ubc.ca/wp-content/uploads/2021/04/williams-davidson_2022_sq-e1784242426178-300x300.jpg)
+
+### Contributed Articles
+
+-   [Stratégies pour faire appliquer la compétence, les lois, les droits et le titre ancestral des nations autochtones sur les territoires maritimes](https://ccli.ubc.ca/fr/strategies-pour-faire-appliquer-la-competence-les-lois-les-droits-et-le-titre-ancestral-des-nations-autochtones-sur-les-territoires-maritimes/)
+-   [Gestion, titres et droits autochtones sur les territoires martimes](https://ccli.ubc.ca/fr/resource/gestion-titres-et-droits-autochtones-sur-les-territoires-martimes-2/)
+-   [Gestion, titres et droits autochtones sur les territoires martimes](https://ccli.ubc.ca/fr/resource/gestion-titres-et-droits-autochtones-sur-les-territoires-martimes/)
+-   [Haida law of gina ‘waadluxan gud ad kwaagiida and Indigenous rights in conservation finance](https://ccli.ubc.ca/fr/resource/haida-law-of-gina-waadluxan-gud-ad-kwaagiida-and-indigenous-rights-in-conservation-finance/)
+
+Citoyenne de et avocate\-conseil de la nation haida, Terri\-Lynn pratique le droit autochtone\-environnemental depuis 1995 lorsqu’elle a commencé à représenter la nation haida à tous les niveaux des tribunaux, y compris la Cours suprême du Canada\. Elle était l’avocate principale dans le litige visant à protéger les forêts anciennes de Haida Gwaii dans l’affaire Haida, l’affaire de référence en matière de consultation et d’accommodement des droits autochtones\. Elle est l’avocate de la nation haida dans l’affaire du titre aborigène et des négociations de réconciliation qui s’y rapportent – qui ont abouti à des accords novateurs avec la Colombie\-Britannique et le Canada – ainsi que dans d’autres litiges, notamment la contestation réussie du projet Northern Gateway d’Enbridge et l’action en injonction pour le hareng\.
+
+Terri\-Lynn est directrice honoraire d’Ecojustice, elle siège sur le comité consultatif sur la vérité et la réconciliation de la Law Society of British Columbia, au conseil consultatif du doyen du Centre for Business Law de la Allard School of Law, et elle est co\-présidente du groupe de travail sur la participation des Autochtones aux questions réglementaires\. Elle est co\-investigatrice principale de l’Initiative canadienne de droit climatique\. Terri\-Lynn a reçu le Peoples’ Choice Andrew Thomson Award pour sa contribution à la protection de l’environnement et à la durabilité \(2014\); le Courage in Law Award de l’Indigenous Law Student Association de la Allard School of Law \(2018\); elle a été nommée parmi les 25 avocats les plus influents du Canadian Lawyer dans la catégorie « Changemakers » \(2020\); elle fait partie de la « Power List » de Maclean’s, qui classe 50 Canadiens qui innovent dans leur domaine \(2021\); et elle a été reconnue parmi les 500 leaders du milieu des affaires les plus influents en Colombie\-Britannique dans la catégorie « General Counsel » \(2022\)\. En 2021, elle a été nommée conseil de la reine\.

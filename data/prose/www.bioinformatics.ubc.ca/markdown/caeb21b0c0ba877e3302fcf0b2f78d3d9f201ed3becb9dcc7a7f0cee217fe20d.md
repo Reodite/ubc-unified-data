@@ -1,0 +1,1 @@
+Students interested in UBC Bioinformatics program will find relevant information in this section\. See [Funding](https://bioinformatics.sites.olt.ubc.ca/funding/) and [Application](https://bioinformatics.sites.olt.ubc.ca/apply/)\.

@@ -35,13 +35,27 @@ const NON_ARTICLE_TYPES = new Set([
   "profile",
 ]);
 
+function sitemapModified(value: string): string | null {
+  const text = value.trim();
+  const year = new Date(text).getUTCFullYear();
+  return text && Number.isFinite(Date.parse(text)) && year >= 1990 && year <= 2100 ? text : null;
+}
+
+const RECORD_SITEMAP =
+  /(?:^|[/_-])(?:attachment|category|collection|course|event|faculty-group|filter|grad-student-group|instructor|news-category|news-tag|news-topic|news-type|person|profile|redirect-rule|tag|taxonomy|venue)(?:[/_-]|$)/i;
+
+function proseSitemap(url: string): boolean {
+  return !RECORD_SITEMAP.test(new URL(url).pathname.replace(/-sitemap\.xml$/i, ""));
+}
+
 export function sitemapEntries(xml: string, origin: string): { children: string[]; entries: DiscoveryEntry[] } {
   const $ = load(xml, { xml: true });
   if ($("sitemapindex").length === 1) {
     return {
       children: $("sitemapindex > sitemap > loc")
         .map((_, node) => publicUbcUrl($(node).text().trim(), origin))
-        .get(),
+        .get()
+        .filter((url): url is string => !!url && proseSitemap(url)),
       entries: [],
     };
   }
@@ -51,11 +65,16 @@ export function sitemapEntries(xml: string, origin: string): { children: string[
     entries: $("urlset > url")
       .map((_, node) => ({
         url: new URL($(node).children("loc").text().trim(), origin).href,
-        modified: $(node).children("lastmod").text().trim() || null,
+        modified: sitemapModified($(node).children("lastmod").text()),
         discoveredBy: [origin],
       }))
       .get(),
   };
+}
+
+function sameSitemapSite(value: string, host: string): boolean {
+  const hostname = new URL(value).hostname;
+  return hostname === host || hostname === `www.${host}` || `www.${hostname}` === host;
 }
 
 export async function discoverSitemaps(source: ProseSource, client: ProseClient): Promise<DiscoveryResult> {
@@ -72,7 +91,7 @@ export async function discoverSitemaps(source: ProseSource, client: ProseClient)
     const url = queue.shift()!;
     if (seen.has(url)) continue;
     seen.add(url);
-    if (new URL(url).hostname !== source.host) {
+    if (!sameSitemapSite(url, source.host)) {
       result.errors.push(`Sitemap leaves declared source host: ${url}`);
       continue;
     }
@@ -88,13 +107,10 @@ export async function discoverSitemaps(source: ProseSource, client: ProseClient)
       result.entries.push(...parsed.entries);
       queue.push(...parsed.children);
     } catch (error) {
-      if (
-        guessed &&
-        roots.includes(url) &&
-        error instanceof ProseFetchError &&
-        [404, 410].includes(error.status ?? 0)
-      ) {
-        result.notes.push(`No sitemap at conventional endpoint: ${url}`);
+      const unavailable = error instanceof ProseFetchError && [403, 404, 410, 429].includes(error.status ?? 0);
+      const invalid = error instanceof Error && /Expected an XML sitemap/.test(error.message);
+      if (guessed || unavailable || invalid) {
+        result.notes.push(`Sitemap endpoint unavailable: ${url}: ${String(error)}`);
       } else result.errors.push(`${url}: ${String(error)}`);
     }
   }

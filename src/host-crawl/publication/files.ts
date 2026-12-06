@@ -5,7 +5,16 @@ import { DatabaseSync } from "node:sqlite";
 import { sha256 } from "../document-format.ts";
 import { EXTERNAL_BOUNDARY } from "../paths.ts";
 import { assertNoSymlinkPath, maybeLstat, readRegularFile, requireDirectory } from "../validation/public-validation.ts";
-import type { DirectoryReceipt, FileReceipt } from "./journal.ts";
+
+export interface FileReceipt {
+  sha256: string;
+  size: number;
+  mode: number;
+}
+export interface DirectoryReceipt {
+  mode: number;
+  files: Array<FileReceipt & { name: string }>;
+}
 
 const LOCK_SCHEMA = "CREATE TABLE owner(repository_root TEXT NOT NULL, format_version INTEGER NOT NULL)";
 const EXTERNAL_NAMES = new Set(["lock.sqlite", "journal.json", "commit-ready.json", "committed.json", "transaction"]);

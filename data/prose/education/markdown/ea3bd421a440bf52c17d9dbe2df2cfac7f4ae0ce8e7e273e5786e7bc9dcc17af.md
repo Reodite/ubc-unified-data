@@ -1,0 +1,3 @@
+### **Date:** February 11\-13th, 2019 **Location:** Ponderosa Ballroom at Ponderosa Commons \(Ground level\), 6445 University Boulevard
+
+If your district has been invited by Dr\. Wendy Carr, Senior Advisor to the Dean, Special Projects to participate in the February MHL Institute, please register by inputting your information below even if you have already emailed us your registrants\. Please do not hesitate to reach out to Precilia Kong, Special Project Assistant at \(604\) 827\-2075 or at precilia\.kong@ubc\.ca if you have any further questions or concerns\.

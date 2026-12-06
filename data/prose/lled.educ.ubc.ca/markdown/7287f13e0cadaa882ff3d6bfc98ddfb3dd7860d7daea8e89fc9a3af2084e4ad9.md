@@ -1,0 +1,1 @@
+*Gurôbaruka shakai to gengo kyôiku: Kuritikaru na shiten kara \[Language education in an era of globalization: Critical perspectives\] \(Japanese translation of selected publications by Kubota\)\.* Tokyo: Kuroshio Shuppan\.

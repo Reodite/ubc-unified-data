@@ -1,0 +1,1 @@
+Thanks for your interest in joining a committee\. No openings are available at this time but they do open up regularly, so check back once in a while\.

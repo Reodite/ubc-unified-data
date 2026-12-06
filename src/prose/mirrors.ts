@@ -43,17 +43,6 @@ export const MIRROR_PROSE_SOURCES: MirrorDefinition[] = [
   },
   {
     source: {
-      key: "student-services",
-      title: "Student Services guidance",
-      host: "students.ubc.ca",
-      campus: "vancouver",
-      strategy: "mirror",
-      scope: publicProseScope,
-    },
-    files: ["campus-services/student_services_pages.json"],
-  },
-  {
-    source: {
       key: "recreation",
       title: "Student and shared recreation guidance",
       host: "recreation.ubc.ca",
@@ -238,6 +227,12 @@ export async function collectMirroredSource(
         if (!article) {
           inventory.status = "no_prose";
           inventory.reason = "No prose remains in the source body after sanitization.";
+          continue;
+        }
+        const finalScope = source.scope(article.source_url, plainText(article.title));
+        if (finalScope) {
+          inventory.status = "excluded";
+          inventory.reason = finalScope;
           continue;
         }
         const previous = seen.get(urlKey(article.source_url));

@@ -1,0 +1,1 @@
+Psychology, Food and Friendship: Professors Frances Chen \(Left\), Jiaying Zhao, and Rebecca Todd reflect on their research, their ideas, their mutual love of food and the friendship they have formed in their first year at UBC in the Department of Psychology\.

@@ -1,0 +1,1 @@
+The University of British Columbia has reaffirmed its strong commitment to enhancing equity, diversity and inclusion in research by endorsing the Government of Canada’s [Dimensions charter](http://www.nserc-crsng.gc.ca/NSERC-CRSNG/EDI-EDI/Dimensions_Dimensions_eng.asp)\.

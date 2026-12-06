@@ -103,6 +103,31 @@ describe("public UBC prose requests", () => {
     expect(calls).toHaveLength(2);
   });
 
+  it("retries an anti-bot 403 with browser request headers", async () => {
+    const requested: Array<{ url: string; headers: Headers }> = [];
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 1,
+      fetcher: (async (input, init) => {
+        const url = String(input);
+        requested.push({ url, headers: new Headers(init?.headers) });
+        if (url.endsWith("robots.txt")) return new Response("");
+        const pageRequests = requested.filter((request) => !request.url.endsWith("robots.txt"));
+        return pageRequests.length === 1
+          ? new Response(null, { status: 403, headers: { "retry-after": "0" } })
+          : new Response("article");
+      }) as typeof fetch,
+    });
+    expect((await client.get("https://science.ubc.ca/guide")).body).toBe("article");
+    const pages = requested.filter((request) => !request.url.endsWith("robots.txt"));
+    expect(pages).toHaveLength(2);
+    for (const page of pages) {
+      expect(page.headers.get("user-agent")).toContain("Mozilla/5.0");
+      expect(page.headers.get("accept-language")).toBe("en-CA,en;q=0.9");
+      expect(page.headers.get("sec-fetch-mode")).toBe("navigate");
+    }
+  });
+
   it("honors crawl delay on retries even when Retry-After is shorter", async () => {
     const time = clock();
     const starts: number[] = [];

@@ -1,0 +1,1 @@
+Scientists, including those from UBC forestry, use genome sequencing to find out\.

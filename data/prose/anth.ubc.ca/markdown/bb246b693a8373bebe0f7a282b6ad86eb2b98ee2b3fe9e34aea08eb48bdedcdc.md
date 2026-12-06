@@ -1,0 +1,1 @@
+Congratulations to the newly appointed scholars in the Public Scholars Initiative, Evan Koike, Emily Amburgey, Yujie Ji and Eric Simons\. With the PSI, UBC seeks to assist PhD students as they rise to address complex challenges in new, collaborative, and engaged ways\.

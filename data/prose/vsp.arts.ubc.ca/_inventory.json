@@ -1,0 +1,1031 @@
+[
+  {
+    "url": "https://vsp.arts.ubc.ca/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2026-02-17T21:52:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:13932",
+    "resolved_url": "https://vsp.arts.ubc.ca/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/about/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-09T19:05:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:13966",
+    "resolved_url": "https://vsp.arts.ubc.ca/about/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/about/contact",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-type/info-session/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vsp.arts.ubc.ca:14049",
+    "resolved_url": "https://vsp.arts.ubc.ca/about/contact-us/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/about/contact-us/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-09T19:07:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:14049",
+    "resolved_url": "https://vsp.arts.ubc.ca/about/contact-us/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/alumni/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:39+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/about/alumni/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/applications/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-12-20T00:16:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15162",
+    "resolved_url": "https://vsp.arts.ubc.ca/applications/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/author/ewalla03/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2024-10-02T17:24:37+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/awards/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:05+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/about/awards/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:35:12+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/areas-of-study/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:35:12+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/areas-of-study/creative-performing-arts/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T23:32:20+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/areas-of-study/humanities/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T23:45:13+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/areas-of-study/social-sciences/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:35:12+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:35:12+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/session/july-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:35:12+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/session/june-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T19:45:06+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:35:12+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/anthropology/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T19:45:23+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/asian-canadian-migration-studies/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T23:42:55+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/creative-writing/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T23:32:20+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/economics/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T19:46:09+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/english-language-literatures/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T23:45:13+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/gender-race-sexuality-social-justice/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T23:32:20+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/journalism-writing-media/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T19:45:23+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/philosophy/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T23:36:52+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/political-science/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:35:12+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/course-packages/ubc-department/theatre-film/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-10T19:45:54+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/category/slideshow/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/category-sitemap.xml"
+    ],
+    "source_modified_at": "2025-10-31T22:47:33+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/community/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:21+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/undergraduate/opportunities/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/english-across-media-and-time/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-10T23:45:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15310",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/english-across-media-and-time/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/from-stage-to-screen-how-vancouver-plays-to-global-audience/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-10T19:45:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15280",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/from-stage-to-screen-how-vancouver-plays-to-global-audience/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/global-journalism-culture-and-communications-practice-and-principles-july/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-10T19:45:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15285",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/global-journalism-culture-and-communications-practice-and-principles-july/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/global-journalism-culture-and-communications-practice-and-principles/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-10T19:45:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15274",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/global-journalism-culture-and-communications-practice-and-principles/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/global-migration-local-communities-encountering-asia-in-vancouver/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-10T23:42:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15307",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/global-migration-local-communities-encountering-asia-in-vancouver/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/global-order-ai-climate-change-copy/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-10T23:32:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15300",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/global-order-ai-climate-change-copy/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/global-order-ai-climate-change/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-02-06T19:35:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15297",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/global-order-ai-climate-change/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/international-finanace-trade-growth-of-global-economies/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-10T19:46:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15289",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/international-finanace-trade-growth-of-global-economies/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course-packages/philosophy-on-the-bright-dark-sides-of-life/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/post-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-10T23:36:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15303",
+    "resolved_url": "https://vsp.arts.ubc.ca/course-packages/philosophy-on-the-bright-dark-sides-of-life/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course/afst-250a-2024w/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/course-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:23+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/courses/?search=afst%20250a&session=2024w",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course/afst-308-2024w/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/course-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:22+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/courses/?search=afst%20308&session=2024w",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course/afst-309-2024w/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/course-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:23+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/courses/?search=afst%20309&session=2024w",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course/afst-370a-2024w/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/course-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:24+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/courses/?search=afst%20370a&session=2024w",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/course/afst-450r-2024w/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/course-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:24+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/courses/?search=afst%20450r&session=2024w",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/courses-packages/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-12-10T23:53:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:13960",
+    "resolved_url": "https://vsp.arts.ubc.ca/courses-packages/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/event-type/info-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-type-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:11:31+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/event-type/info-session/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2023-05-18T23:47:42+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/event-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-05-07T20:26:06Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event/01-13-26/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:08:02+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event/07-04-26-info-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:11:31+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event/10-03-26-info-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:10:22+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event/12-02-26-info-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:08:55+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event/16-04-26/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:07:31+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event/24-02-26-info-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:09:16+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event/26-03-26-info-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:11:10+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/event/29-01-26/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:08:19+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/events/tag/2026/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/event-tag-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T19:11:31+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/faculty-group/sample-group-1/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/faculty-group-sitemap.xml"
+    ],
+    "source_modified_at": "2024-05-22T21:31:15+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/faculty-group/sample-group-1/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/faculty-group/sample-group-2/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/faculty-group-sitemap.xml"
+    ],
+    "source_modified_at": "2024-01-22T18:44:20+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/faculty-group/sample-group-2/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/filter/2024w/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/filter-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:24+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/filter/2024w/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/filter/afst/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/filter-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:24+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/filter/afst/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/filter/afst2024w/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/filter-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:24+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/filter/afst2024w/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/graduate-program/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:43:17+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/graduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/instructor/akinwole-tolulope/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/instructor-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:24+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/instructor/akinwole-tolulope/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/instructor/gambarage-joash/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/instructor-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:24+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/instructor/gambarage-joash/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/instructor/gbolonyo-justice/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/instructor-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:23+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/instructor/gbolonyo-justice/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/instructor/porto-nuno/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/instructor-sitemap.xml"
+    ],
+    "source_modified_at": "2025-02-11T17:58:23+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/instructor/porto-nuno/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/news-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-05-07T20:25:58Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-category/featured-homepage/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-09T21:43:31+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news-category/featured-homepage/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-category/featured-news-events/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-09T21:43:31+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news-category/featured-news-events/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-category/featured-student-story/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-category-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-09T19:19:51+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news-category/featured-student-story/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-events/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-06T18:42:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:13947",
+    "resolved_url": "https://vsp.arts.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-tag/2026/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-tag-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-09T21:43:31+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news-tag/2026/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-tag/info-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-tag-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T18:23:51+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news-tag/info-session/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-type/announcement/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-type-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-09T21:43:31+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news-type/announcement/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-type/interviews/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-type-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-09T19:19:51+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news-type/interviews/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news-type/spotlight/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-type-sitemap.xml"
+    ],
+    "source_modified_at": "2026-02-06T18:23:51+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/news-type/spotlight/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news/an-interview-with-evelyn-b-vsp-july-2023/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-09T19:19:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15331",
+    "resolved_url": "https://vsp.arts.ubc.ca/news/an-interview-with-evelyn-b-vsp-july-2023/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news/learn-about-the-vancouver-summer-program-at-an-online-information-session/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-06T18:23:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15327",
+    "resolved_url": "https://vsp.arts.ubc.ca/news/learn-about-the-vancouver-summer-program-at-an-online-information-session/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/news/vsp-2026-registration-is-now-open/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/news-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-09T21:43:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15329",
+    "resolved_url": "https://vsp.arts.ubc.ca/news/vsp-2026-registration-is-now-open/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/people/faculty/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:42:38+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/profile/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/profile-sitemap.xml"
+    ],
+    "source_modified_at": "2024-05-22T21:31:15+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/profile/first-last-copy-2/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/profile-sitemap.xml"
+    ],
+    "source_modified_at": "2024-03-12T22:37:31+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/profile/first-last/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/profile-sitemap.xml"
+    ],
+    "source_modified_at": "2024-05-22T21:31:15+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/profile/noah-brown/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/profile-sitemap.xml"
+    ],
+    "source_modified_at": "2023-12-11T18:18:02+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/profile_type/faculty/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/profile_type-sitemap.xml"
+    ],
+    "source_modified_at": "2024-05-22T21:31:15+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/profile_type/faculty/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/profile_type/staff/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/profile_type-sitemap.xml"
+    ],
+    "source_modified_at": "2024-03-12T22:37:31+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/profile_type/staff/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/research-area/sample-research-area-topic-1/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2024-05-22T21:31:15+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/research-area/sample-research-area-topic-1/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/research-area/sample-research-area-topic-2/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2024-01-22T18:44:20+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/research-area/sample-research-area-topic-2/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/research-resources/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:55+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/research/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/staff-group/staff-group-1/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/staff-group-sitemap.xml"
+    ],
+    "source_modified_at": "2024-01-22T18:44:20+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vsp.arts.ubc.ca/staff-group/staff-group-1/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/student-life/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/page-sitemap.xml",
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-31T23:37:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vsp.arts.ubc.ca:15164",
+    "resolved_url": "https://vsp.arts.ubc.ca/student-life/"
+  },
+  {
+    "url": "https://vsp.arts.ubc.ca/undergraduate-program/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:44:02+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vsp.arts.ubc.ca/undergraduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vsp.cms.arts.ubc.ca/applications/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-31T22:47:33Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.cms.arts.ubc.ca/courses-packages/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-31T22:42:47Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://vsp.cms.arts.ubc.ca/student-life/",
+    "discovered_by": [
+      "https://vsp.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-31T22:37:00Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  }
+]

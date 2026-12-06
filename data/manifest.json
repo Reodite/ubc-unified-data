@@ -1,7 +1,7 @@
 {
   "name": "UBC open data",
   "description": "Public institutional data about UBC, gathered from official sources.",
-  "generated_at": "2026-11-29T01:33:14Z",
+  "generated_at": "2026-12-05T22:13:18Z",
   "campus": "vancouver",
   "groups": {
     "geospatial": {
@@ -1614,20 +1614,21 @@
       "description": "Official course catalogue entries with descriptions and credit values, plus prerequisites, corequisites, equivalencies, credit exclusions and hours vectors parsed out of the description prose; every calendar page with its body text, place in the hierarchy and the courses it references; the degree and specialization requirement pages on their own; the term dates and drop deadlines; and the faculty, school, department and subject hierarchy for both campuses.",
       "sources": [
         "https://vancouver.calendar.ubc.ca/jsonapi",
-        "https://okanagan.calendar.ubc.ca/jsonapi"
+        "https://okanagan.calendar.ubc.ca/jsonapi",
+        "https://cogsys.ubc.ca/module-courses/"
       ],
       "folder": "academic-calendar",
       "status": "ok",
-      "updated_at": "2026-08-11T08:32:10Z",
-      "duration_seconds": 319,
-      "records": 24722,
-      "bytes": 90744206,
+      "updated_at": "2026-12-05T22:13:18Z",
+      "duration_seconds": 358,
+      "records": 25016,
+      "bytes": 91182138,
       "removed_stale": [],
       "datasets": [
         {
           "path": "academic-calendar/vancouver/courses.json",
           "records": 9491,
-          "bytes": 13905429,
+          "bytes": 13905427,
           "source": "https://vancouver.calendar.ubc.ca/jsonapi/node/course",
           "grain": "one course in the catalogue -- what a course IS, not when it runs. Join to courses/sections for offerings",
           "columns": {
@@ -1650,7 +1651,7 @@
         {
           "path": "academic-calendar/vancouver/courses.csv",
           "records": 9491,
-          "bytes": 8298999,
+          "bytes": 8298997,
           "source": "https://vancouver.calendar.ubc.ca/jsonapi/node/course",
           "grain": "one course in the catalogue -- what a course IS, not when it runs. Join to courses/sections for offerings",
           "columns": {
@@ -1691,7 +1692,7 @@
         {
           "path": "academic-calendar/vancouver/pages.json",
           "records": 1453,
-          "bytes": 24110949,
+          "bytes": 24131167,
           "source": "https://vancouver.calendar.ubc.ca/jsonapi/node/ubc_page",
           "grain": "one calendar page -- degree requirements, faculty overviews, admission rules, regulations. Everything the calendar publishes that is not a course",
           "columns": {
@@ -1716,7 +1717,7 @@
         {
           "path": "academic-calendar/vancouver/pages.csv",
           "records": 1453,
-          "bytes": 23037108,
+          "bytes": 23057898,
           "source": "https://vancouver.calendar.ubc.ca/jsonapi/node/ubc_page",
           "grain": "one calendar page -- degree requirements, faculty overviews, admission rules, regulations. Everything the calendar publishes that is not a course",
           "columns": {
@@ -1741,7 +1742,7 @@
         {
           "path": "academic-calendar/vancouver/landing_pages.json",
           "records": 11,
-          "bytes": 46164,
+          "bytes": 47654,
           "source": "https://vancouver.calendar.ubc.ca/jsonapi/node/ubc_landing_page",
           "grain": null,
           "columns": null,
@@ -1750,7 +1751,7 @@
         {
           "path": "academic-calendar/vancouver/landing_pages.csv",
           "records": 11,
-          "bytes": 41360,
+          "bytes": 42906,
           "source": "https://vancouver.calendar.ubc.ca/jsonapi/node/ubc_landing_page",
           "grain": null,
           "columns": null,
@@ -1866,8 +1867,8 @@
         },
         {
           "path": "academic-calendar/vancouver/programs.json",
-          "records": 587,
-          "bytes": 10240160,
+          "records": 595,
+          "bytes": 10400688,
           "source": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools",
           "grain": null,
           "columns": null,
@@ -1875,8 +1876,8 @@
         },
         {
           "path": "academic-calendar/vancouver/programs.csv",
-          "records": 587,
-          "bytes": 9808203,
+          "records": 595,
+          "bytes": 9963065,
           "source": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools",
           "grain": null,
           "columns": null,
@@ -1913,6 +1914,48 @@
             "table": "the table on the page it came from"
           },
           "joins": []
+        },
+        {
+          "path": "academic-calendar/vancouver/cogs_module_courses.json",
+          "records": 139,
+          "bytes": 52514,
+          "source": "https://cogsys.ubc.ca/module-courses/",
+          "grain": "one course code per source module listing; active and historical listings remain distinct",
+          "columns": {
+            "code": "subject and number, including any letter suffix",
+            "code_raw": "source code cell, including alternatives and cross-listed codes",
+            "subject": "course subject without the Vancouver campus marker",
+            "number": "course number including any letter suffix",
+            "course_name": "course name as listed by Cognitive Systems",
+            "faculty_group": "faculty group assigned by the module list",
+            "notes": "source restrictions, equivalencies and advising notes",
+            "section": "Module List or Historic Modules",
+            "active": "false for historical listings or explicit no-longer-offered notices; past credit may still qualify"
+          },
+          "joins": [
+            "subject + number ~ academic-calendar/vancouver/courses (retain lettered variants)"
+          ]
+        },
+        {
+          "path": "academic-calendar/vancouver/cogs_module_courses.csv",
+          "records": 139,
+          "bytes": 25988,
+          "source": "https://cogsys.ubc.ca/module-courses/",
+          "grain": "one course code per source module listing; active and historical listings remain distinct",
+          "columns": {
+            "code": "subject and number, including any letter suffix",
+            "code_raw": "source code cell, including alternatives and cross-listed codes",
+            "subject": "course subject without the Vancouver campus marker",
+            "number": "course number including any letter suffix",
+            "course_name": "course name as listed by Cognitive Systems",
+            "faculty_group": "faculty group assigned by the module list",
+            "notes": "source restrictions, equivalencies and advising notes",
+            "section": "Module List or Historic Modules",
+            "active": "false for historical listings or explicit no-longer-offered notices; past credit may still qualify"
+          },
+          "joins": [
+            "subject + number ~ academic-calendar/vancouver/courses (retain lettered variants)"
+          ]
         }
       ]
     },

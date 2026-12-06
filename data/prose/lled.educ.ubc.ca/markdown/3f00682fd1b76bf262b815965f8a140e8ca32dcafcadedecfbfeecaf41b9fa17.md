@@ -1,0 +1,1 @@
+*A Midsummer Night’s Dream \(adapted\)* Pacific Educational Press\. \(48 pages\) [http://www\.pacificedpress\.educ\.ubc\.ca/a\-midsummer\-nights\-dream\-adapted\-script/](http://www.pacificedpress.educ.ubc.ca/a-midsummer-nights-dream-adapted-script/)

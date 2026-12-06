@@ -1,0 +1,1 @@
+Congratulations to alumnus Karim Alrawi, whose first novel *Book of Sands* not only won the HarperCollins Canada / UBC Prize, but has now been shortlisted for the First Novel Award, presented by Amazon Canada\. More information at the [award website at the Walrus](https://thewalrus.ca/digital-projects/the-40th-anniversary-of-the-amazon-first-novel-award/)\.

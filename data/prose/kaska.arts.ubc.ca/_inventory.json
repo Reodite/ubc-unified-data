@@ -1,0 +1,1425 @@
+[
+  {
+    "url": "https://artsdept-fixed.sites.olt.ubc.ca/?p=3365",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-07-15T18:41:20Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2024-05-16T01:45:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:1066",
+    "resolved_url": "https://kaska.arts.ubc.ca/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/#",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-27T19:50:56Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:kaska.arts.ubc.ca:1066",
+    "resolved_url": "https://kaska.arts.ubc.ca/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/about-department/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-04-13T21:39:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:1833",
+    "resolved_url": "https://kaska.arts.ubc.ca/about-department/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/about-kaska/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-04-13T21:37:44Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://kaska.arts.ubc.ca/about-kaska/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/about-ubc/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-04-13T21:39:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:1824",
+    "resolved_url": "https://kaska.arts.ubc.ca/about-ubc/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/about-vancouver/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-04-13T21:39:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:1819",
+    "resolved_url": "https://kaska.arts.ubc.ca/about-vancouver/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/about/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-07-15T18:30:55Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://kaska.arts.ubc.ca/about/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/community/events/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-07-15T18:37:45Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/community/news/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-07-15T18:37:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:3365",
+    "resolved_url": "https://kaska.arts.ubc.ca/community/news/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/contact/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-06T03:59:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:3662",
+    "resolved_url": "https://kaska.arts.ubc.ca/contact/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/dennis-porter/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-10-28T18:33:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5758",
+    "resolved_url": "https://kaska.arts.ubc.ca/dennis-porter/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:02:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:3649",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:02:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8353",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-1-making-soapberry-ice-cream/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-04-24T16:33:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4611",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-1-making-soapberry-ice-cream/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-10-family/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:23:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4624",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-10-family/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-2-dene-k%c7%aba-gehtsin-people-camping/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:21:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5541",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-2-dene-k%c7%aba-gehtsin-people-camping/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-3-get-dressed/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:21:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4614",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-3-get-dressed/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-4-giving-and-receiving-directions/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:22:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4616",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-4-giving-and-receiving-directions/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-5-at-the-craft-market/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:22:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4618",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-5-at-the-craft-market/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-6-two-people-see-each-other-in-whitehorse/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:22:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4620",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-6-two-people-see-each-other-in-whitehorse/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-7-what-did-you-do-this-summer/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:22:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5538",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-7-what-did-you-do-this-summer/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-8-are-you-hungry/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:23:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5533",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-8-are-you-hungry/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-9-identifying-objects/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T22:23:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4622",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-1-15/lesson-9-identifying-objects/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-14T06:08:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8374",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-11-halloween/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:03:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4626",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-11-halloween/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-13-mcpherson-lake/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:05:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4628",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-13-mcpherson-lake/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-14-lunch-at-the-language-class/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:05:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5557",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-14-lunch-at-the-language-class/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-15-christmas-shopping-in-whitehorse/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:05:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5526",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-15-christmas-shopping-in-whitehorse/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-16-lunch-at-the-language-class-two/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:05:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4630",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-16-lunch-at-the-language-class-two/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-17-borrowing/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:06:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4632",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-17-borrowing/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-18-working-together/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:06:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5546",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-18-working-together/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-19-the-artist/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:06:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4634",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-19-the-artist/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-20-ross-river-stick-gambling/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:06:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:4636",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-20-ross-river-stick-gambling/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-21-fall/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:06:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5522",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/lesson-21-fall/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/visiting-michaels/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:04:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5818",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-16-30/visiting-michaels/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-14T06:13:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8376",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/drummaking/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:09:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5976",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/drummaking/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-22-jade-mountain/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:08:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5517",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-22-jade-mountain/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-23-sore-knees/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:08:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5571",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-23-sore-knees/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-24-in-class/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:09:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5565",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-24-in-class/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-25-dinner-party/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:09:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5544",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-25-dinner-party/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-26-birthday/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:09:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5550",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-26-birthday/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-28-sharing-moose/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:09:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5563",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-28-sharing-moose/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-30-picking-berries/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:10:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5577",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-30-picking-berries/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-31-tu-tihkoni-k%ca%bceh-hot-springs/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:10:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5575",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-31-tu-tihkoni-k%ca%bceh-hot-springs/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-32-dechen-k%c7%aba-log-cabin/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:10:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5560",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-32-dechen-k%c7%aba-log-cabin/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-33-dallas/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:10:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5587",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-33-dallas/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-34-sewing/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:10:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5585",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-34-sewing/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-35-an-argument/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:11:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5583",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/lesson-35-an-argument/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/simpson-lake/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:09:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5842",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-31-45/simpson-lake/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-14T06:19:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8378",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/how-to/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:12:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6016",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/how-to/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/landscaping/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:12:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6078",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/landscaping/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/lesson-37-morning/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:12:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5580",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/lesson-37-morning/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/lesson-60-might-and-will-gather/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:13:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7500",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/lesson-60-might-and-will-gather/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/verbs-for-gathering/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:13:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7097",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/verbs-for-gathering/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/vicki-upload-51/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:12:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6844",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/vicki-upload-51/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/washing-dishes-2/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:12:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6864",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/washing-dishes-2/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/washing-dishes-dry/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:13:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6996",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/washing-dishes-dry/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/washing-dishes-verbs/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:12:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6913",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-46-60/washing-dishes-verbs/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-14T06:23:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8380",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-1/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:13:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6194",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-1/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-2/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:13:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6230",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-2/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-3/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:13:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6408",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-3/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-4/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:13:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6467",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-4/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-part-5/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:14:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6706",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-part-5/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-part-6/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:14:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6488",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/making-bannock-part-6/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/sewing-regalia-2/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:15:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6766",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/sewing-regalia-2/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/sewing-regalia-part-1/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:15:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6608",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-61-75/sewing-regalia-part-1/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-14T06:28:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8382",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/lesson-85-making-tea-part-6/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:16:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7469",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/lesson-85-making-tea-part-6/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/lessons-86-87-making-tea-part-7/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:16:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7548",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/lessons-86-87-making-tea-part-7/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-1/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:15:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7158",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-1/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-2/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:15:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7204",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-2/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-4/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:15:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7388",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-4/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-5/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:15:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7338",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-5/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-verbs-boil/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:15:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7274",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-76-90/making-tea-verbs-boil/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-14T06:31:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8384",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/100-alienable-and-inalienable-nouns/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:17:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7850",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/100-alienable-and-inalienable-nouns/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/101-102-being-sick-part-2/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:17:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7936",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/101-102-being-sick-part-2/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/lesson-99-being-sick-part-1/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:17:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:7803",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/lesson-99-being-sick-part-1/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-1/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:16:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6274",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-1/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-2/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:16:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6307",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-2/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-3/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:16:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6644",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-3/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-4/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:17:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6344",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-4/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-5/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-13T23:17:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:6376",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/lessons-91-105/sharing-food-5/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-lessons/listening-exercises/liard-dialect-exercises/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-05-18T09:57:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:3682",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-lessons/listening-exercises/liard-dialect-exercises/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-14T06:34:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8356",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/ch-and-ch-fill-in-the-blanks/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-09-13T17:46:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5681",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/ch-and-ch-fill-in-the-blanks/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/k-and-k-fill-in-the-blanks/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-09-13T17:46:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5671",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/k-and-k-fill-in-the-blanks/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/l-and-l-fill-in-the-blanks/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-09-13T17:46:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5654",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/l-and-l-fill-in-the-blanks/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/s-and-ts-fill-in-the-blanks/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-09-13T17:46:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5683",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/s-and-ts-fill-in-the-blanks/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/t-and-t-fill-in-the-blanks/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-09-13T20:54:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5665",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/t-and-t-fill-in-the-blanks/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/tl-and-tl-fill-in-the-blanks/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-09-13T17:47:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5679",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/tl-and-tl-fill-in-the-blanks/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/ts-and-ts-fill-in-the-blanks/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-09-13T17:47:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5676",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/ts-and-ts-fill-in-the-blanks/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/z-and-dz-fill-in-the-blanks/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-09-13T17:47:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5686",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/fill-in-the-blank-exercises/z-and-dz-fill-in-the-blanks/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska-sounds/pelly-banks-dialect-exercises/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-27T19:50:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:3680",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska-sounds/pelly-banks-dialect-exercises/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/kaska/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-04-13T21:38:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:5018",
+    "resolved_url": "https://kaska.arts.ubc.ca/kaska/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/photos/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-01-29T10:29:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:3655",
+    "resolved_url": "https://kaska.arts.ubc.ca/photos/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/photos/kaska-language-course-scrapbook/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-10-18T03:12:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8506",
+    "resolved_url": "https://kaska.arts.ubc.ca/photos/kaska-language-course-scrapbook/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/photos/kaska-literacy-session/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-10-18T03:02:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8497",
+    "resolved_url": "https://kaska.arts.ubc.ca/photos/kaska-literacy-session/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/photos/recording-in-ross-river-and-watson-lake/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-10-18T03:13:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8501",
+    "resolved_url": "https://kaska.arts.ubc.ca/photos/recording-in-ross-river-and-watson-lake/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/photos/recording-kaska-conversations-2/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-10-18T03:13:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8499",
+    "resolved_url": "https://kaska.arts.ubc.ca/photos/recording-kaska-conversations-2/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/photos/recording-kaska-conversations/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-10-18T03:10:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8495",
+    "resolved_url": "https://kaska.arts.ubc.ca/photos/recording-kaska-conversations/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/silde-3/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-04-13T21:36:11Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://kaska.arts.ubc.ca/silde-3/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/site-contributors/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-05-17T01:33:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8423",
+    "resolved_url": "https://kaska.arts.ubc.ca/site-contributors/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/vicki-upload-page/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-05-18T08:59:24Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://kaska.arts.ubc.ca/vicki-upload-page/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-05-31T21:38:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8452",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/conversations-between-fluent-speakers/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-05-17T05:19:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8463",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/conversations-between-fluent-speakers/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/nht-2025-hockey/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-09-11T17:26:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8537",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/nht-2025-hockey/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/robert-munsch-books/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-04T19:30:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8466",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/robert-munsch-books/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/short-booklets-with-sound/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-06T03:56:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8442",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/short-booklets-with-sound/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/short-commentaries-by-elders/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-05-17T03:54:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8450",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/short-commentaries-by-elders/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/stories-in-the-dene-gudeji-book/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-05-17T04:00:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8459",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/stories-in-the-dene-gudeji-book/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/student-videos/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-04T19:30:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:8469",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/student-videos/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/videos-home/videos/",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-07T18:08:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:kaska.arts.ubc.ca:3652",
+    "resolved_url": "https://kaska.arts.ubc.ca/videos-home/videos/"
+  },
+  {
+    "url": "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml#",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml"
+    ],
+    "source_modified_at": "2024-03-27T12:50:56-07:00",
+    "status": "excluded",
+    "reason": "Linked attachment rather than an HTML prose article; retained as a source link.",
+    "article_id": null
+  },
+  {
+    "url": "https://vimeo.com/301127857",
+    "discovered_by": [
+      "https://kaska.arts.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://kaska.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-11-23T05:22:36Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  }
+]

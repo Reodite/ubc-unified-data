@@ -1,0 +1,4 @@
+The Culture and Self Lab is looking for curious and dedicated volunteer research assistants\! If you are interested in cultural psychology, meaning maintenance, and genetic essentialism, we would love to meet you\!  
+Research assistants will have the responsibility of running experiments and managing data\. A time commitment of 5\-7 hours per week is expected\. A minimum GPA of 75% is strongly recommended\.  
+To apply, please send your unofficial transcript and CV to the lab manager, Catherine – [mecclabs@psych\.ubc\.ca](mailto:mecclabs@psych.ubc.ca)  
+Our more information about our research, visit our lab website at: [http://heinelab\.psych\.ubc\.ca/](http://heinelab.psych.ubc.ca/)

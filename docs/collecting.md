@@ -22,7 +22,8 @@ Defaults: `--workers 8`, `--timeout 60` seconds, `--min-interval 0` milliseconds
 Repeat `--skip` to omit groups. Failed groups retain prior manifest datasets;
 other groups continue, then the command exits nonzero. Successful groups prune
 unwritten files. Housing, libraries, support and policies fetch before writing.
-Each run rebuilds `data/catalog.json` and `data/manifest.json`.
+Each run rebuilds `data/catalog.json` and `data/manifest.json`. Either index is
+split into numbered chunks with a pointer file once it would exceed 10 MB.
 The manual [sync workflow](../.github/workflows/sync.yml) runs structured refreshes;
 it has no schedule and excludes prose/host collection.
 
@@ -143,7 +144,10 @@ Missing mirror bodies can use public pages unless `--no-fill-missing`; preserve
 structured tables and original snapshot dates.
 
 Retain public article prose across campuses. Exclude profiles, student records,
-auth endpoints and binaries. Retain source dates; apply no article-count or date
+auth endpoints and binaries. `data/prose/_failures.json` records discovered URLs
+that could not be scraped, grouped by host and reason. Its `blocked` flag marks
+rate limits, access interstitials, robots restrictions and timeouts; check it
+before rerunning a host. Retain source dates; apply no article-count or date
 cutoff. Audience is declared per source: curated student sources publish
 `undergraduate_and_shared`, derived faculty sources publish
 `public_institutional`. Campus stays `null` unless the source declares it.
@@ -208,7 +212,7 @@ Use `pageUrlPolicy`/`urlExclusion` from `src/host-crawl/urls.ts`; `excludeUrl` r
 
 ## Verification
 
-Portable Linux prerequisites: Node 24+, Python 3, Poppler (`pdftotext`), util-linux
+Portable Linux prerequisites: Node 24+, Poppler (`pdftotext`) and util-linux
 (`prlimit`). Use a private external workspace without symlinks. Freeze source and
 package inputs during producer-sensitive tests; disable runtime/transpiler caches.
 
@@ -227,21 +231,36 @@ npm run format:check
 npm run validate:hosts -- --require-categories
 npm run validate:prose
 npm run validate:undergrad
+npm run validate:coverage
 ```
+
+Add `--summary` to a validator to print a Markdown summary instead of JSON. GitHub
+CI appends that output to the workflow run summary.
 
 Validate citations, hashes, joins, export equality, counts/sizes, safe Markdown,
 body equality, inventory accounting and complete categorized host roots/article
 quality. Do not format data or canonical routing policies to satisfy style checks.
 
+`validate:coverage` reads the Vancouver calendar, every prose article envelope and
+`src/prose/host-zeroes.ts`. It requires a crawled calendar program or a mapped prose
+source for each faculty and school, crawled references for each department, body
+content for each program, content for every study level it declares, and a crawled
+article for every program linked from the graduate degree directory. Every registered
+host must have articles or an evidence-backed disposition; a dropped host must be
+absent from the registry, and a duplicate's canonical host must have articles. It
+exits non-zero when any of those is missing or when an Okanagan host is admitted. See
+[the coverage census](coverage-census.md#verification).
+
 ### Native qualification
 
 `npm test -- --no-file-parallelism --maxWorkers=1` runs both lanes.
 `test:inventory` checks their disjoint, complete selection; it executes no tests.
-GitHub CI runs `test:portable` on Ubuntu/Node 24, excluding `*.native.test.ts`.
+GitHub CI runs `test:portable`, excluding `*.native.test.ts`.
 
-Run `npm run test:native -- --no-file-parallelism --maxWorkers=1` on the reviewed
-CachyOS/Linux x86-64 profile: Node 26.8.1, matching ELF libraries and working
-unprivileged namespaces. Missing permissions/libraries/namespaces are failures,
+Run `npm run test:native -- --no-file-parallelism --maxWorkers=1` on a dedicated
+Linux x86-64 host with Python 3 and the portable prerequisites. Native tests bind
+to the host's Node build, ELF libraries and namespace permissions, so record those
+in the qualification report. Missing permissions/libraries/namespaces are failures,
 not skips. Do not weaken ownership, loader, filesystem or process checks.
 Synthetic test handles cannot authorize the public native runtime.
 

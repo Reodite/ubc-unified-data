@@ -1,4 +1,5 @@
 import { publicUbcUrl } from "../prose/client.ts";
+import { rejectedPage } from "./hosts/page-rejections.ts";
 
 export function normalizeHost(value: string): string {
   if (typeof value !== "string" || !value || /[\s/@:#?\\]/.test(value)) throw new Error("Invalid hostname");
@@ -63,7 +64,7 @@ export const UNSUPPORTED_DOCUMENT = "Download is outside article-only collection
 export function nonDocumentInventoryUrl(value: string, hostname: string): boolean {
   const url = new URL(hostUrl(value, hostname));
   const exclusion = pageUrlPolicy(url.href, hostname);
-  if (["resource", "theme-resource", "machine-endpoint"].includes(exclusion?.code ?? "")) return true;
+  if (["resource", "theme-resource", "machine-endpoint", "site-policy"].includes(exclusion?.code ?? "")) return true;
   return /^\/(?:admin|user|login|login_required|signin|logout|saml|idp|auth|Shibboleth\.sso)(?:\/|$)/i.test(
     decodeURIComponent(url.pathname),
   );
@@ -92,6 +93,8 @@ export function pageExclusion(value: string, hostname: string): string | null {
 }
 
 export function pageUrlPolicy(value: string, hostname: string): UrlExclusion | null {
+  const rejected = rejectedPage(value);
+  if (rejected) return urlExclusion("site-policy", rejected);
   return routeExclusion(value, hostname, true);
 }
 

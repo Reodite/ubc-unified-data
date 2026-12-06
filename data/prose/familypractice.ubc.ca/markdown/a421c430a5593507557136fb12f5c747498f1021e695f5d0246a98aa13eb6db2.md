@@ -1,0 +1,19 @@
+[Portrait of Betty Calam](https://med-fom-familypractice.sites.olt.ubc.ca/files/2022/11/Calam-B-303x300-1.jpg)
+
+---
+
+The UBC Department of Family Practice \(DFP\) is pleased to congratulate Dr\. Betty Calam, Associate Professor on her retirement, after more than 30 years of invaluable contributions to the department\.
+
+Dr\. Calam completed her MD at UBC, and her postgraduate training at Dalhousie University\. She also obtained a Masters degree in Family Medicine at Western University\. Dr\. Calam spent her early career as a family physician in Haida Gwaii, holding various teaching and clinical positions from 1982 to 1994\. She first joined the Department of Family Practice in 1991 as a Clinical Instructor\. She was then hired as an Assistant Professor in 1995, and subsequently promoted to Associate Professor in 2001\. Dr\. Calam became the Medical Director of the St\. Paul’s Hospital Family Practice Teaching Ward in 1994, a position she held until 2003\. She then took on the directorship of the UBC Family Practice Residency Program at the St\. Paul’s Site from 2003 to 2022, a leadership role she subsequently shared with Dr\. Todd Sakakibara as Co\-Site Directors from 2022 to 2024\.
+
+As a researcher, Dr\. Calam’s work centres Indigenous health, medical education, decolonizing methodologies and collaborative community\-based participatory projects\. Her educational leadership promotes social justice, equity, academic rigour and the wellbeing of trainees throughout residency\. Most notably, her articles “[Educating for Indigenous Health Equity: An International Consensus Statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC6445615/)” and “[Educating for Equity Care Framework: Addressing social barriers of Indigenous patients with type 2 diabetes](https://www.cfp.ca/content/65/1/25.short)” continue to be cited in publications that centre Indigenous experiences in global health care systems\.
+
+In 2023, the *Dr\. Betty Calam Research Award* was established to recognize a second year St\. Paul’s Hospital Family Medicine Resident who demonstrates excellence in family medicine research\.
+
+“I met Betty alongside the legendary Rod Andrew during my time as an IMG resident\. Betty has a presence that is gentle, but also strong and consistent – you just knew there was always chuckle to share and a strong hand to support you,” says Dr\. Alfredo Tura\. “Betty inspired entire cohorts of new doctors in the province to the practice of medicine from the foundations of social responsibility\. Years flew by, and here she is guiding me as a new site director of the IMG Site\! She makes you feel supported as only a true matriarch can do\.”
+
+“Fortunate are those who have amazing mentors,” shares Dr\. Serena Verma\. “I consider Betty an influential mentor in my journey of becoming a family doctor and my involvement with education and leadership\. I feel so grateful to have known her for 20 years\. Betty leads with compassion and heart\. She makes people feel seen and heard\. In many situations I will ask myself, ‘what would Betty do or say?’ I know that when I apply this lens to my own leadership, the result will be one of positive impact and connection\. Betty, you are a part of who I am\. Thank you for your guidance and support\.”
+
+“Betty has made continuous and immense contributions to our department,” says Dr\. Rob Petrella, Head of the Department of Family Practice \(on leave until Fall 2026\)\. “For the past 20 years, she has taken on various leadership roles both within the department and at the St\. Paul’s Site, each one a testament to her versatility as a leader and dedication to medical education\. We wish her nothing but the best in her retirement\.”
+
+Please join us in celebrating Dr\. Calam, and wishing her the very best in retirement\!

@@ -1,0 +1,8 @@
+[Image](https://chspr.sites.olt.ubc.ca/files/2016/01/Bob.jpg)  
+April 2026: LSE Health, a multidisciplinary research centre within the London School of Economics and Political Science, has recognized CHSPR founding faculty member and UBC Emeritus Professor of Economics [Robert G\. Evans](https://chspr.ubc.ca/about/people/emeritus-faculty/robert-evans/) with a Brian Abel\-Smith Lifetime Achievement Award\. The award was designed to recognize exceptional contributions to health policy and social welfare, combining scholarly excellence with tangible impacts on health care systems and population health\.
+
+Over the course of an almost 50\-year career at UBC, Evans became one of the most influential and sought\-after health economists in the world\. A founding member of CHSPR, his work has shaped our understanding of health care financing, funding, delivery and regulation, and the broader determinants of population health\. His books *Strained Mercy* and *Why Are Some People Healthy and Others Not?* are landmarks in their respective fields\. He is an Officer of the Order of Canada, and a Fellow of the Royal Society of Canada\.
+
+The award carries a £5,000 prize and winners are invited to deliver a lecture at LSE\. It is presented biennially by LSE Health, and is named in honour of Brian Abel\-Smith, a pioneer of comparative social policy whose work shaped health systems across Europe and beyond\.
+
+More from LSE Health [here](https://www.lse.ac.uk/lse-health/news-and-opinion/2026/lse-health-announces-2026-lifetime-achievement-award-winners)\.

@@ -1,0 +1,1 @@
+The Spring 2014 BC School Psychology Internship Consortium newsletter is [now available to download](https://ecps-educ.sites.olt.ubc.ca/files/2014/06/NewsletterSpring-2014.pdf "Spring 2014 BC School Psychology Internship Consortium newsletter")\.

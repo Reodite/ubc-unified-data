@@ -1,11 +1,15 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
+import { parseArgs } from "node:util";
+import { readChunkedArray } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
 import { stringifyCsv } from "../core/serialization.ts";
+import { proseSummary } from "../core/summary.ts";
 import { object, string, type Row } from "../documents/source.ts";
 import { ProseFetchError, publicUbcUrl } from "../prose/client.ts";
 import { markdownLinks } from "../prose/markdown.ts";
-import { contentHash, type InventoryStatus } from "../prose/model.ts";
+import { contentHash, PROSE_CAMPUSES, type InventoryStatus } from "../prose/model.ts";
+import { readProseManifest } from "../prose/output.ts";
 import { PROSE_AUDIENCES, type ProseAudience } from "../prose/scope.ts";
 
 function check(condition: unknown, message: string): asserts condition {
@@ -23,7 +27,7 @@ function localPath(root: string, relative: string, prefix: string): string {
 
 /** Verify article safety, provenance, Markdown/CSV bytes and exhaustive inventory accounting without network access. */
 export async function validateProseData(root = DATA_DIR, selected?: string[]): Promise<Row> {
-  const manifest = object(JSON.parse(await readFile(path.join(root, "prose/_manifest.json"), "utf8")));
+  const manifest = await readProseManifest(root);
   const catalog = object(JSON.parse(await readFile(path.join(root, "prose/_catalog.json"), "utf8")));
   check(manifest.category === "prose" && catalog.category === "prose", "Missing top-level prose category");
   check(manifest.format === "markdown", "Unexpected prose format");
@@ -42,7 +46,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
     );
     const prefix = `prose/${key}`;
     const articles: unknown = JSON.parse(await readFile(path.join(root, prefix, "articles.json"), "utf8"));
-    const inventory: unknown = JSON.parse(await readFile(path.join(root, prefix, "_inventory.json"), "utf8"));
+    const inventory: unknown[] = await readChunkedArray(root, `${prefix}/_inventory.json`);
     const coverage = object(JSON.parse(await readFile(path.join(root, prefix, "_coverage.json"), "utf8")));
     check(coverage.format === "markdown", `Unexpected prose format: ${key}`);
     check(Array.isArray(articles) && Array.isArray(inventory), `Article/inventory envelope must be arrays: ${key}`);
@@ -90,7 +94,10 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       check(!urls.has(url), `Duplicate canonical article URL: ${url}`);
       urls.add(url);
       if (article.api_url) publicUbcUrl(String(article.api_url));
-      check(["vancouver", null].includes(article.campus as string | null), `Unexpected prose campus: ${id}`);
+      check(
+        article.campus === null || PROSE_CAMPUSES.includes(article.campus as (typeof PROSE_CAMPUSES)[number]),
+        `Unexpected prose campus: ${id}`,
+      );
       check(PROSE_AUDIENCES.includes(article.audience as ProseAudience), `Unexpected prose audience: ${id}`);
       check(Number.isFinite(Date.parse(string(article.retrieved_at))), `Invalid article retrieval time: ${id}`);
       check(
@@ -185,8 +192,23 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
 }
 
 if (import.meta.main) {
-  validateProseData(DATA_DIR, process.argv.slice(2))
-    .then((result) => console.log(JSON.stringify(result, null, 2)))
+  const { values, positionals } = parseArgs({
+    options: { summary: { type: "boolean", default: false } },
+    strict: true,
+    allowPositionals: true,
+  });
+  validateProseData(DATA_DIR, positionals)
+    .then(async (result) => {
+      if (!values.summary) {
+        console.log(JSON.stringify(result, null, 2));
+        return;
+      }
+      const manifest = await readProseManifest(DATA_DIR);
+      const titles = Object.fromEntries(
+        Object.entries(manifest.subcategories).map(([key, raw]) => [key, string(object(raw).title)]),
+      );
+      console.log(proseSummary(result, titles));
+    })
     .catch((error) => {
       console.error(error instanceof ProseFetchError ? error.message : error);
       process.exitCode = 1;

@@ -1,7 +1,10 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
+import { parseArgs } from "node:util";
+import { readChunkedRecord } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
 import { stringifyCsv } from "../core/serialization.ts";
+import { undergradSummary } from "../core/summary.ts";
 import { assertPublicFacts, PUBLIC_FIELDS, type PublicTable } from "../documents/public-facts.ts";
 import { object, type Row } from "../documents/source.ts";
 
@@ -28,8 +31,8 @@ function officialUrl(value: unknown): boolean {
 
 /** Check undergraduate fact tables, provenance fields and joins without contacting UBC. */
 export async function validateUndergradData(root = DATA_DIR, groups = UNDERGRAD_GROUPS): Promise<Row> {
-  const manifest = object(JSON.parse(await readFile(path.join(root, "manifest.json"), "utf8")));
-  const catalog = object(JSON.parse(await readFile(path.join(root, "catalog.json"), "utf8")));
+  const manifest = object(await readChunkedRecord(root, "manifest.json", "groups"));
+  const catalog = object(await readChunkedRecord(root, "catalog.json", "groups"));
   const allTables = new Map<string, Row[]>();
   const totals: Row[] = [];
   let factRecords = 0;
@@ -176,8 +179,13 @@ export async function validateUndergradData(root = DATA_DIR, groups = UNDERGRAD_
 }
 
 if (import.meta.main) {
+  const { values } = parseArgs({
+    options: { summary: { type: "boolean", default: false } },
+    strict: true,
+    allowPositionals: false,
+  });
   validateUndergradData()
-    .then((result) => console.log(JSON.stringify(result, null, 2)))
+    .then((result) => console.log(values.summary ? undergradSummary(result) : JSON.stringify(result, null, 2)))
     .catch((error: unknown) => {
       console.error(error instanceof Error ? error.message : error);
       process.exitCode = 1;

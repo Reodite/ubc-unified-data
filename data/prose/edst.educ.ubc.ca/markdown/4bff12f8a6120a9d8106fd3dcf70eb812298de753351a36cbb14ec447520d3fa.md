@@ -1,0 +1,1 @@
+[https://edst\.educ\.ubc\.ca/events/event/book\-launch\-event\-juggling\-rhythms\-working\-student\-life\-in\-the\-21st\-century/](https://edst.educ.ubc.ca/events/event/book-launch-event-juggling-rhythms-working-student-life-in-the-21st-century/)

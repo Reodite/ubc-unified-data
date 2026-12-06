@@ -20,7 +20,7 @@ export const REPOS: Record<string, string> = {
   "ubcv-parking": "ubcv/parking",
 };
 
-export const DATA_SUFFIXES = new Set([".geojson", ".json", ".csv", ".kml", ".gpkg", ".zip"]);
+const DATA_SUFFIX = /\.(?:geojson|json|csv|kml|gpkg|zip)$/i;
 export const SKIP_PREFIXES = [".github/"];
 
 export const CAMPUS_DIRS: Record<string, string> = { ubcv: "vancouver", ubco: "okanagan" };
@@ -218,7 +218,7 @@ export const Geospatial = register(
       const pairs: Array<[string, string]> = [];
       for (const path of snapshot.paths) {
         if (SKIP_PREFIXES.some((p) => path.startsWith(p))) continue;
-        if (!path.toLowerCase().match(/\.(geojson|json|csv|kml|gpkg|zip)$/)) continue;
+        if (!DATA_SUFFIX.test(path)) continue;
         const dest = mountPath ? [...mountPath, ...path.split("/")].join("/") : path;
         const first = dest.split("/")[0] ?? "";
         if (!wants(CAMPUS_DIRS[first])) continue;

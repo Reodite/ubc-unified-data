@@ -32,6 +32,7 @@ beforeAll(async () => {
     "prose/client.ts",
     "host-crawl/paths.ts",
     "host-crawl/urls.ts",
+    "host-crawl/hosts/page-rejections.ts",
     "host-crawl/collection/work-queue.ts",
   ]) {
     const target = join(repository, "src", file);

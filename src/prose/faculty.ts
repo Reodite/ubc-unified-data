@@ -39,9 +39,10 @@ export function facultyProseSources(
       key: hostname,
       title: `Public ${hostname} prose`,
       host: hostname,
-      campus: null,
+      campus: "vancouver",
       strategy: "auto",
       audience: "public_institutional",
+      followLinks: false,
       scope: publicProseScope,
       roots: [home],
     });

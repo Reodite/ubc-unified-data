@@ -1,0 +1,1 @@
+Please read the complete information on [Working While Studying](https://www.grad.ubc.ca/policies/working-while-studying "Working While Studying") in the [Policies and Procedures](https://www.grad.ubc.ca/policies-procedures "Policies &amp; Procedures") section of this website\.

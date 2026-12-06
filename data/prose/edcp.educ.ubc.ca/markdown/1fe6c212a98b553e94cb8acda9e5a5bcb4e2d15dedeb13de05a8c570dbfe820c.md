@@ -1,0 +1,1 @@
+Anne Phelan is a Professor of teacher education and curriculum studies\.  Her interests centre on teachers’ subjectivities as historically shaped, socially located, and politically positioned yet productive of original thought and action\.  [More about Dr\. Anne Phelan](https://edcp-educ.sites.olt.ubc.ca/faculty-staff/anne-phelan)

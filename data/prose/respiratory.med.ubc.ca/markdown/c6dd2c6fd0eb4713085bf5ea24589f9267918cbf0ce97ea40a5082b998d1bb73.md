@@ -1,0 +1,1 @@
+[Headshot placeholder](https://respiratory.med.ubc.ca/files/2025/05/headshot-placeholder-v2.png)

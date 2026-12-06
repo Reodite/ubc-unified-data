@@ -1,0 +1,1 @@
+Please read Gail’s [In Memorium](https://nursing-alumni.sites.olt.ubc.ca/in-memoriam/gail-beverly-bishop-bsn-67-msn-81/) story\.

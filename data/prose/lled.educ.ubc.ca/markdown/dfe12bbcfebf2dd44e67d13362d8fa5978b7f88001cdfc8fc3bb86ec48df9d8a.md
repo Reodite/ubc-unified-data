@@ -1,0 +1,1 @@
+[Preparing for the classroom: Mental health knowledge improvement, stigma reduction, and enhanced help\-seeking efficacy in Canadian preservice teachers\.](https://journals.sagepub.com/doi/10.1177/0829573516688596) *Canadian Journal of School Psychology\.* doi\.org/10\.1177/0829573516688596

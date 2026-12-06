@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ProseClient } from "./client.ts";
-import { discoverDrupal, discoverSitemaps, discoverWordpress, wordpressPayload } from "./discovery.ts";
+import { discoverDrupal, discoverSitemaps, discoverWordpress, sitemapEntries, wordpressPayload } from "./discovery.ts";
 import type { ProseSource } from "./model.ts";
 
 const source: ProseSource = {
@@ -199,6 +199,31 @@ describe("complete prose inventories", () => {
       }),
     );
     expect(result.errors.join(" ")).toContain("changing WordPress totals");
+  });
+
+  it("records invalid guessed sitemap endpoints as notes", async () => {
+    const result = await discoverSitemaps(
+      { ...source, sitemaps: [] },
+      client(() => new Response("<html><body>Not XML</body></html>")),
+    );
+    expect(result.errors).toEqual([]);
+    expect(result.notes.join(" ")).toContain("Sitemap endpoint unavailable");
+  });
+
+  it("skips child sitemaps for non-prose records", () => {
+    const result = sitemapEntries(
+      `<sitemapindex><sitemap><loc>https://test.ubc.ca/page-sitemap.xml</loc></sitemap><sitemap><loc>https://test.ubc.ca/course-sitemap.xml</loc></sitemap><sitemap><loc>https://test.ubc.ca/profile-sitemap.xml</loc></sitemap></sitemapindex>`,
+      "https://test.ubc.ca/sitemap.xml",
+    );
+    expect(result.children).toEqual(["https://test.ubc.ca/page-sitemap.xml"]);
+  });
+
+  it("ignores implausible sitemap modification timestamps", () => {
+    const result = sitemapEntries(
+      `<urlset><url><loc>https://test.ubc.ca/students/one/</loc><lastmod>-0001-11-29T15:47:32-08:12</lastmod></url></urlset>`,
+      "https://test.ubc.ca/sitemap.xml",
+    );
+    expect(result.entries[0]?.modified).toBeNull();
   });
 
   it("walks nested sitemaps and deduplicates overlapping article URLs", async () => {

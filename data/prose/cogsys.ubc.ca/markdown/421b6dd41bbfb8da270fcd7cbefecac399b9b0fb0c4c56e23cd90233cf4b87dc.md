@@ -1,0 +1,1 @@
+The 2023 Winter term 1 and 2 COGS TA applications have closed\. Thank you to all applicants for your interest\.

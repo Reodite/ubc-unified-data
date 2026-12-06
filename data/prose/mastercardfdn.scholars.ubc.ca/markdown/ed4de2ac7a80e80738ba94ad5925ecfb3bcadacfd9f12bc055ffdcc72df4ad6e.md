@@ -1,0 +1,3 @@
+“Eventually they told me I had been placed with AngloAmerican\. I was very excited when I heard, because I understood the value of working for a multinational company\.  This would be an experience that would surely stand out on my resume\. I would later come to realize how life\-changing this internship would be\.”
+
+— Sharon Shamuyarira is a MasterCard Foundation Scholar from Zimbabwe pursuing an undergraduate degree in Accounting at the University of British Columbia\. She had the opportunity to intern for AngloAmerican, one of the world’s largest Mining company located in Zimbabwe\. Learn more about her experience [here](http://www.edmattersafrica.org/2017/09/how-time-flies-an-unforgettable-8-weeks/):

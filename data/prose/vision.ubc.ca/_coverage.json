@@ -1,0 +1,32 @@
+{
+  "source": "vision.ubc.ca",
+  "status": "complete",
+  "mode": "auto",
+  "format": "markdown",
+  "inventory_urls": 33,
+  "articles": 30,
+  "dispositions": {
+    "collected": 30,
+    "excluded": 2,
+    "unavailable": 0,
+    "failed": 0,
+    "duplicate": 0,
+    "no_prose": 1
+  },
+  "discovery_errors": [],
+  "discovery_notes": [
+    "Sitemap endpoint unavailable: https://vision.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://vision.ubc.ca/wp-sitemap.xml",
+    "Inventory: https://vision.ubc.ca/sitemap.xml",
+    "Optional discovery endpoint unavailable: HTTP 404: https://vision.ubc.ca/wp-json/wp/v2/types",
+    "https://vision.ubc.ca/jsonapi/node/ubc_page: 16 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
+    "https://vision.ubc.ca/jsonapi/node/ubc_landing_page: 16 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
+    "Inventory: https://vision.ubc.ca/jsonapi/node/ubc_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
+    "Inventory: https://vision.ubc.ca/jsonapi/node/ubc_landing_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_landing_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus"
+  ],
+  "definitions": {
+    "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
+    "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
+    "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
+  }
+}

@@ -1,7 +1,19 @@
 import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
 import { constants } from "node:fs";
-import { chmod, copyFile, lstat, mkdir, mkdtemp, open, readdir, readFile, realpath, writeFile } from "node:fs/promises";
+import {
+  chmod,
+  copyFile,
+  lstat,
+  mkdir,
+  mkdtemp,
+  open,
+  readdir,
+  readFile,
+  realpath,
+  rm,
+  writeFile,
+} from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { basename, dirname, join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
@@ -80,8 +92,10 @@ beforeAll(() => {
 afterAll(async () => {
   expect(fetchGuard).not.toHaveBeenCalled();
   vi.unstubAllGlobals();
-  if (evidence)
-    await writeFile(join(evidence, "observations.json"), JSON.stringify({ capability, observations }, null, 2));
+  if (!evidence) return;
+  await writeFile(join(evidence, "observations.json"), JSON.stringify({ capability, observations }, null, 2));
+  // Retain evidence only when a caller names a directory for it.
+  if (!process.env["UBC_MARKDOWN_WORKER_EVIDENCE"]) await rm(evidence, { recursive: true, force: true });
 });
 
 async function put(path: string, bytes: Uint8Array, mode = 0o400) {

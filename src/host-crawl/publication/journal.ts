@@ -3,17 +3,9 @@ import { DOCUMENT_CATEGORIES as CATEGORIES } from "../categories.ts";
 import { digest, exactObject } from "../document-format.ts";
 import { normalizeHost } from "../urls.ts";
 import { HOST_LIST_PATH, registeredHostSet, type RegisteredHosts } from "../validation/public-validation.ts";
-import { MAX_JOURNAL_BYTES, same } from "./files.ts";
+import { MAX_JOURNAL_BYTES, same, type DirectoryReceipt, type FileReceipt } from "./files.ts";
 
-export interface FileReceipt {
-  sha256: string;
-  size: number;
-  mode: number;
-}
-export interface DirectoryReceipt {
-  mode: number;
-  files: Array<FileReceipt & { name: string }>;
-}
+export type { DirectoryReceipt, FileReceipt };
 export interface LegacyJournal {
   format_version: 1;
   repository_root: string;

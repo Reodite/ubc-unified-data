@@ -1,0 +1,48 @@
+{
+  "source": "vpfo.ubc.ca",
+  "status": "complete",
+  "mode": "auto",
+  "format": "markdown",
+  "inventory_urls": 973,
+  "articles": 209,
+  "dispositions": {
+    "collected": 209,
+    "excluded": 703,
+    "unavailable": 0,
+    "failed": 0,
+    "duplicate": 14,
+    "no_prose": 47
+  },
+  "discovery_errors": [],
+  "discovery_notes": [
+    "Inventory: https://vpfo.ubc.ca/sitemap.xml",
+    "Inventory: https://vpfo.ubc.ca/wp-sitemap.xml",
+    "Inventory: https://vpfo.ubc.ca/post-sitemap.xml",
+    "Inventory: https://vpfo.ubc.ca/page-sitemap.xml",
+    "Inventory: https://vpfo.ubc.ca/glossary-terms-sitemap.xml",
+    "Inventory: https://vpfo.ubc.ca/glossary-categories-sitemap.xml",
+    "Inventory: https://vpfo.ubc.ca/author-sitemap.xml",
+    "https://vpfo.ubc.ca/wp-json/wp/v2/posts: 908 advertised records, 908 identified, 0 unexposed placeholders.",
+    "https://vpfo.ubc.ca/wp-json/wp/v2/pages: 23 advertised records, 23 identified, 0 unexposed placeholders.",
+    "https://vpfo.ubc.ca/wp-json/wp/v2/resources: 0 advertised records, 0 identified, 0 unexposed placeholders.",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=3&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=4&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=5&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=6&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=7&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=8&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=9&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=10&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/resources?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Optional discovery endpoint unavailable: HTTP 404: https://vpfo.ubc.ca/jsonapi"
+  ],
+  "definitions": {
+    "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
+    "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
+    "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
+  }
+}

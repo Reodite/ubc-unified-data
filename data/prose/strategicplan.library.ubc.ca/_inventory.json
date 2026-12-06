@@ -1,0 +1,45 @@
+[
+  {
+    "url": "http://about.library.ubc.ca/strategic-plan",
+    "discovered_by": [
+      "https://strategicplan.library.ubc.ca/wp-sitemap-posts-page-1.xml"
+    ],
+    "source_modified_at": "2012-09-07T11:28:13-08:00",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://about.library.ubc.ca/strategic-plan",
+    "discovered_by": [
+      "https://strategicplan.library.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2012-09-07T19:28:13Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://strategicplan.library.ubc.ca/",
+    "discovered_by": [
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:strategicplan.library.ubc.ca:830640ef0eb075832fcd3a23",
+    "resolved_url": "https://about.library.ubc.ca/strategic-plan"
+  },
+  {
+    "url": "https://strategicplan.library.ubc.ca/news/",
+    "discovered_by": [
+      "https://strategicplan.library.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://strategicplan.library.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2010-06-16T23:19:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:strategicplan.library.ubc.ca:35",
+    "resolved_url": "https://strategicplan.library.ubc.ca/news/"
+  }
+]

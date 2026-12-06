@@ -1,0 +1,1 @@
+[https://edst\.educ\.ubc\.ca/events/event/harnessing\-queer\-community\-learning\-and\-adult\-learning\-to\-increase\-prep\-access\-and\-prevent\-hiv\-in\-vancouver/](https://edst.educ.ubc.ca/20231206-event/_wp_link_placeholder)

@@ -17,6 +17,7 @@
     "validate:host-change": "tsx src/cli/validate-host-change.ts",
     "validate:prose": "tsx src/cli/validate-prose.ts",
     "validate:undergrad": "tsx src/cli/validate-undergrad.ts",
+    "validate:coverage": "tsx src/cli/validate-coverage.ts",
     "test": "vitest run --no-cache --configLoader native",
     "test:portable": "vitest run --no-cache --configLoader native --exclude '**/*.native.test.ts'",
     "test:native": "vitest run --no-cache --configLoader native .native.test.ts",

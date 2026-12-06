@@ -1,0 +1,1 @@
+[poster\_advertisement](https://balancefalls.ubc.ca/sites/default/files/styles/max_325x325/public/2026-10/poster_advertisement.jpg?itok=13Wk280X)

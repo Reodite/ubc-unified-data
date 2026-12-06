@@ -1,0 +1,46 @@
+{
+  "source": "biomedical-engineering",
+  "status": "complete_with_unavailable",
+  "mode": "auto",
+  "format": "markdown",
+  "inventory_urls": 737,
+  "articles": 405,
+  "dispositions": {
+    "collected": 405,
+    "excluded": 282,
+    "unavailable": 13,
+    "failed": 0,
+    "duplicate": 37,
+    "no_prose": 0
+  },
+  "discovery_errors": [],
+  "discovery_notes": [
+    "Inventory: https://bme.ubc.ca/sitemap_index.xml",
+    "Inventory: https://bme.ubc.ca/post-sitemap.xml",
+    "Inventory: https://bme.ubc.ca/page-sitemap.xml",
+    "Inventory: https://bme.ubc.ca/directory-sitemap.xml",
+    "Inventory: https://bme.ubc.ca/tribe_events-sitemap.xml",
+    "https://bme.ubc.ca/wp-json/wp/v2/posts: 195 advertised records, 195 identified, 0 unexposed placeholders.",
+    "https://bme.ubc.ca/wp-json/wp/v2/pages: 105 advertised records, 105 identified, 0 unexposed placeholders.",
+    "https://bme.ubc.ca/wp-json/wp/v2/directory: 114 advertised records, 114 identified, 0 unexposed placeholders.",
+    "https://bme.ubc.ca/wp-json/wp/v2/tribe_venue: 17 advertised records, 17 identified, 0 unexposed placeholders.",
+    "https://bme.ubc.ca/wp-json/wp/v2/tribe_organizer: 12 advertised records, 12 identified, 0 unexposed placeholders.",
+    "https://bme.ubc.ca/wp-json/wp/v2/tec_calendar_embed: 0 advertised records, 0 identified, 0 unexposed placeholders.",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/directory?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/directory?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/tribe_venue?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/tribe_organizer?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://bme.ubc.ca/wp-json/wp/v2/tec_calendar_embed?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Optional discovery endpoint unavailable: HTTP 404: https://bme.ubc.ca/jsonapi"
+  ],
+  "definitions": {
+    "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
+    "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
+    "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
+  }
+}

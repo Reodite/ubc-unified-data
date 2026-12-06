@@ -1,0 +1,6 @@
+Announcement: Professor Cecilia M\. Jevitt and student Kiley Ketchum have co\-authored a paper titled “**Pairing Evidence\-Based Strategies With Motivational Interviewing to Support Optimal Nutrition and Weight Gain in Pregnancy**,” published in The Journal of Perinatal and Neonatal Nursing \(JPNN\)\. Known as the “Pink Journal,” JPNN is a peer\-reviewed publication focusing on labour and delivery, intrapartum services, and perinatal services at large\. The journal is dedicated to advancing evidence\-based practices in perinatal and neonatal nursing\.
+
+[Read or download the publication\.](https://med-midwifery-2023.sites.olt.ubc.ca/files/2024/01/2024-Ketchum-Jevitt-pairing_evidence_based_strategies_with.32-1.pdf)
+
+*Citation:***  
+Jevitt, Cecilia M\. PhD**, CNM; Ketchum, Kiley BSc, RD\. Pairing Evidence\-Based Strategies With Motivational Interviewing to Support Optimal Nutrition and Weight Gain in Pregnancy\. The Journal of Perinatal &amp; Neonatal Nursing \(\):10\.1097/JPN\.0000000000000792, January 10, 2024\. \| DOI: 10\.1097/JPN\.0000000000000792\.

@@ -1163,9 +1163,9 @@ describe("external immutable request recording", () => {
     expect(recordingState(f.directory)).toEqual(state);
     expect(f.recording.recoverTransientFailures()).toBe(1);
   });
-  it("leaves nontransport failures, observed responses and scope refusals untouched", async () => {
+  function mixedHandler() {
     let mixed = 0;
-    const f = await fixture((url) => {
+    return (url: string) => {
       const path = new URL(url).pathname;
       if (path === "/dns") throw new TypeError("fetch failed", { cause: new Error("getaddrinfo ENOTFOUND") });
       if (path === "/certificate") throw new TypeError("fetch failed", { cause: new Error("CERT_HAS_EXPIRED") });
@@ -1189,25 +1189,9 @@ describe("external immutable request recording", () => {
           { status: Number(path.slice("/body-".length)) },
         );
       return new Response("observed", { status: Number(path.slice(1)), headers: { "retry-after": "0" } });
-    });
-    for (const path of [
-      "dns",
-      "certificate",
-      "ambiguous",
-      "unknown",
-      "mixed",
-      "refused",
-      "scope",
-      "unsupported",
-      "media",
-      "private",
-      "body-200",
-      "body-401",
-      "body-403",
-      "body-503",
-    ])
-      await expect(f.recording.read(`${origin}/${path}`)).rejects.toThrow();
-    for (const status of [200, 401, 403, 503]) await f.recording.read(`${origin}/${status}`);
+    };
+  }
+  function expectRecoveryLeavesStateUntouched(f: Awaited<ReturnType<typeof fixture>>) {
     const before = recordingState(f.directory);
     const digest = f.recording.inputDigest();
     const calls = vi.mocked(f.fetcher).mock.calls.length;
@@ -1215,6 +1199,35 @@ describe("external immutable request recording", () => {
     expect(recordingState(f.directory)).toEqual(before);
     expect(f.recording.inputDigest()).toBe(digest);
     expect(f.fetcher).toHaveBeenCalledTimes(calls);
+  }
+  it("leaves nontransport failures untouched", async () => {
+    const f = await fixture(mixedHandler());
+    for (const path of [
+      "dns",
+      "certificate",
+      "ambiguous",
+      "unknown",
+      "mixed",
+      "refused",
+      "body-200",
+      "body-401",
+      "body-403",
+      "body-503",
+    ])
+      await expect(f.recording.read(`${origin}/${path}`)).rejects.toThrow();
+    expectRecoveryLeavesStateUntouched(f);
+  });
+  it("leaves observed responses untouched", async () => {
+    const f = await fixture(mixedHandler());
+    for (const path of ["unsupported", "media", "private"])
+      await expect(f.recording.read(`${origin}/${path}`)).rejects.toThrow();
+    for (const status of [200, 401, 403, 503]) await f.recording.read(`${origin}/${status}`);
+    expectRecoveryLeavesStateUntouched(f);
+  });
+  it("leaves scope refusals untouched", async () => {
+    const f = await fixture(mixedHandler());
+    await expect(f.recording.read(`${origin}/scope`)).rejects.toThrow();
+    expectRecoveryLeavesStateUntouched(f);
   });
   it("archives only selected exact duration failures with no acquisition or counter renewal", async () => {
     const f = await fixture(() => html());

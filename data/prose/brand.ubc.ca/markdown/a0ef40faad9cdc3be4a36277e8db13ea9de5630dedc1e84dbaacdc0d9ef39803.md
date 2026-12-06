@@ -1,0 +1,3 @@
+Emplifi is a robust social media management tool that assists in creating engaging content tailored to your audiences and streamlines content creation with a dynamic editorial calendar\. It offers listening functionality so you can monitor conversations and sentiment, and analyzes your social media performance across channels, providing actionable insights\. It also facilitates cross\-posting to central brand channels and more\. To learn more about Emplifi, visit their [website\.](https://emplifi.io/)
+
+If you’re a UBC faculty/unit interested in joining Emplifi, please contact UBC Brand &amp; Marketing using this [form\.](https://brand.ubc.ca/content-submission-form/)

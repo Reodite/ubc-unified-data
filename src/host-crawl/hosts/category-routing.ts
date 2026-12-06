@@ -89,6 +89,79 @@ export const HOST_REJECTIONS = {
     evidence:
       "https://learningspaces.ok.ubc.ca/ | https://learningspaces.ok.ubc.ca/contact-us/ | https://learningspaces.ok.ubc.ca/useful-resources/help-support/",
   },
+  "bcstudies.ubc.ca": {
+    reason:
+      "Journal archive advertises far more URLs than it yields prose articles and paces requests near one page per second, so a bounded crawl cannot finish it deterministically.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://bcstudies.ubc.ca/",
+  },
+  "botanicalgarden.ubc.ca": {
+    reason:
+      "UBC Botanical Garden declares a ten-second crawl delay, so a bounded crawl cannot finish its public pages deterministically.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://botanicalgarden.ubc.ca/robots.txt",
+  },
+  "cheq.ubc.ca": {
+    reason: "Online expense form rather than a public prose source.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://cheq.ubc.ca/",
+  },
+  "clas.ubc.ca": {
+    reason: "Collaborative Learning Annotation System application rather than a public prose source.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://clas.ubc.ca/",
+  },
+  "digitalsignage.ubc.ca": {
+    reason: "Digital signage program service page rather than a public prose source.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://digitalsignage.ubc.ca/",
+  },
+  "hireastudent.ubc.ca": {
+    reason: "Student hiring promotion page rather than a public prose source.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://hireastudent.ubc.ca/",
+  },
+  "icarn.ubc.ca": {
+    reason: "Single page without institutional prose.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://icarn.ubc.ca/",
+  },
+  "leaveforchange.ubc.ca": {
+    reason: "Homepage publishes no title or body content.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://leaveforchange.ubc.ca/",
+  },
+  "remotelabs.ubc.ca": {
+    reason: "Secure remote laboratory logon page rather than a public prose source.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://remotelabs.ubc.ca/",
+  },
+  "sage.ubc.ca": {
+    reason: "Campus catering service page rather than a public prose source.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://sage.ubc.ca/",
+  },
+  "sparc.ubc.ca": {
+    reason: "SPARC declares a ten-second crawl delay, so a bounded crawl cannot finish its pages deterministically.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://sparc.ubc.ca/robots.txt",
+  },
+  "shcs.ubc.ca": {
+    reason: "Student Housing and Community Services staff website rather than a public prose source.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://shcs.ubc.ca/",
+  },
+  "ti.ubc.ca": {
+    reason:
+      "Therapeutics Initiative site declares a ten-second crawl delay across roughly a thousand pages, so a bounded crawl cannot finish it deterministically.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://ti.ubc.ca/robots.txt",
+  },
+  "usend.ubc.ca": {
+    reason: "Single placeholder page without institutional prose.",
+    authority: "Owner instruction to keep host crawls bounded and deterministic",
+    evidence: "https://usend.ubc.ca/",
+  },
 } as const;
 export const REJECTED_HOSTS: ReadonlySet<string> = new Set(Object.keys(HOST_REJECTIONS));
 

@@ -1,0 +1,3 @@
+**Wednesday, April 22, 2015 \| By Lindsay Cashin**
+
+[Dr\. Yahya Nazhat’s](https://www.civil.ubc.ca/faculty/yahya-nazhat) recent peer\-reviewed paper entitled *The kinematics of granular soils subjected to rapid impact loading* has been recognized by [Advances in Engineering](http://advanceseng.com/) as a Key Scientific Article contributing to excellence in engineering, scientific, and industrial research\. Advances in Engineering strives to alert the scientific and industrial community to “innovative papers considered to be of importance to the progress in Engineering technologies,” via its website, which is visited nearly 650,000 times each month\. The Department congratulates Dr\. Nazhat on this achievement\.

@@ -1,0 +1,21 @@
+In the wake of the Huawei CFO scandal, SPPGA Professor Paul Evans outlines the potential impacts this event could have on Canada\-China relations in [The Globe and Mail](https://www.theglobeandmail.com/opinion/article-america-is-already-at-war-with-china-can-canada-really-remain-neutral/) op\-ed, Canada Is Caught in the Middle of a China\-U\.S\. Tech War\. One misstep could jeopardize not only trade, he says, but also Canadian tech sector investments\. For more on the trade war and “technical nationalism”, check out his interview on [BBC News](https://www.bbc.com/zhongwen/simp/chinese-news-46681914) \(Chinese only\)\.
+
+Professor Evans delves into worsening Canada – China tensions in interviews for  [CBC Radio](https://www.cbc.ca/radio/spark/google-s-plan-to-return-to-china-faces-criticism-1.4936818), [Globe and Mail](https://www.theglobeandmail.com/politics/article-canada-becomes-collateral-damage-in-china-us-power-struggle/), [BBC Radio 5](https://www.bbc.co.uk/sounds/play/m0001gtv) \(Starts at 14:18\), [CTV News](https://www.ctvnews.ca/video?clipId=1570267), [Voice of America](https://sppga.ubc.ca/wp-content/uploads/sites/5/2018/12/Q-A-Mellman-Evans-Huawei-q-part-of-that.-4-48-1.mp3), Global National Television, [BNN Bloomberg](https://www.bnnbloomberg.ca/video/is-canada-caught-in-the-middle-of-a-china-u-s-tech-war~1561828), [Tri\-City News](https://www.tricitynews.com/news/chinese-anger-could-hurt-international-partnerships-1.23529793), the [National Post](https://nationalpost.com/news/politics/no-coincidence-detention-of-canadian-in-china-looks-like-tit-for-tat-response-to-huawei-executives-arrest-say-former-ambassadors), the [BBC News](https://www.bbc.com/zhongwen/simp/chinese-news-46538472) \(Chinese only\), [CGTN America,](https://www.youtube.com/watch?v=XY5idvBTpuA&amp;feature=youtu.be) the [Vancouver Courier](https://www.vancourier.com/trump-comments-could-be-used-in-huawei-cfo-s-extradition-defence-freeland-1.23532663)\.
+
+Professor Evans also did a series of Chinese interviews for Fairchild TV \([1](https://www.fairchildtv.com/news.php?n=fbac069aaa8d6961d3b4c90bde016147), [2](http://www.am1470.com/news_detail.php?i=81816)\)\(Cantonese only\), [Talentvision](https://www.talentvisiontv.com/en/news.php?n=d3f5d4de09ea19461dab00590df91e4f) \(Mandarin only\), and [Phoenix TV](https://youtu.be/rBShXff8jYE) \(Mandarin only\) on the Meng Wanzhou affair\.
+
+Due to the tension between Canada and China, many Canadian post\-secondary institutions fear that the crisis may prevent Chinese students from choosing to go to Canadian schools\. Dr\. Evans shares his thoughts on the topic with the [Times Higher Education](https://www.timeshighereducation.com/news/canada-fears-china-crisis-will-curtail-student-recruitment-boom)\.
+
+Watch his interview with the BBC below:
+
+[Embedded content: Huawei Affair \- BBC Interview with Professor Paul Evans](https://www.youtube.com/embed/4yaKWkZnPP0?feature=oembed)
+
+Dr\. Evans also sat down with Voice of America’s Ira Mellman to discuss the Huawei case\. Listen to it here:
+
+[Embedded audio \(view source\)](https://sppga.ubc.ca/news/huawei-affair-continues-sino-us-trade-war-is-in-full-swing/)[Media source](https://sppga.ubc.ca/wp-content/uploads/sites/5/2019/01/VOA-Asia-Lead-for-Jan-23-w.Mellman-and-Paul-Evans.mp3?_=1)[https://sppga\.ubc\.ca/wp\-content/uploads/sites/5/2019/01/VOA\-Asia\-Lead\-for\-Jan\-23\-w\.Mellman\-and\-Paul\-Evans\.mp3](https://sppga.ubc.ca/wp-content/uploads/sites/5/2019/01/VOA-Asia-Lead-for-Jan-23-w.Mellman-and-Paul-Evans.mp3)
+
+Read insight on Ambassador John McCallum’s controversial comments on Meng Wanzhou’s extradition at [The Star](https://www.thestar.com/news/canada/2019/01/24/mccallum-says-he-misspoke-on-huawei-executives-extradition-case.html)\. The story is also available on the [National Observer](https://www.nationalobserver.com/2019/01/25/news/mccallum-says-he-misspoke-huawei-executives-extradition-case)\.
+
+Hear more about Huawei’s role in the diplomatic dispute between China and Canada at Arirang TV\.
+
+[Embedded content: \[The Point : World Affairs\] Ep\.34 \- Huawei's Role In Diplomatic Dispute Between China And Canada](https://www.youtube.com/embed/FFJjQy6kq4k?feature=oembed)

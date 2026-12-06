@@ -1,0 +1,1 @@
+El Fallarón de San Ignacio Island on the eastern side of the Gulf of California, is also an important artisan fisheries site, and researchers want to monitor the area closely so that no conflict occurs\. Photo credit: Photo: Jorge Paul Orduño García

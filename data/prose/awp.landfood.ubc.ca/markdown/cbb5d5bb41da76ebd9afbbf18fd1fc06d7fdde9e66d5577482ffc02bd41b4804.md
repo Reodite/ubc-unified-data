@@ -1,0 +1,1 @@
+The Animal Welfare Program’s Dan Weary gave a plenary presentation at the [47th Congress of the International Society for Applied Ethology](http://isae2013.ufsc.br/)\. Dan’s presentation was entitled ‘A new science of animal suffering’\. Click [here](https://lfs-awp-2019.sites.olt.ubc.ca/files/2013/06/Weary_suffering.pdf) to read more about the ideas presented\.

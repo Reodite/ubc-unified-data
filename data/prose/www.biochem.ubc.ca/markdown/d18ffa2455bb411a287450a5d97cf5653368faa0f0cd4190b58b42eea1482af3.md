@@ -1,0 +1,3 @@
+[https://med\-fom\-biochem\.sites\.olt\.ubc\.ca/files/2012/12/andrew\.lovering1\.jpg](https://med-fom-biochem.sites.olt.ubc.ca/files/2012/12/andrew.lovering1.jpg)[andrew\.lovering](https://med-fom-biochem.sites.olt.ubc.ca/files/2012/12/andrew.lovering1.jpg) *“Using Structural Biology to Decipher how Bacteria Kill Bacteria”,* by Dr\. Andrew Lovering, University of Birmingham\.
+
+December 18 @ 2:00 pm in LSC \#3, Health Sciences Mall

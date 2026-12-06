@@ -74,13 +74,13 @@ describe("unified prose verification", () => {
     const checked = await validateProseData(root);
     expect(checked.articles).toBe(1);
     expect(checked.category).toBe("prose");
-    for (const file of ["_manifest.json", "example/_coverage.json"]) {
+    for (const file of ["_manifest.001.json", "example/_coverage.json"]) {
       const metadata = JSON.parse(await readFile(path.join(root, "prose", file), "utf8"));
       expect(metadata.format).toBe("markdown");
     }
   });
 
-  it.each(["_manifest.json", "example/_coverage.json"])("rejects unsupported prose format in %s", async (file) => {
+  it.each(["_manifest.001.json", "example/_coverage.json"])("rejects unsupported prose format in %s", async (file) => {
     const { root } = await corpus();
     const target = path.join(root, "prose", file);
     const metadata = JSON.parse(await readFile(target, "utf8"));
@@ -99,7 +99,7 @@ describe("unified prose verification", () => {
 
   it("rejects partial or uncollected subcategories", async () => {
     const { root } = await corpus();
-    const file = path.join(root, "prose/_manifest.json");
+    const file = path.join(root, "prose/_manifest.001.json");
     const manifest = JSON.parse(await readFile(file, "utf8"));
     manifest.subcategories.example.status = "partial";
     await writeFile(file, JSON.stringify(manifest));

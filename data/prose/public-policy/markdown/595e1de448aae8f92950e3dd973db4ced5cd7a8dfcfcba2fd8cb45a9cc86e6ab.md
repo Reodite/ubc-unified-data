@@ -1,0 +1,1 @@
+IAR Associate Director, Dr\. Brian Job co\-chaired the 13th Canada\-Japan Security Symposium in Ottawa, which brings together senior officials and experts to discuss current security issues\. *November 23\-24, 2015*

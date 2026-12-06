@@ -1,0 +1,3 @@
+[Image](https://apsc-bionics.sites.olt.ubc.ca/files/2023/01/adfm202202430-fig-0001-m-360x184.png)
+
+[**Braunmiller, D\.L\., Babu, S\., Gehlen, D\.B\., Seuß, M\., Haraszti, T\., Falkenstein, A\., Eigen, J\., De Laporte, L\. &amp; Crassous, J\.J\. 2022, "Pre‐Programmed Rod‐Shaped Microgels to Create Multi‐Directional Anisogels for 3D Tissue Engineering", Advanced functional materials, vol\. 32, no\. 50, pp\. 2202430\-n/a\.**](https://onlinelibrary.wiley.com/doi/full/10.1002/adfm.202202430)
