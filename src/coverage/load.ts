@@ -78,9 +78,7 @@ function graduateProgramLinks(articles: readonly { source_url: string; links: Ar
         const slug = pathname.slice(prefix.length);
         if (!slug || slug.includes("/") || NON_PROGRAM_PAGES.has(slug)) continue;
         links.add(pathname);
-      } catch {
-        continue;
-      }
+      } catch {}
     }
   }
   return links;
