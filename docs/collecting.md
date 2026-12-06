@@ -212,7 +212,7 @@ Use `pageUrlPolicy`/`urlExclusion` from `src/host-crawl/urls.ts`; `excludeUrl` r
 
 ## Verification
 
-Portable Linux prerequisites: Node 24+, Python 3, Poppler (`pdftotext`), util-linux
+Portable Linux prerequisites: Node 24+, Poppler (`pdftotext`) and util-linux
 (`prlimit`). Use a private external workspace without symlinks. Freeze source and
 package inputs during producer-sensitive tests; disable runtime/transpiler caches.
 
@@ -252,11 +252,12 @@ exits non-zero when any of those is missing or when an Okanagan host is admitted
 
 `npm test -- --no-file-parallelism --maxWorkers=1` runs both lanes.
 `test:inventory` checks their disjoint, complete selection; it executes no tests.
-GitHub CI runs `test:portable` on Ubuntu/Node 24, excluding `*.native.test.ts`.
+GitHub CI runs `test:portable`, excluding `*.native.test.ts`.
 
-Run `npm run test:native -- --no-file-parallelism --maxWorkers=1` on the reviewed
-CachyOS/Linux x86-64 profile: Node 26.8.1, matching ELF libraries and working
-unprivileged namespaces. Missing permissions/libraries/namespaces are failures,
+Run `npm run test:native -- --no-file-parallelism --maxWorkers=1` on a dedicated
+Linux x86-64 host with Python 3 and the portable prerequisites. Native tests bind
+to the host's Node build, ELF libraries and namespace permissions, so record those
+in the qualification report. Missing permissions/libraries/namespaces are failures,
 not skips. Do not weaken ownership, loader, filesystem or process checks.
 Synthetic test handles cannot authorize the public native runtime.
 
