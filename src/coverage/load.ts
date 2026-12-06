@@ -3,7 +3,7 @@ import path from "node:path";
 import { DATA_DIR } from "../core/output.ts";
 import { registeredHostnames } from "../host-crawl/registry.ts";
 import { proseSources } from "../prose/catalog.ts";
-import { PGME_PROGRAMS } from "./pgme.ts";
+import { PGME_AFC_PROGRAMS, PGME_PROGRAMS } from "./pgme.ts";
 import type {
   CoverageInputs,
   CoverageRecord,
@@ -205,6 +205,10 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     ...program,
     hasContent: articleKeys.has(articleKey(program.article)),
   }));
+  const pgmeAfcPrograms: PgmeProgramCoverage[] = PGME_AFC_PROGRAMS.map((program) => ({
+    ...program,
+    hasContent: articleKeys.has(articleKey(program.article)),
+  }));
 
   return {
     faculties,
@@ -220,5 +224,6 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     graduatePrograms,
     graduateDirectoryPages,
     pgmePrograms,
+    pgmeAfcPrograms,
   };
 }

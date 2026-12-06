@@ -18,6 +18,9 @@ export interface PgmeProgram {
 /** Directory that lists every UBC residency training program. */
 export const PGME_DIRECTORY = "https://postgrad.med.ubc.ca/prospective-trainees/training-programs/";
 
+/** Directory that lists every Area of Focused Competence fellowship. */
+export const PGME_AFC_DIRECTORY = "https://postgrad.med.ubc.ca/prospective-trainees/area-of-focused-competency-afc/";
+
 /**
  * Every unique program page linked from the directory. Radiation Oncology appears
  * twice on the page and is recorded once. The page text counts 74 specialty programs;
@@ -356,3 +359,53 @@ export const PGME_PROGRAMS: readonly PgmeProgram[] = [
     article: "https://surgery.med.ubc.ca/education/postgraduate-education/surgical-foundations-residency-program/",
   },
 ];
+
+/**
+ * Area of Focused Competence fellowships linked from the AFC directory. Transfusion
+ * Medicine publishes only a PDF and has no prose article; it is recorded below rather
+ * than counted as a covered program.
+ */
+export const PGME_AFC_PROGRAMS: readonly PgmeProgram[] = [
+  {
+    name: "Acute Point of Care Ultrasonography",
+    url: "https://emergency.med.ubc.ca/education/em-ultrasound-fellowship/",
+    article: "https://emergency.med.ubc.ca/education/em-ultrasound-fellowship/",
+  },
+  {
+    name: "Adult Thrombosis Medicine",
+    url: "https://gim.med.ubc.ca/education/thrombosis-training/",
+    article: "https://gim.med.ubc.ca/education/thrombosis-training/",
+  },
+  {
+    name: "Brachytherapy",
+    url: "https://surgery.med.ubc.ca/divisions/radiation-oncology/",
+    article: "https://surgery.med.ubc.ca/divisions/radiation-oncology/",
+  },
+  {
+    name: "Child Maltreatment Pediatrics",
+    url: "https://educ.ubc.ca/sos/",
+    article: "https://educ.ubc.ca/sos/",
+  },
+  {
+    name: "Pediatric & Perinatal Pathology",
+    url: "https://pathology.ubc.ca/",
+    article: "https://pathology.ubc.ca/",
+  },
+  {
+    name: "Retina",
+    url: "https://ophthalmology.med.ubc.ca/education/fellowships/retina-vitreous/",
+    article: "https://ophthalmology.med.ubc.ca/education/fellowships/retina-vitreous/",
+  },
+  {
+    name: "Sleep Disorder Medicine",
+    url: "https://respiratory.med.ubc.ca/training/sleep-fellowship-program/",
+    article: "https://respiratory.med.ubc.ca/training/sleep-fellowship-program/",
+  },
+];
+
+/** AFC program whose directory link is a PDF, so the prose lane cannot collect it. */
+export const PGME_AFC_ATTACHMENT_ONLY = {
+  name: "Transfusion Medicine",
+  url: "https://ubc-pathology.sites.olt.ubc.ca/files/2020/10/TransfusionMedicine2020.pdf",
+  reason: "The directory links only a PDF program description; the prose lane excludes attachments.",
+} as const;

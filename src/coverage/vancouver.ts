@@ -81,6 +81,7 @@ export interface CoverageInputs {
   graduatePrograms: readonly GraduateProgramCoverage[];
   graduateDirectoryPages: readonly GraduateDirectoryPage[];
   pgmePrograms: readonly PgmeProgramCoverage[];
+  pgmeAfcPrograms: readonly PgmeProgramCoverage[];
 }
 
 export interface UnitCoverage {
@@ -101,6 +102,7 @@ export interface CoverageReport {
   departments: { total: number; withContent: number };
   graduatePrograms: { total: number; withContent: number };
   pgmePrograms: { total: number; withContent: number };
+  pgmeFellowships: { total: number; withContent: number };
   hosts: { registered: number; withContent: number; explained: number; byReason: Record<string, number> };
   studyLevels: StudyLevelCoverage[];
   okanaganUrls: string[];
@@ -336,23 +338,29 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     if (!page.hasContent) gaps.push(`Graduate directory page has no crawled article: ${page.url}`);
   if (inputs.graduateDirectoryPages.length === 0) gaps.push("Graduate program directory has no crawled pages");
 
-  let pgmeWithContent = 0;
-  for (const program of inputs.pgmePrograms) {
-    if (program.hasContent) pgmeWithContent++;
-    else gaps.push(`PGME program has no crawled article: ${program.name} (${program.article})`);
-    for (const value of [program.url, program.article]) {
-      let host = "";
-      try {
-        host = new URL(value).hostname;
-      } catch {
-        host = "";
+  const checkPgme = (label: string, programs: readonly PgmeProgramCoverage[]): number => {
+    let covered = 0;
+    for (const program of programs) {
+      if (program.hasContent) covered++;
+      else gaps.push(`${label} has no crawled article: ${program.name} (${program.article})`);
+      for (const value of [program.url, program.article]) {
+        let host = "";
+        try {
+          host = new URL(value).hostname;
+        } catch {
+          host = "";
+        }
+        if (!host) gaps.push(`${label} has an invalid URL: ${program.name}`);
+        else if (isOkanaganHost(host)) gaps.push(`Okanagan ${label} admitted: ${program.name}`);
+        else if (!isOfficialUbcHost(host)) gaps.push(`Non-UBC ${label} admitted: ${program.name}`);
       }
-      if (!host) gaps.push(`PGME program has an invalid URL: ${program.name}`);
-      else if (isOkanaganHost(host)) gaps.push(`Okanagan PGME program admitted: ${program.name}`);
-      else if (!isOfficialUbcHost(host)) gaps.push(`Non-UBC PGME program admitted: ${program.name}`);
     }
-  }
+    return covered;
+  };
+  const pgmeWithContent = checkPgme("PGME program", inputs.pgmePrograms);
+  const pgmeFellowshipsWithContent = checkPgme("PGME fellowship", inputs.pgmeAfcPrograms);
   if (inputs.pgmePrograms.length === 0) gaps.push("PGME program directory has no recorded programs");
+  if (inputs.pgmeAfcPrograms.length === 0) gaps.push("PGME fellowship directory has no recorded programs");
 
   const calendarRecords = [...inputs.programs, ...inputs.pages, ...inputs.courses, ...inputs.subjects];
   let departmentsWithContent = 0;
@@ -414,6 +422,7 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     departments: { total: inputs.departments.length, withContent: departmentsWithContent },
     graduatePrograms: { total: inputs.graduatePrograms.length, withContent: graduateWithContent },
     pgmePrograms: { total: inputs.pgmePrograms.length, withContent: pgmeWithContent },
+    pgmeFellowships: { total: inputs.pgmeAfcPrograms.length, withContent: pgmeFellowshipsWithContent },
     hosts: {
       registered: inputs.hosts.filter((row) => row.registered).length,
       withContent: hostsWithContent,

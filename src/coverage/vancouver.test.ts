@@ -100,6 +100,14 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
         hasContent: true,
       },
     ],
+    pgmeAfcPrograms: [
+      {
+        name: "Sleep Disorder Medicine",
+        url: "https://respiratory.med.ubc.ca/training/sleep-fellowship-program/",
+        article: "https://respiratory.med.ubc.ca/training/sleep-fellowship-program/",
+        hasContent: true,
+      },
+    ],
     ...overrides,
   };
 }
@@ -414,6 +422,25 @@ describe("Vancouver coverage report", () => {
       }),
     );
     expect(report.gaps).toContain("Okanagan PGME program admitted: Okanagan Medicine");
+  });
+
+  it("reports an AFC fellowship without a crawled article", () => {
+    const report = coverageReport(
+      inputs({
+        pgmeAfcPrograms: [
+          {
+            name: "Retina",
+            url: "https://ophthalmology.med.ubc.ca/education/fellowships/retina-vitreous/",
+            article: "https://ophthalmology.med.ubc.ca/education/fellowships/retina-vitreous/",
+            hasContent: false,
+          },
+        ],
+      }),
+    );
+    expect(report.pgmeFellowships).toEqual({ total: 1, withContent: 0 });
+    expect(report.gaps).toContain(
+      "PGME fellowship has no crawled article: Retina (https://ophthalmology.med.ubc.ca/education/fellowships/retina-vitreous/)",
+    );
   });
 
   it("detects Okanagan hosts without matching other UBC hosts", () => {
