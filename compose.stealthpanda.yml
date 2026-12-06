@@ -1,0 +1,21 @@
+services:
+  stealthpanda:
+    image: ghcr.io/chakornk/stealthpanda:0.2.0
+    restart: unless-stopped
+    ports:
+      # CDP has no authentication; keep the endpoint on loopback.
+      - "127.0.0.1:9222:9222"
+    environment:
+      LIGHTPANDA_DISABLE_TELEMETRY: "true"
+    # The image ships /bin/lightpanda and its own CMD is exactly this invocation.
+    # Chrome fingerprint spoofing is built into the fork; there is no --stealth flag
+    # (passing one exits before the server starts).
+    command:
+      - /bin/lightpanda
+      - serve
+      - --host
+      - 0.0.0.0
+      - --port
+      - "9222"
+      - --log-level
+      - info

@@ -122,7 +122,7 @@ describe("public UBC prose requests", () => {
     const pages = requested.filter((request) => !request.url.endsWith("robots.txt"));
     expect(pages).toHaveLength(2);
     for (const page of pages) {
-      expect(page.headers.get("user-agent")).toContain("Mozilla/5.0");
+      expect(page.headers.get("user-agent")).toContain("Chrome/159.0.0.0");
       expect(page.headers.get("accept-language")).toBe("en-CA,en;q=0.9");
       expect(page.headers.get("sec-fetch-mode")).toBe("navigate");
     }
@@ -208,5 +208,68 @@ describe("public UBC prose requests", () => {
       fetcher: fetcher((url) => new Response(url.endsWith("robots.txt") ? "" : "too much prose")),
     });
     await expect(client.get("https://science.ubc.ca/guide")).rejects.toThrow("explicit 5-byte limit");
+  });
+
+  it("renders a browser-scraped page without an ordinary page request", async () => {
+    const directory = await mkdtemp(path.join(EXTERNAL_BOUNDARY, "prose-render-"));
+    temporary.push(directory);
+    const requested: string[] = [];
+    let rendered = 0;
+    const client = new ProseClient({
+      cacheDir: directory,
+      minInterval: 0,
+      fetcher: fetcher((url) => {
+        requested.push(url);
+        if (url.endsWith("robots.txt")) return new Response("");
+        throw new Error("No ordinary page request expected");
+      }),
+      renderer: async (url) => {
+        rendered++;
+        return { url, status: 200, html: "<p>Rendered article</p>" };
+      },
+    });
+    const response = await client.getPage("https://science.ubc.ca/guide");
+    expect(response.body).toBe("<p>Rendered article</p>");
+    expect(response.headers["x-ubc-renderer"]).toBe("stealthpanda");
+    expect(requested.filter((url) => !url.endsWith("robots.txt"))).toEqual([]);
+    expect(rendered).toBe(1);
+  });
+
+  it("keeps ordinary requests on the HTTP path when a renderer is configured", async () => {
+    let rendered = 0;
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 0,
+      fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(null, { status: 403 }))),
+      renderer: async (url) => {
+        rendered++;
+        return { url, status: 200, html: "<p>Rendered article</p>" };
+      },
+    });
+    await expect(client.get("https://science.ubc.ca/guide")).rejects.toMatchObject({ status: 403 });
+    expect(rendered).toBe(0);
+  });
+
+  it("records a renderer failure as a processing failure rather than an unavailable page", async () => {
+    const client = new ProseClient({
+      minInterval: 0,
+      fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(""))),
+      renderer: async () => {
+        throw new Error("Stealthpanda is not reachable");
+      },
+    });
+    await expect(client.getPage("https://science.ubc.ca/guide")).rejects.toMatchObject({
+      kind: "invalid",
+      message: expect.stringContaining("Stealthpanda is not reachable"),
+    });
+  });
+
+  it("rejects a rendered redirect to a non-public host", async () => {
+    const client = new ProseClient({
+      minInterval: 0,
+      fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(""))),
+      renderer: async () => ({ url: "https://evil.example/page", status: 200, html: "<p>stolen</p>" }),
+    });
+    await expect(client.getPage("https://science.ubc.ca/guide")).rejects.toThrow("Not a public UBC");
   });
 });

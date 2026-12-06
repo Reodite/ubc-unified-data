@@ -19,7 +19,7 @@ const PRIVATE_HOST = /^(?:authentication|shib|idp|cwl|sso|accounts|shibboleth)\.
 const CACHE_HEADERS = ["content-type", "last-modified", "etag", "link", "x-wp-total", "x-wp-totalpages"];
 const BROWSER_HEADERS = {
   "User-Agent":
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
   Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
   "Accept-Language": "en-CA,en;q=0.9",
   "Cache-Control": "no-cache",
@@ -113,6 +113,8 @@ export class ProseClient {
       blockedHosts?: string[];
       headers?: Record<string, string>;
       fetcher?: typeof fetch;
+      /** Browser renderer used for pages on browser-scraped hosts. */
+      renderer?: (url: string) => Promise<{ url: string; status: number; html: string }>;
       now?: () => number;
       sleep?: (milliseconds: number) => Promise<void>;
     } = {},
@@ -157,7 +159,7 @@ export class ProseClient {
       promise = (async () => {
         let text = "";
         try {
-          text = (await this.request(`${normalized}/robots.txt`, false)).body;
+          text = (await this.request(`${normalized}/robots.txt`, false, false)).body;
         } catch (error) {
           if (!(error instanceof ProseFetchError) || ![404, 410].includes(error.status ?? 0)) throw error;
         }
@@ -170,11 +172,23 @@ export class ProseClient {
     return promise;
   }
 
+  /** Request a source resource such as robots.txt, a sitemap or a CMS API over HTTP. */
   async get(value: string): Promise<ProseResponse> {
     const url = publicUbcUrl(value);
     let pending = this.requests.get(url);
     if (!pending) {
-      pending = this.request(url, true);
+      pending = this.request(url, true, false);
+      this.requests.set(url, pending);
+    }
+    return pending;
+  }
+
+  /** Fetch an article page, rendering it in the browser when one is configured. */
+  async getPage(value: string): Promise<ProseResponse> {
+    const url = publicUbcUrl(value);
+    let pending = this.requests.get(url);
+    if (!pending) {
+      pending = this.request(url, true, this.options.renderer !== undefined);
       this.requests.set(url, pending);
     }
     return pending;
@@ -217,7 +231,7 @@ export class ProseClient {
     );
   }
 
-  private async request(initial: string, enforceRobots: boolean): Promise<ProseResponse> {
+  private async request(initial: string, enforceRobots: boolean, render: boolean): Promise<ProseResponse> {
     let url = initial;
     const visited = new Set<string>();
     for (;;) {
@@ -258,6 +272,7 @@ export class ProseClient {
         this.journal.push({ url, status: cache.status, retrieved_at: cache.retrieved_at, cached: true });
         return { ...cache, requested_url: initial };
       }
+      if (render) return await this.render(url, initial, enforceRobots);
       let response: Response | undefined;
       for (let attempt = 0; attempt <= (this.options.retries ?? 2); attempt++) {
         try {
@@ -288,11 +303,8 @@ export class ProseClient {
           retrieved_at: new Date(this.now()).toISOString(),
           cached: false,
         });
-        if (
-          (!RETRYABLE_HTTP_STATUSES.has(response.status) && response.status !== 403) ||
-          attempt >= (this.options.retries ?? 2)
-        )
-          break;
+        const retryable = RETRYABLE_HTTP_STATUSES.has(response.status) || response.status === 403;
+        if (!retryable || attempt >= (this.options.retries ?? 2)) break;
         const header = response.headers.get("retry-after");
         const numeric = header === null ? NaN : Number(header);
         const delay = Number.isFinite(numeric) ? numeric * 1000 : header ? Date.parse(header) - this.now() : NaN;
@@ -333,14 +345,54 @@ export class ProseClient {
         body: bytes.toString("utf8"),
         retrieved_at: new Date(this.now()).toISOString(),
       };
-      if (this.options.cacheDir) {
-        await mkdir(assertExternalPath(this.options.cacheDir), { recursive: true, mode: 0o700 });
-        await writeFile(this.cachePath(initial), JSON.stringify(result), { mode: 0o600 });
-        if (url !== initial) {
-          await writeFile(this.cachePath(url), JSON.stringify({ ...result, requested_url: url }), { mode: 0o600 });
-        }
-      }
+      await this.store(result, initial);
       return result;
     }
+  }
+
+  private async store(result: ProseResponse, initial: string): Promise<void> {
+    if (!this.options.cacheDir) return;
+    await mkdir(assertExternalPath(this.options.cacheDir), { recursive: true, mode: 0o700 });
+    await writeFile(this.cachePath(initial), JSON.stringify(result), { mode: 0o600 });
+    if (result.url !== initial) {
+      await writeFile(this.cachePath(result.url), JSON.stringify({ ...result, requested_url: result.url }), {
+        mode: 0o600,
+      });
+    }
+  }
+
+  /** Render a page on a browser-scraped host; renderer failures stay processing failures. */
+  private async render(url: string, initial: string, enforceRobots: boolean): Promise<ProseResponse> {
+    let rendered: { url: string; status: number; html: string };
+    try {
+      rendered = await this.options.renderer!(url);
+    } catch (error) {
+      throw new ProseFetchError(
+        `Rendered fetch failed: ${error instanceof Error ? error.message : String(error)}`,
+        url,
+        null,
+        "invalid",
+      );
+    }
+    const finalUrl = publicUbcUrl(rendered.url);
+    const policy = enforceRobots ? await this.policy(new URL(finalUrl).origin) : null;
+    if (policy?.robots.isDisallowed(finalUrl, "ubc-data"))
+      throw new ProseFetchError(`Disallowed by robots.txt: ${finalUrl}`, finalUrl, null, "access");
+    if (rendered.status !== 200)
+      throw new ProseFetchError(`Rendered HTTP ${rendered.status}: ${finalUrl}`, finalUrl, rendered.status);
+    if (nonArticleResponse(finalUrl, "text/html"))
+      throw new ProseFetchError(`Rendered destination is not prose: ${finalUrl}`, finalUrl, 200, "nonarticle");
+    const retrievedAt = new Date(this.now()).toISOString();
+    const result: ProseResponse = {
+      url: finalUrl,
+      requested_url: initial,
+      status: rendered.status,
+      headers: { "content-type": "text/html; charset=utf-8", "x-ubc-renderer": "stealthpanda" },
+      body: rendered.html,
+      retrieved_at: retrievedAt,
+    };
+    this.journal.push({ url: finalUrl, status: rendered.status, retrieved_at: retrievedAt, cached: false });
+    await this.store(result, initial);
+    return result;
   }
 }

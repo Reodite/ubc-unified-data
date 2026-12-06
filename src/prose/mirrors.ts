@@ -205,7 +205,7 @@ export async function collectMirroredSource(
               "The mirror has no complete prose body and network filling is disabled; this does not establish an empty upstream page.";
             continue;
           }
-          const response = await client.get(url);
+          const response = await client.getPage(url);
           const redirectedScope = source.scope(response.url, plainText(title));
           if (redirectedScope) {
             inventory.status = "excluded";

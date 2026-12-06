@@ -115,9 +115,34 @@ npm run collect:prose -- workday student-housing
 npm run collect:prose -- --skip sauder-undergraduate
 npm run collect:prose -- --mirror-only --no-fill-missing
 npm run collect:prose -- --refresh
+npm run scrape:http
+npm run stealthpanda:up
+npm run scrape:browser
+npm run stealthpanda:down
 npm run validate:prose
 npm run validate:prose -- workday learning-technology
 ```
+
+Every prose host is assigned a scrape category in
+[`src/prose/host-categories.ts`](../src/prose/host-categories.ts). Hosts that answer
+ordinary requests with 403, 429 or an access interstitial are `browser`; every
+other registered host is `http`. `collect:prose` and `scrape:http` request pages
+directly and refuse browser-category sources. `scrape:browser` renders browser-host
+pages through [Stealthpanda](https://github.com/ChakornK/stealthpanda), a
+Chrome-spoofing Lightpanda fork; discovery (`robots.txt`, sitemaps and CMS APIs)
+still uses ordinary requests. Both scrape scripts take no arguments: they cover
+their whole category. Start the browser with `npm run stealthpanda:up` (loopback
+`127.0.0.1:9222`); `UBC_STEALTHPANDA_ENDPOINT` points the scraper at another
+endpoint. Rendered hosts are slower, so do not run both scripts against one host
+at once. A full pass is large: the current inventories hold about 137,000 fetchable
+HTTP URLs and 21,000 browser URLs, so plan for long runs and a warm response cache.
+
+The pinned image ships `/bin/lightpanda`; its own CMD is
+`serve --host 0.0.0.0 --port 9222 --log-level info`, and Chrome fingerprint spoofing
+is built in, so there is no `--stealth` flag. The published amd64 binary is compiled
+for x86-64-v3 (AVX2) and exits with `SIGILL` on older CPUs; check with
+`grep -m1 avx2 /proc/cpuinfo`. Confirm readiness with
+`curl -fsS http://127.0.0.1:9222/json/version` before starting a browser scrape.
 
 Defaults: `--workers 3` (allowed: 1–8), `--timeout 30` seconds,
 `--min-interval 500` milliseconds per origin, raised to robots crawl delay.

@@ -167,7 +167,7 @@ export async function collectLiveSource(
         };
         linkHtml = entry.html;
       } else {
-        const response = await client.get(entry.url);
+        const response = await client.getPage(entry.url);
         const redirectedScope = source.scope(response.url, plainText(entry.title ?? ""), entry.recordType);
         if (redirectedScope) {
           inventory.status = "excluded";
