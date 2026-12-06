@@ -217,9 +217,9 @@ function build(): Record<string, HostZeroExplanation> {
   );
   entries["dtesresearchaccess.ubc.ca"] = retained(
     "restricted",
-    "The portal serves its homepage but returns a UBC IT activity block page for article requests.",
+    "The portal serves individual article pages but returns a UBC IT activity block page during sustained automated requests, so no articles are recorded.",
     "dtesresearchaccess.ubc.ca",
-    "https://dtesresearchaccess.ubc.ca/object/ext.6865",
+    "https://dtesresearchaccess.ubc.ca/",
   );
   return entries;
 }
