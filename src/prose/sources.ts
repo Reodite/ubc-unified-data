@@ -764,6 +764,16 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     roots: ["https://rel-lex.arts.ubc.ca/"],
   },
   {
+    key: "geriatrics.med.ubc.ca",
+    title: "Division of Geriatrics residency and education",
+    host: "geriatrics.med.ubc.ca",
+    campus: "vancouver",
+    strategy: "links",
+    audience: "public_institutional",
+    scope: publicProseScope,
+    roots: ["https://geriatrics.med.ubc.ca/"],
+  },
+  {
     key: "backthebirds.ubc.ca",
     title: "Back the 'Birds campaign",
     host: "backthebirds.ubc.ca",

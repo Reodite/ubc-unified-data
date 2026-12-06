@@ -1,0 +1,1 @@
+Congratulations to Dr\. Adam Lund for receiving the CAEP Allan Drummond Patient Advocacy Award for 2012\. Please visit the CAEP [Website](http://caep.ca/about-caep/caep-awards#advocacy) to read more about the criteria of the award\.

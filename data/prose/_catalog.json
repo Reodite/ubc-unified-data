@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-05T23:13:01Z",
+  "generated_at": "2026-12-06T01:07:24Z",
   "how_to_read": "All prose lives below prose/<subcategory>/. Read articles.json (array), articles.csv (same rows) or each row's markdown_path. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
   "tables": [
     {
@@ -494,6 +494,16 @@
       "coverage": "prose/rel-lex.arts.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "geriatrics.med.ubc.ca",
+      "title": "Division of Geriatrics residency and education",
+      "status": "complete",
+      "records": 20,
+      "json": "prose/geriatrics.med.ubc.ca/articles.json",
+      "csv": "prose/geriatrics.med.ubc.ca/articles.csv",
+      "inventory": "prose/geriatrics.med.ubc.ca/_inventory.json",
+      "coverage": "prose/geriatrics.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "backthebirds.ubc.ca",
       "title": "Back the 'Birds campaign",
       "status": "complete",
@@ -692,6 +702,16 @@
       "csv": "prose/ale-in-isi.ubc.ca/articles.csv",
       "inventory": "prose/ale-in-isi.ubc.ca/_inventory.json",
       "coverage": "prose/ale-in-isi.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "allergy.med.ubc.ca",
+      "title": "Public allergy.med.ubc.ca prose",
+      "status": "complete",
+      "records": 6,
+      "json": "prose/allergy.med.ubc.ca/articles.json",
+      "csv": "prose/allergy.med.ubc.ca/articles.csv",
+      "inventory": "prose/allergy.med.ubc.ca/_inventory.json",
+      "coverage": "prose/allergy.med.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "alli.arts.ubc.ca",
@@ -1474,6 +1494,16 @@
       "coverage": "prose/cio.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "cip.med.ubc.ca",
+      "title": "Public cip.med.ubc.ca prose",
+      "status": "complete",
+      "records": 25,
+      "json": "prose/cip.med.ubc.ca/articles.json",
+      "csv": "prose/cip.med.ubc.ca/articles.csv",
+      "inventory": "prose/cip.med.ubc.ca/_inventory.json",
+      "coverage": "prose/cip.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "circle.ubc.ca",
       "title": "Public circle.ubc.ca prose",
       "status": "complete",
@@ -2154,6 +2184,16 @@
       "coverage": "prose/eli.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "emergency.med.ubc.ca",
+      "title": "Public emergency.med.ubc.ca prose",
+      "status": "complete",
+      "records": 726,
+      "json": "prose/emergency.med.ubc.ca/articles.json",
+      "csv": "prose/emergency.med.ubc.ca/articles.csv",
+      "inventory": "prose/emergency.med.ubc.ca/_inventory.json",
+      "coverage": "prose/emergency.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "emerituscollege.ubc.ca",
       "title": "Public emerituscollege.ubc.ca prose",
       "status": "complete_with_unavailable",
@@ -2172,6 +2212,26 @@
       "csv": "prose/eml.ubc.ca/articles.csv",
       "inventory": "prose/eml.ubc.ca/_inventory.json",
       "coverage": "prose/eml.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "emresidency.med.ubc.ca",
+      "title": "Public emresidency.med.ubc.ca prose",
+      "status": "complete_with_unavailable",
+      "records": 151,
+      "json": "prose/emresidency.med.ubc.ca/articles.json",
+      "csv": "prose/emresidency.med.ubc.ca/articles.csv",
+      "inventory": "prose/emresidency.med.ubc.ca/_inventory.json",
+      "coverage": "prose/emresidency.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "endocrinology.medicine.ubc.ca",
+      "title": "Public endocrinology.medicine.ubc.ca prose",
+      "status": "complete",
+      "records": 146,
+      "json": "prose/endocrinology.medicine.ubc.ca/articles.json",
+      "csv": "prose/endocrinology.medicine.ubc.ca/articles.csv",
+      "inventory": "prose/endocrinology.medicine.ubc.ca/_inventory.json",
+      "coverage": "prose/endocrinology.medicine.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "engineering.ubc.ca",
@@ -2352,6 +2412,16 @@
       "csv": "prose/fyesymposium.ubc.ca/articles.csv",
       "inventory": "prose/fyesymposium.ubc.ca/_inventory.json",
       "coverage": "prose/fyesymposium.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "gastro.med.ubc.ca",
+      "title": "Public gastro.med.ubc.ca prose",
+      "status": "complete",
+      "records": 30,
+      "json": "prose/gastro.med.ubc.ca/articles.json",
+      "csv": "prose/gastro.med.ubc.ca/articles.csv",
+      "inventory": "prose/gastro.med.ubc.ca/_inventory.json",
+      "coverage": "prose/gastro.med.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "gatewayclinic.ubc.ca",
@@ -2564,6 +2634,16 @@
       "coverage": "prose/help.library.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "hematology.med.ubc.ca",
+      "title": "Public hematology.med.ubc.ca prose",
+      "status": "complete",
+      "records": 81,
+      "json": "prose/hematology.med.ubc.ca/articles.json",
+      "csv": "prose/hematology.med.ubc.ca/articles.csv",
+      "inventory": "prose/hematology.med.ubc.ca/_inventory.json",
+      "coverage": "prose/hematology.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "histories-cluster.ubc.ca",
       "title": "Public histories-cluster.ubc.ca prose",
       "status": "complete",
@@ -2662,6 +2742,16 @@
       "csv": "prose/ics.nursing.ubc.ca/articles.csv",
       "inventory": "prose/ics.nursing.ubc.ca/_inventory.json",
       "coverage": "prose/ics.nursing.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "id.med.ubc.ca",
+      "title": "Public id.med.ubc.ca prose",
+      "status": "complete",
+      "records": 94,
+      "json": "prose/id.med.ubc.ca/articles.json",
+      "csv": "prose/id.med.ubc.ca/articles.csv",
+      "inventory": "prose/id.med.ubc.ca/_inventory.json",
+      "coverage": "prose/id.med.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "ierg.forestry.ubc.ca",
@@ -3404,6 +3494,16 @@
       "coverage": "prose/mediastudies.arts.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "medicaloncology.med.ubc.ca",
+      "title": "Public medicaloncology.med.ubc.ca prose",
+      "status": "complete",
+      "records": 82,
+      "json": "prose/medicaloncology.med.ubc.ca/articles.json",
+      "csv": "prose/medicaloncology.med.ubc.ca/articles.csv",
+      "inventory": "prose/medicaloncology.med.ubc.ca/_inventory.json",
+      "coverage": "prose/medicaloncology.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "medicine.med.ubc.ca",
       "title": "Public medicine.med.ubc.ca prose",
       "status": "complete",
@@ -3732,6 +3832,16 @@
       "csv": "prose/nationalparks.forestry.ubc.ca/articles.csv",
       "inventory": "prose/nationalparks.forestry.ubc.ca/_inventory.json",
       "coverage": "prose/nationalparks.forestry.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "nephrology.medicine.ubc.ca",
+      "title": "Public nephrology.medicine.ubc.ca prose",
+      "status": "complete",
+      "records": 103,
+      "json": "prose/nephrology.medicine.ubc.ca/articles.json",
+      "csv": "prose/nephrology.medicine.ubc.ca/articles.csv",
+      "inventory": "prose/nephrology.medicine.ubc.ca/_inventory.json",
+      "coverage": "prose/nephrology.medicine.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "netzeromm.ubc.ca",
@@ -4182,6 +4292,16 @@
       "csv": "prose/physiorefresh.med.ubc.ca/articles.csv",
       "inventory": "prose/physiorefresh.med.ubc.ca/_inventory.json",
       "coverage": "prose/physiorefresh.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "physmed.med.ubc.ca",
+      "title": "Public physmed.med.ubc.ca prose",
+      "status": "complete",
+      "records": 24,
+      "json": "prose/physmed.med.ubc.ca/articles.json",
+      "csv": "prose/physmed.med.ubc.ca/articles.csv",
+      "inventory": "prose/physmed.med.ubc.ca/_inventory.json",
+      "coverage": "prose/physmed.med.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "physoly.phas.ubc.ca",
@@ -4654,6 +4774,16 @@
       "coverage": "prose/respect.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "respiratory.med.ubc.ca",
+      "title": "Public respiratory.med.ubc.ca prose",
+      "status": "complete",
+      "records": 110,
+      "json": "prose/respiratory.med.ubc.ca/articles.json",
+      "csv": "prose/respiratory.med.ubc.ca/articles.csv",
+      "inventory": "prose/respiratory.med.ubc.ca/_inventory.json",
+      "coverage": "prose/respiratory.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "restech.med.ubc.ca",
       "title": "Public restech.med.ubc.ca prose",
       "status": "complete",
@@ -4682,6 +4812,16 @@
       "csv": "prose/rgst.arts.ubc.ca/articles.csv",
       "inventory": "prose/rgst.arts.ubc.ca/_inventory.json",
       "coverage": "prose/rgst.arts.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "rheumatology.med.ubc.ca",
+      "title": "Public rheumatology.med.ubc.ca prose",
+      "status": "complete",
+      "records": 17,
+      "json": "prose/rheumatology.med.ubc.ca/articles.json",
+      "csv": "prose/rheumatology.med.ubc.ca/articles.csv",
+      "inventory": "prose/rheumatology.med.ubc.ca/_inventory.json",
+      "coverage": "prose/rheumatology.med.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "richardson.forestry.ubc.ca",
