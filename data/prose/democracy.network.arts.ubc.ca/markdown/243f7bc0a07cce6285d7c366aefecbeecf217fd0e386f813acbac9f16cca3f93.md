@@ -1,3 +1,0 @@
-The Andean Democracy Research Network’s findings have just been published in [La Revista de Ciencia Política](http://www3.puc.cl/revista/) and are available for download\.
-
-[https://democracy\-network\.sites\.olt\.ubc\.ca/files/2010/05/RCP\-image\.jpg](https://democracy-network.sites.olt.ubc.ca/files/2010/05/RCP-image.jpg)[http://www3\.puc\.cl/revista/](http://www3.puc.cl/revista/)[RCP image](http://blogs.ubc.ca/andeandemocracy/files/2010/05/RCP-image-200x300.jpg)
