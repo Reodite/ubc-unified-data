@@ -13,6 +13,12 @@ for sources and refresh commands and [hosts](hosts.md) for host-document coverag
 | [prose/_manifest.001.json](../data/prose/_manifest.001.json) | Prose exports and coverage, split across `_manifest.NNN.json` |
 | [official-hosts.json](../data/official-hosts.json)           | Host collections and category-specific `document_roots`       |
 
+Indexes that would exceed 10 MB (10,000,000 bytes) are split like the prose
+manifest: `manifest.001.json`, `catalog.001.json` or `_inventory.001.json` chunks
+hold the entries and the canonical path holds a small `{ "parts", "chunks" }`
+pointer. Readers must merge the chunks in order. Today every index is below the
+limit, so each canonical path holds the full payload.
+
 Paths below are relative to `data/`. Read `_source.json`, `_sources.json`,
 `_sites.json`, `_snapshot.json` and `_unmatched.json` where present for provenance,
 exclusions and snapshot limits. Geospatial `metadata/` CSVs define fields.

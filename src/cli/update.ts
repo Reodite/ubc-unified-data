@@ -2,11 +2,12 @@
  * Record each group's failure without stopping the remaining collectors.
  */
 
-import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
+import { stat } from "node:fs/promises";
 import * as path from "node:path";
 import { parseArgs } from "node:util";
 import "../collectors/index.ts";
 import { CAMPUS_CHOICES, setCampus } from "../core/campus.ts";
+import { planChunkedRecord, readChunkedRecord, writeChunkedFiles } from "../core/chunked-json.ts";
 import { Http } from "../core/http.ts";
 import { DATA_DIR, Output } from "../core/output.ts";
 import { REGISTRY } from "../core/registry.ts";
@@ -111,7 +112,7 @@ function humanBytes(size: number): string {
 
 async function loadManifest(): Promise<Manifest> {
   try {
-    return JSON.parse(await readFile(MANIFEST, "utf8")) as Manifest;
+    return (await readChunkedRecord(DATA_DIR, "manifest.json", "groups")) as Manifest;
   } catch {
     return {};
   }
@@ -313,16 +314,51 @@ async function main(argv: string[]): Promise<number> {
     };
   }
 
+  const generatedAt = utcnow();
   const updated: Manifest = {
     name: "UBC open data",
     description: "Public institutional data about UBC, gathered from official sources.",
-    generated_at: utcnow(),
+    generated_at: generatedAt,
     campus: options.campus,
     groups,
   };
-  await mkdir(DATA_DIR, { recursive: true });
-  await writeFile(MANIFEST, JSON.stringify(updated, null, 2), "utf8");
-  await writeFile(CATALOG, JSON.stringify(buildCatalog(updated), null, 2), "utf8");
+  const catalog = buildCatalog(updated);
+  await writeChunkedFiles(
+    DATA_DIR,
+    "manifest.json",
+    planChunkedRecord(
+      "manifest.json",
+      {
+        header: {
+          name: "UBC open data",
+          description: "Public institutional data about UBC, gathered from official sources.",
+          generated_at: generatedAt,
+          campus: options.campus,
+        },
+        field: "groups",
+        entries: Object.entries(groups),
+      },
+      { label: "Manifest" },
+    ),
+  );
+  await writeChunkedFiles(
+    DATA_DIR,
+    "catalog.json",
+    planChunkedRecord(
+      "catalog.json",
+      {
+        header: {
+          name: "UBC open data",
+          generated_at: generatedAt,
+          campus: options.campus,
+          how_to_read: CATALOG_NOTE,
+        },
+        field: "groups",
+        entries: Object.entries(catalog.groups as Record<string, unknown>),
+      },
+      { label: "Catalog" },
+    ),
+  );
 
   const totalRecords = Object.values(groups).reduce((sum, g) => sum + (g.records ?? 0), 0);
   const totalBytes = Object.values(groups).reduce((sum, g) => sum + (g.bytes ?? 0), 0);

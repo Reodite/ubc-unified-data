@@ -1,6 +1,7 @@
 import { mkdir, readdir, rm, rmdir, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import type { ChunkFile } from "./chunked-json.ts";
 import { csvScalar, stringifyCsv, stringifyJson, stringifyJsonItems } from "./serialization.ts";
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
@@ -82,6 +83,16 @@ export class Output {
     await writeFile(target, content, "utf8");
     await this._track(target, Array.isArray(payload) ? payload.length : null, opts.source);
     return relPath(this.root, target);
+  }
+
+  /** Write a planned index file set, applying the same indent rule as `json()`. */
+  async chunkedJson(files: ChunkFile[], opts: { source?: string | null } = {}): Promise<void> {
+    for (const file of files) {
+      const target = await this._target(file.path);
+      const indent = Array.isArray(file.payload) && file.payload.length > PRETTY_LIMIT ? null : 2;
+      await writeFile(target, stringifyJson(file.payload, indent), "utf8");
+      await this._track(target, Array.isArray(file.payload) ? file.payload.length : null, opts.source);
+    }
   }
 
   async csv(

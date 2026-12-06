@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { readChunkedArray } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
 import { registeredHostnames } from "../host-crawl/registry.ts";
 import { proseSources } from "../prose/catalog.ts";
@@ -164,11 +165,12 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     graduateArticles.map((article) => [trimmedPath(new URL(article.source_url).pathname), article]),
   );
   const directoryLinks = graduateProgramLinks(graduateArticles);
-  const inventoryFile = path.join(root, "prose", "graduate-studies", "_inventory.json");
-  const inventory = await readRows<{ url?: unknown }>(inventoryFile).catch((error: NodeJS.ErrnoException) => {
-    if (error.code === "ENOENT") return [];
-    throw error;
-  });
+  const inventory = (await readChunkedArray(root, "prose/graduate-studies/_inventory.json").catch(
+    (error: NodeJS.ErrnoException) => {
+      if (error.code === "ENOENT") return [];
+      throw error;
+    },
+  )) as Array<{ url?: unknown }>;
   const inventoryPrograms = inventory
     .flatMap((row) => (typeof row.url === "string" ? [row.url] : []))
     .filter((url) => {

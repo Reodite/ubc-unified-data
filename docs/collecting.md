@@ -22,7 +22,8 @@ Defaults: `--workers 8`, `--timeout 60` seconds, `--min-interval 0` milliseconds
 Repeat `--skip` to omit groups. Failed groups retain prior manifest datasets;
 other groups continue, then the command exits nonzero. Successful groups prune
 unwritten files. Housing, libraries, support and policies fetch before writing.
-Each run rebuilds `data/catalog.json` and `data/manifest.json`.
+Each run rebuilds `data/catalog.json` and `data/manifest.json`. Either index is
+split into numbered chunks with a pointer file once it would exceed 10 MB.
 The manual [sync workflow](../.github/workflows/sync.yml) runs structured refreshes;
 it has no schedule and excludes prose/host collection.
 

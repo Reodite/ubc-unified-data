@@ -1,8 +1,8 @@
 import { createHash } from "node:crypto";
 import { readdir, readFile, rm } from "node:fs/promises";
 import path from "node:path";
-import { DATA_DIR, Output, type DatasetInfo } from "../core/output.ts";
-import { stringifyJson } from "../core/serialization.ts";
+import { CHUNK_BYTES, planChunkedArray, readChunkedArray, splitRecordEntries } from "../core/chunked-json.ts";
+import { DATA_DIR, Output, PRETTY_LIMIT, type DatasetInfo } from "../core/output.ts";
 import { utcnow } from "../core/utils.ts";
 import { object, string } from "../documents/source.ts";
 import { urlKey, type CollectionResult, type InventoryStatus, type ProseSource } from "./model.ts";
@@ -75,7 +75,11 @@ export async function writeProseCategory(
     await out.raw(`markdown/${filename}`, article.content_markdown, { source: article.source_url });
   }
   await out.table("articles", result.articles, { source: `https://${source.host}/` });
-  await out.json("_inventory.json", result.inventory);
+  await out.chunkedJson(
+    planChunkedArray("_inventory.json", result.inventory, {
+      indent: result.inventory.length > PRETTY_LIMIT ? null : 2,
+    }),
+  );
   const dispositions: Record<InventoryStatus, number> = {
     collected: 0,
     excluded: 0,
@@ -150,7 +154,7 @@ export async function writeProseFailures(sources: ProseSource[], root = DATA_DIR
     }
     let inventory: unknown;
     try {
-      inventory = JSON.parse(await readFile(path.join(folder, "_inventory.json"), "utf8"));
+      inventory = await readChunkedArray(root, `prose/${source.key}/_inventory.json`);
     } catch (error) {
       if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
       hosts.push({
@@ -215,7 +219,7 @@ export async function writeProseFailures(sources: ProseSource[], root = DATA_DIR
 }
 
 /** Each prose manifest chunk stays at or below this many bytes (10 MB decimal). */
-export const MANIFEST_CHUNK_BYTES = 10_000_000;
+export const MANIFEST_CHUNK_BYTES = CHUNK_BYTES;
 const MANIFEST_CHUNK_NAME = /^_manifest\.(\d{3})\.json$/;
 
 interface ProseManifest {
@@ -239,56 +243,11 @@ function manifestPayload(
   return { ...header, part, parts, subcategories: Object.fromEntries(entries) };
 }
 
-function manifestBytes(
-  header: Record<string, unknown>,
-  entries: Array<[string, unknown]>,
-  part: number,
-  parts: number,
-): number {
-  return Buffer.byteLength(stringifyJson(manifestPayload(header, entries, part, parts), 2));
-}
-
-/** Size one entry as it appears inside a chunk, including its two-space indentation. */
-function manifestEntryBytes([key, value]: [string, unknown]): number {
-  const text = stringifyJson({ [key]: value }, 2);
-  return Buffer.byteLength(text) + 2 * (text.split("\n").length - 1);
-}
-
 function splitManifest(
   header: Record<string, unknown>,
   entries: Array<[string, unknown]>,
 ): Array<Array<[string, unknown]>> {
-  const base = manifestBytes(header, [], 1, 1) + 8;
-  const groups: Array<Array<[string, unknown]>> = [];
-  let group: Array<[string, unknown]> = [];
-  let size = base;
-  for (const entry of entries) {
-    const bytes = manifestEntryBytes(entry);
-    if (manifestBytes(header, [entry], 1, 1) > MANIFEST_CHUNK_BYTES)
-      throw new Error(`Prose manifest entry ${entry[0]} exceeds ${MANIFEST_CHUNK_BYTES} bytes`);
-    if (group.length && size + bytes > MANIFEST_CHUNK_BYTES) {
-      groups.push(group);
-      group = [];
-      size = base;
-    }
-    group.push(entry);
-    size += bytes;
-  }
-  if (group.length) groups.push(group);
-  if (!groups.length) groups.push([]);
-  // Estimates ignore per-chunk punctuation, so prove every final chunk before writing.
-  for (let index = 0; index < groups.length; index++) {
-    while (
-      groups[index]!.length > 1 &&
-      manifestBytes(header, groups[index]!, index + 1, groups.length) > MANIFEST_CHUNK_BYTES
-    ) {
-      groups[index + 1] ??= [];
-      groups[index + 1]!.unshift(groups[index]!.pop()!);
-    }
-    if (manifestBytes(header, groups[index]!, index + 1, groups.length) > MANIFEST_CHUNK_BYTES)
-      throw new Error(`Could not split prose manifest below ${MANIFEST_CHUNK_BYTES} bytes`);
-  }
-  return groups;
+  return splitRecordEntries(header, "subcategories", entries, MANIFEST_CHUNK_BYTES, "Prose manifest");
 }
 
 /** Read and merge numbered prose manifest chunks, rejecting gaps, duplicates or mixed headers. */

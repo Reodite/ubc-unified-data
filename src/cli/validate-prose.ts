@@ -1,5 +1,6 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
+import { readChunkedArray } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
 import { stringifyCsv } from "../core/serialization.ts";
 import { object, string, type Row } from "../documents/source.ts";
@@ -43,7 +44,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
     );
     const prefix = `prose/${key}`;
     const articles: unknown = JSON.parse(await readFile(path.join(root, prefix, "articles.json"), "utf8"));
-    const inventory: unknown = JSON.parse(await readFile(path.join(root, prefix, "_inventory.json"), "utf8"));
+    const inventory: unknown[] = await readChunkedArray(root, `${prefix}/_inventory.json`);
     const coverage = object(JSON.parse(await readFile(path.join(root, prefix, "_coverage.json"), "utf8")));
     check(coverage.format === "markdown", `Unexpected prose format: ${key}`);
     check(Array.isArray(articles) && Array.isArray(inventory), `Article/inventory envelope must be arrays: ${key}`);
