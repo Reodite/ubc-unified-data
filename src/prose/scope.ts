@@ -11,7 +11,9 @@ const PRIVATE_ROUTE =
 const FEED_SUFFIX = /\/(?:feed|rss|atom)\/?$/i;
 const RECORD_ROUTE = /\/(?:profile|profiles|people|alumni-profile|alumni-profiles|event|events)(?:\/|$)/i;
 const INTERSTITIAL_TITLE = /^(?:search|site search|log ?in|sign ?in|page not found|404)\b/i;
-const OKANAGAN_HOST = /(?:^|\.)(?:ok\.ubc\.ca|ubco\.ca)$/i;
+const OKANAGAN_HOST = /(?:^|\.)(?:ok\.ubc\.ca|ubco\.ca|okanagan\.ubc\.ca|smp\.med\.ubc\.ca)$|(?:^|\.)okanagan\./i;
+const OKANAGAN_PATH = /(?:^|[/._-])(?:okanagan|ubco)(?=$|[/._-])/i;
+const OKANAGAN_TITLE = /\b(?:UBC\s+)?Okanagan\b|\bUBCO\b/i;
 
 /**
  * Accept public article prose on any UBC host and reject access controls, administration,
@@ -26,6 +28,8 @@ export function publicProseScope(value: string, title = ""): string | null {
   try {
     route = decodeURIComponent(route);
   } catch {}
+  if (OKANAGAN_PATH.test(route) || OKANAGAN_TITLE.test(title))
+    return "UBC Okanagan content is outside Vancouver scope.";
   if (/\p{Cf}/u.test(route))
     return "URL contains invisible formatting characters rather than a canonical article address.";
   if (ASSET.test(route) || /^\/file\/[^/]+\/download(?:\/|$)/.test(route))

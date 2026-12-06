@@ -214,7 +214,15 @@ describe("public prose scope", () => {
     ).toBeNull();
     expect(publicProseScope("https://science.ubc.ca/graduate-students/awards", "Graduate students")).toBeNull();
     expect(publicProseScope("https://goglobal.ubc.ca/go-global/faculty-staff-resources/help")).toBeNull();
-    expect(publicProseScope("https://you.ubc.ca/programs/biology-okanagan/")).toBeNull();
+  });
+
+  it("excludes Okanagan paths and titles on Vancouver-wide hosts", () => {
+    expect(publicProseScope("https://you.ubc.ca/programs/biology-okanagan/")).toContain("Okanagan");
+    expect(publicProseScope("https://apsc.ubc.ca/news/2025/ubco-design-program")).toContain("Okanagan");
+    expect(publicProseScope("https://news.ubc.ca/2025/campus/story/", "UBC Okanagan students win award")).toContain(
+      "Okanagan",
+    );
+    expect(publicProseScope("https://news.ubc.ca/2025/campus/story/", "Vancouver story")).toBeNull();
   });
 
   it("excludes Okanagan stories from the alumni magazine", () => {

@@ -229,6 +229,12 @@ export async function collectMirroredSource(
           inventory.reason = "No prose remains in the source body after sanitization.";
           continue;
         }
+        const finalScope = source.scope(article.source_url, plainText(article.title));
+        if (finalScope) {
+          inventory.status = "excluded";
+          inventory.reason = finalScope;
+          continue;
+        }
         const previous = seen.get(urlKey(article.source_url));
         if (previous) {
           result.articles.find((row) => row.id === previous)!.source_records.push(...article.source_records);
