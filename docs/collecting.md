@@ -109,12 +109,7 @@ Do not disable certificate checks.
 ## Prose collection
 
 ```sh
-npm run collect:prose -- --list
-npm run collect:prose
-npm run collect:prose -- workday student-housing
-npm run collect:prose -- --skip sauder-undergraduate
-npm run collect:prose -- --mirror-only --no-fill-missing
-npm run collect:prose -- --refresh
+npm run list:prose
 npm run scrape:http
 npm run stealthpanda:up
 npm run scrape:browser
@@ -126,20 +121,22 @@ npm run validate:prose -- workday learning-technology
 Every prose host is assigned a scrape category in
 [`src/prose/host-categories.ts`](../src/prose/host-categories.ts). Hosts that answer
 ordinary requests with 403, 429 or an access interstitial are `browser`; every
-other registered host is `http`. `collect:prose` and `scrape:http` request pages
-directly and refuse browser-category sources. `scrape:browser` renders browser-host
+other registered host is `http`. `scrape:http` requests pages directly and covers
+only http-category sources; `list:prose` prints every source with its category.
+`scrape:browser` renders browser-host
 pages through [Stealthpanda](https://github.com/ChakornK/stealthpanda), a
-Chrome-spoofing Lightpanda fork; discovery (`robots.txt`, sitemaps and CMS APIs)
-still uses ordinary requests. Both scrape scripts take no arguments: they cover
+Chrome-spoofing fork of the upstream browser engine; discovery (`robots.txt`,
+sitemaps and CMS APIs) still uses ordinary requests. Both scrape scripts take no arguments: they cover
 their whole category. Start the browser with `npm run stealthpanda:up` (loopback
 `127.0.0.1:9222`); `UBC_STEALTHPANDA_ENDPOINT` points the scraper at another
 endpoint. Rendered hosts are slower, so do not run both scripts against one host
 at once. A full pass is large: the current inventories hold about 137,000 fetchable
 HTTP URLs and 21,000 browser URLs, so plan for long runs and a warm response cache.
 
-The pinned image ships `/bin/lightpanda`; its own CMD is
-`serve --host 0.0.0.0 --port 9222 --log-level info`, and Chrome fingerprint spoofing
-is built in, so there is no `--stealth` flag. The published amd64 binary is compiled
+The pinned image's own CMD is exactly
+`serve --host 0.0.0.0 --port 9222 --log-level info`, which the compose file relies
+on instead of overriding it, and Chrome fingerprint spoofing is built in, so there
+is no `--stealth` flag. The published amd64 binary is compiled
 for x86-64-v3 (AVX2) and exits with `SIGILL` on older CPUs; check with
 `grep -m1 avx2 /proc/cpuinfo`. Confirm readiness with
 `curl -fsS http://127.0.0.1:9222/json/version` before starting a browser scrape.

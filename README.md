@@ -16,14 +16,14 @@ Use Node 24 or newer:
 ```sh
 npm ci
 npm run update -- --list
-npm run collect:prose -- --list
+npm run list:prose
 ```
 
 Refresh selected collections:
 
 ```sh
 npm run update -- courses events
-npm run collect:prose -- workday
+npm run scrape:http
 ```
 
 | Collection          | Index                                                                                |

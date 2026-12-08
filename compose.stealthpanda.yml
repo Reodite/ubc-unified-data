@@ -6,16 +6,9 @@ services:
       # CDP has no authentication; keep the endpoint on loopback.
       - "127.0.0.1:9222:9222"
     environment:
+      # The vendor binary reads only this name to stop its upstream telemetry.
       LIGHTPANDA_DISABLE_TELEMETRY: "true"
-    # The image ships /bin/lightpanda and its own CMD is exactly this invocation.
-    # Chrome fingerprint spoofing is built into the fork; there is no --stealth flag
-    # (passing one exits before the server starts).
-    command:
-      - /bin/lightpanda
-      - serve
-      - --host
-      - 0.0.0.0
-      - --port
-      - "9222"
-      - --log-level
-      - info
+    # No command override: the image's own CMD is
+    # `serve --host 0.0.0.0 --port 9222 --log-level info`. Chrome fingerprint
+    # spoofing is built into the fork, so there is no --stealth flag (passing one
+    # exits before the server starts).

@@ -34,7 +34,7 @@ Three independent censuses are cross-referenced:
 
 Reproduce the host comparison by extracting `href` hostnames from the A-Z page and
 checking them against the three registries. Reproduce a source's numbers with
-`npm run collect:prose -- --list` and its `_coverage.json`.
+`npm run list:prose` and its `_coverage.json`.
 
 ## Host census
 
