@@ -130,8 +130,8 @@ sitemaps and CMS APIs) still uses ordinary requests. Both scrape scripts take no
 their whole category. Start the browser with `npm run stealthpanda:up` (loopback
 `127.0.0.1:9222`); `UBC_STEALTHPANDA_ENDPOINT` points the scraper at another
 endpoint. Rendered hosts are slower, so do not run both scripts against one host
-at once. A full pass is large: the current inventories hold about 137,000 fetchable
-HTTP URLs and 21,000 browser URLs, so plan for long runs and a warm response cache.
+at once. A full pass is large: the inventories hold hundreds of thousands of URLs
+across both categories, so plan for long runs and a warm response cache.
 
 The pinned image's own CMD is exactly
 `serve --host 0.0.0.0 --port 9222 --log-level info`, which the compose file relies
@@ -141,10 +141,11 @@ for x86-64-v3 (AVX2) and exits with `SIGILL` on older CPUs; check with
 `grep -m1 avx2 /proc/cpuinfo`. Confirm readiness with
 `curl -fsS http://127.0.0.1:9222/json/version` before starting a browser scrape.
 
-Defaults: `--workers 3` (allowed: 1–8), `--timeout 30` seconds,
-`--min-interval 500` milliseconds per origin, raised to robots crawl delay.
-Allow ten seconds for myBCom; do not run simultaneous crawlers against one host.
-Limits: 25 MB per response, ten visited URLs per redirect chain. Violations fail.
+`scrape:http` runs three source workers and `scrape:browser` two, since rendered
+pages are heavier. Both use a 30-second request timeout and a 500 ms minimum
+interval per origin, raised to the robots crawl delay. Allow ten seconds for
+myBCom; do not run simultaneous crawlers against one host. Limits: 25 MB per
+response, ten visited URLs per redirect chain. Violations fail.
 
 Curated sources cover student and shared-service hosts from their declared
 WordPress, Drupal or sitemap inventories. Every host in
