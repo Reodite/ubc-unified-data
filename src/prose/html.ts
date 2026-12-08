@@ -44,6 +44,11 @@ export function needsRenderedHtml(html: string | undefined): boolean {
   return !html || !plainText(html) || SHORTCODE.test(html);
 }
 
+/** Matches page titles a bot wall, CAPTCHA, login gate or not-found page uses instead of content. */
+export function interstitialTitle(title: string): boolean {
+  return /just a moment|access denied|captcha|sign in.*cwl|cwl.*login|page not found|404 not found/i.test(title);
+}
+
 export function articleLinks(html: string, source: ProseSource, base: string): string[] {
   const $ = load(html);
   const found = new Set<string>();
@@ -98,7 +103,7 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
     throw new NonArticleError(
       `Publisher identifies a profile, student listing, event or sandbox rather than a prose article: ${response.url}`,
     );
-  if (/just a moment|access denied|captcha|sign in.*cwl|cwl.*login|page not found|404 not found/i.test(pageTitle))
+  if (interstitialTitle(pageTitle))
     throw new AccessInterstitialError(`Access interstitial instead of article content: ${response.url}`);
   const canonicalValue = $("link[rel=canonical]").attr("href");
   const responseUrl = publicUbcUrl(response.url);

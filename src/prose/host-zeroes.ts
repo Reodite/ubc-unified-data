@@ -51,15 +51,6 @@ const OWNER_REJECTED: Readonly<Record<string, string>> = {
     "The owner excludes this hostname; the homepage returns HTTP 404 and robots.txt disallows all crawlers.",
 };
 
-const BLOCKED: readonly string[] = [
-  "english.ubc.ca",
-  "fhis.ubc.ca",
-  "grsj.arts.ubc.ca",
-  "history.ubc.ca",
-  "ies.ubc.ca",
-  "soci.ubc.ca",
-];
-
 const DNS_DEAD: readonly string[] = [
   "aquatics.ubc.ca",
   "birdcoop.ubc.ca",
@@ -141,6 +132,12 @@ const DUPLICATES: Record<string, string> = {
   "journalism.ubc.ca": "jwam.ubc.ca",
 };
 
+/** Registered hosts that redirect to the canonical host holding their content. */
+const REDIRECTED: Record<string, string> = {
+  "ies.ubc.ca": "ces.ubc.ca",
+  "soci.ubc.ca": "sociology.ubc.ca",
+};
+
 const retained = (
   reason: HostZeroReason,
   detail: string,
@@ -166,18 +163,12 @@ function build(): Record<string, HostZeroExplanation> {
     );
   for (const [host, detail] of Object.entries(OWNER_REJECTED))
     entries[host] = retained("restricted", detail, host, `https://${host}/robots.txt`);
-  for (const host of BLOCKED)
-    entries[host] = retained(
-      "restricted",
-      "The host returns HTTP 403 Service temporarily unavailable; no content is reachable.",
-      host,
-    );
   for (const host of DNS_DEAD)
     entries[host] = dropped("defunct", "DNS does not resolve; the host no longer serves a website.", host);
   for (const host of DEAD_ALIASES)
     entries[host] = dropped(
       "defunct",
-      "The www alias no longer resolves; its canonical host is registered but returns HTTP 403.",
+      "The www alias no longer resolves; its canonical host carries the content.",
       host,
     );
   for (const host of HTTP_FAILED)
@@ -205,6 +196,13 @@ function build(): Record<string, HostZeroExplanation> {
       canonical,
       dropped: true,
     };
+  for (const [host, canonical] of Object.entries(REDIRECTED))
+    entries[host] = {
+      reason: "duplicate",
+      evidence: `https://${canonical}/`,
+      detail: "The host redirects to the canonical host; content is collected there.",
+      canonical,
+    };
   entries["www.brain.ubc.ca"] = dropped(
     "non-ubc",
     "The site redirects to the non-UBC domain centreforbrainhealth.ca; no UBC-hosted prose remains.",
@@ -216,10 +214,9 @@ function build(): Record<string, HostZeroExplanation> {
     "givingday.ubc.ca",
   );
   entries["dtesresearchaccess.ubc.ca"] = retained(
-    "restricted",
-    "The portal serves individual article pages but returns a UBC IT activity block page during sustained automated requests, so no articles are recorded.",
+    "no-content",
+    "The portal's pages carry text but no recognizable article container, so no prose is collected.",
     "dtesresearchaccess.ubc.ca",
-    "https://dtesresearchaccess.ubc.ca/",
   );
   return entries;
 }

@@ -11,6 +11,7 @@
     "update": "tsx src/cli/update.ts",
     "derive:building-migrations": "tsx src/cli/derive-building-migrations.ts",
     "list:prose": "tsx src/cli/list-prose.ts",
+    "probe:hosts": "tsx src/cli/probe-hosts.ts",
     "scrape:http": "tsx src/cli/scrape-http.ts",
     "scrape:browser": "tsx src/cli/scrape-browser.ts",
     "stealthpanda:up": "docker compose -f compose.stealthpanda.yml up -d",

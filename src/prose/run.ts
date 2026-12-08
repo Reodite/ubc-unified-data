@@ -34,6 +34,20 @@ export async function readPublishedHosts(): Promise<PublishedHost[]> {
   }
 }
 
+/**
+ * Restrict a run to the named hosts. An empty list keeps every source; a name outside the collected
+ * sources is an error so a typo cannot silently skip work.
+ */
+export function narrowToHosts<T extends { host: string }>(sources: readonly T[], hosts: readonly string[]): T[] {
+  const wanted = hosts.map((host) => host.trim().toLowerCase().replace(/\.$/, "")).filter(Boolean);
+  if (!wanted.length) return [...sources];
+  const available = new Set(sources.map((source) => source.host));
+  const unknown = wanted.filter((host) => !available.has(host));
+  if (unknown.length) throw new Error(`Hosts are not selected for this run: ${unknown.join(", ")}`);
+  const keep = new Set(wanted);
+  return sources.filter((source) => keep.has(source.host));
+}
+
 /** Collect the selected sources, write each category, and refresh the shared prose index. */
 export async function scrapeProseSources(
   sources: ProseSource[],

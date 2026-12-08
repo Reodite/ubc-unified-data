@@ -3,17 +3,30 @@ import { DATA_DIR } from "../core/output.ts";
 import { registeredHostnames } from "../host-crawl/registry.ts";
 import { proseSources } from "../prose/catalog.ts";
 import { ProseClient } from "../prose/client.ts";
-import { scrapeCategory } from "../prose/host-categories.ts";
-import { prepareProseCache, readPublishedHosts, scrapeProseSources, writeRequestJournal } from "../prose/run.ts";
+import { assertHostTiers, readHostTierIndex, sourcesForTier } from "../prose/host-tiers.ts";
+import {
+  narrowToHosts,
+  prepareProseCache,
+  readPublishedHosts,
+  scrapeProseSources,
+  writeRequestJournal,
+} from "../prose/run.ts";
 
 const WORKERS = 3;
 const TIMEOUT_MS = 30_000;
 const MINIMUM_INTERVAL_MS = 500;
 
-/** Scrape every host in the HTTP category with ordinary requests. */
+/** Scrape the HTTP tier with ordinary requests, optionally limited to the hosts named on the command line. */
 export async function main(): Promise<number> {
   const sources = proseSources(await readPublishedHosts(), registeredHostnames());
-  const selected = sources.filter((source) => scrapeCategory(source.host) === "http");
+  const tiers = await readHostTierIndex();
+  assertHostTiers(
+    tiers,
+    sources.map((source) => source.host),
+  );
+  const tier = sourcesForTier(sources, "http", tiers);
+  const selected = narrowToHosts(tier, process.argv.slice(2));
+  const dead = sources.length - tier.length - sourcesForTier(sources, "browser", tiers).length;
   if (!selected.length) {
     console.log("No HTTP scrape hosts are registered.");
     return 0;
@@ -27,6 +40,7 @@ export async function main(): Promise<number> {
   console.log(
     `Scraping ${selected.length} HTTP hosts under ${path.join(DATA_DIR, "prose")} (curated and derived faculty sources)`,
   );
+  console.log(`${dead} dead hosts are recorded in data/prose/_host-tiers.json and skipped.`);
   console.log("Source snapshots are cached for resumption; retrieval timestamps retain their original values.");
   const { summaries, failures } = await scrapeProseSources(sources, selected, client, { workers: WORKERS });
   await writeRequestJournal(client, cacheDir);

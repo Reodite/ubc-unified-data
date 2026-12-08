@@ -118,16 +118,22 @@ npm run validate:prose
 npm run validate:prose -- workday learning-technology
 ```
 
-Every prose host is assigned a scrape category in
-[`src/prose/host-categories.ts`](../src/prose/host-categories.ts). Hosts that answer
-ordinary requests with 403, 429 or an access interstitial are `browser`; every
-other registered host is `http`. `scrape:http` requests pages directly and covers
-only http-category sources; `list:prose` prints every source with its category.
-`scrape:browser` renders browser-host
-pages through [Stealthpanda](https://github.com/ChakornK/stealthpanda), a
-Chrome-spoofing fork of the upstream browser engine; discovery (`robots.txt`,
-sitemaps and CMS APIs) still uses ordinary requests. Both scrape scripts take no arguments: they cover
-their whole category. Start the browser with `npm run stealthpanda:up` (loopback
+Every known host is classified in the probed
+[`data/prose/_host-tiers.json`](../data/prose/_host-tiers.json): `http` hosts answer
+ordinary requests, `browser` hosts need rendering, and `dead` hosts record why they
+cannot be crawled. `npm run probe:hosts` re-probes every host with an ordinary request
+first and renders only hosts that answer with a bot wall, a rate limit, a timeout or a
+JavaScript-only page; hosts that still fail are recorded as dead with the reason, and
+owner-rejected hosts are excluded by policy. A host whose crawl produced no articles is
+recorded dead by that crawl, and later probes keep that reason instead of reclassifying
+the host from transport alone. `scrape:http` requests pages directly and
+`scrape:browser` renders browser-tier pages through
+[Stealthpanda](https://github.com/ChakornK/stealthpanda), a Chrome-spoofing fork of the
+upstream browser engine; both read that index and skip dead hosts. Discovery
+(`robots.txt`, sitemaps and CMS APIs) still uses ordinary requests. Both scrape scripts
+name their hosts on the command line (`npm run scrape:http -- english.ubc.ca`) or cover
+their whole tier when given none; a host outside the tier is an error. `list:prose` prints
+every source with its tier. Start the browser with `npm run stealthpanda:up` (loopback
 `127.0.0.1:9222`); `UBC_STEALTHPANDA_ENDPOINT` points the scraper at another
 endpoint. Rendered hosts are slower, so do not run both scripts against one host
 at once. A full pass is large: the inventories hold hundreds of thousands of URLs
