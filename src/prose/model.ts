@@ -66,7 +66,8 @@ export interface ProseArticle extends Record<string, unknown> {
   warnings: string[];
 }
 
-export type InventoryStatus = "collected" | "excluded" | "unavailable" | "failed" | "duplicate" | "no_prose";
+export type InventoryStatus =
+  "collected" | "excluded" | "unavailable" | "failed" | "duplicate" | "no_prose" | "deferred";
 
 export interface InventoryEntry extends Record<string, unknown> {
   url: string;
@@ -98,6 +99,9 @@ export interface CollectionResult {
   inventory: InventoryEntry[];
   discoveryErrors: string[];
   discoveryNotes: string[];
+  budget?: { pages: number; seconds: number; limit_pages: number; limit_seconds: number };
+  /** Inventory rows kept from the earlier run for URLs this run did not fetch. */
+  retained?: number;
 }
 
 export function urlKey(value: string): string {

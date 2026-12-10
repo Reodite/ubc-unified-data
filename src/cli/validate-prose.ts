@@ -41,7 +41,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
     check(/^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/.test(key) && !key.includes(".."), `Invalid subcategory: ${key}`);
     const summary = object(subcategories[key]);
     check(
-      ["complete", "complete_with_unavailable"].includes(String(summary.status)),
+      ["complete", "complete_with_unavailable", "complete_with_failures", "bounded"].includes(String(summary.status)),
       `Prose subcategory ${key} is ${summary.status ?? "missing"}`,
     );
     const prefix = `prose/${key}`;
@@ -142,6 +142,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       failed: 0,
       duplicate: 0,
       no_prose: 0,
+      deferred: 0,
     };
     const inventoryUrls = new Set<string>();
     const collectedIds = new Set<string>();
@@ -160,9 +161,14 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       } else check(string(entry.reason), `Unexplained inventory exclusion/failure: ${url}`);
     }
     check(
-      dispositions.failed === 0 && collectedIds.size === ids.size && dispositions.collected === articles.length,
+      collectedIds.size === ids.size && dispositions.collected === articles.length,
       `Incomplete article inventory accounting: ${key}`,
     );
+    if (dispositions.failed > 0)
+      check(
+        ["complete_with_failures", "partial", "bounded"].includes(String(summary.status)),
+        `Failed URLs without a failure status: ${key}`,
+      );
     for (const [status, count] of Object.entries(dispositions))
       check(
         object(coverage.dispositions)[status] === count && object(summary.dispositions)[status] === count,

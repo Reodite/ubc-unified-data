@@ -23,7 +23,7 @@ Refresh selected collections:
 
 ```sh
 npm run update -- courses events
-npm run scrape:http
+npm run scrape
 ```
 
 | Collection          | Index                                                                                |

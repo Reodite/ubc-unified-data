@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { ProseClient } from "./client.ts";
 import { collectLiveSource, extractionDisposition } from "./collect.ts";
 import { AccessInterstitialError, NoProseError } from "./html.ts";
@@ -14,15 +14,14 @@ const source: ProseSource = {
   selectors: ["main"],
   scope: (url) => (new URL(url).pathname.startsWith("/staff/") ? "Staff-only section." : null),
 };
+function fetcher(handler: (url: URL) => Response): typeof fetch {
+  return (async (input) => {
+    const url = new URL(String(input));
+    return url.pathname === "/robots.txt" ? new Response("") : handler(url);
+  }) as typeof fetch;
+}
 function client(handler: (url: URL) => Response): ProseClient {
-  return new ProseClient({
-    minInterval: 0,
-    retries: 0,
-    fetcher: (async (input) => {
-      const url = new URL(String(input));
-      return url.pathname === "/robots.txt" ? new Response("") : handler(url);
-    }) as typeof fetch,
-  });
+  return new ProseClient({ minInterval: 0, retries: 0, fetcher: fetcher(handler) });
 }
 const page = (title: string, body: string, canonical?: string) =>
   new Response(
@@ -145,6 +144,91 @@ describe("exhaustive article collection", () => {
     );
     expect(result.articles).toHaveLength(1);
     expect(result.inventory).toHaveLength(1);
+  });
+
+  it("keeps a site in scope when its declared root redirects to another host", async () => {
+    const result = await collectLiveSource(
+      source,
+      client((url) => {
+        if (url.pathname === "/sitemap.xml") return new Response(null, { status: 404 });
+        if (url.hostname === "example.ubc.ca" && url.pathname === "/")
+          return new Response(null, { status: 302, headers: { location: "https://renamed.ubc.ca/hub/" } });
+        if (url.hostname === "renamed.ubc.ca" && url.pathname === "/hub/")
+          return page("Hub", '<p>Moved guidance.</p><a href="/hub/guide">Guide</a>');
+        if (url.hostname === "renamed.ubc.ca" && url.pathname === "/hub/guide")
+          return page("Guide", "<p>Followed guide body.</p>");
+        return new Response(null, { status: 404 });
+      }),
+    );
+    expect(result.articles.map((article) => article.title)).toContain("Guide");
+    expect(result.inventory.find((entry) => entry.url === "https://renamed.ubc.ca/hub/guide")?.status).toBe(
+      "collected",
+    );
+  });
+
+  it("defers the rest of a source that reaches its crawl budget", async () => {
+    const result = await collectLiveSource(
+      source,
+      client((url) =>
+        url.pathname === "/sitemap.xml"
+          ? new Response(
+              `<urlset><url><loc>https://example.ubc.ca/a</loc></url><url><loc>https://example.ubc.ca/b</loc></url><url><loc>https://example.ubc.ca/c</loc></url></urlset>`,
+            )
+          : new Response(`<html><body><main><h1>Guide</h1><p>${"Body. ".repeat(60)}</p></main></body></html>`),
+      ),
+      () => {},
+      { pages: 1, milliseconds: 60_000 },
+    );
+    expect(result.articles).toHaveLength(1);
+    expect(result.inventory.filter((entry) => entry.status === "deferred")).toHaveLength(2);
+    expect(result.budget?.limit_pages).toBe(1);
+  });
+
+  it("records a text page without a prose container instead of rendering it", async () => {
+    const rendered = vi.fn(async (url: string) => ({ url, status: 200, html: "<html><body></body></html>" }));
+    const base = client((url) =>
+      url.pathname === "/sitemap.xml"
+        ? new Response(`<urlset><url><loc>https://example.ubc.ca/calculator</loc></url></urlset>`)
+        : new Response(
+            `<html><head><title>Calculator</title></head><body><div class=tool>${"Enter values. ".repeat(20)}</div></body></html>`,
+          ),
+    );
+    const result = await collectLiveSource(
+      source,
+      new ProseClient({
+        minInterval: 0,
+        retries: 0,
+        renderer: rendered,
+        fetcher: (base as unknown as { options: { fetcher: typeof fetch } }).options.fetcher,
+      }),
+    );
+    expect(rendered).not.toHaveBeenCalled();
+    expect(result.inventory.map((entry) => entry.status)).toEqual(["no_prose"]);
+  });
+
+  it("renders a page whose plain body has no prose container", async () => {
+    const rendered = vi.fn(async (url: string) => ({
+      url,
+      status: 200,
+      html: `<html><head><title>Guide</title></head><body><main><h1>Guide</h1><p>${"Rendered instructions. ".repeat(20)}</p></main></body></html>`,
+    }));
+    const base = client((url) =>
+      url.pathname === "/sitemap.xml"
+        ? new Response(`<urlset><url><loc>https://example.ubc.ca/app</loc></url></urlset>`)
+        : new Response("<html><body><div id=root></div><script>app()</script></body></html>"),
+    );
+    const result = await collectLiveSource(
+      source,
+      new ProseClient({
+        minInterval: 0,
+        retries: 0,
+        renderer: rendered,
+        fetcher: (base as unknown as { options: { fetcher: typeof fetch } }).options.fetcher,
+      }),
+    );
+    expect(rendered).toHaveBeenCalled();
+    expect(result.articles.map((article) => article.title)).toContain("Guide");
+    expect(result.inventory.every((entry) => entry.status === "collected")).toBe(true);
   });
 
   it("records a page without a prose container as no_prose and keeps processing", async () => {

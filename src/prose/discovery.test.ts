@@ -254,6 +254,24 @@ describe("complete prose inventories", () => {
     expect(result).toEqual({ entries: [], notes: [], errors: [], inventories: [] });
   });
 
+  it("accepts a sitemap on the host a declared root redirects to", async () => {
+    const c = client(
+      (url) =>
+        new Response(
+          url.hostname === "renamed.ubc.ca"
+            ? `<urlset><url><loc>https://renamed.ubc.ca/guide/</loc></url></urlset>`
+            : "<html><body></body></html>",
+        ),
+    );
+    const result = await discoverSitemaps(
+      { ...source, sitemaps: ["https://renamed.ubc.ca/sitemap.xml"] },
+      c,
+      new Set(["test.ubc.ca", "renamed.ubc.ca"]),
+    );
+    expect(result.errors).toEqual([]);
+    expect(result.entries.map((entry) => entry.url)).toEqual(["https://renamed.ubc.ca/guide/"]);
+  });
+
   it("notes an unavailable landing page instead of failing discovery", async () => {
     const result = await discoverLinks(
       { ...source, roots: ["https://test.ubc.ca/gone/"] },

@@ -1,10 +1,16 @@
 import { execFile } from "node:child_process";
-import { chmod, mkdir, mkdtemp, readdir, rm, stat } from "node:fs/promises";
+import { chmod, mkdir, mkdtemp, readdir, rm, stat, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
 import { afterEach, describe, expect, it } from "vitest";
-import { MANIFEST_CHUNK_BYTES, readProseManifest, writeProseIndex, type ProseCategorySummary } from "./output.ts";
+import {
+  MANIFEST_CHUNK_BYTES,
+  readProseManifest,
+  readProseSummaries,
+  writeProseIndex,
+  type ProseCategorySummary,
+} from "./output.ts";
 
 const execute = promisify(execFile);
 const directories: string[] = [];
@@ -109,7 +115,15 @@ describe("prose manifest chunks", () => {
           folder: `prose/${source.key}`,
           articles: 0,
           inventory_urls: 0,
-          dispositions: { collected: 0, excluded: 0, unavailable: 0, failed: 0, duplicate: 0, no_prose: 0 },
+          dispositions: {
+            collected: 0,
+            excluded: 0,
+            unavailable: 0,
+            failed: 0,
+            duplicate: 0,
+            no_prose: 0,
+            deferred: 0,
+          },
           discovery_errors: [],
           updated_at: "2026-01-01T00:00:00Z",
           datasets: [],
@@ -131,4 +145,42 @@ describe("prose manifest chunks", () => {
       "_manifest.001.json",
     ]);
   }, 15_000);
+
+  it("rebuilds the index from the coverage written by completed sources", async () => {
+    const root = await temporaryRoot();
+    const folder = path.join(root, "prose", "example");
+    await mkdir(folder, { recursive: true });
+    await writeFile(
+      path.join(folder, "_coverage.json"),
+      JSON.stringify({
+        source: "example",
+        status: "complete",
+        mode: "auto",
+        articles: 3,
+        inventory_urls: 4,
+        dispositions: { collected: 3, excluded: 0, unavailable: 1, failed: 0, duplicate: 0, no_prose: 0, deferred: 0 },
+        discovery_errors: [],
+        discovery_notes: [],
+      }),
+    );
+    const source = {
+      key: "example",
+      title: "Example guidance",
+      host: "example.ubc.ca",
+      campus: "vancouver" as const,
+      strategy: "auto" as const,
+      scope: () => null,
+    };
+    const summaries = await readProseSummaries([source], root);
+    expect(summaries.get("example")).toMatchObject({
+      status: "complete",
+      mode: "auto",
+      articles: 3,
+      inventory_urls: 4,
+      dispositions: { collected: 3, unavailable: 1 },
+    });
+    await writeProseIndex([source], summaries, root);
+    const manifest = await readProseManifest(root);
+    expect(manifest.subcategories.example).toMatchObject({ status: "complete", articles: 3 });
+  });
 });

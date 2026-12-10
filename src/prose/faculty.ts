@@ -42,7 +42,6 @@ export function facultyProseSources(
       campus: "vancouver",
       strategy: "auto",
       audience: "public_institutional",
-      followLinks: false,
       scope: publicProseScope,
       roots: [home],
     });

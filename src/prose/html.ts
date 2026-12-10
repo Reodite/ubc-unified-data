@@ -49,7 +49,12 @@ export function interstitialTitle(title: string): boolean {
   return /just a moment|access denied|captcha|sign in.*cwl|cwl.*login|page not found|404 not found/i.test(title);
 }
 
-export function articleLinks(html: string, source: ProseSource, base: string): string[] {
+export function articleLinks(
+  html: string,
+  source: ProseSource,
+  base: string,
+  hosts: ReadonlySet<string> = new Set([source.host]),
+): string[] {
   const $ = load(html);
   const found = new Set<string>();
   $("a[href]").each((_, node) => {
@@ -58,7 +63,7 @@ export function articleLinks(html: string, source: ProseSource, base: string): s
     const resolved = webUrl(normalizedHref(raw), base);
     if (!resolved) return;
     const url = new URL(resolved);
-    if (url.hostname !== source.host || ASSET.test(url.pathname)) return;
+    if (!hosts.has(url.hostname) || ASSET.test(url.pathname)) return;
     for (const key of [...url.searchParams.keys()]) {
       if (/^(?:utm_|_ga|fbclid|gclid)/.test(key)) url.searchParams.delete(key);
     }
@@ -137,6 +142,7 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
             ".admissions-content",
             "article .field--name-body",
             "article .field-name-body",
+            "#wsite-content",
             "#unit-content",
             ".region-content",
             "article",
@@ -178,6 +184,18 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
     }
   }
   if (html === null && matchedContainer) html = "";
+  if (html === null) {
+    // Legacy table-layout pages carry their text without a semantic container; keep the body when
+    // it holds prose of its own, and mark the article so the added chrome stays visible.
+    const bodyRoot = load($("body").html() ?? "", {}, false);
+    bodyRoot(BOILERPLATE).remove();
+    bodyRoot("header,footer,nav,.header,.footer").remove();
+    const bodyHtml = bodyRoot.root().html() ?? "";
+    if ((headingText || pageTitleText) && plainText(bodyHtml).length >= 400) {
+      html = bodyHtml;
+      selected = "body";
+    }
+  }
   if (html === null) throw new NoProseError(`No recognized prose container at ${response.url}`);
   const id = /\b(?:page-id|postid|page-node)-(\d+)\b/.exec($("body").attr("class") ?? "")?.[1];
   const modified =
@@ -193,6 +211,9 @@ export function extractArticleFromDom($: CheerioAPI, response: ProseResponse, so
       ...(headingText || pageTitleText ? [] : [`Title derived from the source URL; the page exposes no usable title.`]),
       ...(SHORTCODE.test(html)
         ? [`Unexpanded source shortcode remains in ${selected}; review the rendered page.`]
+        : []),
+      ...(selected === "body"
+        ? ["Page exposes no semantic content container; the extracted body can include surrounding text."]
         : []),
     ],
   };

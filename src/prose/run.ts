@@ -2,12 +2,20 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { DATA_DIR } from "../core/output.ts";
 import { assertExternalPath, DEFAULT_EXTERNAL_ROOT } from "../host-crawl/paths.ts";
+import { DEFAULT_SOURCE_BUDGET, type SourceBudget } from "./budget.ts";
 import type { ProseClient } from "./client.ts";
 import { collectLiveSource } from "./collect.ts";
 import { assertPublishedHosts, type PublishedHost } from "./faculty.ts";
 import { collectMirroredSource, MIRROR_PROSE_SOURCES } from "./mirrors.ts";
 import type { CollectionResult, ProseSource } from "./model.ts";
-import { writeProseCategory, writeProseIndex, type ProseCategorySummary } from "./output.ts";
+import {
+  PROSE_PIPELINE,
+  readProseSummaries,
+  writeProseCategory,
+  writeProseIndex,
+  type ProseCategorySummary,
+} from "./output.ts";
+import { retainEarlierSource } from "./retain.ts";
 
 export interface ProseScrapeResult {
   summaries: Map<string, ProseCategorySummary>;
@@ -49,19 +57,49 @@ export function narrowToHosts<T extends { host: string }>(sources: readonly T[],
 }
 
 /** Collect the selected sources, write each category, and refresh the shared prose index. */
+/**
+ * Sources whose coverage was not written by the combined pipeline, cheapest inventory first, so a
+ * resumed run adds whole hosts quickly and leaves the largest sites for the end.
+ */
+export async function pendingProseSources(sources: ProseSource[], root = DATA_DIR): Promise<ProseSource[]> {
+  const pending: Array<{ source: ProseSource; size: number }> = [];
+  for (const source of sources) {
+    try {
+      const coverage = JSON.parse(await readFile(path.join(root, "prose", source.key, "_coverage.json"), "utf8"));
+      // Only a settled run is final; an interrupted or budget-ended source is retried.
+      if (coverage?.pipeline === PROSE_PIPELINE && coverage?.status !== "partial" && coverage?.status !== "bounded")
+        continue;
+      const size = typeof coverage?.inventory_urls === "number" ? coverage.inventory_urls : 0;
+      pending.push({ source, size });
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+      pending.push({ source, size: 0 });
+    }
+  }
+  return pending.sort((a, b) => a.size - b.size).map((entry) => entry.source);
+}
+
 export async function scrapeProseSources(
   sources: ProseSource[],
   selected: ProseSource[],
   client: ProseClient,
-  options: { workers?: number; fillMissing?: boolean; log?: (message: string) => void } = {},
+  options: {
+    workers?: number;
+    fillMissing?: boolean;
+    budget?: SourceBudget;
+    log?: (message: string) => void;
+    /** Checked between sources so an interrupted run finishes the current host and writes its index. */
+    stop?: () => boolean;
+  } = {},
 ): Promise<ProseScrapeResult> {
   const log = options.log ?? console.log;
   const summaries = new Map<string, ProseCategorySummary>();
   let next = 0;
   let failures = 0;
-  await writeProseIndex(sources, summaries);
+  await writeProseIndex(sources, await readProseSummaries(sources));
   const worker = async () => {
     for (;;) {
+      if (options.stop?.()) return;
       const source = selected[next++];
       if (!source) return;
       log(`START ${source.key}`);
@@ -71,7 +109,7 @@ export async function scrapeProseSources(
           const definition = MIRROR_PROSE_SOURCES.find((item) => item.source.key === source.key)!;
           result = await collectMirroredSource(definition, client, DATA_DIR, options.fillMissing ?? true);
         } else {
-          result = await collectLiveSource(source, client, log);
+          result = await collectLiveSource(source, client, log, options.budget ?? DEFAULT_SOURCE_BUDGET);
         }
       } catch (error) {
         result = {
@@ -82,6 +120,8 @@ export async function scrapeProseSources(
           discoveryNotes: [],
         };
       }
+      const retained = await retainEarlierSource(source, result);
+      if (retained) log(`${source.key}: kept ${retained} rows an earlier run collected`);
       const summary = await writeProseCategory(source, result);
       summaries.set(source.key, summary);
       if (summary.status === "partial") failures++;

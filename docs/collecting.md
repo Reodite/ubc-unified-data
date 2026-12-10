@@ -110,9 +110,8 @@ Do not disable certificate checks.
 
 ```sh
 npm run list:prose
-npm run scrape:http
 npm run stealthpanda:up
-npm run scrape:browser
+npm run scrape
 npm run stealthpanda:down
 npm run validate:prose
 npm run validate:prose -- workday learning-technology
@@ -126,19 +125,22 @@ first and renders only hosts that answer with a bot wall, a rate limit, a timeou
 JavaScript-only page; hosts that still fail are recorded as dead with the reason, and
 owner-rejected hosts are excluded by policy. A host whose crawl produced no articles is
 recorded dead by that crawl, and later probes keep that reason instead of reclassifying
-the host from transport alone. `scrape:http` requests pages directly and
-`scrape:browser` renders browser-tier pages through
-[Stealthpanda](https://github.com/ChakornK/stealthpanda), a Chrome-spoofing fork of the
-upstream browser engine; both read that index and skip dead hosts. Discovery
-(sitemaps and CMS APIs) still uses ordinary requests; `robots.txt` supplies a capped
-crawl delay and advertised sitemaps, and its disallow rules are not enforced. Both scrape scripts
-name their hosts on the command line (`npm run scrape:http -- english.ubc.ca`) or cover
-their whole tier when given none; a host outside the tier is an error. `list:prose` prints
-every source with its tier. Start the browser with `npm run stealthpanda:up` (loopback
-`127.0.0.1:9222`); `UBC_STEALTHPANDA_ENDPOINT` points the scraper at another
-endpoint. Rendered hosts are slower, so do not run both scripts against one host
-at once. A full pass is large: the inventories hold hundreds of thousands of URLs
-across both categories, so plan for long runs and a warm response cache.
+the host from transport alone. `npm run scrape` reads that index and crawls the http
+and browser tiers in one pass: every page is requested over plain HTTP first, and a
+page is retried through [Stealthpanda](https://github.com/ChakornK/stealthpanda), a
+Chrome-spoofing fork of the upstream browser engine, when the request fails or the
+response carries no server-rendered text. A run with no reachable browser keeps plain
+HTTP and records the failures. Discovery (sitemaps and CMS APIs) still uses ordinary
+requests; `robots.txt` supplies a capped crawl delay and advertised sitemaps, and its
+disallow rules are not enforced. Every source seeds discovery from its declared roots
+and homepage, then follows the links on each fetched page, so a missing or partial
+sitemap does not bound the inventory. The scrape names its hosts on the command line
+(`npm run scrape -- english.ubc.ca`) or covers every live host when given none; a dead
+host is an error. `list:prose` prints every source with its tier. Start the browser with
+`npm run stealthpanda:up` (loopback `127.0.0.1:9222`); `UBC_STEALTHPANDA_ENDPOINT`
+points the scraper at another endpoint. A full pass is large: the inventories hold
+hundreds of thousands of URLs across both categories, so plan for long runs and a warm
+response cache.
 
 The pinned image's own CMD is exactly
 `serve --host 0.0.0.0 --port 9222 --log-level info`, which the compose file relies
@@ -148,8 +150,7 @@ for x86-64-v3 (AVX2) and exits with `SIGILL` on older CPUs; check with
 `grep -m1 avx2 /proc/cpuinfo`. Confirm readiness with
 `curl -fsS http://127.0.0.1:9222/json/version` before starting a browser scrape.
 
-`scrape:http` runs three source workers and `scrape:browser` two, since rendered
-pages are heavier. Both use a 30-second request timeout and a 500 ms minimum
+`scrape` runs three source workers. It uses a 30-second request timeout, a 500 ms minimum
 interval per origin, raised to the robots crawl delay, which is capped at eight
 seconds. A disallow rule is ignored. An advertised sitemap seeds discovery, but the
 usual `sitemap.xml` and `wp-sitemap.xml` roots are still tried because a robots file

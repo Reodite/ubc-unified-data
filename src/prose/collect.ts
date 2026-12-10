@@ -1,7 +1,8 @@
 import { compareStrings } from "../core/utils.ts";
 import { plainText } from "../documents/source.ts";
+import { BudgetMeter, DEFAULT_SOURCE_BUDGET, type SourceBudget } from "./budget.ts";
 import { fetchDisposition, ProseFetchError, type ProseClient } from "./client.ts";
-import { discoverDrupal, discoverLinks, discoverSitemaps, discoverWordpress } from "./discovery.ts";
+import { discoverDrupal, discoverLinks, discoverSitemaps, discoverWordpress, sourceHosts } from "./discovery.ts";
 import {
   AccessInterstitialError,
   articleLinks,
@@ -55,6 +56,7 @@ export async function collectLiveSource(
   source: ProseSource,
   client: ProseClient,
   progress: (message: string) => void = () => {},
+  budget: SourceBudget = DEFAULT_SOURCE_BUDGET,
 ): Promise<CollectionResult> {
   const result: CollectionResult = {
     source: source.key,
@@ -77,17 +79,19 @@ export async function collectLiveSource(
     }
     return result;
   }
+  const allowedHosts = await sourceHosts(source, client);
   const discovered: DiscoveryEntry[] = [];
+  const sitemaps = (from: ProseSource, to: ProseClient) => discoverSitemaps(from, to, allowedHosts);
   const strategies =
     source.strategy === "wordpress"
-      ? [discoverWordpress, discoverSitemaps, discoverLinks]
+      ? [discoverWordpress, sitemaps, discoverLinks]
       : source.strategy === "drupal"
-        ? [discoverDrupal, discoverSitemaps, discoverLinks]
+        ? [discoverDrupal, sitemaps, discoverLinks]
         : source.strategy === "auto"
-          ? [discoverSitemaps, discoverLinks, discoverWordpress, discoverDrupal]
+          ? [sitemaps, discoverLinks, discoverWordpress, discoverDrupal]
           : source.strategy === "links"
             ? []
-            : [discoverSitemaps, discoverLinks];
+            : [sitemaps, discoverLinks];
   for (const discover of strategies) {
     try {
       const found = await discover(source, client);
@@ -119,7 +123,7 @@ export async function collectLiveSource(
   const queued = new Set(queue.map((entry) => urlKey(entry.url)));
   const follow = (html: string, base: string) => {
     if (source.followLinks === false) return;
-    for (const link of articleLinks(html, source, base)) {
+    for (const link of articleLinks(html, source, base, allowedHosts)) {
       const url = sourceUrl(link);
       const key = urlKey(url);
       if (queued.has(key)) continue;
@@ -131,8 +135,11 @@ export async function collectLiveSource(
   const byId = new Map<string, string>();
   progress(`${source.key}: ${queue.length} inventory URLs before scope filtering`);
   let done = 0;
+  const meter = new BudgetMeter(budget);
   while (queue.length) {
+    if (meter.exhausted) break;
     const entry = queue.shift()!;
+    meter.count();
     const inventory: InventoryEntry = {
       url: entry.url,
       discovered_by: entry.discoveredBy,
@@ -142,10 +149,9 @@ export async function collectLiveSource(
       article_id: null,
     };
     result.inventory.push(inventory);
-    const excluded =
-      new URL(entry.url).hostname !== source.host
-        ? "Different source host; not traversed from this inventory."
-        : source.scope(entry.url, plainText(entry.title ?? ""), entry.recordType);
+    const excluded = !allowedHosts.has(new URL(entry.url).hostname)
+      ? "Different source host; not traversed from this inventory."
+      : source.scope(entry.url, plainText(entry.title ?? ""), entry.recordType);
     if (excluded || entry.protected) {
       inventory.status = "excluded";
       inventory.reason = excluded ?? "Source API marks the record protected or not published.";
@@ -167,7 +173,7 @@ export async function collectLiveSource(
         };
         linkHtml = entry.html;
       } else {
-        const response = await client.getPage(entry.url);
+        let response = await client.getPage(entry.url);
         const redirectedScope = source.scope(response.url, plainText(entry.title ?? ""), entry.recordType);
         if (redirectedScope) {
           inventory.status = "excluded";
@@ -179,7 +185,22 @@ export async function collectLiveSource(
           input = extractArticle(response, source);
         } catch (error) {
           follow(response.body, response.url);
-          throw error;
+          // A script shell or access wall can still serve prose when the browser renders it, but a
+          // page that already renders text without a prose container has none to recover.
+          const escalates =
+            error instanceof AccessInterstitialError ||
+            (error instanceof NoProseError && needsRenderedHtml(response.body));
+          if (!client.renders || !escalates) throw error;
+          const rendered = await client.getRendered(response.url);
+          const renderedScope = source.scope(rendered.url, plainText(entry.title ?? ""), entry.recordType);
+          if (renderedScope) {
+            inventory.status = "excluded";
+            inventory.reason = renderedScope;
+            inventory.resolved_url = rendered.url;
+            continue;
+          }
+          input = extractArticle(rendered, source);
+          response = rendered;
         }
         input.upstreamId = entry.upstreamId ?? input.upstreamId;
         input.apiUrl = entry.apiUrl ?? null;
@@ -226,6 +247,21 @@ export async function collectLiveSource(
     done++;
     if (done % 20 === 0)
       progress(`${source.key}: ${done} fetched/converted, ${queue.length} queued, ${result.articles.length} articles`);
+  }
+  if (queue.length) {
+    // The budget ended the source before its queue did; the pages stay declared for a later run.
+    for (const entry of queue) {
+      result.inventory.push({
+        url: entry.url,
+        discovered_by: entry.discoveredBy,
+        source_modified_at: entry.modified,
+        status: "deferred",
+        reason: "Per-source crawl budget reached before this URL was fetched; a later run continues here.",
+        article_id: null,
+      });
+    }
+    result.budget = meter.report();
+    queue.length = 0;
   }
   result.articles.sort((a, b) => compareStrings(a.id, b.id));
   result.inventory.sort((a, b) => compareStrings(a.url, b.url));

@@ -148,7 +148,7 @@ export async function main(): Promise<number> {
     const browser = new Stealthpanda({ timeout: TIMEOUT_MS });
     // Fail before writing the index when no renderer is running.
     await browser.websocketUrl();
-    // Render through the client so robots and non-article destinations are enforced as they are in scrape:browser.
+    // Render through the client so robots and non-article destinations are enforced as they are in a scrape run.
     const renderClient = new ProseClient({
       cacheDir,
       minInterval: MINIMUM_INTERVAL_MS,

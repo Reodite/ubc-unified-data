@@ -1,6 +1,6 @@
 import { mkdtemp, readdir, rm, stat } from "node:fs/promises";
 import path from "node:path";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { ROOT } from "../core/output.ts";
 import { EXTERNAL_BOUNDARY } from "../host-crawl/paths.ts";
 import { ProseClient, publicUbcUrl } from "./client.ts";
@@ -103,6 +103,69 @@ describe("public UBC prose requests", () => {
     });
     await expect(client.get("https://science.ubc.ca/guide")).rejects.toThrow("Redirects to the CWL sign-in");
     expect(calls).toHaveLength(2);
+  });
+
+  it("escalates a failed plain request to the browser and serves the rendered page", async () => {
+    const rendered = vi.fn(async (url: string) => ({
+      url,
+      status: 200,
+      html: `<html><body><main><p>${"Rendered guidance. ".repeat(20)}</p></main></body></html>`,
+    }));
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 0,
+      renderer: rendered,
+      fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(null, { status: 403 }))),
+    });
+    const page = await client.getPage("https://science.ubc.ca/blocked");
+    expect(rendered).toHaveBeenCalledTimes(1);
+    expect(rendered).toHaveBeenCalledWith("https://science.ubc.ca/blocked");
+    expect(page.body).toContain("Rendered guidance.");
+  });
+
+  it("reports the plain failure when the browser cannot load the page either", async () => {
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 0,
+      renderer: async () => {
+        throw new Error("CouldntResolveHost");
+      },
+      fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(null, { status: 503 }))),
+    });
+    const failure = client.getPage("https://science.ubc.ca/offline");
+    await expect(failure).rejects.toMatchObject({ kind: "http", status: 503 });
+    await expect(failure).rejects.toThrow(/browser escalation failed with Rendered fetch failed: CouldntResolveHost/);
+  });
+
+  it("retains only in-flight requests so page bodies do not accumulate", async () => {
+    let pages = 0;
+    const client = new ProseClient({
+      minInterval: 0,
+      fetcher: fetcher((url) => {
+        if (!String(url).endsWith("/retained")) return new Response("");
+        pages++;
+        return new Response(`<html><body><main><p>${"Text. ".repeat(40)}</p></main></body></html>`);
+      }),
+    });
+    await client.getPage("https://science.ubc.ca/retained");
+    await client.getPage("https://science.ubc.ca/retained");
+    expect(pages).toBe(2);
+  });
+
+  it("keeps a plain response that already carries page text", async () => {
+    const rendered = vi.fn(async (url: string) => ({ url, status: 200, html: "unused" }));
+    const client = new ProseClient({
+      minInterval: 0,
+      renderer: rendered,
+      fetcher: fetcher((url) =>
+        url.endsWith("robots.txt")
+          ? new Response("")
+          : new Response(`<html><body><main><p>${"Server text. ".repeat(40)}</p></main></body></html>`),
+      ),
+    });
+    const page = await client.getPage("https://science.ubc.ca/plain");
+    expect(rendered).not.toHaveBeenCalled();
+    expect(page.body).toContain("Server text.");
   });
 
   it("retries an anti-bot 403 with browser request headers", async () => {
@@ -212,7 +275,7 @@ describe("public UBC prose requests", () => {
     await expect(client.get("https://science.ubc.ca/guide")).rejects.toThrow("explicit 5-byte limit");
   });
 
-  it("renders a browser-scraped page without an ordinary page request", async () => {
+  it("requests a page over plain HTTP before rendering it", async () => {
     const directory = await mkdtemp(path.join(EXTERNAL_BOUNDARY, "prose-render-"));
     temporary.push(directory);
     const requested: string[] = [];
@@ -220,10 +283,11 @@ describe("public UBC prose requests", () => {
     const client = new ProseClient({
       cacheDir: directory,
       minInterval: 0,
+      retries: 0,
       fetcher: fetcher((url) => {
         requested.push(url);
         if (url.endsWith("robots.txt")) return new Response("");
-        throw new Error("No ordinary page request expected");
+        return new Response(null, { status: 403 });
       }),
       renderer: async (url) => {
         rendered++;
@@ -233,7 +297,7 @@ describe("public UBC prose requests", () => {
     const response = await client.getPage("https://science.ubc.ca/guide");
     expect(response.body).toBe("<p>Rendered article</p>");
     expect(response.headers["x-ubc-renderer"]).toBe("stealthpanda");
-    expect(requested.filter((url) => !url.endsWith("robots.txt"))).toEqual([]);
+    expect(requested.filter((url) => !url.endsWith("robots.txt"))).toEqual(["https://science.ubc.ca/guide"]);
     expect(rendered).toBe(1);
   });
 
@@ -260,7 +324,7 @@ describe("public UBC prose requests", () => {
         throw new Error("Stealthpanda is not reachable");
       },
     });
-    await expect(client.getPage("https://science.ubc.ca/guide")).rejects.toMatchObject({
+    await expect(client.getRendered("https://science.ubc.ca/guide")).rejects.toMatchObject({
       kind: "invalid",
       message: expect.stringContaining("Stealthpanda is not reachable"),
     });
@@ -272,6 +336,6 @@ describe("public UBC prose requests", () => {
       fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(""))),
       renderer: async () => ({ url: "https://evil.example/page", status: 200, html: "<p>stolen</p>" }),
     });
-    await expect(client.getPage("https://science.ubc.ca/guide")).rejects.toThrow("Not a public UBC");
+    await expect(client.getRendered("https://science.ubc.ca/guide")).rejects.toThrow("Not a public UBC");
   });
 });

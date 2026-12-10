@@ -78,12 +78,34 @@ function sameSitemapSite(value: string, host: string): boolean {
   return hostname === host || hostname === `www.${host}` || `www.${hostname}` === host;
 }
 
-export async function discoverSitemaps(source: ProseSource, client: ProseClient): Promise<DiscoveryResult> {
+/**
+ * Hosts a source's pages may live on: its declared host plus the host each declared root resolves
+ * to, because a site that moved to a new name keeps its pages under that name.
+ */
+export async function sourceHosts(source: ProseSource, client: ProseClient): Promise<Set<string>> {
+  const hosts = new Set([source.host]);
+  for (const root of source.roots ?? [`https://${source.host}/`]) {
+    try {
+      hosts.add(new URL((await client.getPage(root)).url).hostname);
+    } catch {
+      // The failure is recorded when discovery or collection fetches the same root.
+    }
+  }
+  return hosts;
+}
+
+export async function discoverSitemaps(
+  source: ProseSource,
+  client: ProseClient,
+  hosts: ReadonlySet<string> = new Set([source.host]),
+): Promise<DiscoveryResult> {
   const result: DiscoveryResult = { entries: [], notes: [], errors: [], inventories: [] };
   const declared = source.sitemaps ?? [];
   const required = new Set(declared);
   const policy = await client.policy(`https://${source.host}`);
-  const advertised = policy.robots.getSitemaps().filter((value) => new URL(value).hostname === source.host);
+  const advertised = policy.robots
+    .getSitemaps()
+    .filter((value) => [...hosts].some((host) => sameSitemapSite(value, host)));
   // An advertised sitemap only seeds the queue; the usual roots are still tried because a robots
   // file need not list every sitemap a site publishes.
   const roots = declared.length
@@ -96,7 +118,7 @@ export async function discoverSitemaps(source: ProseSource, client: ProseClient)
     const url = queue.shift()!;
     if (seen.has(url)) continue;
     seen.add(url);
-    if (!sameSitemapSite(url, source.host)) {
+    if (![...hosts].some((host) => sameSitemapSite(url, host))) {
       result.errors.push(`Sitemap leaves declared source host: ${url}`);
       continue;
     }
@@ -134,11 +156,13 @@ export async function discoverLinks(source: ProseSource, client: ProseClient): P
   if (source.followLinks === false) return result;
   const roots = [...new Set([...(source.roots ?? []), `https://${source.host}/`])];
   const found = new Map<string, DiscoveryEntry>();
+  const allowedHosts = await sourceHosts(source, client);
   for (const root of roots) {
     try {
       const response = await client.getPage(root);
+      allowedHosts.add(new URL(response.url).hostname);
       result.inventories.push(response.url);
-      for (const url of articleLinks(response.body, source, response.url)) {
+      for (const url of articleLinks(response.body, source, response.url, allowedHosts)) {
         if (found.has(url)) continue;
         found.set(url, { url, discoveredBy: [response.url], modified: null });
       }

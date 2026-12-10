@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { readdir, readFile, rm } from "node:fs/promises";
+import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { CHUNK_BYTES, planChunkedArray, readChunkedArray, splitRecordEntries } from "../core/chunked-json.ts";
 import { DATA_DIR, Output, PRETTY_LIMIT, type DatasetInfo } from "../core/output.ts";
@@ -8,9 +8,29 @@ import { object, string } from "../documents/source.ts";
 import { urlKey, type CollectionResult, type InventoryStatus, type ProseSource } from "./model.ts";
 import { writeSignInBlacklist } from "./signin-blacklist.ts";
 
+const INVENTORY_STATUSES: readonly InventoryStatus[] = [
+  "collected",
+  "excluded",
+  "unavailable",
+  "failed",
+  "duplicate",
+  "no_prose",
+  "deferred",
+];
+
+/** Fills every inventory status, so coverage written before a status existed still counts as zero there. */
+function dispositionCounts(raw: Record<string, unknown>): Record<InventoryStatus, number> {
+  return Object.fromEntries(
+    INVENTORY_STATUSES.map((status) => [status, typeof raw[status] === "number" ? raw[status] : 0]),
+  ) as Record<InventoryStatus, number>;
+}
+
+/** Marks coverage written by the combined sitemap, link-following and browser-escalation crawl. */
+export const PROSE_PIPELINE = "combined-links-v1";
+
 export interface ProseCategorySummary extends Record<string, unknown> {
   title: string;
-  status: "complete" | "complete_with_unavailable" | "partial" | "not_collected";
+  status: "complete" | "complete_with_unavailable" | "complete_with_failures" | "bounded" | "partial" | "not_collected";
   mode: string;
   folder: string;
   articles: number;
@@ -88,24 +108,31 @@ export async function writeProseCategory(
     failed: 0,
     duplicate: 0,
     no_prose: 0,
+    deferred: 0,
   };
   for (const row of result.inventory) dispositions[row.status]++;
-  const status =
-    result.discoveryErrors.length || dispositions.failed
-      ? "partial"
-      : dispositions.unavailable
-        ? "complete_with_unavailable"
-        : "complete";
+  const status = result.discoveryErrors.length
+    ? "partial"
+    : dispositions.deferred
+      ? "bounded"
+      : dispositions.failed
+        ? "complete_with_failures"
+        : dispositions.unavailable
+          ? "complete_with_unavailable"
+          : "complete";
   await out.json("_coverage.json", {
     source: source.key,
     status,
     mode: source.strategy,
+    pipeline: PROSE_PIPELINE,
     format: "markdown",
     inventory_urls: result.inventory.length,
     articles: result.articles.length,
     dispositions,
     discovery_errors: result.discoveryErrors,
     discovery_notes: result.discoveryNotes,
+    ...(result.retained ? { retained: result.retained } : {}),
+    ...(result.budget ? { budget: result.budget } : {}),
     definitions: {
       complete:
         "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
@@ -113,6 +140,12 @@ export async function writeProseCategory(
         "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
       no_prose:
         "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+      complete_with_failures:
+        "The declared inventory was exhausted and some URLs failed conversion; each failed URL carries its reason in the inventory.",
+      bounded:
+        "The per-source page and time budget ended before the declared inventory was exhausted; deferred URLs stay listed with their reason for a later run.",
+      retained:
+        "Inventory rows kept from the earlier run for URLs this run did not fetch; each carries that note in its discovery provenance.",
       mirror:
         "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages.",
     },
@@ -309,6 +342,107 @@ async function writeProseManifest(manifest: ProseManifest, root: string): Promis
   }
 }
 
+/**
+ * Read the summaries already written by completed sources, so a run can rebuild the index before
+ * or after collecting and an interrupted crawl never leaves the manifest behind the folders.
+ */
+export async function readProseSummaries(
+  sources: ProseSource[],
+  root = DATA_DIR,
+): Promise<Map<string, ProseCategorySummary>> {
+  const summaries = new Map<string, ProseCategorySummary>();
+  for (const source of sources) {
+    let coverage: Record<string, unknown>;
+    try {
+      coverage = object(JSON.parse(await readFile(path.join(root, `prose/${source.key}/_coverage.json`), "utf8")));
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+      continue;
+    }
+    const status = coverage.status;
+    if (
+      status !== "complete" &&
+      status !== "complete_with_unavailable" &&
+      status !== "complete_with_failures" &&
+      status !== "bounded" &&
+      status !== "partial"
+    )
+      continue;
+    const stored = object(coverage.dispositions);
+    const dispositions = dispositionCounts(stored);
+    if (INVENTORY_STATUSES.some((status) => stored[status] !== dispositions[status]))
+      await writeFile(
+        path.join(root, `prose/${source.key}/_coverage.json`),
+        `${JSON.stringify({ ...coverage, dispositions }, null, 2)}\n`,
+        { mode: 0o600 },
+      );
+    summaries.set(source.key, {
+      title: source.title,
+      status,
+      mode: string(coverage.mode) || source.strategy,
+      folder: `prose/${source.key}`,
+      articles: typeof coverage.articles === "number" ? coverage.articles : 0,
+      inventory_urls: typeof coverage.inventory_urls === "number" ? coverage.inventory_urls : 0,
+      dispositions,
+      discovery_errors: Array.isArray(coverage.discovery_errors)
+        ? coverage.discovery_errors.map((entry) => string(entry))
+        : [],
+      updated_at: utcnow(),
+      datasets: [],
+    });
+  }
+  return summaries;
+}
+
+/**
+ * Records a source that the host tier keeps out of the crawl. The coverage entry carries the tier's
+ * concrete reason, so the source is settled without pretending that pages were fetched.
+ */
+export async function recordSkippedSource(source: ProseSource, reason: string, root = DATA_DIR): Promise<void> {
+  const folder = path.join(root, "prose", source.key);
+  await mkdir(folder, { recursive: true });
+  const coveragePath = path.join(folder, "_coverage.json");
+  let existing: Record<string, unknown> = {};
+  try {
+    existing = object(JSON.parse(await readFile(coveragePath, "utf8")));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    await writeFile(path.join(folder, "articles.json"), "[]\n", { mode: 0o600 });
+    await writeFile(path.join(folder, "_inventory.json"), "[]\n", { mode: 0o600 });
+  }
+  const note = `Host tier keeps this source out of the combined crawl: ${reason}`;
+  const notes = Array.isArray(existing.discovery_notes) ? existing.discovery_notes : [];
+  await writeFile(
+    coveragePath,
+    `${JSON.stringify(
+      {
+        source: source.key,
+        status: existing.status ?? "complete_with_unavailable",
+        mode: source.strategy,
+        pipeline: PROSE_PIPELINE,
+        format: "markdown",
+        inventory_urls: existing.inventory_urls ?? 0,
+        articles: existing.articles ?? 0,
+        dispositions: existing.dispositions ?? {
+          collected: 0,
+          excluded: 0,
+          unavailable: 0,
+          failed: 0,
+          duplicate: 0,
+          no_prose: 0,
+          deferred: 0,
+        },
+        discovery_errors: existing.discovery_errors ?? [],
+        discovery_notes: [...new Set([...notes.map(String), note])],
+        definitions: existing.definitions ?? {},
+      },
+      null,
+      2,
+    )}\n`,
+    { mode: 0o600 },
+  );
+}
+
 export async function writeProseIndex(
   sources: ProseSource[],
   updated: Map<string, ProseCategorySummary>,
@@ -319,16 +453,19 @@ export async function writeProseIndex(
     previous = (await readProseManifest(root)).subcategories;
   } catch {}
   const subcategories = Object.fromEntries(
-    sources.map((source) => [
-      source.key,
-      updated.get(source.key) ??
-        previous[source.key] ?? {
-          title: source.title,
-          status: "not_collected",
-          mode: source.strategy,
-          folder: `prose/${source.key}`,
-        },
-    ]),
+    sources.map((source) => {
+      const prior = object(previous[source.key] ?? {});
+      const base = Object.keys(prior).length
+        ? prior
+        : {
+            title: source.title,
+            status: "not_collected",
+            mode: source.strategy,
+            folder: `prose/${source.key}`,
+          };
+      const current = updated.get(source.key);
+      return [source.key, current ? { ...base, ...current } : base];
+    }),
   );
   const at = utcnow();
   await writeProseManifest(

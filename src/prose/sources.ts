@@ -191,7 +191,6 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     campus: "vancouver",
     strategy: "auto",
     audience: "public_institutional",
-    followLinks: false,
     scope: (url, title) =>
       publicProseScope(url, title) ??
       (/(?:UBC\s+)?Okanagan|UBCO/i.test(title ?? "") || /okanagan|ubco/i.test(new URL(url).pathname)
@@ -207,7 +206,6 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     campus: "vancouver",
     strategy: "auto",
     audience: "public_institutional",
-    followLinks: false,
     scope: publicProseScope,
     roots: ["https://wpl.ubc.ca/"],
     sitemaps: ["https://wpl.ubc.ca/sitemap.xml"],
@@ -219,7 +217,6 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     campus: "vancouver",
     strategy: "auto",
     audience: "undergraduate_and_shared",
-    followLinks: false,
     scope: publicProseScope,
     roots: ["https://coop.apsc.ubc.ca/"],
     sitemaps: ["https://coop.apsc.ubc.ca/sitemap.xml"],
@@ -745,7 +742,6 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     strategy: "sitemap",
     audience: "public_institutional",
     sitemaps: ["https://www.math.ubc.ca/sitemap.xml"],
-    followLinks: false,
     scope: publicProseScope,
     roots: ["https://www.math.ubc.ca/"],
   },
@@ -764,7 +760,6 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
       "https://belkin.ubc.ca/curations-sitemap.xml",
       "https://belkin.ubc.ca/publications-sitemap.xml",
     ],
-    followLinks: false,
     scope: publicProseScope,
     roots: ["https://www.belkin.ubc.ca/"],
   },
@@ -817,7 +812,6 @@ export const LIVE_PROSE_SOURCES: ProseSource[] = [
     strategy: "sitemap",
     audience: "public_institutional",
     sitemaps: ["https://www.msl.ubc.ca/sitemap.xml"],
-    followLinks: false,
     scope: publicProseScope,
     roots: ["https://www.msl.ubc.ca/"],
   },

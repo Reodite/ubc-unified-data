@@ -3,7 +3,7 @@ import { proseSources } from "../prose/catalog.ts";
 import { assertHostTiers, readHostTierIndex, tierLookup } from "../prose/host-tiers.ts";
 import { readPublishedHosts } from "../prose/run.ts";
 
-/** Print every prose source with its crawl tier; scraping runs only through scrape:http and scrape:browser. */
+/** Print every prose source with its crawl tier; `npm run scrape` crawls the live tiers in one pass. */
 export async function main(): Promise<number> {
   const sources = proseSources(await readPublishedHosts(), registeredHostnames());
   const tiers = await readHostTierIndex();

@@ -1,8 +1,8 @@
 import { load } from "cheerio";
-import { plainText } from "../documents/source.ts";
 import { ProseFetchError, type ProseClient } from "./client.ts";
 import type { HostTierRecord } from "./host-tiers.ts";
 import { interstitialTitle } from "./html.ts";
+import { hasPageText } from "./page-text.ts";
 
 export type PageRenderer = (url: string) => Promise<{ url: string; status: number; html: string }>;
 
@@ -45,12 +45,6 @@ const RENDERABLE =
   /403|429|access interstitial|unusual activity|temporarily unavailable|rate limit|timed out|timeout|aborted|fetch failed|ECONNRESET|socket hang up|HTTP 5\d\d/i;
 /** Failures no renderer can fix: missing DNS, refused connections and certificate errors. */
 const UNFIXABLE = /ENOTFOUND|EAI_AGAIN|ECONNREFUSED|EHOSTUNREACH|CERT_|ERR_TLS|certificate/i;
-/** Text a page must carry before its host counts as collectable; shortcode markers alone are not content. */
-const MINIMUM_PAGE_TEXT = 200;
-
-function hasPageText(html: string): boolean {
-  return plainText(html).trim().length >= MINIMUM_PAGE_TEXT;
-}
 
 export function homepageOf(host: string): string {
   return `https://${host}/`;

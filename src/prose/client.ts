@@ -64,6 +64,14 @@ export class ProseFetchError extends Error {
   }
 }
 
+/** Failures a browser retry can fix: access walls, rate limits, server errors and network faults. */
+function escalates(error: unknown): boolean {
+  if (!(error instanceof ProseFetchError)) return false;
+  if (error.kind === "signin" || error.kind === "nonarticle") return false;
+  if (error.kind === "access" || error.kind === "network") return true;
+  return error.status !== null && (error.status === 403 || error.status === 429 || error.status >= 500);
+}
+
 export function fetchDisposition(error: ProseFetchError): "excluded" | "unavailable" | "failed" {
   if (error.kind === "nonarticle" || error.kind === "signin") return "excluded";
   if (error.kind === "access" || error.kind === "network" || (error.kind === "http" && error.status !== null))
@@ -71,11 +79,6 @@ export function fetchDisposition(error: ProseFetchError): "excluded" | "unavaila
   // A redirect loop is a bounded, unreachable URL rather than a conversion bug.
   if (error.kind === "invalid" && /^Repeated or excessive redirects/.test(error.message)) return "unavailable";
   return "failed";
-}
-
-interface Policy {
-  robots: ReturnType<typeof robotsParser>;
-  minimum: number;
 }
 
 interface Policy {
@@ -189,23 +192,63 @@ export class ProseClient {
   /** Request a source resource such as a sitemap or a CMS API over HTTP. */
   async get(value: string): Promise<ProseResponse> {
     const url = publicUbcUrl(value);
-    let pending = this.requests.get(url);
-    if (!pending) {
-      pending = this.request(url, false);
-      this.requests.set(url, pending);
-    }
+    return this.shared(url, () => this.request(url, false));
+  }
+
+  /**
+   * Fetch an article page over plain HTTP and escalate to the browser when the request itself
+   * fails. A page that cannot be extracted after a successful request escalates in the collector.
+   */
+  async getPage(value: string): Promise<ProseResponse> {
+    const url = publicUbcUrl(value);
+    return this.shared(url, () => this.page(url));
+  }
+
+  /** True when a browser is available to retry a page that plain HTTP could not serve. */
+  get renders(): boolean {
+    return this.options.renderer !== undefined;
+  }
+
+  /** Render one page in the browser, for escalation after plain HTTP or a failed extraction. */
+  async getRendered(value: string): Promise<ProseResponse> {
+    if (!this.options.renderer) throw new Error("No browser renderer is configured for this run");
+    const url = publicUbcUrl(value);
+    const key = `rendered ${url}`;
+    return this.shared(key, () => this.request(url, true));
+  }
+
+  /**
+   * Join a request already in flight for the same URL. Settled responses leave the map: a whole
+   * source can hold thousands of page bodies, and retaining them exhausts the heap.
+   */
+  private shared(key: string, make: () => Promise<ProseResponse>): Promise<ProseResponse> {
+    const existing = this.requests.get(key);
+    if (existing) return existing;
+    const pending = make();
+    this.requests.set(key, pending);
+    void pending
+      .catch(() => undefined)
+      .finally(() => {
+        if (this.requests.get(key) === pending) this.requests.delete(key);
+      });
     return pending;
   }
 
-  /** Fetch an article page, rendering it in the browser when one is configured. */
-  async getPage(value: string): Promise<ProseResponse> {
-    const url = publicUbcUrl(value);
-    let pending = this.requests.get(url);
-    if (!pending) {
-      pending = this.request(url, this.options.renderer !== undefined);
-      this.requests.set(url, pending);
+  private async page(url: string): Promise<ProseResponse> {
+    try {
+      return await this.request(url, false);
+    } catch (error) {
+      if (!this.renders || !escalates(error)) throw error;
+      try {
+        return await this.getRendered(url);
+      } catch (rendered) {
+        // The page is unreachable by both tiers, so the plain failure describes it more precisely
+        // than the renderer's own error does.
+        const message = `${(error as Error).message}; browser escalation failed with ${(rendered as Error).message}`;
+        if (error instanceof ProseFetchError) throw new ProseFetchError(message, error.url, error.status, error.kind);
+        throw error;
+      }
     }
-    return pending;
   }
 
   async json<T = unknown>(url: string): Promise<{ response: ProseResponse; data: T }> {
@@ -263,7 +306,8 @@ export class ProseClient {
       visited.add(url);
       const origin = new URL(url).origin;
       const policy = loadPolicy ? await this.policy(origin) : null;
-      const cache = await this.cached(url);
+      // A rendering request must reach the browser; a cached plain response cannot satisfy it.
+      const cache = render ? null : await this.cached(url);
       if (cache) {
         publicUbcUrl(cache.url);
         if (this.options.blockedHosts?.includes(new URL(cache.url).hostname))
