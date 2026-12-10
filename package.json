@@ -17,6 +17,7 @@
     "stealthpanda:up": "docker compose -f compose.stealthpanda.yml up -d",
     "stealthpanda:down": "docker compose -f compose.stealthpanda.yml down",
     "collect:host": "tsx src/cli/collect-host.ts",
+    "walk:cdx": "tsx src/cli/walk-cdx.ts",
     "migrate:host": "tsx src/cli/migrate-host.ts",
     "validate:hosts": "tsx src/cli/validate-hosts.ts",
     "validate:host-change": "tsx src/cli/validate-host-change.ts",

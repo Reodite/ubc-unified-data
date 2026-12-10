@@ -11,6 +11,7 @@ import {
   scrapeProseSources,
   writeRequestJournal,
 } from "../prose/run.ts";
+import { readSignInBlacklist } from "../prose/signin-blacklist.ts";
 
 const WORKERS = 3;
 const TIMEOUT_MS = 30_000;
@@ -32,8 +33,10 @@ export async function main(): Promise<number> {
     return 0;
   }
   const cacheDir = await prepareProseCache();
+  const signInPages = await readSignInBlacklist();
   const client = new ProseClient({
     cacheDir,
+    signInPages,
     minInterval: MINIMUM_INTERVAL_MS,
     timeout: TIMEOUT_MS,
   });

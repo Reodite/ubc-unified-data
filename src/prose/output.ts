@@ -6,6 +6,7 @@ import { DATA_DIR, Output, PRETTY_LIMIT, type DatasetInfo } from "../core/output
 import { utcnow } from "../core/utils.ts";
 import { object, string } from "../documents/source.ts";
 import { urlKey, type CollectionResult, type InventoryStatus, type ProseSource } from "./model.ts";
+import { writeSignInBlacklist } from "./signin-blacklist.ts";
 
 export interface ProseCategorySummary extends Record<string, unknown> {
   title: string;
@@ -361,4 +362,5 @@ export async function writeProseIndex(
     }),
   });
   await writeProseFailures(sources, root);
+  await writeSignInBlacklist(sources, root);
 }

@@ -7,6 +7,7 @@ import {
   sequentialNumberedPages,
 } from "../scraping/pagination.ts";
 import { ProseFetchError, publicUbcUrl, type ProseClient } from "./client.ts";
+import { articleLinks } from "./html.ts";
 import { mergeDiscovery, type DiscoveryEntry, type ProseSource } from "./model.ts";
 import { normalizedHref, secureUbcLink } from "./urls.ts";
 
@@ -79,11 +80,15 @@ function sameSitemapSite(value: string, host: string): boolean {
 
 export async function discoverSitemaps(source: ProseSource, client: ProseClient): Promise<DiscoveryResult> {
   const result: DiscoveryResult = { entries: [], notes: [], errors: [], inventories: [] };
+  const declared = source.sitemaps ?? [];
+  const required = new Set(declared);
   const policy = await client.policy(`https://${source.host}`);
   const advertised = policy.robots.getSitemaps().filter((value) => new URL(value).hostname === source.host);
-  const roots = [...new Set([...(source.sitemaps ?? []), ...advertised])];
-  const guessed = roots.length === 0;
-  if (guessed) roots.push(`https://${source.host}/sitemap.xml`, `https://${source.host}/wp-sitemap.xml`);
+  // An advertised sitemap only seeds the queue; the usual roots are still tried because a robots
+  // file need not list every sitemap a site publishes.
+  const roots = declared.length
+    ? [...new Set(declared)]
+    : [...new Set([...advertised, `https://${source.host}/sitemap.xml`, `https://${source.host}/wp-sitemap.xml`])];
   const queue = [...roots];
   const seen = new Set<string>();
   let foundRoot = false;
@@ -109,7 +114,7 @@ export async function discoverSitemaps(source: ProseSource, client: ProseClient)
     } catch (error) {
       const unavailable = error instanceof ProseFetchError && [403, 404, 410, 429].includes(error.status ?? 0);
       const invalid = error instanceof Error && /Expected an XML sitemap/.test(error.message);
-      if (guessed || unavailable || invalid) {
+      if (!required.has(url) || unavailable || invalid) {
         result.notes.push(`Sitemap endpoint unavailable: ${url}: ${String(error)}`);
       } else result.errors.push(`${url}: ${String(error)}`);
     }
@@ -117,6 +122,33 @@ export async function discoverSitemaps(source: ProseSource, client: ProseClient)
   if (!foundRoot)
     result.notes.push("No accessible sitemap found; source discovery relies on other inventories and public links.");
   result.entries = mergeDiscovery(result.entries);
+  return result;
+}
+
+/**
+ * Seed discovery from the links on the source's public landing pages. The crawl follows each
+ * fetched page onward, so a sitemap that misses pages does not hide them from the inventory.
+ */
+export async function discoverLinks(source: ProseSource, client: ProseClient): Promise<DiscoveryResult> {
+  const result: DiscoveryResult = { entries: [], notes: [], errors: [], inventories: [] };
+  if (source.followLinks === false) return result;
+  const roots = [...new Set([...(source.roots ?? []), `https://${source.host}/`])];
+  const found = new Map<string, DiscoveryEntry>();
+  for (const root of roots) {
+    try {
+      const response = await client.getPage(root);
+      result.inventories.push(response.url);
+      for (const url of articleLinks(response.body, source, response.url)) {
+        if (found.has(url)) continue;
+        found.set(url, { url, discoveredBy: [response.url], modified: null });
+      }
+    } catch (error) {
+      const unavailable = error instanceof ProseFetchError && [401, 403, 404, 410, 429].includes(error.status ?? 0);
+      if (unavailable) result.notes.push(`Link discovery page unavailable: ${root}: ${String(error)}`);
+      else result.errors.push(`${root}: ${String(error)}`);
+    }
+  }
+  result.entries = [...found.values()];
   return result;
 }
 

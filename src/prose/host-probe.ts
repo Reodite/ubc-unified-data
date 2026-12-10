@@ -2,7 +2,7 @@ import { load } from "cheerio";
 import { plainText } from "../documents/source.ts";
 import { ProseFetchError, type ProseClient } from "./client.ts";
 import type { HostTierRecord } from "./host-tiers.ts";
-import { interstitialTitle, needsRenderedHtml } from "./html.ts";
+import { interstitialTitle } from "./html.ts";
 
 export type PageRenderer = (url: string) => Promise<{ url: string; status: number; html: string }>;
 
@@ -45,13 +45,19 @@ const RENDERABLE =
   /403|429|access interstitial|unusual activity|temporarily unavailable|rate limit|timed out|timeout|aborted|fetch failed|ECONNRESET|socket hang up|HTTP 5\d\d/i;
 /** Failures no renderer can fix: missing DNS, refused connections and certificate errors. */
 const UNFIXABLE = /ENOTFOUND|EAI_AGAIN|ECONNREFUSED|EHOSTUNREACH|CERT_|ERR_TLS|certificate/i;
+/** Text a page must carry before its host counts as collectable; shortcode markers alone are not content. */
+const MINIMUM_PAGE_TEXT = 200;
+
+function hasPageText(html: string): boolean {
+  return plainText(html).trim().length >= MINIMUM_PAGE_TEXT;
+}
 
 export function homepageOf(host: string): string {
   return `https://${host}/`;
 }
 
 /**
- * Choose the pages that decide a host's tier: up to two collected content pages plus the homepage,
+ * Choose the pages that decide a host's tier: up to four collected content pages plus the homepage,
  * and a previously blocked page when one is recorded.
  */
 export function probePlan(host: string, inventory: readonly unknown[]): ProbePlan {
@@ -66,7 +72,7 @@ export function probePlan(host: string, inventory: readonly unknown[]): ProbePla
   for (const row of rows)
     if (row.status === "collected" && url(row) && url(row) !== homepageOf(host) && !samples.includes(url(row)))
       samples.push(url(row));
-  samples.splice(2);
+  samples.splice(4);
   samples.push(homepageOf(host));
   const blocked =
     url(rows.find((entry) => entry.status === "unavailable" && RENDERABLE.test(String(entry.reason ?? "")))) || null;
@@ -91,7 +97,7 @@ export async function probeHttp(host: string, url: string, client: Pick<ProseCli
         outcome: "render",
         reason: `HTTP 200 interstitial titled "${title.trim()}"`,
       };
-    if (needsRenderedHtml(page("body").html() ?? ""))
+    if (!hasPageText(page("body").html() ?? ""))
       return {
         host,
         url: response.url,
@@ -104,8 +110,6 @@ export async function probeHttp(host: string, url: string, client: Pick<ProseCli
     const failure = message(error);
     const status = error instanceof ProseFetchError ? error.status : null;
     const kind = error instanceof ProseFetchError ? error.kind : "invalid";
-    if (/Disallowed by robots\.txt/i.test(failure))
-      return { host, url, status, outcome: "dead", reason: "robots.txt disallows the probed page" };
     if (status === 401) return { host, url, status, outcome: "dead", reason: "HTTP 401 requires authentication" };
     if (status === 404 || status === 410) return { host, url, status, outcome: "dead", reason: `HTTP ${status}` };
     if (UNFIXABLE.test(failure)) return { host, url, status, outcome: "dead", reason: `network failure: ${failure}` };
@@ -218,7 +222,7 @@ export async function concludeRender(
         : record("dead", `${assessment.reason}; rendered HTTP ${page.status}`, page.status);
     const rendered = load(page.html);
     const body = rendered("body").html() ?? "";
-    if (interstitialTitle(rendered("title").text()) || needsRenderedHtml(body) || !plainText(body).trim())
+    if (interstitialTitle(rendered("title").text()) || !hasPageText(body))
       return assessment.httpWorks
         ? record("http", `${assessment.reason}; rendered page has no article text`, page.status)
         : record("dead", `${assessment.reason}; rendered page has no article text`, page.status);

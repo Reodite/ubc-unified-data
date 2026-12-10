@@ -10,6 +10,7 @@ import {
   scrapeProseSources,
   writeRequestJournal,
 } from "../prose/run.ts";
+import { readSignInBlacklist } from "../prose/signin-blacklist.ts";
 
 const WORKERS = 2;
 const TIMEOUT_MS = 30_000;
@@ -34,8 +35,10 @@ export async function main(): Promise<number> {
   const browser = new Stealthpanda({ timeout: TIMEOUT_MS });
   // Fail before writing output when the CDP server is not running.
   await browser.websocketUrl();
+  const signInPages = await readSignInBlacklist();
   const client = new ProseClient({
     cacheDir,
+    signInPages,
     minInterval: MINIMUM_INTERVAL_MS,
     timeout: TIMEOUT_MS,
     renderer: (url) => browser.render(url),

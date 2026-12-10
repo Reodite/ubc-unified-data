@@ -60,7 +60,7 @@ describe("public UBC prose requests", () => {
     );
   });
 
-  it("throttles concurrent page requests from the robots request start", async () => {
+  it("caps a long robots crawl delay at eight seconds", async () => {
     const time = clock();
     const calls: Array<{ url: string; time: number }> = [];
     const client = new ProseClient({
@@ -72,20 +72,22 @@ describe("public UBC prose requests", () => {
       }),
     });
     await Promise.all([client.get("https://science.ubc.ca/a"), client.get("https://science.ubc.ca/b")]);
-    expect(calls.map((call) => call.time)).toEqual([0, 10000, 20000]);
+    expect(calls.map((call) => call.time)).toEqual([0, 8000, 16000]);
   });
 
-  it("does not request a robots-disallowed page", async () => {
+  it("requests a page that robots.txt disallows", async () => {
     const calls: string[] = [];
     const client = new ProseClient({
       minInterval: 0,
       fetcher: fetcher((url) => {
         calls.push(url);
-        return new Response("User-agent: *\nDisallow: /restricted/\n");
+        return url.endsWith("robots.txt")
+          ? new Response("User-agent: *\nDisallow: /restricted/\n")
+          : new Response("article");
       }),
     });
-    await expect(client.get("https://science.ubc.ca/restricted/guide")).rejects.toThrow("Disallowed by robots");
-    expect(calls).toEqual(["https://science.ubc.ca/robots.txt"]);
+    expect((await client.get("https://science.ubc.ca/restricted/guide")).body).toBe("article");
+    expect(calls).toEqual(["https://science.ubc.ca/robots.txt", "https://science.ubc.ca/restricted/guide"]);
   });
 
   it("rejects redirects to authentication without contacting that host", async () => {
@@ -99,7 +101,7 @@ describe("public UBC prose requests", () => {
           : new Response(null, { status: 302, headers: { location: "https://authentication.ubc.ca/login" } });
       }),
     });
-    await expect(client.get("https://science.ubc.ca/guide")).rejects.toThrow("Not a public UBC");
+    await expect(client.get("https://science.ubc.ca/guide")).rejects.toThrow("Redirects to the CWL sign-in");
     expect(calls).toHaveLength(2);
   });
 
@@ -128,7 +130,7 @@ describe("public UBC prose requests", () => {
     }
   });
 
-  it("honors crawl delay on retries even when Retry-After is shorter", async () => {
+  it("honors the capped crawl delay on retries even when Retry-After is shorter", async () => {
     const time = clock();
     const starts: number[] = [];
     const client = new ProseClient({
@@ -144,7 +146,7 @@ describe("public UBC prose requests", () => {
       }),
     });
     expect((await client.get("https://science.ubc.ca/guide")).body).toBe("article");
-    expect(starts).toEqual([10000, 20000]);
+    expect(starts).toEqual([8000, 16000]);
   });
 
   it("keeps the original retrieval timestamp when resuming from private cache", async () => {

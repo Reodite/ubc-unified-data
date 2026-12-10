@@ -1,7 +1,7 @@
 import { compareStrings } from "../core/utils.ts";
 import { plainText } from "../documents/source.ts";
 import { fetchDisposition, ProseFetchError, type ProseClient } from "./client.ts";
-import { discoverDrupal, discoverSitemaps, discoverWordpress } from "./discovery.ts";
+import { discoverDrupal, discoverLinks, discoverSitemaps, discoverWordpress } from "./discovery.ts";
 import {
   AccessInterstitialError,
   articleLinks,
@@ -80,14 +80,14 @@ export async function collectLiveSource(
   const discovered: DiscoveryEntry[] = [];
   const strategies =
     source.strategy === "wordpress"
-      ? [discoverWordpress, discoverSitemaps]
+      ? [discoverWordpress, discoverSitemaps, discoverLinks]
       : source.strategy === "drupal"
-        ? [discoverDrupal, discoverSitemaps]
+        ? [discoverDrupal, discoverSitemaps, discoverLinks]
         : source.strategy === "auto"
-          ? [discoverSitemaps, discoverWordpress, discoverDrupal]
+          ? [discoverSitemaps, discoverLinks, discoverWordpress, discoverDrupal]
           : source.strategy === "links"
             ? []
-            : [discoverSitemaps];
+            : [discoverSitemaps, discoverLinks];
   for (const discover of strategies) {
     try {
       const found = await discover(source, client);

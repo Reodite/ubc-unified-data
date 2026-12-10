@@ -30,6 +30,7 @@ beforeAll(async () => {
     "core/response.ts",
     "core/serialization.ts",
     "prose/client.ts",
+    "prose/signin.ts",
     "host-crawl/paths.ts",
     "host-crawl/urls.ts",
     "host-crawl/hosts/page-rejections.ts",

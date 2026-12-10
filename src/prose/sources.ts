@@ -14,6 +14,7 @@ export const PROSE_RETIRED: Record<string, string> = {
   "enterpriseriskassurance.ubc.ca": "Site relocated to https://era.ubc.ca/; content is collected under that host.",
   "entrepreneurship.ubc.ca": "Site relocated to https://innovation.ubc.ca/; content is collected under that host.",
   "eplt.educ.ubc.ca": "No public website remains; the host redirects to the CMS website-request form.",
+  "faculty-staff.ubc.ca": "Site redirects to https://ubctoday.ubc.ca/; content is collected under that host.",
   "globalhealth.pediatrics.ubc.ca": "No public website remains; the host redirects to the CMS website-request form.",
   "ies.ubc.ca": "Site redirects to https://ces.ubc.ca/; content is collected under that host.",
   "journalism.ubc.ca": "Site relocated to https://jwam.ubc.ca/; content is collected under that host.",

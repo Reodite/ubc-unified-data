@@ -4,14 +4,17 @@ import { createRequire } from "node:module";
 import path from "node:path";
 import { readResponseBytes, RETRYABLE_HTTP_STATUSES } from "../core/response.ts";
 import { assertExternalPath } from "../host-crawl/paths.ts";
+import { signInTarget } from "./signin.ts";
 
 interface RobotsRules {
-  isDisallowed(url: string, agent: string): boolean | undefined;
   getCrawlDelay(agent: string): number | undefined;
   getSitemaps(): string[];
 }
 
 const robotsParser = createRequire(import.meta.url)("robots-parser") as (url: string, text: string) => RobotsRules;
+
+/** The longest crawl delay a source can impose; a longer robots delay is capped. */
+export const MAX_CRAWL_DELAY_SECONDS = 8;
 
 const PRIVATE_PATH =
   /^\/(?:wp-admin|wp-login\.php|admin|user|login|login_required|signin|logout|saml|idp|auth|Shibboleth\.sso)(?:\/|$)/i;
@@ -54,7 +57,7 @@ export class ProseFetchError extends Error {
     message: string,
     readonly url: string,
     readonly status: number | null = null,
-    readonly kind: "http" | "access" | "network" | "invalid" | "nonarticle" = "http",
+    readonly kind: "http" | "access" | "network" | "invalid" | "nonarticle" | "signin" = "http",
   ) {
     super(message);
     this.name = "ProseFetchError";
@@ -62,12 +65,17 @@ export class ProseFetchError extends Error {
 }
 
 export function fetchDisposition(error: ProseFetchError): "excluded" | "unavailable" | "failed" {
-  if (error.kind === "nonarticle") return "excluded";
+  if (error.kind === "nonarticle" || error.kind === "signin") return "excluded";
   if (error.kind === "access" || error.kind === "network" || (error.kind === "http" && error.status !== null))
     return "unavailable";
   // A redirect loop is a bounded, unreachable URL rather than a conversion bug.
   if (error.kind === "invalid" && /^Repeated or excessive redirects/.test(error.message)) return "unavailable";
   return "failed";
+}
+
+interface Policy {
+  robots: ReturnType<typeof robotsParser>;
+  minimum: number;
 }
 
 interface Policy {
@@ -111,6 +119,8 @@ export class ProseClient {
       cacheMaxAge?: number;
       maxBytes?: number;
       blockedHosts?: string[];
+      /** Pages recorded as sign-in redirects; these are skipped without a request. */
+      signInPages?: readonly string[];
       headers?: Record<string, string>;
       fetcher?: typeof fetch;
       /** Browser renderer used for pages on browser-scraped hosts. */
@@ -152,6 +162,10 @@ export class ProseClient {
     }
   }
 
+  /**
+   * Read a source's robots rules once per origin. The rules seed sitemap discovery and set a
+   * capped crawl delay; a disallow rule never skips a page.
+   */
   async policy(origin: string): Promise<Policy> {
     const normalized = new URL(publicUbcUrl(origin)).origin;
     let promise = this.policies.get(normalized);
@@ -164,20 +178,20 @@ export class ProseClient {
           if (!(error instanceof ProseFetchError) || ![404, 410].includes(error.status ?? 0)) throw error;
         }
         const robots = robotsParser(`${normalized}/robots.txt`, text);
-        const delay = robots.getCrawlDelay("ubc-data") ?? 0;
-        return { robots, minimum: Math.max(this.options.minInterval ?? 500, delay * 1000) };
+        const delay = Math.min(robots.getCrawlDelay("ubc-data") ?? 0, MAX_CRAWL_DELAY_SECONDS) * 1000;
+        return { robots, minimum: Math.max(this.options.minInterval ?? 500, delay) };
       })();
       this.policies.set(normalized, promise);
     }
     return promise;
   }
 
-  /** Request a source resource such as robots.txt, a sitemap or a CMS API over HTTP. */
+  /** Request a source resource such as a sitemap or a CMS API over HTTP. */
   async get(value: string): Promise<ProseResponse> {
     const url = publicUbcUrl(value);
     let pending = this.requests.get(url);
     if (!pending) {
-      pending = this.request(url, true, false);
+      pending = this.request(url, false);
       this.requests.set(url, pending);
     }
     return pending;
@@ -188,7 +202,7 @@ export class ProseClient {
     const url = publicUbcUrl(value);
     let pending = this.requests.get(url);
     if (!pending) {
-      pending = this.request(url, true, this.options.renderer !== undefined);
+      pending = this.request(url, this.options.renderer !== undefined);
       this.requests.set(url, pending);
     }
     return pending;
@@ -231,11 +245,15 @@ export class ProseClient {
     );
   }
 
-  private async request(initial: string, enforceRobots: boolean, render: boolean): Promise<ProseResponse> {
+  private async request(initial: string, render: boolean, loadPolicy = true): Promise<ProseResponse> {
     let url = initial;
     const visited = new Set<string>();
     for (;;) {
       publicUbcUrl(url);
+      const signIn = signInTarget(url);
+      if (signIn) throw new ProseFetchError(`Redirects to the CWL sign-in (${signIn})`, initial, null, "signin");
+      if (this.options.signInPages?.includes(initial))
+        throw new ProseFetchError(`Listed in the CWL sign-in blacklist (${initial})`, initial, null, "signin");
       if (this.options.blockedHosts?.includes(new URL(url).hostname))
         throw new ProseFetchError(`Source host excluded from this run: ${url}`, url, null, "access");
       if (nonArticleResponse(url))
@@ -244,9 +262,7 @@ export class ProseClient {
         throw new ProseFetchError(`Repeated or excessive redirects: ${initial}`, url, null, "invalid");
       visited.add(url);
       const origin = new URL(url).origin;
-      const policy = enforceRobots ? await this.policy(origin) : null;
-      if (policy?.robots.isDisallowed(url, "ubc-data"))
-        throw new ProseFetchError(`Disallowed by robots.txt: ${url}`, url, null, "access");
+      const policy = loadPolicy ? await this.policy(origin) : null;
       const cache = await this.cached(url);
       if (cache) {
         publicUbcUrl(cache.url);
@@ -264,15 +280,10 @@ export class ProseClient {
             null,
             "nonarticle",
           );
-        if (cache.url !== url) {
-          const finalPolicy = enforceRobots ? await this.policy(new URL(cache.url).origin) : null;
-          if (finalPolicy?.robots.isDisallowed(cache.url, "ubc-data"))
-            throw new ProseFetchError(`Cached redirect is now disallowed: ${cache.url}`, cache.url, null, "access");
-        }
         this.journal.push({ url, status: cache.status, retrieved_at: cache.retrieved_at, cached: true });
         return { ...cache, requested_url: initial };
       }
-      if (render) return await this.render(url, initial, enforceRobots);
+      if (render) return await this.render(url, initial);
       let response: Response | undefined;
       for (let attempt = 0; attempt <= (this.options.retries ?? 2); attempt++) {
         try {
@@ -316,6 +327,14 @@ export class ProseClient {
         const location = response.headers.get("location");
         await response.body?.cancel();
         if (!location) throw new ProseFetchError(`Redirect without Location: ${url}`, url, response.status, "invalid");
+        const redirectSignIn = signInTarget(new URL(location, url).href);
+        if (redirectSignIn)
+          throw new ProseFetchError(
+            `Redirects to the CWL sign-in (${redirectSignIn})`,
+            initial,
+            response.status,
+            "signin",
+          );
         url = publicUbcUrl(location, url);
         continue;
       }
@@ -362,7 +381,7 @@ export class ProseClient {
   }
 
   /** Render a page on a browser-scraped host; renderer failures stay processing failures. */
-  private async render(url: string, initial: string, enforceRobots: boolean): Promise<ProseResponse> {
+  private async render(url: string, initial: string): Promise<ProseResponse> {
     let rendered: { url: string; status: number; html: string };
     try {
       rendered = await this.options.renderer!(url);
@@ -375,9 +394,6 @@ export class ProseClient {
       );
     }
     const finalUrl = publicUbcUrl(rendered.url);
-    const policy = enforceRobots ? await this.policy(new URL(finalUrl).origin) : null;
-    if (policy?.robots.isDisallowed(finalUrl, "ubc-data"))
-      throw new ProseFetchError(`Disallowed by robots.txt: ${finalUrl}`, finalUrl, null, "access");
     if (rendered.status !== 200)
       throw new ProseFetchError(`Rendered HTTP ${rendered.status}: ${finalUrl}`, finalUrl, rendered.status);
     if (nonArticleResponse(finalUrl, "text/html"))

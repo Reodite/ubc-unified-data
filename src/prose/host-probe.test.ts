@@ -3,7 +3,8 @@ import { ProseFetchError, type ProseResponse } from "./client.ts";
 import { assessHost, conclude, concludeRender, probeHttp, probePlan } from "./host-probe.ts";
 
 const at = "2026-12-08T00:00:00.000Z";
-const page = (title: string, body = "<main><p>Program requirements and advising.</p></main>") =>
+const paragraph = "Program requirements and advising for students in the faculty. ".repeat(5);
+const page = (title: string, body = `<main><p>${paragraph}</p></main>`) =>
   `<html><head><title>${title}</title></head><body>${body}</body></html>`;
 const response = (url: string, body: string): ProseResponse => ({
   url,
@@ -39,6 +40,15 @@ describe("host probe", () => {
         at,
       ),
     ).toMatchObject({ tier: "http", record: { rendered_status: null } });
+  });
+
+  it("keeps a host on HTTP when its pages carry text alongside CMS shortcode markers", async () => {
+    const marked = await probeHttp(
+      "vancouver.housing.ubc.ca",
+      "https://vancouver.housing.ubc.ca/",
+      client(async (url) => response(url, page("Housing", `<main><p>[vc_row]</p><p>${paragraph}</p></main>`))),
+    );
+    expect(marked.outcome).toBe("http");
   });
 
   it("renders hosts that answer with a bot interstitial or a JavaScript shell", async () => {
@@ -253,5 +263,16 @@ describe("host probe", () => {
       samples: ["https://science.ubc.ca/"],
       blocked: null,
     });
+    const many = Array.from({ length: 6 }, (_, index) => ({
+      url: `https://science.ubc.ca/p${index}`,
+      status: "collected",
+    }));
+    expect(probePlan("science.ubc.ca", many).samples).toEqual([
+      "https://science.ubc.ca/p0",
+      "https://science.ubc.ca/p1",
+      "https://science.ubc.ca/p2",
+      "https://science.ubc.ca/p3",
+      "https://science.ubc.ca/",
+    ]);
   });
 });

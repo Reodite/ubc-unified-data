@@ -51,17 +51,20 @@ describe("exhaustive article collection", () => {
           return new Response(
             `<urlset><url><loc>https://example.ubc.ca/first</loc></url><url><loc>https://example.ubc.ca/staff/private</loc></url></urlset>`,
           );
+        if (url.pathname === "/") return page("Home", '<p>Landing page.</p><a href="/third">Third guide</a>');
         if (url.pathname === "/first")
           return page("First", '<p>Full explanation.</p><a href="/second">Second guide</a>');
         if (url.pathname === "/second")
           return page("Second", '<p>Additional conditions.</p><a href="/first">Earlier guide</a>');
+        if (url.pathname === "/third") return page("Third", "<p>Only the landing page links here.</p>");
         throw new Error(`Unexpected URL: ${url.href}`);
       }),
     );
     expect(result.discoveryErrors).toEqual([]);
-    expect(result.articles).toHaveLength(2);
-    expect(result.inventory).toHaveLength(3);
+    expect(result.articles).toHaveLength(3);
+    expect(result.inventory).toHaveLength(4);
     expect(result.inventory.find((entry) => entry.url.includes("/staff/"))?.status).toBe("excluded");
+    expect(requested).toContain("/");
     expect(requested).not.toContain("/staff/private");
   });
 

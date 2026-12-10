@@ -1,6 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { ProseClient } from "./client.ts";
-import { discoverDrupal, discoverSitemaps, discoverWordpress, sitemapEntries, wordpressPayload } from "./discovery.ts";
+import {
+  discoverDrupal,
+  discoverLinks,
+  discoverSitemaps,
+  discoverWordpress,
+  sitemapEntries,
+  wordpressPayload,
+} from "./discovery.ts";
 import type { ProseSource } from "./model.ts";
 
 const source: ProseSource = {
@@ -208,6 +215,76 @@ describe("complete prose inventories", () => {
     );
     expect(result.errors).toEqual([]);
     expect(result.notes.join(" ")).toContain("Sitemap endpoint unavailable");
+  });
+
+  it("seeds discovery from the links on the landing page", async () => {
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 0,
+      fetcher: (async (input) => {
+        const url = new URL(String(input));
+        if (url.pathname === "/")
+          return new Response(
+            '<a href="/students/one/">One</a><a href="https://test.ubc.ca/students/two/">Two</a><a href="/files/report.pdf">PDF</a>',
+          );
+        return new Response(null, { status: 404 });
+      }) as typeof fetch,
+    });
+    const result = await discoverLinks({ ...source, strategy: "sitemap" }, client);
+    expect(result.inventories).toEqual(["https://test.ubc.ca/"]);
+    expect(result.entries.map((entry) => entry.url)).toEqual([
+      "https://test.ubc.ca/students/one/",
+      "https://test.ubc.ca/students/two/",
+    ]);
+    expect(result.errors).toEqual([]);
+  });
+
+  it("does not read a landing page when a source disables link following", async () => {
+    const requested: string[] = [];
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 0,
+      fetcher: (async (input) => {
+        requested.push(String(input));
+        return new Response("article");
+      }) as typeof fetch,
+    });
+    const result = await discoverLinks({ ...source, followLinks: false }, client);
+    expect(requested).toEqual([]);
+    expect(result).toEqual({ entries: [], notes: [], errors: [], inventories: [] });
+  });
+
+  it("notes an unavailable landing page instead of failing discovery", async () => {
+    const result = await discoverLinks(
+      { ...source, roots: ["https://test.ubc.ca/gone/"] },
+      client(() => new Response(null, { status: 404 })),
+    );
+    expect(result.errors).toEqual([]);
+    expect(result.notes.join(" ")).toContain("Link discovery page unavailable");
+  });
+
+  it("seeds discovery from a robots sitemap without replacing the usual roots", async () => {
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 0,
+      fetcher: (async (input) => {
+        const url = new URL(String(input));
+        if (url.pathname === "/robots.txt")
+          return new Response("User-agent: *\nSitemap: https://test.ubc.ca/robots-index.xml\n");
+        if (url.pathname === "/robots-index.xml")
+          return new Response("<urlset><url><loc>https://test.ubc.ca/robots-page/</loc></url></urlset>");
+        if (url.pathname === "/sitemap.xml")
+          return new Response("<urlset><url><loc>https://test.ubc.ca/root-page/</loc></url></urlset>");
+        return new Response(null, { status: 404 });
+      }) as typeof fetch,
+    });
+    const result = await discoverSitemaps({ ...source, sitemaps: [] }, client);
+    expect(result.inventories).toEqual(["https://test.ubc.ca/robots-index.xml", "https://test.ubc.ca/sitemap.xml"]);
+    expect(result.entries.map((entry) => entry.url)).toEqual([
+      "https://test.ubc.ca/robots-page/",
+      "https://test.ubc.ca/root-page/",
+    ]);
+    expect(result.notes.join(" ")).toContain("wp-sitemap.xml");
   });
 
   it("skips child sitemaps for non-prose records", () => {

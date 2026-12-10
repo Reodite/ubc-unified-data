@@ -130,7 +130,8 @@ the host from transport alone. `scrape:http` requests pages directly and
 `scrape:browser` renders browser-tier pages through
 [Stealthpanda](https://github.com/ChakornK/stealthpanda), a Chrome-spoofing fork of the
 upstream browser engine; both read that index and skip dead hosts. Discovery
-(`robots.txt`, sitemaps and CMS APIs) still uses ordinary requests. Both scrape scripts
+(sitemaps and CMS APIs) still uses ordinary requests; `robots.txt` supplies a capped
+crawl delay and advertised sitemaps, and its disallow rules are not enforced. Both scrape scripts
 name their hosts on the command line (`npm run scrape:http -- english.ubc.ca`) or cover
 their whole tier when given none; a host outside the tier is an error. `list:prose` prints
 every source with its tier. Start the browser with `npm run stealthpanda:up` (loopback
@@ -149,7 +150,10 @@ for x86-64-v3 (AVX2) and exits with `SIGILL` on older CPUs; check with
 
 `scrape:http` runs three source workers and `scrape:browser` two, since rendered
 pages are heavier. Both use a 30-second request timeout and a 500 ms minimum
-interval per origin, raised to the robots crawl delay. Allow ten seconds for
+interval per origin, raised to the robots crawl delay, which is capped at eight
+seconds. A disallow rule is ignored. An advertised sitemap seeds discovery, but the
+usual `sitemap.xml` and `wp-sitemap.xml` roots are still tried because a robots file
+need not list every sitemap. Allow ten seconds for
 myBCom; do not run simultaneous crawlers against one host. Limits: 25 MB per
 response, ten visited URLs per redirect chain. Violations fail.
 
@@ -158,7 +162,10 @@ WordPress, Drupal or sitemap inventories. Every host in
 `data/official-hosts.json` also contributes one derived source, so collecting a
 faculty host publishes its prose without another source definition. Derived
 sources use the `auto` strategy: they exhaust sitemap, WordPress and Drupal
-discovery and record absent optional CMS APIs as notes rather than failures.
+discovery and record absent optional CMS APIs as notes rather than failures. Every
+source also seeds discovery with the links on its landing pages, and the crawl keeps
+following links from each page it fetches, so a sitemap or CMS API that omits a page
+does not hide it. Set `followLinks: false` to keep a source to its declared roots.
 
 `publicProseScope` in `src/prose/scope.ts` is the only content policy: it excludes
 attachments, authentication/administration/search/taxonomy routes, individual
@@ -176,7 +183,9 @@ Retain public article prose across campuses. Exclude profiles, student records,
 auth endpoints and binaries. `data/prose/_failures.json` records discovered URLs
 that could not be scraped, grouped by host and reason. Its `blocked` flag marks
 rate limits, access interstitials, robots restrictions and timeouts; check it
-before rerunning a host. Retain source dates; apply no article-count or date
+before rerunning a host. Pages that redirect to the UBC CWL single sign-on are
+not failures: `data/prose/_signin-blacklist.json` lists them per host with the
+sign-in target, and a crawl skips each listed page without a request. Retain source dates; apply no article-count or date
 cutoff. Audience is declared per source: curated student sources publish
 `undergraduate_and_shared`, derived faculty sources publish
 `public_institutional`. Campus stays `null` unless the source declares it.
@@ -190,6 +199,13 @@ Resolve relative and unambiguous bare-host/email links. Sanitize executable mark
 event attributes, forms and unsafe URLs; validate Markdown tokens/destinations.
 Retain collapsed panels, Drupal landing sections, myBCom panes and admissions
 page-builder sections. Follow the [article contract](querying.md#prose-article-contract).
+
+Commit a sweep as one change. When the uncommitted work is collected host data and
+the tip commit is the collect commit that the data extends, amend that tip commit
+with `git commit --amend` and fold its census and zero-explanation edits into the
+same commit. Do not add a second collect commit and do not follow a collect commit
+with a separate `docs:` commit for the same sweep. Amend only a collect commit;
+when the tip carries unrelated work, make a new signed collect commit instead.
 
 ## Add a collector or host
 
