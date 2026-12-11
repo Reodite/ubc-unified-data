@@ -1,4 +1,4 @@
-import { mkdtemp, readdir, rm, stat } from "node:fs/promises";
+import { mkdtemp, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
@@ -93,6 +93,22 @@ describe("chunked JSON indexes", () => {
     await writeChunkedFiles(root, relpath, planChunkedArray(relpath, items.slice(0, 2)));
     expect((await readdir(folder)).sort()).toEqual(["_inventory.json"]);
     expect(await readChunkedArray(root, relpath)).toEqual(items.slice(0, 2));
+  });
+
+  it("reads a pointer whose chunk names omit the directory", async () => {
+    const root = await temporaryRoot();
+    const items = Array.from({ length: 30 }, (_, index) => ({
+      url: `https://example.ubc.ca/${index}`,
+      reason: "x".repeat(50),
+    }));
+    const relpath = "prose/example/_inventory.json";
+    const files = planChunkedArray(relpath, items, { chunkBytes: 900 });
+    await writeChunkedFiles(root, relpath, files);
+    const pointerPath = path.join(root, relpath);
+    const pointer = JSON.parse(await readFile(pointerPath, "utf8")) as { chunks: string[] };
+    pointer.chunks = pointer.chunks.map((name) => path.posix.basename(name));
+    await writeFile(pointerPath, JSON.stringify(pointer), "utf8");
+    expect(await readChunkedArray(root, relpath)).toEqual(items);
   });
 
   it("rejects an entry that cannot fit a chunk", () => {

@@ -110,6 +110,7 @@ const DUPLICATES: Record<string, string> = {
 const REDIRECTED: Record<string, string> = {
   "ies.ubc.ca": "ces.ubc.ca",
   "soci.ubc.ca": "sociology.ubc.ca",
+  "www.zoology.ubc.ca": "zoology.ubc.ca",
 };
 
 const retained = (

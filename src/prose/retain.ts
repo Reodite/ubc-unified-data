@@ -42,8 +42,14 @@ export async function retainEarlierSource(
     const id = string(article.id);
     if (id) stored.set(id, article);
   }
-  const decided = new Set(result.inventory.map((row) => urlKey(row.url)));
+  // A deferred URL was not fetched, so the earlier collected page for it still stands.
+  const decided = new Set(result.inventory.filter((row) => row.status !== "deferred").map((row) => urlKey(row.url)));
+  const deferred = new Map(
+    result.inventory.filter((row) => row.status === "deferred").map((row) => [urlKey(row.url), row]),
+  );
   const keptIds = new Set(result.articles.map((article) => article.id));
+  const keptUrls = new Set(result.articles.map((article) => urlKey(article.source_url)));
+  const seenUrls = new Set(result.inventory.map((row) => row.url));
   const retainedRows: InventoryEntry[] = [];
   const retainedArticles: ProseArticle[] = [];
   for (const raw of inventory) {
@@ -52,6 +58,9 @@ export async function retainEarlierSource(
     if (!url) continue;
     const key = urlKey(url);
     if (decided.has(key)) continue;
+    // A deferred row for this URL is replaced by the carried page, so it does not block the carry.
+    const pending = deferred.get(key);
+    if (seenUrls.has(url) && pending?.url !== url) continue;
     const articleId = string(row.article_id);
     const provenance = [
       ...new Set([
@@ -62,15 +71,29 @@ export async function retainEarlierSource(
     if (row.status === "collected") {
       const article = stored.get(articleId);
       if (!article) continue;
-      if (keptIds.has(article.id)) {
+      if (pending) result.inventory.splice(result.inventory.indexOf(pending), 1);
+      seenUrls.delete(pending?.url ?? "");
+      seenUrls.add(url);
+      if (keptIds.has(article.id) || keptUrls.has(urlKey(article.source_url))) {
         // Another URL already accounts for this article, so the carried URL is a second address.
-        retainedRows.push({ ...row, status: "duplicate", reason: DUPLICATE_REASON, discovered_by: provenance });
+        const kept = result.articles.find((entry) => urlKey(entry.source_url) === urlKey(article.source_url));
+        retainedRows.push({
+          ...row,
+          status: "duplicate",
+          reason: DUPLICATE_REASON,
+          article_id: kept?.id ?? article.id,
+          discovered_by: provenance,
+        });
       } else {
         retainedArticles.push(article);
         keptIds.add(article.id);
+        keptUrls.add(urlKey(article.source_url));
         retainedRows.push({ ...row, discovered_by: provenance });
       }
     } else if (row.status === "duplicate" && keptIds.has(articleId)) {
+      if (pending) result.inventory.splice(result.inventory.indexOf(pending), 1);
+      seenUrls.delete(pending?.url ?? "");
+      seenUrls.add(url);
       retainedRows.push({ ...row, discovered_by: provenance });
     } else continue;
     decided.add(key);

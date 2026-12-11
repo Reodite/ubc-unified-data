@@ -1,5 +1,7 @@
+import { readChunkedArray } from "../core/chunked-json.ts";
+import { DATA_DIR } from "../core/output.ts";
 import { compareStrings } from "../core/utils.ts";
-import { plainText } from "../documents/source.ts";
+import { object, plainText, string } from "../documents/source.ts";
 import { BudgetMeter, DEFAULT_SOURCE_BUDGET, type SourceBudget } from "./budget.ts";
 import { fetchDisposition, ProseFetchError, type ProseClient } from "./client.ts";
 import { discoverDrupal, discoverLinks, discoverSitemaps, discoverWordpress, sourceHosts } from "./discovery.ts";
@@ -31,16 +33,51 @@ function optionalDiscovery(source: ProseSource, error: unknown): string | null {
   if (error instanceof ProseFetchError) {
     const missing = error.status !== null && (error.status >= 500 || [401, 403, 404, 410, 429].includes(error.status));
     const absent = error.kind !== "nonarticle" && (error.kind !== "http" || missing);
+    // An unreachable host is an availability fact about the endpoint, not a defect in discovery.
+    if (error.kind === "network") return `Optional discovery endpoint unreachable: ${error.message}`;
     return absent ? `Optional discovery endpoint unavailable: ${error.message}` : null;
   }
   if (error instanceof Error && ["TimeoutError", "AbortError"].includes(error.name))
     return `Optional discovery endpoint timed out: ${error.message}`;
+  if (
+    error instanceof Error &&
+    /ECONNREFUSED|ENOTFOUND|getaddrinfo|socket hang up|ETIMEDOUT|browser escalation failed/.test(error.message)
+  )
+    return `Optional discovery endpoint unreachable: ${error.message}`;
   return error instanceof Error &&
     /WordPress|JSON:API|wp-json\/|\/jsonapi|No exposed prose|Not a public UBC content endpoint|robots\.txt|HTTP (?:401|5\d\d)/.test(
       error.message,
     )
     ? `Optional discovery endpoint unavailable: ${error.message}`
     : null;
+}
+
+/**
+ * URLs an earlier run already collected. A resumed crawl visits them after the pages no run has
+ * fetched, so its budget goes to new work instead of re-reading what the corpus already holds.
+ */
+export async function collectedEarlier(source: ProseSource, root = DATA_DIR): Promise<Set<string>> {
+  const collected = new Set<string>();
+  let rows: unknown[];
+  try {
+    rows = await readChunkedArray(root, `prose/${source.key}/_inventory.json`);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return collected;
+    throw error;
+  }
+  for (const raw of rows) {
+    const row = object(raw);
+    const url = string(row.url);
+    if (url && (row.status === "collected" || row.status === "duplicate")) collected.add(urlKey(url));
+  }
+  return collected;
+}
+
+/** Moves pages no run has collected ahead of the ones the corpus already holds, keeping their order. */
+export function uncollectedFirst<T extends { url: string }>(queue: T[], collected: ReadonlySet<string>): T[] {
+  return queue.sort(
+    (left, right) => Number(collected.has(urlKey(left.url))) - Number(collected.has(urlKey(right.url))),
+  );
 }
 
 export function extractionDisposition(error: unknown): InventoryEntry["status"] {
@@ -120,6 +157,8 @@ export async function collectLiveSource(
     return value;
   };
   const queue = mergeDiscovery(discovered.map((entry) => ({ ...entry, url: sourceUrl(entry.url) })));
+  const fetchedEarlier = await collectedEarlier(source);
+  uncollectedFirst(queue, fetchedEarlier);
   const queued = new Set(queue.map((entry) => urlKey(entry.url)));
   const follow = (html: string, base: string) => {
     if (source.followLinks === false) return;

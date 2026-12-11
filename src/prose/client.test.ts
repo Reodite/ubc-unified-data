@@ -123,6 +123,49 @@ describe("public UBC prose requests", () => {
     expect(page.body).toContain("Rendered guidance.");
   });
 
+  it("spends one plain attempt on a timed-out page before the browser", async () => {
+    let plain = 0;
+    const rendered = vi.fn(async (url: string) => ({
+      url,
+      status: 200,
+      html: "<html><body><main><p>rendered</p></main></body></html>",
+    }));
+    const client = new ProseClient({
+      minInterval: 0,
+      renderer: rendered,
+      fetcher: fetcher((url) => {
+        if (url.endsWith("robots.txt")) return new Response("");
+        plain++;
+        throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
+      }),
+    });
+    const page = await client.getPage("https://commons.allard.ubc.ca/slow");
+    expect(plain).toBe(1);
+    expect(rendered).toHaveBeenCalledTimes(1);
+    expect(page.body).toContain("rendered");
+  });
+
+  it("sends later pages of a timing-out origin straight to the browser", async () => {
+    let plain = 0;
+    const rendered = vi.fn(async (url: string) => ({
+      url,
+      status: 200,
+      html: "<html><body><main><p>rendered</p></main></body></html>",
+    }));
+    const client = new ProseClient({
+      minInterval: 0,
+      renderer: rendered,
+      fetcher: fetcher((url) => {
+        if (url.endsWith("robots.txt")) return new Response("");
+        plain++;
+        throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
+      }),
+    });
+    for (const name of ["a", "b", "c", "d"]) await client.getPage(`https://commons.allard.ubc.ca/${name}`);
+    expect(plain).toBe(3);
+    expect(rendered).toHaveBeenCalledTimes(4);
+  });
+
   it("reports the plain failure when the browser cannot load the page either", async () => {
     const client = new ProseClient({
       minInterval: 0,

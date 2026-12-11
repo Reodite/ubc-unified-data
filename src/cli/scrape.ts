@@ -18,7 +18,9 @@ import {
 } from "../prose/run.ts";
 import { readSignInBlacklist } from "../prose/signin-blacklist.ts";
 
+/** One worker per selected source keeps a pass from running in waves; hosts stay rate-limited. */
 const WORKERS = 36;
+const MAX_WORKERS = 64;
 const TIMEOUT_MS = 30_000;
 const MINIMUM_INTERVAL_MS = 500;
 
@@ -84,7 +86,7 @@ export async function main(): Promise<number> {
       console.log(`${signal} received; finishing the current hosts and writing the index.`);
     });
   const { summaries, failures } = await scrapeProseSources(sources, selected, client, {
-    workers: WORKERS,
+    workers: Math.min(MAX_WORKERS, Math.max(WORKERS, selected.length)),
     budget: sourceBudgetFromEnv(),
     stop,
   });

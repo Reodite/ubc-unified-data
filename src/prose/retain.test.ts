@@ -101,6 +101,79 @@ describe("retaining earlier collected pages", () => {
     expect(markdown).toHaveLength(3);
   });
 
+  it("keeps an earlier page that this run only deferred", async () => {
+    const root = await temporaryRoot();
+    const guide = article("https://example.ubc.ca/guide", "Guide");
+    await writeProseCategory(
+      source,
+      {
+        source: source.key,
+        articles: [guide],
+        inventory: [row("https://example.ubc.ca/guide", "collected", guide.id)],
+        discoveryErrors: [],
+        discoveryNotes: [],
+      },
+      root,
+    );
+    const result: CollectionResult = {
+      source: source.key,
+      articles: [],
+      inventory: [
+        {
+          ...row("https://example.ubc.ca/guide", "deferred", null),
+          reason: "Per-source crawl budget reached before this URL was fetched; a later run continues here.",
+        },
+      ],
+      discoveryErrors: [],
+      discoveryNotes: [],
+      budget: { pages: 0, seconds: 1, limit_pages: 0, limit_seconds: 60 },
+    };
+    expect(await retainEarlierSource(source, result, root)).toBe(1);
+    expect(result.articles.map((entry) => entry.source_url)).toEqual(["https://example.ubc.ca/guide"]);
+    expect(result.inventory).toHaveLength(1);
+    expect(result.inventory[0]).toMatchObject({ status: "collected", article_id: guide.id });
+    const summary = await writeProseCategory(source, result, root);
+    expect(summary.status).toBe("complete");
+    expect(summary.dispositions).toMatchObject({ collected: 1, deferred: 0 });
+  });
+
+  it("replaces a deferred row with the earlier duplicate row at the same URL", async () => {
+    const root = await temporaryRoot();
+    const guide = article("https://example.ubc.ca/guide", "Guide");
+    const listing = "https://example.ubc.ca/listing?page=0";
+    await writeProseCategory(
+      source,
+      {
+        source: source.key,
+        articles: [guide],
+        inventory: [
+          row("https://example.ubc.ca/guide", "collected", guide.id),
+          { ...row(listing, "duplicate", guide.id), resolved_url: "https://example.ubc.ca/guide" },
+        ],
+        discoveryErrors: [],
+        discoveryNotes: [],
+      },
+      root,
+    );
+    const result: CollectionResult = {
+      source: source.key,
+      articles: [guide],
+      inventory: [
+        row("https://example.ubc.ca/guide", "collected", guide.id),
+        {
+          ...row(listing, "deferred", null),
+          reason: "Per-source crawl budget reached before this URL was fetched; a later run continues here.",
+        },
+      ],
+      discoveryErrors: [],
+      discoveryNotes: [],
+    };
+    expect(await retainEarlierSource(source, result, root)).toBe(1);
+    expect(result.inventory.map((entry) => entry.url)).toEqual(["https://example.ubc.ca/guide", listing]);
+    expect(result.inventory.find((entry) => entry.url === listing)?.status).toBe("duplicate");
+    expect(result.inventory.filter((entry) => entry.status === "deferred")).toHaveLength(0);
+  });
+
   it("records a carried URL as a duplicate when its article is already kept", async () => {
     const root = await temporaryRoot();
     const guide = article("https://example.ubc.ca/guide", "Guide");

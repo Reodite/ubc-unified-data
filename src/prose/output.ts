@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { CHUNK_BYTES, planChunkedArray, readChunkedArray, splitRecordEntries } from "../core/chunked-json.ts";
 import { DATA_DIR, Output, PRETTY_LIMIT, type DatasetInfo } from "../core/output.ts";
@@ -7,6 +7,13 @@ import { utcnow } from "../core/utils.ts";
 import { object, string } from "../documents/source.ts";
 import { urlKey, type CollectionResult, type InventoryStatus, type ProseSource } from "./model.ts";
 import { writeSignInBlacklist } from "./signin-blacklist.ts";
+
+/** Replace a coverage file through a rename so a parallel run never reads it half-written. */
+async function writeCoverage(target: string, payload: unknown): Promise<void> {
+  const temporary = `${target}.${process.pid}.tmp`;
+  await writeFile(temporary, `${JSON.stringify(payload, null, 2)}\n`, { mode: 0o600 });
+  await rename(temporary, target);
+}
 
 const INVENTORY_STATUSES: readonly InventoryStatus[] = [
   "collected",
@@ -371,11 +378,10 @@ export async function readProseSummaries(
     const stored = object(coverage.dispositions);
     const dispositions = dispositionCounts(stored);
     if (INVENTORY_STATUSES.some((status) => stored[status] !== dispositions[status]))
-      await writeFile(
-        path.join(root, `prose/${source.key}/_coverage.json`),
-        `${JSON.stringify({ ...coverage, dispositions }, null, 2)}\n`,
-        { mode: 0o600 },
-      );
+      await writeCoverage(path.join(root, `prose/${source.key}/_coverage.json`), {
+        ...coverage,
+        dispositions,
+      });
     summaries.set(source.key, {
       title: source.title,
       status,
@@ -412,35 +418,27 @@ export async function recordSkippedSource(source: ProseSource, reason: string, r
   }
   const note = `Host tier keeps this source out of the combined crawl: ${reason}`;
   const notes = Array.isArray(existing.discovery_notes) ? existing.discovery_notes : [];
-  await writeFile(
-    coveragePath,
-    `${JSON.stringify(
-      {
-        source: source.key,
-        status: existing.status ?? "complete_with_unavailable",
-        mode: source.strategy,
-        pipeline: PROSE_PIPELINE,
-        format: "markdown",
-        inventory_urls: existing.inventory_urls ?? 0,
-        articles: existing.articles ?? 0,
-        dispositions: existing.dispositions ?? {
-          collected: 0,
-          excluded: 0,
-          unavailable: 0,
-          failed: 0,
-          duplicate: 0,
-          no_prose: 0,
-          deferred: 0,
-        },
-        discovery_errors: existing.discovery_errors ?? [],
-        discovery_notes: [...new Set([...notes.map(String), note])],
-        definitions: existing.definitions ?? {},
-      },
-      null,
-      2,
-    )}\n`,
-    { mode: 0o600 },
-  );
+  await writeCoverage(coveragePath, {
+    source: source.key,
+    status: existing.status ?? "complete_with_unavailable",
+    mode: source.strategy,
+    pipeline: PROSE_PIPELINE,
+    format: "markdown",
+    inventory_urls: existing.inventory_urls ?? 0,
+    articles: existing.articles ?? 0,
+    dispositions: existing.dispositions ?? {
+      collected: 0,
+      excluded: 0,
+      unavailable: 0,
+      failed: 0,
+      duplicate: 0,
+      no_prose: 0,
+      deferred: 0,
+    },
+    discovery_errors: existing.discovery_errors ?? [],
+    discovery_notes: [...new Set([...notes.map(String), note])],
+    definitions: existing.definitions ?? {},
+  });
 }
 
 export async function writeProseIndex(

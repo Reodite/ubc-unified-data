@@ -16,6 +16,9 @@ const robotsParser = createRequire(import.meta.url)("robots-parser") as (url: st
 /** The longest crawl delay a source can impose; a longer robots delay is capped. */
 export const MAX_CRAWL_DELAY_SECONDS = 8;
 
+/** Plain-fetch timeouts an origin may serve before its pages go straight to the browser. */
+const PLAIN_FAILURE_LIMIT = 3;
+
 const PRIVATE_PATH =
   /^\/(?:wp-admin|wp-login\.php|admin|user|login|login_required|signin|logout|saml|idp|auth|Shibboleth\.sso)(?:\/|$)/i;
 const PRIVATE_HOST = /^(?:authentication|shib|idp|cwl|sso|accounts|shibboleth)\./i;
@@ -110,6 +113,8 @@ export class ProseClient {
   private tails = new Map<string, Promise<void>>();
   private lastStart = new Map<string, number>();
   private requests = new Map<string, Promise<ProseResponse>>();
+  private plainFailures = new Map<string, number>();
+  private browserOnly = new Set<string>();
   readonly journal: Array<{ url: string; status: number | null; retrieved_at: string; cached: boolean }> = [];
 
   constructor(
@@ -235,9 +240,31 @@ export class ProseClient {
   }
 
   private async page(url: string): Promise<ProseResponse> {
+    const origin = new URL(url).origin;
+    // An origin that keeps timing out would spend the whole budget on plain timeouts, so its
+    // remaining pages go to the browser directly: one attempt per URL either way.
+    if (this.renders && this.browserOnly.has(origin)) {
+      try {
+        return await this.getRendered(url);
+      } catch (rendered) {
+        throw new ProseFetchError(
+          `Browser escalation failed with ${(rendered as Error).message}`,
+          url,
+          null,
+          "network",
+        );
+      }
+    }
     try {
-      return await this.request(url, false);
+      const response = await this.request(url, false);
+      this.plainFailures.delete(origin);
+      return response;
     } catch (error) {
+      if (error instanceof ProseFetchError && error.kind === "network") {
+        const failures = (this.plainFailures.get(origin) ?? 0) + 1;
+        this.plainFailures.set(origin, failures);
+        if (this.renders && failures >= PLAIN_FAILURE_LIMIT) this.browserOnly.add(origin);
+      }
       if (!this.renders || !escalates(error)) throw error;
       try {
         return await this.getRendered(url);
@@ -339,18 +366,15 @@ export class ProseClient {
             }),
           );
         } catch (error) {
+          // A timeout or refused connection does not improve on a second plain attempt; the
+          // caller escalates to the browser once instead of spending another timeout here.
           this.journal.push({ url, status: null, retrieved_at: new Date(this.now()).toISOString(), cached: false });
-          if (attempt >= (this.options.retries ?? 2))
-            throw new ProseFetchError(
-              error instanceof Error
-                ? `${error.message}${error.cause ? `: ${String(error.cause)}` : ""}`
-                : String(error),
-              url,
-              null,
-              "network",
-            );
-          await this.sleep(1000 * 2 ** attempt);
-          continue;
+          throw new ProseFetchError(
+            error instanceof Error ? `${error.message}${error.cause ? `: ${String(error.cause)}` : ""}` : String(error),
+            url,
+            null,
+            "network",
+          );
         }
         this.journal.push({
           url,

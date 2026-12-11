@@ -1,8 +1,12 @@
+import { mkdtemp, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
 import { describe, expect, it, vi } from "vitest";
 import { ProseClient } from "./client.ts";
-import { collectLiveSource, extractionDisposition } from "./collect.ts";
+import { collectedEarlier, collectLiveSource, extractionDisposition, uncollectedFirst } from "./collect.ts";
 import { AccessInterstitialError, NoProseError } from "./html.ts";
 import type { ProseSource } from "./model.ts";
+import { writeProseCategory } from "./output.ts";
 
 const source: ProseSource = {
   key: "example",
@@ -280,5 +284,55 @@ describe("exhaustive article collection", () => {
     );
     expect(result.discoveryErrors).toEqual([]);
     expect(result.discoveryNotes.some((note) => note.includes("HTTP 401"))).toBe(true);
+  });
+});
+
+describe("resuming from the earlier inventory", () => {
+  it("reads collected URLs and orders uncollected pages first", async () => {
+    const root = await mkdtemp(path.join(tmpdir(), "prose-resume-"));
+    try {
+      await writeProseCategory(
+        source,
+        {
+          source: source.key,
+          articles: [],
+          inventory: [
+            {
+              url: "https://example.ubc.ca/old",
+              discovered_by: ["https://example.ubc.ca/sitemap.xml"],
+              source_modified_at: null,
+              status: "collected",
+              reason: null,
+              article_id: "prose:example:1",
+            },
+            {
+              url: "https://example.ubc.ca/queued",
+              discovered_by: ["https://example.ubc.ca/sitemap.xml"],
+              source_modified_at: null,
+              status: "deferred",
+              reason: "Per-source crawl budget reached before this URL was fetched; a later run continues here.",
+              article_id: null,
+            },
+          ],
+          discoveryErrors: [],
+          discoveryNotes: [],
+        },
+        root,
+      );
+      const collected = await collectedEarlier(source, root);
+      expect([...collected]).toEqual(["https://example.ubc.ca/old"]);
+      const queue = [
+        { url: "https://example.ubc.ca/old" },
+        { url: "https://example.ubc.ca/queued" },
+        { url: "https://example.ubc.ca/new" },
+      ];
+      expect(uncollectedFirst(queue, collected).map((entry) => entry.url)).toEqual([
+        "https://example.ubc.ca/queued",
+        "https://example.ubc.ca/new",
+        "https://example.ubc.ca/old",
+      ]);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
   });
 });

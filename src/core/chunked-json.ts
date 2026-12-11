@@ -193,8 +193,12 @@ async function readChunks(root: string, relpath: string, pointer: Pointer): Prom
   const chunks: Record<string, unknown>[] = [];
   for (const [index, name] of pointer.chunks.entries()) {
     const expected = chunkRelPath(relpath, index + 1);
-    if (name !== expected) throw new Error(`Unexpected chunk name ${name}; expected ${expected}`);
-    const chunk = await readJson(path.join(root, name));
+    // Older pointers stored the chunk name without its directory; both forms name the same file.
+    const bare = path.posix.basename(expected);
+    if (name !== expected && name !== bare) throw new Error(`Unexpected chunk name ${name}; expected ${expected}`);
+    const chunk = await readJson(
+      path.join(root, name === bare ? path.posix.join(path.posix.dirname(relpath), name) : name),
+    );
     if (typeof chunk !== "object" || chunk === null || Array.isArray(chunk))
       throw new Error(`Chunk ${name} is not an object`);
     const record = chunk as Record<string, unknown>;

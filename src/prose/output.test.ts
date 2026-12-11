@@ -1,5 +1,5 @@
 import { execFile } from "node:child_process";
-import { chmod, mkdir, mkdtemp, readdir, rm, stat, writeFile } from "node:fs/promises";
+import { chmod, mkdir, mkdtemp, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
@@ -8,6 +8,7 @@ import {
   MANIFEST_CHUNK_BYTES,
   readProseManifest,
   readProseSummaries,
+  recordSkippedSource,
   writeProseIndex,
   type ProseCategorySummary,
 } from "./output.ts";
@@ -182,5 +183,24 @@ describe("prose manifest chunks", () => {
     await writeProseIndex([source], summaries, root);
     const manifest = await readProseManifest(root);
     expect(manifest.subcategories.example).toMatchObject({ status: "complete", articles: 3 });
+  });
+
+  it("replaces a coverage file by rename and leaves no temporary file behind", async () => {
+    const root = await temporaryRoot();
+    const source = {
+      key: "example",
+      title: "Example guidance",
+      host: "example.ubc.ca",
+      campus: "vancouver",
+      strategy: "sitemap",
+      scope: () => null,
+    };
+    await recordSkippedSource(source as never, "TLS handshake failed", root);
+    const folder = path.join(root, "prose", source.key);
+    expect((await readdir(folder)).filter((name) => name.endsWith(".tmp"))).toEqual([]);
+    const coverage = JSON.parse(await readFile(path.join(folder, "_coverage.json"), "utf8"));
+    expect(coverage.discovery_notes).toContain(
+      "Host tier keeps this source out of the combined crawl: TLS handshake failed",
+    );
   });
 });

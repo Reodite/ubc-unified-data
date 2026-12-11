@@ -126,6 +126,23 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
       throw error;
     });
     const host = articles.length ? hostOf(articles[0]?.source_url) : /^[a-z0-9.-]+$/i.test(key) ? key : "";
+    // A page fetched under its canonical URL is in the corpus at that URL, not at the alias that
+    // served it, so coverage counts the inventoried URL as well as the stored canonical one.
+    const inventory = await readChunkedArray(root, `prose/${key}/_inventory.json`).catch(
+      (error: NodeJS.ErrnoException) => {
+        if (error.code === "ENOENT") return [];
+        throw error;
+      },
+    );
+    for (const raw of inventory) {
+      const entry = raw as { url?: unknown; status?: unknown; article_id?: unknown };
+      if (
+        (entry.status === "collected" || entry.status === "duplicate") &&
+        typeof entry.article_id === "string" &&
+        typeof entry.url === "string"
+      )
+        articleKeys.add(articleKey(entry.url));
+    }
     for (const article of articles)
       if (typeof article.source_url === "string") {
         articleKeys.add(articleKey(article.source_url));
