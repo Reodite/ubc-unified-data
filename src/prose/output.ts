@@ -288,7 +288,7 @@ function splitManifest(
   header: Record<string, unknown>,
   entries: Array<[string, unknown]>,
 ): Array<Array<[string, unknown]>> {
-  return splitRecordEntries(header, "subcategories", entries, MANIFEST_CHUNK_BYTES, "Prose manifest");
+  return splitRecordEntries(header, "subcategories", entries, MANIFEST_CHUNK_BYTES, "Prose manifest", true);
 }
 
 /** Read and merge numbered prose manifest chunks, rejecting gaps, duplicates or mixed headers. */

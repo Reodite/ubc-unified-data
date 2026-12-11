@@ -7,6 +7,7 @@ import {
   planChunkedRecord,
   readChunkedArray,
   readChunkedRecord,
+  splitRecordEntries,
   writeChunkedFiles,
 } from "./chunked-json.ts";
 
@@ -109,6 +110,17 @@ describe("chunked JSON indexes", () => {
     pointer.chunks = pointer.chunks.map((name) => path.posix.basename(name));
     await writeFile(pointerPath, JSON.stringify(pointer), "utf8");
     expect(await readChunkedArray(root, relpath)).toEqual(items);
+  });
+
+  it("writes an oversized record alone when the caller allows it", () => {
+    const entries: Array<[string, unknown]> = [
+      ["small", { ok: true }],
+      ["huge", { text: "x".repeat(5000) }],
+    ];
+    const groups = splitRecordEntries({ header: true }, "items", entries, 1000, "Manifest", true);
+    expect(groups.flat().map(([key]) => key)).toEqual(["small", "huge"]);
+    expect(groups.some((group) => group.length === 1 && group[0]![0] === "huge")).toBe(true);
+    expect(() => splitRecordEntries({ header: true }, "items", entries, 1000)).toThrow(/exceeds 1000 bytes/);
   });
 
   it("rejects an entry that cannot fit a chunk", () => {

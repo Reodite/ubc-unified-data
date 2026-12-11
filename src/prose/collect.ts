@@ -73,6 +73,27 @@ export async function collectedEarlier(source: ProseSource, root = DATA_DIR): Pr
   return collected;
 }
 
+/**
+ * URLs a previous run recorded as deferred. A resumed run starts with them, because the current
+ * link discovery may no longer reach the page that first pointed at them.
+ */
+export async function deferredEarlier(source: ProseSource, root = DATA_DIR): Promise<string[]> {
+  let rows: unknown[];
+  try {
+    rows = await readChunkedArray(root, `prose/${source.key}/_inventory.json`);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw error;
+  }
+  const urls: string[] = [];
+  for (const raw of rows) {
+    const row = object(raw);
+    const url = string(row.url);
+    if (url && row.status === "deferred") urls.push(url);
+  }
+  return urls;
+}
+
 /** Moves pages no run has collected ahead of the ones the corpus already holds, keeping their order. */
 export function uncollectedFirst<T extends { url: string }>(queue: T[], collected: ReadonlySet<string>): T[] {
   return queue.sort(
@@ -158,8 +179,14 @@ export async function collectLiveSource(
   };
   const queue = mergeDiscovery(discovered.map((entry) => ({ ...entry, url: sourceUrl(entry.url) })));
   const fetchedEarlier = await collectedEarlier(source);
-  uncollectedFirst(queue, fetchedEarlier);
   const queued = new Set(queue.map((entry) => urlKey(entry.url)));
+  for (const url of await deferredEarlier(source)) {
+    const key = urlKey(url);
+    if (queued.has(key)) continue;
+    queued.add(key);
+    queue.push({ url, discoveredBy: ["Deferred by an earlier run"], modified: null });
+  }
+  uncollectedFirst(queue, fetchedEarlier);
   const follow = (html: string, base: string) => {
     if (source.followLinks === false) return;
     for (const link of articleLinks(html, source, base, allowedHosts)) {

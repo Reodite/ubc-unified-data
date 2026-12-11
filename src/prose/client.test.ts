@@ -166,6 +166,34 @@ describe("public UBC prose requests", () => {
     expect(rendered).toHaveBeenCalledTimes(4);
   });
 
+  it("fails a page instead of waiting forever on a stuck renderer", async () => {
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 0,
+      timeout: 20,
+      renderer: () => new Promise(() => {}),
+      fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(null, { status: 503 }))),
+    });
+    await expect(client.getPage("https://english.ubc.ca/stuck")).rejects.toBeInstanceOf(Error);
+  });
+
+  it("stops rendering an origin after repeated browser failures", async () => {
+    let rendered = 0;
+    const client = new ProseClient({
+      minInterval: 0,
+      sleep: async () => {},
+      renderer: async (url: string) => {
+        rendered++;
+        return { url, status: 503, html: "" };
+      },
+      fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(null, { status: 503 }))),
+    });
+    for (const name of ["a", "b", "c", "d", "e"]) {
+      await expect(client.getPage(`https://english.ubc.ca/${name}`)).rejects.toMatchObject({ status: 503 });
+    }
+    expect(rendered).toBe(3);
+  });
+
   it("reports the plain failure when the browser cannot load the page either", async () => {
     const client = new ProseClient({
       minInterval: 0,
@@ -236,6 +264,24 @@ describe("public UBC prose requests", () => {
     }
   });
 
+  it("does not sleep for an hour when a 503 asks for a long wait", async () => {
+    const waits: number[] = [];
+    const client = new ProseClient({
+      minInterval: 0,
+      retries: 2,
+      sleep: async (milliseconds: number) => {
+        waits.push(milliseconds);
+      },
+      fetcher: fetcher((url) =>
+        url.endsWith("robots.txt")
+          ? new Response("")
+          : new Response(null, { status: 503, headers: { "retry-after": "3600" } }),
+      ),
+    });
+    await expect(client.get("https://history.ubc.ca/?p=14697")).rejects.toMatchObject({ status: 503 });
+    expect(waits).toEqual([]);
+  });
+
   it("honors the capped crawl delay on retries even when Retry-After is shorter", async () => {
     const time = clock();
     const starts: number[] = [];
@@ -282,6 +328,38 @@ describe("public UBC prose requests", () => {
     const files = await readdir(directory);
     expect(files.length).toBeGreaterThan(0);
     for (const file of files) expect((await stat(path.join(directory, file))).mode & 0o777).toBe(0o600);
+  });
+
+  it("does not request a page the cache records as missing", async () => {
+    const directory = await mkdtemp(path.join(EXTERNAL_BOUNDARY, "prose-cache-"));
+    temporary.push(directory);
+    const page = "https://lddi.educ.ubc.ca/calendar/2024-04-29/";
+    let misses = 0;
+    const first = new ProseClient({
+      cacheDir: directory,
+      minInterval: 0,
+      retries: 0,
+      now: () => 1000,
+      fetcher: fetcher((url) => {
+        if (url === page) misses++;
+        return new Response("not found", { status: 404 });
+      }),
+    });
+    await expect(first.get(page)).rejects.toMatchObject({ status: 404 });
+    let network = 0;
+    const second = new ProseClient({
+      cacheDir: directory,
+      minInterval: 0,
+      retries: 0,
+      now: () => 5000,
+      fetcher: fetcher(() => {
+        network++;
+        throw new Error("No network expected");
+      }),
+    });
+    await expect(second.get(page)).rejects.toMatchObject({ status: 404 });
+    expect(misses).toBe(1);
+    expect(network).toBe(0);
   });
 
   it("does not download a binary destination reached through a redirect", async () => {

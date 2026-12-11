@@ -16,8 +16,29 @@ const robotsParser = createRequire(import.meta.url)("robots-parser") as (url: st
 /** The longest crawl delay a source can impose; a longer robots delay is capped. */
 export const MAX_CRAWL_DELAY_SECONDS = 8;
 
+/** A server asking for a longer wait than this is refused service, not retried inside a run. */
+const MAX_RETRY_AFTER_MS = MAX_CRAWL_DELAY_SECONDS * 1000;
+
 /** Plain-fetch timeouts an origin may serve before its pages go straight to the browser. */
 const PLAIN_FAILURE_LIMIT = 3;
+
+/** Settle a promise or reject with a timeout, so a stuck render cannot stall a source. */
+async function withTimeout<T>(promise: Promise<T>, milliseconds: number): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    return await Promise.race([
+      promise,
+      new Promise<never>((_, reject) => {
+        timer = setTimeout(() => reject(new Error("render timed out")), milliseconds);
+      }),
+    ]);
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+
+/** Failed renders an origin may serve before its pages keep their plain fetch outcome. */
+const RENDER_FAILURE_LIMIT = 3;
 
 const PRIVATE_PATH =
   /^\/(?:wp-admin|wp-login\.php|admin|user|login|login_required|signin|logout|saml|idp|auth|Shibboleth\.sso)(?:\/|$)/i;
@@ -115,6 +136,8 @@ export class ProseClient {
   private requests = new Map<string, Promise<ProseResponse>>();
   private plainFailures = new Map<string, number>();
   private browserOnly = new Set<string>();
+  private renderFailures = new Map<string, number>();
+  private renderBlocked = new Set<string>();
   readonly journal: Array<{ url: string; status: number | null; retrieved_at: string; cached: boolean }> = [];
 
   constructor(
@@ -266,9 +289,15 @@ export class ProseClient {
         if (this.renders && failures >= PLAIN_FAILURE_LIMIT) this.browserOnly.add(origin);
       }
       if (!this.renders || !escalates(error)) throw error;
+      // A host that keeps answering the browser with the same failure is down for this run; each
+      // later page keeps its plain outcome instead of paying another render.
+      if (this.renderBlocked.has(origin)) throw error;
       try {
         return await this.getRendered(url);
       } catch (rendered) {
+        const failures = (this.renderFailures.get(origin) ?? 0) + 1;
+        this.renderFailures.set(origin, failures);
+        if (failures >= RENDER_FAILURE_LIMIT) this.renderBlocked.add(origin);
         // The page is unreachable by both tiers, so the plain failure describes it more precisely
         // than the renderer's own error does.
         const message = `${(error as Error).message}; browser escalation failed with ${(rendered as Error).message}`;
@@ -294,7 +323,7 @@ export class ProseClient {
       const age = this.now() - Date.parse(data.retrieved_at);
       if (
         data.requested_url !== url ||
-        data.status !== 200 ||
+        (data.status !== 200 && data.status !== 404) ||
         typeof data.body !== "string" ||
         !Number.isFinite(age) ||
         age < 0 ||
@@ -352,6 +381,9 @@ export class ProseClient {
             "nonarticle",
           );
         this.journal.push({ url, status: cache.status, retrieved_at: cache.retrieved_at, cached: true });
+        // A cached miss answers with the same status a live request would, so callers keep their
+        // existing disposition and no page is attempted twice.
+        if (cache.status !== 200) throw new ProseFetchError(`HTTP ${cache.status}: ${url}`, cache.url, cache.status);
         return { ...cache, requested_url: initial };
       }
       if (render) return await this.render(url, initial);
@@ -388,6 +420,9 @@ export class ProseClient {
         const numeric = header === null ? NaN : Number(header);
         const delay = Number.isFinite(numeric) ? numeric * 1000 : header ? Date.parse(header) - this.now() : NaN;
         await response.body?.cancel();
+        // A host that asks for an hour's wait is refusing service for this run; retrying inside the
+        // run would hold the page and the source's queue for that whole time.
+        if (Number.isFinite(delay) && delay > MAX_RETRY_AFTER_MS) break;
         await this.sleep(Number.isFinite(delay) ? Math.max(0, delay) : 1000 * 2 ** attempt);
       }
       if (!response) throw new ProseFetchError(`No response: ${url}`, url, null, "network");
@@ -408,6 +443,22 @@ export class ProseClient {
       }
       if (response.status !== 200) {
         await response.body?.cancel();
+        // A 404 is the host's final answer, and a slow host spends its whole budget re-requesting
+        // the dead URLs its own inventory already records. The cache holds the answer for the
+        // normal cache window; transient failures still reach the host on every run.
+        if (response.status === 404) {
+          await this.store(
+            {
+              url,
+              requested_url: initial,
+              status: 404,
+              headers: { "content-type": response.headers.get("content-type") ?? "" },
+              body: "",
+              retrieved_at: new Date(this.now()).toISOString(),
+            },
+            initial,
+          );
+        }
         throw new ProseFetchError(`HTTP ${response.status}: ${url}`, url, response.status);
       }
       if (nonArticleResponse(url, response.headers.get("content-type") ?? "")) {
@@ -452,7 +503,9 @@ export class ProseClient {
   private async render(url: string, initial: string): Promise<ProseResponse> {
     let rendered: { url: string; status: number; html: string };
     try {
-      rendered = await this.options.renderer!(url);
+      // A renderer that never settles would hold the source's queue forever, so the browser call
+      // gets the same timeout as a plain request.
+      rendered = await withTimeout(this.options.renderer!(url), this.options.timeout ?? 30_000);
     } catch (error) {
       throw new ProseFetchError(
         `Rendered fetch failed: ${error instanceof Error ? error.message : String(error)}`,

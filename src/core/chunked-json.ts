@@ -49,6 +49,7 @@ export function splitRecordEntries(
   entries: Array<[string, unknown]>,
   chunkBytes = CHUNK_BYTES,
   label = "JSON index",
+  allowOversizedEntry = false,
 ): Array<Array<[string, unknown]>> {
   const payload = (group: Array<[string, unknown]>, part: number, parts: number): Record<string, unknown> => ({
     ...header,
@@ -68,8 +69,17 @@ export function splitRecordEntries(
   let size = base;
   for (const entry of entries) {
     const bytes = entryBytes(entry);
-    if (groupBytes([entry], 1, 1) > chunkBytes)
-      throw new Error(`${label} entry ${entry[0]} exceeds ${chunkBytes} bytes`);
+    if (groupBytes([entry], 1, 1) > chunkBytes) {
+      if (!allowOversizedEntry) throw new Error(`${label} entry ${entry[0]} exceeds ${chunkBytes} bytes`);
+      // A record that cannot be split still has to be described, so it is written alone.
+      if (group.length) {
+        groups.push(group);
+        group = [];
+        size = base;
+      }
+      groups.push([entry]);
+      continue;
+    }
     if (group.length && size + bytes > chunkBytes) {
       groups.push(group);
       group = [];
@@ -86,6 +96,7 @@ export function splitRecordEntries(
       groups[index + 1] ??= [];
       groups[index + 1]!.unshift(groups[index]!.pop()!);
     }
+    if (groups[index]!.length === 1 && allowOversizedEntry) continue;
     if (groupBytes(groups[index]!, index + 1, groups.length) > chunkBytes)
       throw new Error(`Could not split ${label.toLowerCase()} below ${chunkBytes} bytes`);
   }

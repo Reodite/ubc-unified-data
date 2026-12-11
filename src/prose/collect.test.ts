@@ -3,7 +3,13 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it, vi } from "vitest";
 import { ProseClient } from "./client.ts";
-import { collectedEarlier, collectLiveSource, extractionDisposition, uncollectedFirst } from "./collect.ts";
+import {
+  collectedEarlier,
+  collectLiveSource,
+  deferredEarlier,
+  extractionDisposition,
+  uncollectedFirst,
+} from "./collect.ts";
 import { AccessInterstitialError, NoProseError } from "./html.ts";
 import type { ProseSource } from "./model.ts";
 import { writeProseCategory } from "./output.ts";
@@ -321,6 +327,7 @@ describe("resuming from the earlier inventory", () => {
       );
       const collected = await collectedEarlier(source, root);
       expect([...collected]).toEqual(["https://example.ubc.ca/old"]);
+      expect(await deferredEarlier(source, root)).toEqual(["https://example.ubc.ca/queued"]);
       const queue = [
         { url: "https://example.ubc.ca/old" },
         { url: "https://example.ubc.ca/queued" },
