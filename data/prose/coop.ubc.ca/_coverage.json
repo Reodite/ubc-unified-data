@@ -2,6 +2,7 @@
   "source": "coop.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 44,
   "articles": 29,
@@ -11,12 +12,14 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 14,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://coop.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://coop.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://coop.ubc.ca/wp-sitemap.xml",
     "Inventory: https://coop.ubc.ca/sitemap.xml",
+    "Inventory: https://coop.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://coop.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://coop.ubc.ca/jsonapi"
   ],

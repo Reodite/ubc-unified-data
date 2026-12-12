@@ -1,0 +1,1 @@
+Mexican Cognitive Systems student looking to expand his understanding of 3D modeling by building robots\.

@@ -2,6 +2,7 @@
   "source": "geriatrics.med.ubc.ca",
   "status": "complete",
   "mode": "links",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 20,
   "articles": 20,
@@ -11,7 +12,8 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [],

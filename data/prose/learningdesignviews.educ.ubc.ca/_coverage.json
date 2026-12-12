@@ -2,16 +2,18 @@
   "source": "learningdesignviews.educ.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 113,
   "articles": 78,
   "dispositions": {
     "collected": 78,
-    "excluded": 5,
+    "excluded": 4,
     "unavailable": 2,
     "failed": 0,
-    "duplicate": 28,
-    "no_prose": 0
+    "duplicate": 29,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,8 +21,8 @@
     "Inventory: https://learningdesignviews.educ.ubc.ca/wp-sitemap.xml",
     "Inventory: https://learningdesignviews.educ.ubc.ca/post-sitemap.xml",
     "Inventory: https://learningdesignviews.educ.ubc.ca/page-sitemap.xml",
-    "Inventory: https://learningdesignviews.educ.ubc.ca/category-sitemap.xml",
     "Inventory: https://learningdesignviews.educ.ubc.ca/author-sitemap.xml",
+    "Inventory: https://learningdesignviews.educ.ubc.ca/",
     "https://learningdesignviews.educ.ubc.ca/wp-json/wp/v2/posts: 14 advertised records, 14 identified, 0 unexposed placeholders.",
     "https://learningdesignviews.educ.ubc.ca/wp-json/wp/v2/pages: 65 advertised records, 65 identified, 0 unexposed placeholders.",
     "Inventory: https://learningdesignviews.educ.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

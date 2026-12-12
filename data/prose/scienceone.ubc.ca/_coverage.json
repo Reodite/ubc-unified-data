@@ -2,6 +2,7 @@
   "source": "scienceone.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 16,
   "articles": 9,
@@ -11,12 +12,14 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 1,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://scienceone.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://scienceone.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://scienceone.ubc.ca/wp-sitemap.xml",
     "Inventory: https://scienceone.ubc.ca/sitemap.xml",
+    "Inventory: https://scienceone.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://scienceone.ubc.ca/wp-json/wp/v2/types",
     "https://scienceone.ubc.ca/jsonapi/node/ubc_page: 8 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://scienceone.ubc.ca/jsonapi/node/ubc_landing_page: 0 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

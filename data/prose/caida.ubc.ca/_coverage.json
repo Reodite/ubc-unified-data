@@ -2,22 +2,25 @@
   "source": "caida.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1,
-  "articles": 1,
+  "inventory_urls": 49,
+  "articles": 49,
   "dispositions": {
-    "collected": 1,
+    "collected": 49,
     "excluded": 0,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://caida.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://caida.ubc.ca/sitemap.xml",
     "Sitemap endpoint unavailable: https://caida.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://caida.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
+    "Inventory: https://caida.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://caida.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://caida.ubc.ca/jsonapi"
   ],

@@ -1,0 +1,1 @@
+Tsai C, Hague C, Xiong W, Raval M, Karimuddin A, Brown C, Phang PT\. **Evaluation of endorectal ultrasound \(ERUS\) and MRI for prediction of circumferential resection margin \(CRM\) for rectal cancer**\. *Am J Surg*\. 2017 Mar 27\.

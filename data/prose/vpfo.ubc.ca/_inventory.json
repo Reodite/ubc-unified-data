@@ -4680,6 +4680,16 @@
     "article_id": null
   },
   {
+    "url": "https://finance.ubc.ca/news/update-on-ubc-and-ubcim-responsible-investing/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-07T16:39:19Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
     "url": "https://finance.ubc.ca/news/update-on-ubcs-and-ubcim-responsible-investing-commitments/",
     "discovered_by": [
       "https://vpfo.ubc.ca/wp-json/wp/v2/posts"
@@ -6903,6 +6913,7 @@
     "url": "https://vpfo.ubc.ca/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -6913,9 +6924,307 @@
     "resolved_url": "https://vpfo.ubc.ca/"
   },
   {
+    "url": "https://vpfo.ubc.ca/2020/07/sarah-goold-joins-treasury-as-manager-financial-planning-analysis/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/explore-ubc-this-summer-with-sarah-goold-our-manager-financial-planning-analysis-from-treasury/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2020/07/sarah-goold-joins-treasury-as-manager-financial-planning-analysis/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/03/how-do-overcome-our-fear-of-talking-about-racism/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/systemic-racism-what-it-looks-like-in-canada-and-how-to-fight-it/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/03/how-do-overcome-our-fear-of-talking-about-racism/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/03/how-do-we-overcome-our-fear-of-talking-about-racism/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/microaggressions-part-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/03/how-do-we-overcome-our-fear-of-talking-about-racism/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/03/intersectionality-what-is-it-and-why-it-matters/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/how-can-you-be-an-effective-ally/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/03/intersectionality-what-is-it-and-why-it-matters/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/03/microaggressions-part-1/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/how-can-you-be-an-effective-ally/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/03/microaggressions-part-1/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/03/systemic-racism-what-it-looks-like-in-canada-and-how-to-fight-it/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/how-can-you-be-an-effective-ally/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/03/systemic-racism-what-it-looks-like-in-canada-and-how-to-fight-it/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/04/how-can-you-be-an-effective-ally/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/achieving-inclusive-excellence-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/04/how-can-you-be-an-effective-ally/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/04/how-do-we-foster-cultural-safety-in-the-workplace/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/achieving-inclusive-excellence-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/04/how-do-we-foster-cultural-safety-in-the-workplace/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/04/microaggressions-part-2/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/ubcs-national-forum-on-anti-asian-racism-where-are-you-really-from/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/04/microaggressions-part-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/04/update-on-our-strategic-plan/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/changes-to-support-vpfo-finance-%e2%80%afpriorities/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/04/update-on-our-strategic-plan/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/07/vpfo-townhall-july-15-2021/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/our-next-steps-for-return-to-campus/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/07/vpfo-townhall-july-15-2021/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/09/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-one/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-four/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/09/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-one/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/09/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-three/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-four/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/09/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-three/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/09/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-three/%20target=",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-four/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/09/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-three/%20target=",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2021/09/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-two/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-four/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2021/09/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-two/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2022/02/vpfo-pink-shirt-day-2022-lifting-each-other-up/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/thank-you-for-participating-in-vpfo-pink-shirt-day-2022/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2022/02/vpfo-pink-shirt-day-2022-lifting-each-other-up/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2022/02/vpfo-pink-shirt-day-2022/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/thank-you-for-participating-in-vpfo-pink-shirt-day-2022/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2022/02/vpfo-pink-shirt-day-2022/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2022/04/thank-you/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/may-26-vpfo-town-hall-presentation-and-slides/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2022/04/thank-you/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2022/05/preparing-for-transition-in-the-vpfo/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/may-26-vpfo-town-hall-presentation-and-slides/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2022/05/preparing-for-transition-in-the-vpfo/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2022/07/history-of-pride-in-canada/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/celebrating-pride-on-the-5th-floor-of-tef-3-with-masa-ishida-from-the-isc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2022/07/history-of-pride-in-canada/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2023/03/frank-laezza-get-to-know-ubcs-new-vice-president-finance-operations/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/connected-leadership-online-and-across-our-campuses/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2023/03/frank-laezza-get-to-know-ubcs-new-vice-president-finance-operations/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2023/06/message-from-frank-june-2023/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/thank-you-for-joining-the-we-are-the-vpfo-event/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2023/06/message-from-frank-june-2023/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2023/06/realigning-to-support-key-initiatives-for-the-vpfo-and-ubc/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/our-purpose-shapes-us/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2023/06/realigning-to-support-key-initiatives-for-the-vpfo-and-ubc/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2023/10/what-do-we-mean-when-we-say-budget/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/the-vpfos-portfolio-finance-team-is-evolving-to-help-us-perform-and-grow/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2023/10/what-do-we-mean-when-we-say-budget/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2023/12/the-vp-finance-operations-is-expanding-with-the-addition-of-ubcs-enterprise-risk-assurance/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/thanks-to-each-of-you-for-your-inspired-efforts/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/2023/12/the-vp-finance-operations-is-expanding-with-the-addition-of-ubcs-enterprise-risk-assurance/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2025/01/brad-klaiber-joins-the-office-of-the-comptroller-as-senior-director-accounting-and-compliance/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/building-the-future-of-finance-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:24731",
+    "resolved_url": "https://vpfo.ubc.ca/news/brad-klaiber-joins-the-office-of-the-comptroller-as-senior-director-accounting-and-compliance/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/2025/02/strengthening-ubcs-long-term-financial-planning/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/building-the-future-of-finance-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:24841",
+    "resolved_url": "https://vpfo.ubc.ca/news/strengthening-ubcs-long-term-financial-planning/"
+  },
+  {
     "url": "https://vpfo.ubc.ca/contact/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-23T20:20:34Z",
@@ -6925,14 +7234,180 @@
     "resolved_url": "https://vpfo.ubc.ca/contact/"
   },
   {
+    "url": "https://vpfo.ubc.ca/departments/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/shaping-the-portfolio-at-vpfo-day/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:7497",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/what-we-do/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/facilites/ubc-facilities-group/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/continuing-as-one-vpfo-under-karamjeet-heer-and-john-metras-leadership/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/facilites/ubc-facilities-group/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/finance/comptroller/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/aletha-utimati-project-manager-sandy-sull-finance-manager-project-accounting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/finance/comptroller/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/finance/finance-integrated-services/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/the-vpfos-portfolio-finance-team-is-evolving-to-help-us-perform-and-grow/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/finance/finance-integrated-services/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/finance/financial-operations-integrated-services/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/our-purpose-shapes-us/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/finance/financial-operations-integrated-services/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/finance/financial-operations/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/continuing-as-one-vpfo-under-karamjeet-heer-and-john-metras-leadership/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/finance/financial-operations/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/finance/treasury/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/continuing-as-one-vpfo-under-karamjeet-heer-and-john-metras-leadership/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/finance/treasury/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/operations/safety-and-risk-services/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/continuing-as-one-vpfo-under-karamjeet-heer-and-john-metras-leadership/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/operations/safety-and-risk-services/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/operations/vpfo-communications-engagement/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/continuing-as-one-vpfo-under-karamjeet-heer-and-john-metras-leadership/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/operations/vpfo-communications-engagement/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/departments/operations/vpfo-human-resources/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/changes-in-the-vpfo-hr-team/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/departments/operations/vpfo-human-resources/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/divisions/transformation-strategy/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/strengthening-transformation-strategy-to-enable-a-more-sustainable-future-for-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:7497",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/what-we-do/"
+  },
+  {
     "url": "https://vpfo.ubc.ca/edi/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-17T20:38:39Z",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:vpfo.ubc.ca:18395",
+    "resolved_url": "https://vpfo.ubc.ca/edi/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/edi/edi-resources/edi-glossary/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/microaggressions-part-2/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:18395",
+    "resolved_url": "https://vpfo.ubc.ca/edi/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/edi/edi-resources/edi-training/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/advancing-in-your-edi-journey-with-the-vpfo/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:18395",
+    "resolved_url": "https://vpfo.ubc.ca/edi/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/edi/edi-updates/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/ubcs-national-forum-on-anti-asian-racism-have-museums-sidelined-asian-history/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:18395",
+    "resolved_url": "https://vpfo.ubc.ca/edi/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/edi/vpfo-edi-governance/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/jen-sheel-director-municipal-services/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:vpfo.ubc.ca:18395",
     "resolved_url": "https://vpfo.ubc.ca/edi/"
   },
@@ -6946,6 +7421,50 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/2/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/glossary-categories/edi-glossary/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/2/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/3/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/3/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/4/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/4/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/5/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/glossary-categories/edi-glossary/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfo.ubc.ca/glossary-categories/edi-glossary/page/5/"
   },
   {
     "url": "https://vpfo.ubc.ca/glossary-terms/",
@@ -7256,6 +7775,50 @@
     "resolved_url": "https://vpfo.ubc.ca/glossary-terms/"
   },
   {
+    "url": "https://vpfo.ubc.ca/glossary-terms/page/2/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/glossary-terms/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfo.ubc.ca/glossary-terms/page/2/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/glossary-terms/page/3/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/glossary-terms/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfo.ubc.ca/glossary-terms/page/3/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/glossary-terms/page/4/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/glossary-terms/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfo.ubc.ca/glossary-terms/page/4/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/glossary-terms/page/5/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/glossary-terms/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfo.ubc.ca/glossary-terms/page/5/"
+  },
+  {
     "url": "https://vpfo.ubc.ca/glossary-terms/people-of-colour/",
     "discovered_by": [
       "https://vpfo.ubc.ca/glossary-terms-sitemap.xml"
@@ -7413,6 +7976,7 @@
     "url": "https://vpfo.ubc.ca/news/",
     "discovered_by": [
       "https://vpfo.ubc.ca/post-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-26T22:07:44Z",
@@ -7612,6 +8176,17 @@
     "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/emmahe/"
   },
   {
+    "url": "https://vpfo.ubc.ca/news/author/emmahe/page/2/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/emmahe/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/emmahe/page/2/"
+  },
+  {
     "url": "https://vpfo.ubc.ca/news/author/kristy-lin/",
     "discovered_by": [
       "https://vpfo.ubc.ca/author-sitemap.xml"
@@ -7621,6 +8196,237 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/10/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/10/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/11/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/10/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/11/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/12/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/11/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/12/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/13/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/14/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/13/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/14/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/15/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/14/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/15/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/16/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/15/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/16/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/17/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/16/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/17/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/18/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/17/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/18/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/19/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/18/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/19/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/20/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/19/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/2/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/2/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/20/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/21/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/20/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/21/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/22/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/21/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/22/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/22/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/3/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/3/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/4/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/4/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/5/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/5/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/6/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/6/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/7/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/7/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/8/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/8/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/kristy-lin/page/9/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/kristy-lin/page/9/"
   },
   {
     "url": "https://vpfo.ubc.ca/news/author/tracy-pham/",
@@ -7643,6 +8449,105 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/10/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/10/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/2/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/2/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/3/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/3/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/4/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/4/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/5/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/5/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/6/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/6/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/7/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/7/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/8/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/8/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/author/yvonne-kwok/page/9/",
+    "discovered_by": [
+      "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/10/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/news/author/yvonne-kwok/page/9/"
   },
   {
     "url": "https://vpfo.ubc.ca/news/benefits-of-neurodiversity-in-the-workplace/",
@@ -7684,6 +8589,7 @@
     "url": "https://vpfo.ubc.ca/news/beyond-the-role-marcio-vieira/",
     "discovered_by": [
       "https://vpfo.ubc.ca/post-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-30T18:24:39Z",
@@ -7708,6 +8614,7 @@
     "url": "https://vpfo.ubc.ca/news/beyond-the-role/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-30T18:19:15Z",
@@ -7842,7 +8749,7 @@
       "https://vpfo.ubc.ca/post-sitemap.xml",
       "https://vpfo.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-12-03T16:38:56Z",
+    "source_modified_at": "2026-12-07T21:29:22Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:vpfo.ubc.ca:27197",
@@ -8297,6 +9204,17 @@
     "reason": null,
     "article_id": "prose:vpfo.ubc.ca:19836",
     "resolved_url": "https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-three/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-three/For%20more%20guidance%20on",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-three/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-three/For%20more%20guidance%20on",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://vpfo.ubc.ca/news/getting-ready-for-canadas-new-national-day-of-truth-reconciliation-part-two/",
@@ -9513,10 +10431,11 @@
     "discovered_by": [
       "https://vpfo.ubc.ca/post-sitemap.xml",
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/posts",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-30T21:41:20Z",
+    "source_modified_at": "2026-12-07T23:55:19Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:vpfo.ubc.ca:16367",
@@ -9715,6 +10634,7 @@
     "url": "https://vpfo.ubc.ca/policies-guidelines/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-16T22:22:22Z",
@@ -9724,12 +10644,79 @@
     "resolved_url": "https://vpfo.ubc.ca/policies-guidelines/"
   },
   {
+    "url": "https://vpfo.ubc.ca/strategy/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/changes-to-support-vpfo-finance-%e2%80%afpriorities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:11035",
+    "resolved_url": "https://vpfo.ubc.ca/vpfo-strategic-plan/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/strategy/strategic-priorities/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/janet-hankins-manager-research-compliance-occupational-hygiene-balancing-safety-and-innovation-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/strategy/strategic-priorities/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/strategy/strategic-priorities/strategic-direction-1/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/jen-sheel-director-municipal-services/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/strategy/strategic-priorities/strategic-direction-1/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/strategy/strategic-priorities/strategic-direction-2/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/frontline-heroes-driving-our-campus-forward/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/strategy/strategic-priorities/strategic-direction-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/strategy/strategic-priorities/strategic-direction-3/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/aletha-utimati-project-manager-sandy-sull-finance-manager-project-accounting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/strategy/strategic-priorities/strategic-direction-3/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vpfo.ubc.ca/strategy/values/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/vpfo-teams-coming-together-to-support-the-ubc-community-under-heat-warning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/strategy/values/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://vpfo.ubc.ca/team/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-09-11T22:47:36Z",
+    "source_modified_at": "2026-12-09T23:20:50Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:vpfo.ubc.ca:7579",
@@ -9739,6 +10726,7 @@
     "url": "https://vpfo.ubc.ca/team/allen-amyotte/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-03T21:04:34Z",
@@ -9760,15 +10748,26 @@
     "resolved_url": "https://vpfo.ubc.ca/team/doug-cheung/"
   },
   {
+    "url": "https://vpfo.ubc.ca/team/facilties/john-metras/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/may-26-vpfo-town-hall-presentation-and-slides/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vpfo.ubc.ca/team/facilties/john-metras/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://vpfo.ubc.ca/team/finance/helen-yung/",
     "discovered_by": [
       "https://vpfo.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2025-06-05T23:42:49Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7579",
-    "resolved_url": "https://vpfo.ubc.ca/team/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/finance/helen-yung/#new_tab",
@@ -9778,8 +10777,19 @@
     "source_modified_at": "2025-06-05T23:42:49+00:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7579",
-    "resolved_url": "https://vpfo.ubc.ca/team/"
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
+  },
+  {
+    "url": "https://vpfo.ubc.ca/team/finance/karamjeet-heer/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/continuing-as-one-vpfo-under-karamjeet-heer-and-john-metras-leadership/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/finance/yale-loh/",
@@ -9790,7 +10800,7 @@
     "status": "collected",
     "reason": null,
     "article_id": "prose:vpfo.ubc.ca:23500",
-    "resolved_url": "https://vpfo.ubc.ca/team/yale-loh/"
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/yale-loh/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/finance/yale-loh/#new_tab",
@@ -9801,12 +10811,13 @@
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:vpfo.ubc.ca:23500",
-    "resolved_url": "https://vpfo.ubc.ca/team/yale-loh/"
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/yale-loh/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/john-metras/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-24T16:33:40Z",
@@ -9819,9 +10830,10 @@
     "url": "https://vpfo.ubc.ca/team/nicole-liddell/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-09-03T21:04:24Z",
+    "source_modified_at": "2026-12-09T16:32:21Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:vpfo.ubc.ca:26484",
@@ -9855,8 +10867,8 @@
     "source_modified_at": "2024-05-27T21:50:19Z",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7579",
-    "resolved_url": "https://vpfo.ubc.ca/team/"
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/allen-amyotte/#new_tab",
@@ -9866,8 +10878,8 @@
     "source_modified_at": "2024-05-27T21:50:19+00:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7579",
-    "resolved_url": "https://vpfo.ubc.ca/team/"
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/chris-freek/",
@@ -9877,8 +10889,8 @@
     "source_modified_at": "2024-04-04T16:10:10Z",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7579",
-    "resolved_url": "https://vpfo.ubc.ca/team/"
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/chris-freek/#new_tab",
@@ -9888,8 +10900,8 @@
     "source_modified_at": "2024-04-04T16:10:10+00:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7579",
-    "resolved_url": "https://vpfo.ubc.ca/team/"
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/john-metras/",
@@ -9897,10 +10909,10 @@
       "https://vpfo.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2024-03-05T18:00:48Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7571",
-    "resolved_url": "https://vpfo.ubc.ca/team/john-metras/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vpfo.ubc.ca:23586",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/john-metras/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/john-metras/#new_tab",
@@ -9910,8 +10922,8 @@
     "source_modified_at": "2024-03-05T18:00:48+00:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7571",
-    "resolved_url": "https://vpfo.ubc.ca/team/john-metras/"
+    "article_id": "prose:vpfo.ubc.ca:23586",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/john-metras/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/parveen-mann/",
@@ -9921,8 +10933,8 @@
     "source_modified_at": "2024-02-21T17:12:24Z",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7579",
-    "resolved_url": "https://vpfo.ubc.ca/team/"
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/parveen-mann/#new_tab",
@@ -9932,8 +10944,8 @@
     "source_modified_at": "2024-02-21T17:12:24+00:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:7579",
-    "resolved_url": "https://vpfo.ubc.ca/team/"
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/rae-ann-aldridge/",
@@ -9944,7 +10956,7 @@
     "status": "collected",
     "reason": null,
     "article_id": "prose:vpfo.ubc.ca:23480",
-    "resolved_url": "https://vpfo.ubc.ca/team/rae-ann-aldridge/"
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/rae-ann-aldridge/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/operations/rae-ann-aldridge/#new_tab",
@@ -9955,36 +10967,26 @@
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:vpfo.ubc.ca:23480",
-    "resolved_url": "https://vpfo.ubc.ca/team/rae-ann-aldridge/"
-  },
-  {
-    "url": "https://vpfo.ubc.ca/team/penny-penner/",
-    "discovered_by": [
-      "https://vpfo.ubc.ca/page-sitemap.xml",
-      "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
-    ],
-    "source_modified_at": "2026-09-03T21:05:20Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:vpfo.ubc.ca:26276",
-    "resolved_url": "https://vpfo.ubc.ca/team/penny-penner/"
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/rae-ann-aldridge/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/rae-ann-aldridge/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-19T19:01:57Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:23480",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vpfo.ubc.ca:332",
     "resolved_url": "https://vpfo.ubc.ca/team/rae-ann-aldridge/"
   },
   {
     "url": "https://vpfo.ubc.ca/team/robert-einarson/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-03T21:05:08Z",
@@ -9997,6 +10999,7 @@
     "url": "https://vpfo.ubc.ca/team/rowena-yang/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-03T21:04:14Z",
@@ -10006,15 +11009,27 @@
     "resolved_url": "https://vpfo.ubc.ca/team/rowena-yang/"
   },
   {
+    "url": "https://vpfo.ubc.ca/team/vp/frank-laezza/",
+    "discovered_by": [
+      "https://vpfo.ubc.ca/news/strengthening-project-and-data-management-across-the-vpfo-and-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vpfo.ubc.ca:23663",
+    "resolved_url": "https://vpfinance-dev.sites.olt.ubc.ca/team/"
+  },
+  {
     "url": "https://vpfo.ubc.ca/team/yale-loh/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-09-14T19:05:28Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:vpfo.ubc.ca:23500",
+    "source_modified_at": "2026-12-09T18:08:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vpfo.ubc.ca:13798",
     "resolved_url": "https://vpfo.ubc.ca/team/yale-loh/"
   },
   {
@@ -10048,6 +11063,7 @@
     "discovered_by": [
       "https://vpfo.ubc.ca/post-sitemap.xml",
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/posts",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -10085,9 +11101,10 @@
     "url": "https://vpfo.ubc.ca/what-we-do/",
     "discovered_by": [
       "https://vpfo.ubc.ca/page-sitemap.xml",
+      "https://vpfo.ubc.ca/",
       "https://vpfo.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-07-29T16:11:24Z",
+    "source_modified_at": "2026-12-09T18:12:03Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:vpfo.ubc.ca:7497",

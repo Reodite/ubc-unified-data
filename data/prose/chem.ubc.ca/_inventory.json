@@ -500,10 +500,9 @@
       "https://chem.ubc.ca/news"
     ],
     "source_modified_at": null,
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:chem.ubc.ca:b20771f7273bb67c3c6ebb33",
-    "resolved_url": "https://chem.ubc.ca/news"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://chem.ubc.ca/news?page=5",

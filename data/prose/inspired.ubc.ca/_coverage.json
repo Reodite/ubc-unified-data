@@ -1,32 +1,35 @@
 {
   "source": "inspired.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 64,
+  "inventory_urls": 69,
   "articles": 62,
   "dispositions": {
     "collected": 62,
     "excluded": 2,
-    "unavailable": 0,
+    "unavailable": 2,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 2,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Non-article author/taxonomy sitemap excluded: https://inspired.ubc.ca/wp-sitemap-taxonomies-campus-1.xml",
     "Non-article author/taxonomy sitemap excluded: https://inspired.ubc.ca/wp-sitemap-users-1.xml",
     "Inventory: https://inspired.ubc.ca/wp-sitemap.xml",
+    "Inventory: https://inspired.ubc.ca/sitemap.xml",
     "Inventory: https://inspired.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://inspired.ubc.ca/wp-sitemap-posts-page-1.xml",
     "Inventory: https://inspired.ubc.ca/wp-sitemap-posts-grant-1.xml",
+    "Inventory: https://inspired.ubc.ca/",
+    "Optional discovery endpoint unavailable: https://inspired.ubc.ca/wp-json/wp/v2/grant: TimeoutError: The operation was aborted due to timeout",
     "https://inspired.ubc.ca/wp-json/wp/v2/posts: 19 advertised records, 19 identified, 0 unexposed placeholders.",
     "https://inspired.ubc.ca/wp-json/wp/v2/pages: 29 advertised records, 29 identified, 0 unexposed placeholders.",
-    "https://inspired.ubc.ca/wp-json/wp/v2/grant: 16 advertised records, 16 identified, 0 unexposed placeholders.",
     "Inventory: https://inspired.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://inspired.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
-    "Inventory: https://inspired.ubc.ca/wp-json/wp/v2/grant?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Optional discovery endpoint unavailable: HTTP 404: https://inspired.ubc.ca/jsonapi"
   ],
   "definitions": {

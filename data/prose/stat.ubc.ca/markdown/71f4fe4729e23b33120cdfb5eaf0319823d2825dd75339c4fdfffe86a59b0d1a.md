@@ -1,0 +1,1 @@
+Luke Bornn, James V Zidek: "Efficient Stabilization of Crop Yield Prediction in the Canadian Prairies", Apr 2010\.

@@ -1,0 +1,1 @@
+T\. Brus: "Energy Model of Uncertainty", Oct/86\.

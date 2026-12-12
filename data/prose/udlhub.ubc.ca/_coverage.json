@@ -2,16 +2,18 @@
   "source": "udlhub.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 86,
+  "inventory_urls": 87,
   "articles": 80,
   "dispositions": {
     "collected": 80,
     "excluded": 6,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 1,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://udlhub.ubc.ca/post-sitemap.xml",
     "Inventory: https://udlhub.ubc.ca/page-sitemap.xml",
     "Inventory: https://udlhub.ubc.ca/author-sitemap.xml",
+    "Inventory: https://udlhub.ubc.ca/",
     "https://udlhub.ubc.ca/wp-json/wp/v2/posts: 49 advertised records, 49 identified, 0 unexposed placeholders.",
     "https://udlhub.ubc.ca/wp-json/wp/v2/pages: 31 advertised records, 31 identified, 0 unexposed placeholders.",
     "Inventory: https://udlhub.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

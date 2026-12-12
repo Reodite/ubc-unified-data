@@ -98,7 +98,7 @@ Your experiences will open doors to new opportunities and help clarify understan
     Join this student\-run club that manages community garden plots and hosts community events  on the roof of the Nest\.
 -   [UBC Sprouts and Seedlings](https://www.ubcsprouts.ca/)  
     Volunteer your time with this student\-run non\-profit grocery store and café on campus\.
--   **[Vegans of UBC](http://www.facebook.com/VegansofUBC)**  
+-   [Vegans of UBC on Instagram](https://www.instagram.com/vegansofubc/?fbclid=IwY2xjawTlBKdwZG9mAWV4dG4DYWVtAjEwAGJyaWQRMW40TWI1VFpGTm04OXJoMjRzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEe99RwuKpZ0O3XkSVLRj980s5JL6uD_B0ObuOiAat9RYQK5YJN1zwpbHcqrTw_aem_mjMa29PXr7X0b2d4mnt92g)  
     Work with other vegans to build a more ethical and healthier UBC community\.
 -   **[UBC Centre for Sustainable Food Systems](https://ubcfarm.ubc.ca/contact-us/upcoming-events/)**  
     Check out educational and community\-building events at the UBC Farm\.
@@ -118,7 +118,7 @@ Your experiences will open doors to new opportunities and help clarify understan
     Get involved with research looking at the connections of plants and insects with respect to the larger picture of ecosystems\.
 -   **[Agora Eats Café](http://blogs.ubc.ca/agora/)**  
     Provide affordable, healthy food choices by volunteering with this student\-run café the MacMillan building\.
--   **[http://blogs\.ubc\.ca/agora/](http://blogs.ubc.ca/agora/)[UBC Food and Beverage Innovation Centre](https://fbic.landfood.ubc.ca/)**  
+-   **[http://blogs\.ubc\.ca/agora/](http://blogs.ubc.ca/agora/)**[UBC Dan On Food and Beverage Innovation Centre](https://fbic.landfood.ubc.ca/)  
     Check out this new facility built to foster innovation, enhance understanding, and drive the growth of the food industry through collaborative research and hands\-on support\.
 
 ## Build your network[https://students\.ubc\.ca/career/your\-degree/land\-food\-systems/sustainable\-agriculture\-and\-environment/\#build\-your\-network](https://students.ubc.ca/career/your-degree/land-food-systems/sustainable-agriculture-and-environment/#build-your-network)
@@ -135,9 +135,7 @@ The professional associations below are also great resources for meeting people,
 -   [BC Institute of Agrologists](https://www.bcia.com/how-apply/application-requirements/new-registrant-requirements)
 -   [BC Landscape and Nursery Association](https://bclna.com/)
 -   [BC Sustainable Energy Association](https://www.bcsea.org/)
--   [Canadian Environmental Certification Approvals Board](https://www.cecab.org/public/default.aspx)
 -   [Canadian Nursery Landscape Association \(CNLA\)](https://cnla.ca/)
--   [Canadian Society for Unconventional Resources](https://www.csur.com/)
 -   [Canadian Society of Soil Science](https://csss.ca/)
 -   [Canadian Organic Growers](https://cog.ca/organic-organizations-in-canada/?utm_source=chatgpt.com)
 -   [Canadian Water and Wastewater Association](https://cwwa.ca/)
@@ -146,11 +144,10 @@ The professional associations below are also great resources for meeting people,
 -   [Clean Energy BC](https://www.cleanenergybc.org/)
 -   [Clean Resource Innovation Network](https://cleanresourceinnovation.com/)
 -   [Climate Action Network](https://climateactionnetwork.ca/)
--   [Connecting Environmental Professionals](https://www.cepvancouver.org/)
--   [Environmental Careers Organization of Canada \(ECO\)](https://www.eco.ca/) 
+-   [Connecting Environmental Professionals](https://cepvancouver.wixsite.com/cepvancouver)
+-   [Environmental Careers Organization of Canada \(ECO\)](https://www.eco.ca/)
 -   [Environmental Studies Association of Canada \(ESAC\)](https://www.esac.ca/our-story?utm_source=chatgpt.com)
--   [ECO Canada](https://www.eco.ca/) 
--   [GreenBiz](https://www.greenbiz.com/)
+-   [Trellis Group](https://trellis.net/)
 -   [International Society of Arboriculture](https://www.isa-arbor.com/Membership/Benefits-of-Membership)
 -   [International Water Management Institute](http://www.iwmi.cgiar.org/)
 -   [Pacific Regional Society of Soil Science](http://www.prsss.ca/membership/)

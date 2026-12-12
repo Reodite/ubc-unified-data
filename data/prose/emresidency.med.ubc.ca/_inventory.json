@@ -103,6 +103,7 @@
     "url": "https://emresidency.med.ubc.ca/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -116,6 +117,7 @@
     "url": "https://emresidency.med.ubc.ca/a-message-from-our-program-director/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-17T06:04:06Z",
@@ -128,6 +130,7 @@
     "url": "https://emresidency.med.ubc.ca/about-the-program/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-05T19:54:00Z",
@@ -140,6 +143,7 @@
     "url": "https://emresidency.med.ubc.ca/about-the-program/rcpsc-em-residency-program-awards/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-11T16:18:17Z",
@@ -152,6 +156,7 @@
     "url": "https://emresidency.med.ubc.ca/about-the-program/rcpsc-em-residency-program-awards/rcpsc-em-teaching-award/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-15T22:14:20Z",
@@ -159,6 +164,17 @@
     "reason": null,
     "article_id": "prose:emresidency.med.ubc.ca:2703",
     "resolved_url": "https://emresidency.med.ubc.ca/about-the-program/rcpsc-em-residency-program-awards/rcpsc-em-teaching-award/"
+  },
+  {
+    "url": "https://emresidency.med.ubc.ca/about-the-program/rcpsc-em-teaching-award/",
+    "discovered_by": [
+      "https://emresidency.med.ubc.ca/about-the-program/rcpsc-em-residency-program-awards/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:emresidency.med.ubc.ca:2703",
+    "resolved_url": "https://med-fom-em-residency.sites.olt.ubc.ca/about-the-program/rcpsc-em-residency-program-awards/rcpsc-em-teaching-award/"
   },
   {
     "url": "https://emresidency.med.ubc.ca/adam-arthurs/",
@@ -530,6 +546,7 @@
     "url": "https://emresidency.med.ubc.ca/carms/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-07T18:15:54Z",
@@ -614,6 +631,7 @@
     "url": "https://emresidency.med.ubc.ca/contact-us/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-05T20:15:55Z",
@@ -758,6 +776,7 @@
     "url": "https://emresidency.med.ubc.ca/emergency-medicine-resident-dr-kevin-duncan-studies-patient-opinion-and-acceptance-of-ed-buprenorphine-naloxone-to-go-home-initiation-packs/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/post-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2023-09-26T16:11:12Z",
@@ -878,6 +897,7 @@
     "url": "https://emresidency.med.ubc.ca/fraser/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-08T17:19:40Z",
@@ -1010,6 +1030,7 @@
     "url": "https://emresidency.med.ubc.ca/interior/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-06T21:58:54Z",
@@ -1259,6 +1280,17 @@
     "resolved_url": "https://emresidency.med.ubc.ca/liz-purssell/"
   },
   {
+    "url": "https://emresidency.med.ubc.ca/louise-cassidy/",
+    "discovered_by": [
+      "https://emresidency.med.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://emresidency.med.ubc.ca/louise-cassidy/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://emresidency.med.ubc.ca/lulu-yang-vancouver-island-site/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/post-sitemap.xml",
@@ -1286,6 +1318,7 @@
     "url": "https://emresidency.med.ubc.ca/mark-sanderson/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/post-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2021-07-28T20:30:15Z",
@@ -1346,9 +1379,10 @@
     "url": "https://emresidency.med.ubc.ca/meet-our-2026-incoming-residents-2/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/post-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-09-15T17:15:28Z",
+    "source_modified_at": "2026-12-09T22:29:32Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:emresidency.med.ubc.ca:3688",
@@ -1371,6 +1405,7 @@
     "discovered_by": [
       "https://emresidency.med.ubc.ca/post-sitemap.xml",
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/posts",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -1552,6 +1587,7 @@
     "url": "https://emresidency.med.ubc.ca/program-sites/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-05T19:54:34Z",
@@ -1561,9 +1597,21 @@
     "resolved_url": "https://emresidency.med.ubc.ca/program-sites/"
   },
   {
+    "url": "https://emresidency.med.ubc.ca/program-sites/fraser/",
+    "discovered_by": [
+      "https://emresidency.med.ubc.ca/about-the-program/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:emresidency.med.ubc.ca:296",
+    "resolved_url": "https://med-fom-em-residency.sites.olt.ubc.ca/fraser/"
+  },
+  {
     "url": "https://emresidency.med.ubc.ca/program-sites/northern/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-08T20:32:25Z",
@@ -1900,6 +1948,7 @@
     "url": "https://emresidency.med.ubc.ca/vancouver-island/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-13T19:19:34Z",
@@ -1912,6 +1961,7 @@
     "url": "https://emresidency.med.ubc.ca/vancouver/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-06T21:55:29Z",
@@ -1948,6 +1998,7 @@
     "url": "https://emresidency.med.ubc.ca/why-ubc/",
     "discovered_by": [
       "https://emresidency.med.ubc.ca/page-sitemap.xml",
+      "https://emresidency.med.ubc.ca/",
       "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-07-02T18:47:37Z",

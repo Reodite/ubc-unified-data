@@ -2,6 +2,7 @@
   "source": "workplace-learning",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 451,
   "articles": 283,
@@ -11,13 +12,15 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 114
+    "no_prose": 114,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Inventory: https://wpl.ubc.ca/sitemap.xml",
     "Optional discovery endpoint unavailable: HTTP 404: https://wpl.ubc.ca/wp-json/wp/v2/types",
-    "Optional discovery endpoint unavailable: HTTP 404: https://wpl.ubc.ca/jsonapi"
+    "Optional discovery endpoint unavailable: HTTP 404: https://wpl.ubc.ca/jsonapi",
+    "Host tier keeps this source out of the combined crawl: HTTP 200 without server-rendered text; rendered page has no article text"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

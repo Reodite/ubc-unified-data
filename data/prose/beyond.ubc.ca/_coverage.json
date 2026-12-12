@@ -1,22 +1,25 @@
 {
   "source": "beyond.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 218,
-  "articles": 105,
+  "inventory_urls": 240,
+  "articles": 126,
   "dispositions": {
-    "collected": 105,
+    "collected": 126,
     "excluded": 113,
-    "unavailable": 0,
+    "unavailable": 1,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://beyond.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://beyond.ubc.ca/wp-sitemap.xml",
     "Inventory: https://beyond.ubc.ca/sitemap.xml",
+    "Inventory: https://beyond.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://beyond.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://beyond.ubc.ca/jsonapi"
   ],

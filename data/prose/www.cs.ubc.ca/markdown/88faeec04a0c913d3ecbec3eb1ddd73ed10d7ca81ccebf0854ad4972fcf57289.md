@@ -1,0 +1,1 @@
+Dolby Laboratories Inc\. is providing $750,000 in funding to support Wolfgang Heidrich's research in High Dynamic Range \(HDR\) imaging technologies\.

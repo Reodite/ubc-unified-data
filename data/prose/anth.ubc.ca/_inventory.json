@@ -73,6 +73,7 @@
     "url": "https://anth.ubc.ca/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -105,6 +106,39 @@
     "reason": null,
     "article_id": "prose:anth.ubc.ca:15565",
     "resolved_url": "https://anth.ubc.ca/2016/12/14/bruce-miller-recipient-of-casca-weaver-tremblay-award/"
+  },
+  {
+    "url": "https://anth.ubc.ca/?p=19771",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/anth-colloquia-lecture-policy-extractivism-decolonization-by-professor-tess-lea/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://anth.ubc.ca/?p=19771",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://anth.ubc.ca/?p=19858",
+    "discovered_by": [
+      "https://anth.ubc.ca/featured-about/the-dcl-digital-literacy-conversation-series-version-1-generative-ai-with-dr-hugh/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://anth.ubc.ca/?p=19858",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://anth.ubc.ca/?p=19938",
+    "discovered_by": [
+      "https://anth.ubc.ca/news-events/newsletter/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://anth.cms.arts.ubc.ca/wp-content/uploads/sites/30/2023/05/ANTH-Newsletter-Issue-4-May-2023-2.pdf",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://anth.ubc.ca/Welcome-New-Faculty/",
@@ -144,6 +178,7 @@
     "url": "https://anth.ubc.ca/about/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-02-12T19:09:04Z",
@@ -156,6 +191,7 @@
     "url": "https://anth.ubc.ca/about/alumni/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-17T18:06:04Z",
@@ -168,6 +204,7 @@
     "url": "https://anth.ubc.ca/about/awards/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-27T19:00:53Z",
@@ -180,6 +217,7 @@
     "url": "https://anth.ubc.ca/about/contact/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-29T16:48:22Z",
@@ -192,6 +230,7 @@
     "url": "https://anth.ubc.ca/about/donate/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-03-07T00:31:48Z",
@@ -204,6 +243,7 @@
     "url": "https://anth.ubc.ca/about/faculty-committees/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-10T20:35:38Z",
@@ -216,6 +256,7 @@
     "url": "https://anth.ubc.ca/about/history/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-04-22T21:49:04Z",
@@ -228,6 +269,7 @@
     "url": "https://anth.ubc.ca/about/in-memoriam/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-05-14T23:43:03Z",
@@ -240,6 +282,7 @@
     "url": "https://anth.ubc.ca/about/job-opportunities/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-31T16:50:48Z",
@@ -260,6 +303,17 @@
     "resolved_url": "https://anth.ubc.ca/about/alumni/"
   },
   {
+    "url": "https://anth.ubc.ca/anth-newsletter-issue-4-vol-14/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news-events/newsletter/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://anth.cms.arts.ubc.ca/wp-content/uploads/sites/30/2020/01/ANTH-Newsletter-Issue-4-Vol-14.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://anth.ubc.ca/anth-website-profile-create-edit-request/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
@@ -270,6 +324,17 @@
     "reason": null,
     "article_id": "prose:anth.ubc.ca:22808",
     "resolved_url": "https://anth.ubc.ca/anth-website-profile-create-edit-request/"
+  },
+  {
+    "url": "https://anth.ubc.ca/apply-now/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/graduate-studies-in-anthropology-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:ddee9a9b348ebeeeefa59af0",
+    "resolved_url": "https://anth.ubc.ca/apply-now/"
   },
   {
     "url": "https://anth.ubc.ca/author/kbook1/",
@@ -481,6 +546,7 @@
     "url": "https://anth.ubc.ca/courses/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-06-12T16:44:52Z",
@@ -670,6 +736,17 @@
     "resolved_url": "https://anth.ubc.ca/digital-cultural-initatives/"
   },
   {
+    "url": "https://anth.ubc.ca/doctoral-comprehensive-examination/",
+    "discovered_by": [
+      "https://anth.ubc.ca/graduate/phd-program/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://anth.cms.arts.ubc.ca/wp-content/uploads/sites/30/2023/03/Doctoral-Comprehensive-Examination.docx",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://anth.ubc.ca/events",
     "discovered_by": [
       "https://anth.ubc.ca/redirect_rule-sitemap.xml"
@@ -713,6 +790,127 @@
     "article_id": null
   },
   {
+    "url": "https://anth.ubc.ca/faculty-and-staff/mark-turin/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/renowned-linguist-mark-turin-to-helm-ubc-first-nations-languages-program/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:acf9cd5ebb3832e694dded60",
+    "resolved_url": "https://anth.ubc.ca/faculty-and-staff/mark-turin/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/alexia-bloch/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/recent-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:367e1e660753751fc81180db",
+    "resolved_url": "https://anth.ubc.ca/faculty/alexia-bloch/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/andrew-martindale/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/news-from-the-presidents-office/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:561be2de7b9e36d238c55036",
+    "resolved_url": "https://anth.ubc.ca/faculty/andrew-martindale/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/bruce-miller/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/dr-bruce-granville-miller-recipient-of-casca-weaver-tremblay-award/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://anth.ubc.ca/profile/bruce-miller/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/daisy-rosenblum/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/qa-with-daisy-rosenblum/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:2608aba5f79b11a5671a3ef3",
+    "resolved_url": "https://anth.ubc.ca/faculty/daisy-rosenblum/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/ezra-greene/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/recent-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:3369e80920b97a6b837b1eab",
+    "resolved_url": "https://anth.ubc.ca/faculty/ezra-greene/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/mark-turin/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/recent-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:715f36cc4c486c2a8ae48154",
+    "resolved_url": "https://anth.ubc.ca/faculty/mark-turin/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/nicola-levell/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/welcome-back-from-michael-blake-department-head/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:fbd0d121899b165019d6f06a",
+    "resolved_url": "https://anth.ubc.ca/faculty/nicola-levell/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/patricia-ormerod/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/welcome-back-from-michael-blake-department-head/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:693784aaeb9a867c81dc70d5",
+    "resolved_url": "https://anth.ubc.ca/faculty/patricia-ormerod/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/sabina-magliocco/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/welcome-back-from-michael-blake-department-head/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:d32f09ec1b473ffd0bcbe361",
+    "resolved_url": "https://anth.ubc.ca/faculty/sabina-magliocco/"
+  },
+  {
+    "url": "https://anth.ubc.ca/faculty/sara-shneiderman/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/recent-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:d39c3463ace2b531160c7c24",
+    "resolved_url": "https://anth.ubc.ca/faculty/sara-shneiderman/"
+  },
+  {
     "url": "https://anth.ubc.ca/featured-about/the-dcl-digital-literacy-conversation-series-version-1-generative-ai-with-dr-hugh/",
     "discovered_by": [
       "https://anth.ubc.ca/post-sitemap.xml",
@@ -751,6 +949,7 @@
     "discovered_by": [
       "https://anth.ubc.ca/post-sitemap.xml",
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/posts",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -764,6 +963,7 @@
     "url": "https://anth.ubc.ca/graduate/admissions/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-18T21:28:46Z",
@@ -789,6 +989,7 @@
     "url": "https://anth.ubc.ca/graduate/dissertations-theses/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-12-14T03:23:19Z",
@@ -801,6 +1002,7 @@
     "url": "https://anth.ubc.ca/graduate/funding/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-02-23T06:55:52Z",
@@ -822,6 +1024,39 @@
     "resolved_url": "https://anth.ubc.ca/graduate/graduate-student-stories/"
   },
   {
+    "url": "https://anth.ubc.ca/graduate/graduate-student-stories/graduate-student-stories-michelle-hak-hepburn/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/graduate-student-stories/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://anth.ubc.ca/graduate/graduate-student-stories/graduate-student-stories-michelle-hak-hepburn/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://anth.ubc.ca/graduate/graduate-student-stories/heather-robertson/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/graduate-student-stories/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:529bf0990144665a554d2529",
+    "resolved_url": "https://anth.ubc.ca/graduate/graduate-student-stories/heather-robertson/"
+  },
+  {
+    "url": "https://anth.ubc.ca/graduate/graduate-student-stories/martina-volfova/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/graduate-student-stories/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://anth.ubc.ca/graduate/graduate-student-stories/martina-volfova/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://anth.ubc.ca/graduate/ma-degree/",
     "discovered_by": [
       "https://anth.ubc.ca/redirect_rule-sitemap.xml"
@@ -836,6 +1071,7 @@
     "url": "https://anth.ubc.ca/graduate/masters-program/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-26T19:41:03Z",
@@ -848,6 +1084,7 @@
     "url": "https://anth.ubc.ca/graduate/opportunities/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-11-04T18:02:32Z",
@@ -871,6 +1108,7 @@
     "url": "https://anth.ubc.ca/graduate/phd-program/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-14T21:04:50Z",
@@ -908,6 +1146,7 @@
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
       "https://anth.ubc.ca/news-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-04-15T04:55:18Z",
@@ -920,6 +1159,7 @@
     "url": "https://anth.ubc.ca/news-events/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-22T21:22:56Z",
@@ -932,6 +1172,7 @@
     "url": "https://anth.ubc.ca/news-events/hawthorn-lectures/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-03-12T21:58:53Z",
@@ -944,6 +1185,7 @@
     "url": "https://anth.ubc.ca/news-events/newsletter/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-25T18:01:06Z",
@@ -4340,6 +4582,7 @@
     "url": "https://anth.ubc.ca/news/new-courses-for-winter-2026/",
     "discovered_by": [
       "https://anth.ubc.ca/news-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-07-13T21:54:36Z",
@@ -6227,9 +6470,10 @@
       "https://anth.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2020-10-16T22:56:16Z",
-    "status": "unavailable",
-    "reason": "TimeoutError: The operation was aborted due to timeout",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:15499",
+    "resolved_url": "https://anth.ubc.ca/news/ubc-anth-faculty-brown-bag-series-sabina-magliocco/"
   },
   {
     "url": "https://anth.ubc.ca/news/ubc-anthropology-community-at-bc-studies-2025-conference/",
@@ -6763,48 +7007,48 @@
     "article_id": null
   },
   {
-    "url": "https://anth.ubc.ca/profile_type/faculty/",
+    "url": "https://anth.ubc.ca/prospective-students/new-anthropology-courses-for-fall-2014/",
     "discovered_by": [
-      "https://anth.ubc.ca/profile_type-sitemap.xml"
+      "https://anth.ubc.ca/news/new-course-code-arcl/"
     ],
-    "source_modified_at": "2026-11-17T20:52:17+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://anth.ubc.ca/profile_type/faculty/"
-  },
-  {
-    "url": "https://anth.ubc.ca/profile_type/graduate_student/",
-    "discovered_by": [
-      "https://anth.ubc.ca/profile_type-sitemap.xml"
-    ],
-    "source_modified_at": "2026-12-03T20:38:31+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://anth.ubc.ca/profile_type/graduate_student/"
-  },
-  {
-    "url": "https://anth.ubc.ca/profile_type/staff/",
-    "discovered_by": [
-      "https://anth.ubc.ca/profile_type-sitemap.xml"
-    ],
-    "source_modified_at": "2026-12-03T20:39:39+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://anth.ubc.ca/profile_type/staff/"
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:de82a5a083d4d796c9b373fd",
+    "resolved_url": "https://anth.ubc.ca/prospective-students/new-anthropology-courses-for-fall-2014/"
   },
   {
     "url": "https://anth.ubc.ca/research-area/digital-and-virtual-media-performance-aesthetics/",
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T20:38:31+00:00",
+    "source_modified_at": "2026-12-08T20:20:01+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/digital-and-virtual-media-performance-aesthetics/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/digital-and-virtual-media-performance-aesthetics/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/digital-and-virtual-media-performance-aesthetics/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:d999827e3429cbec1e3549ec",
+    "resolved_url": "https://anth.ubc.ca/research-area/digital-and-virtual-media-performance-aesthetics/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/digital-and-virtual-media-performance-aesthetics/page/3/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/digital-and-virtual-media-performance-aesthetics/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:7d81b22973c8011ef6fcb90c",
+    "resolved_url": "https://anth.ubc.ca/research-area/digital-and-virtual-media-performance-aesthetics/page/3/"
   },
   {
     "url": "https://anth.ubc.ca/research-area/expressive-culture-language-materiality/",
@@ -6818,6 +7062,28 @@
     "resolved_url": "https://anth.ubc.ca/research-area/expressive-culture-language-materiality/"
   },
   {
+    "url": "https://anth.ubc.ca/research-area/expressive-culture-language-materiality/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/expressive-culture-language-materiality/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:51669f34a47dfaf20b5504f6",
+    "resolved_url": "https://anth.ubc.ca/research-area/expressive-culture-language-materiality/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/expressive-culture-language-materiality/page/3/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/expressive-culture-language-materiality/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:e7d3b8bc85890cd50c9e839e",
+    "resolved_url": "https://anth.ubc.ca/research-area/expressive-culture-language-materiality/page/3/"
+  },
+  {
     "url": "https://anth.ubc.ca/research-area/geographic-region-africa-middle-east/",
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
@@ -6827,6 +7093,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-africa-middle-east/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-africa-middle-east/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-africa-middle-east/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:51770fee416e06f241f602de",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-africa-middle-east/page/2/"
   },
   {
     "url": "https://anth.ubc.ca/research-area/geographic-region-arctic-subarctic/",
@@ -6844,11 +7121,33 @@
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T20:36:11+00:00",
+    "source_modified_at": "2026-12-08T20:20:01+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-asia/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-asia/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-asia/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:901a776fb4eb9bf6633d5bae",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-asia/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-asia/page/3/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-asia/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:d5cdad7b26bd8cdd851eacb6",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-asia/page/3/"
   },
   {
     "url": "https://anth.ubc.ca/research-area/geographic-region-canada-northwest-coast/",
@@ -6862,15 +7161,48 @@
     "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-canada-northwest-coast/"
   },
   {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-canada-northwest-coast/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-canada-northwest-coast/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:c56fb96bebda1529df4863bc",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-canada-northwest-coast/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-canada-northwest-coast/page/5/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-canada-northwest-coast/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:705e4fb82ddf885b140cb10a",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-canada-northwest-coast/page/5/"
+  },
+  {
     "url": "https://anth.ubc.ca/research-area/geographic-region-europe/",
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-10-22T21:30:28+00:00",
+    "source_modified_at": "2026-12-09T18:52:23+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-europe/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-europe/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-europe/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:347bfef236bbae0028b6a02c",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-europe/page/2/"
   },
   {
     "url": "https://anth.ubc.ca/research-area/geographic-region-latin-america-caribbean/",
@@ -6884,6 +7216,17 @@
     "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-latin-america-caribbean/"
   },
   {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-latin-america-caribbean/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-latin-america-caribbean/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:cb432701a2d1374415eb4489",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-latin-america-caribbean/page/2/"
+  },
+  {
     "url": "https://anth.ubc.ca/research-area/geographic-region-north-america/",
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
@@ -6893,6 +7236,28 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-north-america/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-north-america/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-north-america/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:debf5e3ae35acc25f8a9a20a",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-north-america/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/geographic-region-north-america/page/3/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/geographic-region-north-america/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:7d320186237d5a241ce8bc4d",
+    "resolved_url": "https://anth.ubc.ca/research-area/geographic-region-north-america/page/3/"
   },
   {
     "url": "https://anth.ubc.ca/research-area/geographic-region-pacific/",
@@ -6917,26 +7282,92 @@
     "resolved_url": "https://anth.ubc.ca/research-area/history-law-communities/"
   },
   {
+    "url": "https://anth.ubc.ca/research-area/history-law-communities/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/history-law-communities/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:7ff46f276c5273c5ad952211",
+    "resolved_url": "https://anth.ubc.ca/research-area/history-law-communities/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/history-law-communities/page/3/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/history-law-communities/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:4e392cd3456fd0cc7eb03224",
+    "resolved_url": "https://anth.ubc.ca/research-area/history-law-communities/page/3/"
+  },
+  {
     "url": "https://anth.ubc.ca/research-area/identities-race-gender-and-sexuality-mobility/",
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T20:38:31+00:00",
+    "source_modified_at": "2026-12-09T18:52:23+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/identities-race-gender-and-sexuality-mobility/"
   },
   {
+    "url": "https://anth.ubc.ca/research-area/identities-race-gender-and-sexuality-mobility/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/identities-race-gender-and-sexuality-mobility/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:ede873a19dbb0ab753e5bd46",
+    "resolved_url": "https://anth.ubc.ca/research-area/identities-race-gender-and-sexuality-mobility/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/identities-race-gender-and-sexuality-mobility/page/3/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/identities-race-gender-and-sexuality-mobility/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:cc7aa169fa9917f613996de0",
+    "resolved_url": "https://anth.ubc.ca/research-area/identities-race-gender-and-sexuality-mobility/page/3/"
+  },
+  {
     "url": "https://anth.ubc.ca/research-area/indigenous-knowledge-environment-landscapes/",
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-10T17:43:40+00:00",
+    "source_modified_at": "2026-12-09T18:52:23+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/indigenous-knowledge-environment-landscapes/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/indigenous-knowledge-environment-landscapes/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/indigenous-knowledge-environment-landscapes/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:63bccdb6ca9902a1704ea50c",
+    "resolved_url": "https://anth.ubc.ca/research-area/indigenous-knowledge-environment-landscapes/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/indigenous-knowledge-environment-landscapes/page/5/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/indigenous-knowledge-environment-landscapes/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:48daa88001391f7ec9e9d19f",
+    "resolved_url": "https://anth.ubc.ca/research-area/indigenous-knowledge-environment-landscapes/page/5/"
   },
   {
     "url": "https://anth.ubc.ca/research-area/lifeways-deathways-ritual/",
@@ -6950,26 +7381,70 @@
     "resolved_url": "https://anth.ubc.ca/research-area/lifeways-deathways-ritual/"
   },
   {
+    "url": "https://anth.ubc.ca/research-area/lifeways-deathways-ritual/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/lifeways-deathways-ritual/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:1f1debcf24c456b4b4a4082a",
+    "resolved_url": "https://anth.ubc.ca/research-area/lifeways-deathways-ritual/page/2/"
+  },
+  {
     "url": "https://anth.ubc.ca/research-area/qualitative-and-or-quantitative-methods/",
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T20:36:11+00:00",
+    "source_modified_at": "2026-12-08T20:20:01+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/qualitative-and-or-quantitative-methods/"
   },
   {
+    "url": "https://anth.ubc.ca/research-area/qualitative-and-or-quantitative-methods/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/qualitative-and-or-quantitative-methods/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:c9631613ed3eddbdc1c5b2a8",
+    "resolved_url": "https://anth.ubc.ca/research-area/qualitative-and-or-quantitative-methods/page/2/"
+  },
+  {
     "url": "https://anth.ubc.ca/research-area/well-being-health-technology/",
     "discovered_by": [
       "https://anth.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T20:36:11+00:00",
+    "source_modified_at": "2026-12-08T20:20:01+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-area/well-being-health-technology/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/well-being-health-technology/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/well-being-health-technology/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:8351dae8c439c9c4645ed1cb",
+    "resolved_url": "https://anth.ubc.ca/research-area/well-being-health-technology/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-area/well-being-health-technology/page/3/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-area/well-being-health-technology/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:b25bfa687ac25dbffc0b94e9",
+    "resolved_url": "https://anth.ubc.ca/research-area/well-being-health-technology/page/3/"
   },
   {
     "url": "https://anth.ubc.ca/research-resources/",
@@ -6994,6 +7469,17 @@
     "resolved_url": "https://anth.ubc.ca/research-stream/anthropological-archaeology-and-biological-anthropology/"
   },
   {
+    "url": "https://anth.ubc.ca/research-stream/anthropological-archaeology-and-biological-anthropology/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-stream/anthropological-archaeology-and-biological-anthropology/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:0cb80efd038de2959aa6696f",
+    "resolved_url": "https://anth.ubc.ca/research-stream/anthropological-archaeology-and-biological-anthropology/page/2/"
+  },
+  {
     "url": "https://anth.ubc.ca/research-stream/anthropological-archaeology/",
     "discovered_by": [
       "https://anth.ubc.ca/research-stream-sitemap.xml"
@@ -7003,6 +7489,28 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-stream/anthropological-archaeology/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-stream/anthropological-archaeology/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-stream/anthropological-archaeology/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:ab12828879df9ffafe32cde3",
+    "resolved_url": "https://anth.ubc.ca/research-stream/anthropological-archaeology/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-stream/anthropological-archaeology/page/3/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-stream/anthropological-archaeology/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:ae3e8154d16ef3c6f3d289e0",
+    "resolved_url": "https://anth.ubc.ca/research-stream/anthropological-archaeology/page/3/"
   },
   {
     "url": "https://anth.ubc.ca/research-stream/linguistic-anthropology/",
@@ -7020,11 +7528,22 @@
     "discovered_by": [
       "https://anth.ubc.ca/research-stream-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T20:36:11+00:00",
+    "source_modified_at": "2026-12-08T20:20:01+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-stream/medical-anthropology/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-stream/medical-anthropology/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-stream/medical-anthropology/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:1989d5398c34508c7a9dbc66",
+    "resolved_url": "https://anth.ubc.ca/research-stream/medical-anthropology/page/2/"
   },
   {
     "url": "https://anth.ubc.ca/research-stream/museum-and-visual-anthropology/",
@@ -7042,17 +7561,40 @@
     "discovered_by": [
       "https://anth.ubc.ca/research-stream-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T20:38:31+00:00",
+    "source_modified_at": "2026-12-09T18:52:23+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://anth.ubc.ca/research-stream/socio-cultural-anthropology/"
   },
   {
+    "url": "https://anth.ubc.ca/research-stream/socio-cultural-anthropology/page/2/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-stream/socio-cultural-anthropology/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:232b1b7c13ec6c34f49e5429",
+    "resolved_url": "https://anth.ubc.ca/research-stream/socio-cultural-anthropology/page/2/"
+  },
+  {
+    "url": "https://anth.ubc.ca/research-stream/socio-cultural-anthropology/page/7/",
+    "discovered_by": [
+      "https://anth.ubc.ca/research-stream/socio-cultural-anthropology/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:e1bfeeaea6fff7337087c8bb",
+    "resolved_url": "https://anth.ubc.ca/research-stream/socio-cultural-anthropology/page/7/"
+  },
+  {
     "url": "https://anth.ubc.ca/research/",
     "discovered_by": [
       "https://anth.ubc.ca/post-sitemap.xml",
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/posts",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -7067,6 +7609,7 @@
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
       "https://anth.ubc.ca/news-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages",
       "https://anth.ubc.ca/wp-json/wp/v2/news"
     ],
@@ -7103,6 +7646,7 @@
     "url": "https://anth.ubc.ca/research/labs-museums/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-10-24T23:56:21Z",
@@ -7115,6 +7659,7 @@
     "url": "https://anth.ubc.ca/research/publications/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-03-24T23:03:16Z",
@@ -7127,6 +7672,7 @@
     "url": "https://anth.ubc.ca/research/research-initiatives/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-01-07T19:32:26Z",
@@ -7139,6 +7685,7 @@
     "url": "https://anth.ubc.ca/research/research-streams/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-12-14T05:11:33Z",
@@ -7210,6 +7757,7 @@
     "discovered_by": [
       "https://anth.ubc.ca/post-sitemap.xml",
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/posts",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -7223,6 +7771,7 @@
     "url": "https://anth.ubc.ca/undergraduate/advising/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-30T18:59:19Z",
@@ -7246,6 +7795,7 @@
     "url": "https://anth.ubc.ca/undergraduate/anthropology-programs/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-03-25T18:35:12Z",
@@ -7258,6 +7808,7 @@
     "url": "https://anth.ubc.ca/undergraduate/anthropology-programs/honours/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-09T20:32:00Z",
@@ -7270,9 +7821,10 @@
     "url": "https://anth.ubc.ca/undergraduate/anthropology-programs/major/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2022-06-06T17:20:25Z",
+    "source_modified_at": "2026-12-09T18:42:41Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:anth.ubc.ca:13989",
@@ -7282,9 +7834,10 @@
     "url": "https://anth.ubc.ca/undergraduate/anthropology-programs/minors/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2023-06-12T18:29:31Z",
+    "source_modified_at": "2026-12-09T18:43:00Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:anth.ubc.ca:13993",
@@ -7294,6 +7847,7 @@
     "url": "https://anth.ubc.ca/undergraduate/funding/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-02-23T06:55:27Z",
@@ -7306,6 +7860,7 @@
     "url": "https://anth.ubc.ca/undergraduate/opportunities/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-21T19:19:49Z",
@@ -7318,6 +7873,7 @@
     "url": "https://anth.ubc.ca/undergraduate/opportunities/experiential-learning/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-02-24T22:31:50Z",
@@ -7330,6 +7886,7 @@
     "url": "https://anth.ubc.ca/undergraduate/opportunities/research-participation/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-14T22:01:26Z",
@@ -7339,9 +7896,21 @@
     "resolved_url": "https://anth.ubc.ca/undergraduate/opportunities/research-participation/"
   },
   {
+    "url": "https://anth.ubc.ca/undergraduate/opportunities/student-association",
+    "discovered_by": [
+      "https://anth.ubc.ca/undergraduate/opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:anth.ubc.ca:14003",
+    "resolved_url": "https://anth.ubc.ca/undergraduate/student-association/"
+  },
+  {
     "url": "https://anth.ubc.ca/undergraduate/opportunities/undergraduate-teaching-assistant/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-14T21:46:22Z",
@@ -7365,6 +7934,7 @@
     "url": "https://anth.ubc.ca/undergraduate/student-association/",
     "discovered_by": [
       "https://anth.ubc.ca/page-sitemap.xml",
+      "https://anth.ubc.ca/",
       "https://anth.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-19T20:23:23Z",
@@ -7407,6 +7977,39 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:anth.ubc.ca:13987",
     "resolved_url": "https://anth.ubc.ca/undergraduate/anthropology-programs/"
+  },
+  {
+    "url": "https://anth.ubc.ca/why-ubc-anthro/",
+    "discovered_by": [
+      "https://anth.ubc.ca/news/graduate-studies-in-anthropology-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:anth.ubc.ca:ab19631562ffd23abaf1395c",
+    "resolved_url": "https://anth.ubc.ca/why-ubc-anthro/"
+  },
+  {
+    "url": "https://anth.ubc.ca/wp-content/uploads/sites/30/2018/06/2017-2018_12_4.pdf%22",
+    "discovered_by": [
+      "https://anth.ubc.ca/news-events/newsletter/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://anth.ubc.ca/wp-content/uploads/sites/30/2018/06/2017-2018_12_4.pdf%22",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://anth.ubc.ca/wp-content/uploads/sites/30/2018/06/Summary_2009-2011.pdf%E2%80%9D",
+    "discovered_by": [
+      "https://anth.ubc.ca/news-events/newsletter/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://anth.ubc.ca/wp-content/uploads/sites/30/2018/06/Summary_2009-2011.pdf%E2%80%9D",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cas-sca.journals.uvic.ca/index.php/anthropologica/article/view/2753",

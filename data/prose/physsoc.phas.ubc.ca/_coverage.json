@@ -2,6 +2,7 @@
   "source": "physsoc.phas.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 57,
   "articles": 46,
@@ -11,15 +12,16 @@
     "unavailable": 1,
     "failed": 0,
     "duplicate": 1,
-    "no_prose": 9
+    "no_prose": 9,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "Non-article author/taxonomy sitemap excluded: https://physsoc.phas.ubc.ca/wp-sitemap-taxonomies-category-1.xml",
     "Inventory: https://physsoc.phas.ubc.ca/sitemap.xml",
     "Inventory: https://physsoc.phas.ubc.ca/wp-sitemap.xml",
     "Inventory: https://physsoc.phas.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://physsoc.phas.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://physsoc.phas.ubc.ca/",
     "https://physsoc.phas.ubc.ca/wp-json/wp/v2/posts: 3 advertised records, 3 identified, 0 unexposed placeholders.",
     "https://physsoc.phas.ubc.ca/wp-json/wp/v2/pages: 34 advertised records, 34 identified, 0 unexposed placeholders.",
     "Inventory: https://physsoc.phas.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

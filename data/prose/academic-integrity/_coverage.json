@@ -2,28 +2,30 @@
   "source": "academic-integrity",
   "status": "complete_with_unavailable",
   "mode": "wordpress",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 86,
-  "articles": 51,
+  "inventory_urls": 76,
+  "articles": 50,
   "dispositions": {
-    "collected": 51,
-    "excluded": 21,
-    "unavailable": 1,
+    "collected": 50,
+    "excluded": 7,
+    "unavailable": 2,
     "failed": 0,
-    "duplicate": 13,
-    "no_prose": 0
+    "duplicate": 16,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "https://academicintegrity.ubc.ca/wp-json/wp/v2/posts: 17 advertised records, 17 identified, 0 unexposed placeholders.",
-    "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages: 50 advertised records, 50 identified, 0 unexposed placeholders.",
+    "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages: 38 advertised records, 38 identified, 0 unexposed placeholders.",
     "Inventory: https://academicintegrity.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://academicintegrity.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://academicintegrity.ubc.ca/wp-sitemap.xml",
     "Inventory: https://academicintegrity.ubc.ca/post-sitemap.xml",
     "Inventory: https://academicintegrity.ubc.ca/page-sitemap.xml",
-    "Inventory: https://academicintegrity.ubc.ca/category-sitemap.xml",
-    "Inventory: https://academicintegrity.ubc.ca/author-sitemap.xml"
+    "Inventory: https://academicintegrity.ubc.ca/author-sitemap.xml",
+    "Inventory: https://academicintegrity.ubc.ca/"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

@@ -1,17 +1,19 @@
 {
   "source": "www.icics.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 338,
-  "articles": 278,
+  "inventory_urls": 506,
+  "articles": 280,
   "dispositions": {
-    "collected": 278,
+    "collected": 280,
     "excluded": 58,
-    "unavailable": 0,
+    "unavailable": 20,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 1
+    "duplicate": 3,
+    "no_prose": 145,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,8 +22,9 @@
     "Inventory: https://www.icics.ubc.ca/wp-sitemap.xml",
     "Inventory: https://icics.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://icics.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://icics.ubc.ca/",
     "https://www.icics.ubc.ca/wp-json/wp/v2/posts: 349 advertised records, 349 identified, 0 unexposed placeholders.",
-    "https://www.icics.ubc.ca/wp-json/wp/v2/pages: 59 advertised records, 59 identified, 0 unexposed placeholders.",
+    "https://www.icics.ubc.ca/wp-json/wp/v2/pages: 60 advertised records, 60 identified, 0 unexposed placeholders.",
     "Inventory: https://www.icics.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://www.icics.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://www.icics.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=3&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

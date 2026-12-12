@@ -12,7 +12,7 @@ A Bachelor’s degree in dental hygiene positions UBC graduates at the forefront
 
 > **UBC Dental Hygiene Graduates: Where Are They Now?**
 > 
-> To address a scarcity of studies on Canadian baccalaureate dental hygienists, researchers in the Faculty of Dentistry undertook a graduate outcomes study of those who earned a UBC Bachelor of Dental Science in Dental Hygiene \(BDSc\) degree\. Learn more about the study Review the [research poster](https://www.dentistry.ubc.ca/files/2017/10/Graduate-Outcomes-of-Dental-Hygiene-Baccalaureate-Education_Sept-26-2017.pdf) to learn more about the study\.
+> To address a scarcity of studies on Canadian baccalaureate dental hygienists, researchers in the Faculty of Dentistry undertook a graduate outcomes study of those who earned a UBC Bachelor of Dental Science in Dental Hygiene \(BDSc\) degree\. Review the [research poster](https://tst-dentistry.sites.olt.ubc.ca/files/2026/12/Career-Outcomes-of-UBC-DH-Baccalaureate_R-Education-2018.pdf) and [read the report](https://tst-dentistry.sites.olt.ubc.ca/files/2026/12/Career-outcomes-of-UBC-DH-baccalaureate-education-JDE-2018.pdf) to learn more about the study\.
 
 ## Why UBC?
 

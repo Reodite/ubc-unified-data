@@ -1,0 +1,1 @@
+Dr\. Kristin Campbell, CEPL leader, received the 2020 Faculty of Medicine Distinguished Achievement Award for Overall Excellence – Mid\-Career\. This award is to recognize individuals in the Faculty of Medicine who had an outstanding performance during the past year\. Congratulations Dr\. Campbell\!

@@ -1,0 +1,1 @@
+Padwal R, Hackam D, Khan N, Tobe S\. **Primary prevention of CVD: Modification of diet in people with hypertension**\. *BMJ Clin Evid*\. 2016 Jan 5; 2016\. pii: 0214\. PMID: 26732118\.

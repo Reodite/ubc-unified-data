@@ -1,0 +1,1 @@
+This award has been made available through an endowment from Dr\. Mik Kersten for students who have demonstrated leadership, community engagement or volunteerism\.

@@ -1,24 +1,27 @@
 {
   "source": "isc.ubc.ca",
-  "status": "complete_with_unavailable",
+  "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 65,
-  "articles": 36,
+  "inventory_urls": 66,
+  "articles": 37,
   "dispositions": {
-    "collected": 36,
-    "excluded": 0,
-    "unavailable": 14,
+    "collected": 37,
+    "excluded": 14,
+    "unavailable": 0,
     "failed": 0,
     "duplicate": 15,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://isc.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://isc.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://isc.ubc.ca/wp-sitemap.xml",
     "Inventory: https://isc.ubc.ca/sitemap.xml",
+    "Inventory: https://isc.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://isc.ubc.ca/wp-json/wp/v2/types",
-    "https://isc.ubc.ca/jsonapi/node/ubc_page: 2 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
+    "https://isc.ubc.ca/jsonapi/node/ubc_page: 3 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://isc.ubc.ca/jsonapi/node/ubc_landing_page: 14 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "Inventory: https://isc.ubc.ca/jsonapi/node/ubc_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
     "Inventory: https://isc.ubc.ca/jsonapi/node/ubc_landing_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_landing_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus"

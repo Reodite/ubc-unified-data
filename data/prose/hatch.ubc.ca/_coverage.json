@@ -2,16 +2,18 @@
   "source": "hatch.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 22,
-  "articles": 16,
+  "inventory_urls": 24,
+  "articles": 17,
   "dispositions": {
-    "collected": 16,
+    "collected": 17,
     "excluded": 6,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 1,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,8 +22,9 @@
     "Inventory: https://hatch.ubc.ca/post-sitemap.xml",
     "Inventory: https://hatch.ubc.ca/page-sitemap.xml",
     "Inventory: https://hatch.ubc.ca/author-sitemap.xml",
+    "Inventory: https://hatch.ubc.ca/",
     "https://hatch.ubc.ca/wp-json/wp/v2/posts: 5 advertised records, 5 identified, 0 unexposed placeholders.",
-    "https://hatch.ubc.ca/wp-json/wp/v2/pages: 15 advertised records, 15 identified, 0 unexposed placeholders.",
+    "https://hatch.ubc.ca/wp-json/wp/v2/pages: 16 advertised records, 16 identified, 0 unexposed placeholders.",
     "Inventory: https://hatch.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://hatch.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Optional discovery endpoint unavailable: HTTP 404: https://hatch.ubc.ca/jsonapi"

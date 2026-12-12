@@ -1,17 +1,19 @@
 {
   "source": "mmru.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 260,
-  "articles": 252,
+  "inventory_urls": 281,
+  "articles": 254,
   "dispositions": {
-    "collected": 252,
-    "excluded": 6,
-    "unavailable": 0,
+    "collected": 254,
+    "excluded": 8,
+    "unavailable": 3,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 2
+    "duplicate": 9,
+    "no_prose": 7,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -21,6 +23,7 @@
     "Inventory: https://mmru.ubc.ca/wp-sitemap-posts-page-1.xml",
     "Inventory: https://mmru.ubc.ca/wp-sitemap-posts-galleries-1.xml",
     "Inventory: https://mmru.ubc.ca/wp-sitemap-posts-team-1.xml",
+    "Inventory: https://mmru.ubc.ca/",
     "https://mmru.ubc.ca/wp-json/wp/v2/posts: 121 advertised records, 121 identified, 0 unexposed placeholders.",
     "https://mmru.ubc.ca/wp-json/wp/v2/pages: 136 advertised records, 136 identified, 0 unexposed placeholders.",
     "Inventory: https://mmru.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

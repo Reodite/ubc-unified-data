@@ -1,17 +1,19 @@
 {
   "source": "systemsbeingslab.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 11,
+  "inventory_urls": 12,
   "articles": 9,
   "dispositions": {
     "collected": 9,
     "excluded": 2,
-    "unavailable": 0,
+    "unavailable": 1,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://systemsbeingslab.ubc.ca/post-sitemap.xml",
     "Inventory: https://systemsbeingslab.ubc.ca/page-sitemap.xml",
     "Inventory: https://systemsbeingslab.ubc.ca/author-sitemap.xml",
+    "Inventory: https://systemsbeingslab.ubc.ca/",
     "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/posts: 2 advertised records, 2 identified, 0 unexposed placeholders.",
     "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/pages: 8 advertised records, 8 identified, 0 unexposed placeholders.",
     "Inventory: https://systemsbeingslab.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

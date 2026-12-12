@@ -1,0 +1,1 @@
+Liu J, Buckley H, Ho K, Hubinette M, Abdalkhani A, Holmes C, Nathoo N\. [A proposed learning environment framework for virtual care](https://www.erudit.org/en/journals/cmej/1900-v1-n1-cmej06697/1085445ar/abstract/)\. Canadian Medical Education Journal/Revue canadienne de l’éducation médicale\. 2021;12\(6\):28\-34\.

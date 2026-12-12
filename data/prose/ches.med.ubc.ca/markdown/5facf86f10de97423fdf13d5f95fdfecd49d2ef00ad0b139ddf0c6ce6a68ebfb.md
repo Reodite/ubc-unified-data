@@ -1,0 +1,1 @@
+Eva KW, Anderson MB\. [Lessons](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2923.2011.03990.x) [learned through innovation in medical education](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2923.2011.03990.x)\. Medical Education\. 2011 May;45\(5\):434\-435\.

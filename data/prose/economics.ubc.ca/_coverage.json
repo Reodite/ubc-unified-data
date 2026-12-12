@@ -2,21 +2,23 @@
   "source": "economics.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 738,
-  "articles": 472,
+  "inventory_urls": 1018,
+  "articles": 628,
   "dispositions": {
-    "collected": 472,
-    "excluded": 115,
-    "unavailable": 23,
+    "collected": 628,
+    "excluded": 338,
+    "unavailable": 6,
     "failed": 0,
-    "duplicate": 79,
-    "no_prose": 49
+    "duplicate": 36,
+    "no_prose": 10,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
+    "Sitemap endpoint unavailable: https://economics.ubc.ca/wp-sitemap.xml: Error: Expected an XML sitemap at https://economics.ubc.ca/wp-sitemap.xml",
     "Inventory: https://economics.ubc.ca/sitemap.xml",
-    "Inventory: https://economics.ubc.ca/wp-sitemap.xml",
     "Inventory: https://economics.ubc.ca/post-sitemap.xml",
     "Inventory: https://economics.ubc.ca/page-sitemap.xml",
     "Inventory: https://economics.ubc.ca/redirect_rule-sitemap.xml",
@@ -26,9 +28,10 @@
     "Inventory: https://economics.ubc.ca/staff-group-sitemap.xml",
     "Inventory: https://economics.ubc.ca/entrance-cohort-sitemap.xml",
     "Inventory: https://economics.ubc.ca/author-sitemap.xml",
+    "Inventory: https://economics.ubc.ca/",
     "https://economics.ubc.ca/wp-json/wp/v2/posts: 83 advertised records, 83 identified, 0 unexposed placeholders.",
     "https://economics.ubc.ca/wp-json/wp/v2/pages: 82 advertised records, 82 identified, 0 unexposed placeholders.",
-    "https://economics.ubc.ca/wp-json/wp/v2/news: 422 advertised records, 421 identified, 1 unexposed placeholders.",
+    "https://economics.ubc.ca/wp-json/wp/v2/news: 423 advertised records, 422 identified, 1 unexposed placeholders.",
     "Inventory: https://economics.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://economics.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://economics.ubc.ca/wp-json/wp/v2/news?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
@@ -36,12 +39,15 @@
     "Inventory: https://economics.ubc.ca/wp-json/wp/v2/news?per_page=100&page=3&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://economics.ubc.ca/wp-json/wp/v2/news?per_page=100&page=4&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://economics.ubc.ca/wp-json/wp/v2/news?per_page=100&page=5&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
-    "Optional discovery endpoint unavailable: HTTP 404: https://economics.ubc.ca/jsonapi"
+    "Optional discovery endpoint unavailable: Expected JSON: https://economics.ubc.ca/jsonapi"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
     "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
     "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "complete_with_failures": "The declared inventory was exhausted and some URLs failed conversion; each failed URL carries its reason in the inventory.",
+    "bounded": "The per-source page and time budget ended before the declared inventory was exhausted; deferred URLs stay listed with their reason for a later run.",
+    "retained": "Inventory rows kept from the earlier run for URLs this run did not fetch; each carries that note in its discovery provenance.",
     "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
   }
 }

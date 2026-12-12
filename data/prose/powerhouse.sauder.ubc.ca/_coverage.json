@@ -2,20 +2,24 @@
   "source": "powerhouse.sauder.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 28,
-  "articles": 7,
+  "articles": 10,
   "dispositions": {
-    "collected": 7,
+    "collected": 10,
     "excluded": 1,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 20
+    "no_prose": 17,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
+    "Sitemap endpoint unavailable: https://powerhouse.sauder.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://powerhouse.sauder.ubc.ca/wp-sitemap.xml",
     "Inventory: https://powerhouse.sauder.ubc.ca/sitemap.xml",
+    "Inventory: https://powerhouse.sauder.ubc.ca/",
     "https://powerhouse.sauder.ubc.ca/wp-json/wp/v2/posts: 0 advertised records, 0 identified, 0 unexposed placeholders.",
     "https://powerhouse.sauder.ubc.ca/wp-json/wp/v2/pages: 4 advertised records, 4 identified, 0 unexposed placeholders.",
     "https://powerhouse.sauder.ubc.ca/wp-json/wp/v2/article: 21 advertised records, 21 identified, 0 unexposed placeholders.",

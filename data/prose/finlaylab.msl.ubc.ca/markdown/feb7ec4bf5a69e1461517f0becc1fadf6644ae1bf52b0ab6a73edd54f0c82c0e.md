@@ -1,0 +1,5 @@
+[Image](https://msl-finlaylab.sites.olt.ubc.ca/files/2021/04/Katherine.jpg)Kate is a PhD student who started in the lab in the Fall of 2020\. She is originally from Austin, Texas, and she completed her BSc in molecular Biology with Honours at Saint Louis University\. During her undergraduate studies, Kate worked in Dr\. Lynda Morrison’s lab at the university Medical School, where she studied Herpes Simplex Virus\. She also completed a summer research internship at the Mayo Clinic\. As a new member of the Finlay lab, Kate is interested in studying the role of the gut microbiota in early\-life immune development\.
+
+**Interesting facts:** If she is not in the lab, Kate is probably working on perfecting her chocolate chip cookie recipe\. She also enjoys cooking, running, and yoga\.
+
+Contact info: [katherine\.donald@msl\.ubc\.ca](mailto:katherine.donald@msl.ubc.ca)

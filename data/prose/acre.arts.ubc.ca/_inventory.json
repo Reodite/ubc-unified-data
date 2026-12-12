@@ -1,0 +1,959 @@
+[
+  {
+    "url": "https://acre.arts.ubc.ca/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2026-05-14T20:43:27+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:13932",
+    "resolved_url": "https://acre.arts.ubc.ca/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/about/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-04-16T00:34:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14640",
+    "resolved_url": "https://acre.arts.ubc.ca/about/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/about/community-partners/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2025-10-06T19:03:57+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15285",
+    "resolved_url": "https://acre.arts.ubc.ca/about/community-partners/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/about/contact",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14049",
+    "resolved_url": "https://acre.arts.ubc.ca/about/contact-us/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/about/contact-us/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-08-13T20:21:03+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:acre.arts.ubc.ca:14049",
+    "resolved_url": "https://acre.arts.ubc.ca/about/contact-us/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/about/donate/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2025-10-20T19:24:52+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14047",
+    "resolved_url": "https://acre.arts.ubc.ca/about/donate/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/about/past-staff/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2025-11-25T20:55:17+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15641",
+    "resolved_url": "https://acre.arts.ubc.ca/about/past-staff/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/alumni/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:39+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://acre.arts.ubc.ca/about/alumni/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/author/chuangca/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2021-01-29T00:15:47+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/author/jyue03/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-06T21:25:57+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/author/ritwik85/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2024-07-18T21:24:17+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/awards/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:05+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://acre.arts.ubc.ca/about/awards/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/community/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:21+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://acre.arts.ubc.ca/undergraduate/opportunities/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/courses/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2021-08-12T20:29:04+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 500: https://acre.arts.ubc.ca/courses/; browser escalation failed with Rendered HTTP 500: https://acre.arts.ubc.ca/courses/",
+    "article_id": null,
+    "http_status": 500
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/events",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2023-05-18T23:47:42+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/events/event",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2020-05-07T20:26:06+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/graduate-program/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:43:17+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://acre.arts.ubc.ca/graduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news-events",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-04-16T00:29:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14644",
+    "resolved_url": "https://acre.arts.ubc.ca/news-events"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news-events/newsletter/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-09-24T20:23:12+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14035",
+    "resolved_url": "https://acre.arts.ubc.ca/news-events/newsletter/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-10-19T20:34:35+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/news/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/acre-graduate-fellows-program-call-for-applications/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-10-19T20:34:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15963",
+    "resolved_url": "https://acre.arts.ubc.ca/news/acre-graduate-fellows-program-call-for-applications/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/building-belonging/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-09-08T17:29:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15995",
+    "resolved_url": "https://acre.arts.ubc.ca/news/building-belonging/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/building-knowledge-with-the-faculty-initiatives-fund/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-10T18:18:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15466",
+    "resolved_url": "https://acre.arts.ubc.ca/news/building-knowledge-with-the-faculty-initiatives-fund/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/cooking-up-community/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-22T20:06:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15809",
+    "resolved_url": "https://acre.arts.ubc.ca/news/cooking-up-community/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/cultivating-community/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-27T22:25:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15867",
+    "resolved_url": "https://acre.arts.ubc.ca/news/cultivating-community/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/cultivating-community/attachment/cat-at-the-mov-garden/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news/cultivating-community/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://acre.cms.arts.ubc.ca/wp-content/uploads/sites/69/2026/04/Cat-at-the-MoV-Garden.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/cultivating-community/attachment/dsc_0232-768x511-2/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news/cultivating-community/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://acre.cms.arts.ubc.ca/wp-content/uploads/sites/69/2026/04/DSC_0232-768x511-2-e1776896209671.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/cultivating-community/attachment/workshop_pic3-768x768/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news/cultivating-community/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://acre.cms.arts.ubc.ca/wp-content/uploads/sites/69/2026/04/workshop_pic3-768x768-1.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/debuting-ubc-acres-browning-asian-canada-series-with-shades-of-brown/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-22T19:58:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15484",
+    "resolved_url": "https://acre.arts.ubc.ca/news/debuting-ubc-acres-browning-asian-canada-series-with-shades-of-brown/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/faculty-supported-by-the-faculty-initiatives-fund-2025/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-09T20:53:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15716",
+    "resolved_url": "https://acre.arts.ubc.ca/news/faculty-supported-by-the-faculty-initiatives-fund-2025/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/going-places-with-asian-canadian-research/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-07-18T17:55:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15373",
+    "resolved_url": "https://acre.arts.ubc.ca/news/going-places-with-asian-canadian-research/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/heated-rivalry-through-an-asian-canadian-studies-lens/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-06-24T23:13:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15917",
+    "resolved_url": "https://acre.arts.ubc.ca/news/heated-rivalry-through-an-asian-canadian-studies-lens/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/january-teaching-conversation/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-03-16T18:45:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15688",
+    "resolved_url": "https://acre.arts.ubc.ca/news/january-teaching-conversation/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/lawhore-vagistan-dazzles-in-lessons-in-drag/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-03-30T17:58:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15726",
+    "resolved_url": "https://acre.arts.ubc.ca/news/lawhore-vagistan-dazzles-in-lessons-in-drag/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/news/statement-of-support-and-solidarity-lapu-lapu-day-block-party/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/news-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-05-05T19:09:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15392",
+    "resolved_url": "https://acre.arts.ubc.ca/news/statement-of-support-and-solidarity-lapu-lapu-day-block-party/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/opportunities/sample-job-posting-delete-before-launch/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-12-11T17:46:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14919",
+    "resolved_url": "https://acre.arts.ubc.ca/opportunities/sample-job-posting-delete-before-launch/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/alexandra-liaw/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-06-01T22:28:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15931",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/alexandra-liaw/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/cat-hung/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-01T18:48:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15654",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/cat-hung/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/deborah-du/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-01T19:28:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15645",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/deborah-du/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/devon-meadows/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-09-24T20:31:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:16034",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/devon-meadows/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/gabby-abando/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-06-01T22:28:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15934",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/gabby-abando/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/june-chow/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-01T18:48:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15666",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/june-chow/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/melissa-lee/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-09-24T20:30:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:16041",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/melissa-lee/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/nathan-ko/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-12-01T19:27:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15650",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/nathan-ko/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/olivia-lim/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-06-01T22:27:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15937",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/olivia-lim/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/rayna-friar/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-09-24T20:30:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:16039",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/rayna-friar/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/rhea-mann/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-09-24T20:31:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:16037",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/rhea-mann/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/past-staff/szu-shen/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-08-20T16:14:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:16014",
+    "resolved_url": "https://acre.arts.ubc.ca/past-staff/szu-shen/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/people/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-20T19:41:59+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/people/faculty/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:42:38+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-04-16T00:22:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14642",
+    "resolved_url": "https://acre.arts.ubc.ca/research"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/archives-heritage/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-02T20:00:12+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/archives-heritage/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/experiential-learning/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-19T21:50:56+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/experiential-learning/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/gender-sexuality/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-19T22:55:51+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/gender-sexuality/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/global-international-history/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-08T18:04:10+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/global-international-history/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/health-wellbeing/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-19T22:44:43+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/health-wellbeing/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/language-literatures/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-02T19:53:05+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/language-literatures/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/locality-community/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-08T18:01:39+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/locality-community/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/migration-diaspora-transnational/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-19T22:55:51+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/migration-diaspora-transnational/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/post-anti-decolonial-studies/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-19T22:55:31+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/post-anti-decolonial-studies/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-area/race-ethnicity-nationalism/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-19T22:55:51+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/research-area/race-ethnicity-nationalism/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research-resources/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:55+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:acre.arts.ubc.ca:14642",
+    "resolved_url": "https://acre.arts.ubc.ca/research/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research/community-partners/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/research/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:acre.arts.ubc.ca:15285",
+    "resolved_url": "https://acre.arts.ubc.ca/about/community-partners/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research/engagement-initiatives/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-08-12T22:19:07+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14031",
+    "resolved_url": "https://acre.arts.ubc.ca/research/engagement-initiatives/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research/engagement-initiatives/acre-graduate-fellows-program/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-05T18:23:13+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15223",
+    "resolved_url": "https://acre.arts.ubc.ca/research/engagement-initiatives/acre-graduate-fellows-program/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research/engagement-initiatives/faculty-initiatives-fund/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-10-06T21:32:32+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15221",
+    "resolved_url": "https://acre.cms.arts.ubc.ca/research/engagement-initiatives/faculty-initiatives-fund/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research/research-clusters/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2025-07-07T20:09:02+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:14027",
+    "resolved_url": "https://acre.arts.ubc.ca/research/research-clusters/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research/research-clusters/browning-asian-canada/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2025-10-27T23:14:18+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15042",
+    "resolved_url": "https://acre.arts.ubc.ca/research/research-clusters/browning-asian-canada/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/research/research-clusters/cache/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/page-sitemap.xml",
+      "https://acre.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-10-08T20:59:21+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:15041",
+    "resolved_url": "https://acre.arts.ubc.ca/research/research-clusters/cache/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/staff-group/core-staff/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/staff-group-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-08T18:08:40+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/staff-group/core-staff/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/staff-group/student-staff/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/staff-group-sitemap.xml"
+    ],
+    "source_modified_at": "2026-11-05T21:12:04+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://acre.arts.ubc.ca/staff-group/student-staff/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/uncategorized/monthly-reading-circle-series-2/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/post-sitemap.xml",
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-09-16T16:13:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:acre.arts.ubc.ca:16028",
+    "resolved_url": "https://acre.arts.ubc.ca/uncategorized/monthly-reading-circle-series-2/"
+  },
+  {
+    "url": "https://acre.arts.ubc.ca/undergraduate-program/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:44:02+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://acre.arts.ubc.ca/undergraduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://beyond.ubc.ca/henry-yu-white-elephant/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-10T18:19:32Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/news/meet-the-cen-a-conversation-with-acre/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2024-04-16T21:42:26Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://give.ubc.ca/impact-stories/acre/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-10T18:19:04Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://instrcc.ubc.ca/retrospective-on-a-seat-at-the-table/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2024-03-21T00:48:51Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://news.ubc.ca/2026/02/how-heated-rivalry-imagines-canada/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-10T19:08:39Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-12-11T17:47:31Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://vancouver.citynews.ca/2021/06/10/ubc-anti-asian-racism-forum/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-10T18:20:27Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/news/6-career-and-life-tips-from-arts-alumni-for-working-in-non-profit/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2024-04-16T21:43:04Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/news/fish-tales-how-storytelling-is-engaging-a-community-and-boosting-a-historic-site/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-10T18:19:57Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/news/reclaiming-history-a-new-asian-indigenous-exhibit-explores-the-right-to-truth-telling/",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-10T18:18:27Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://xtramagazine.com/culture/heated-rivalry-lecture-series-ucb-282899",
+    "discovered_by": [
+      "https://acre.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-06-23T23:49:42Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  }
+]

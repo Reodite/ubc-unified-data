@@ -2,6 +2,7 @@
   "source": "sbsp.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 1,
   "articles": 0,
@@ -11,7 +12,8 @@
     "unavailable": 1,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,7 +21,8 @@
     "Sitemap endpoint unavailable: https://sbsp.ubc.ca/wp-sitemap.xml: ProseFetchError: Disallowed by robots.txt: https://sbsp.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
     "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://sbsp.ubc.ca/wp-json/wp/v2/types",
-    "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://sbsp.ubc.ca/jsonapi"
+    "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://sbsp.ubc.ca/jsonapi",
+    "Host tier keeps this source out of the combined crawl: HTTP 200 without server-rendered text; rendered fetch failed: Not a public UBC content endpoint: https://authentication.ubc.ca/idp/profile/SAML2/Redirect/SSO?execution=e1s1"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

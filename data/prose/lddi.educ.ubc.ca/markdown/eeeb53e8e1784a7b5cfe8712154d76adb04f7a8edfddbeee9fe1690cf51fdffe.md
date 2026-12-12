@@ -1,0 +1,4 @@
+[Image](https://ets-educ.sites.olt.ubc.ca/files/2022/01/2021-Workshops-Twitter-5.png)  
+Join ETS learning designer Helen DeWaard as she welcomes Stephanie Savage, Scholarly Communications and Copyright Services Librarian at UBC Library, for a session on the basics of copyright for teaching and sharing\. This session will primarily cover the perspective of instructors as users of copyrighted works in their teaching activities and will include information on user rights, creative commons licenses, online teaching, and considerations for sharing materials outside of the UBC classroom environment\. A presentation will be followed with ample time for questions\.
+
+**Facilitators:** Helen DeWaard \+ Stephanie Savage \+ Hazel Chongoti

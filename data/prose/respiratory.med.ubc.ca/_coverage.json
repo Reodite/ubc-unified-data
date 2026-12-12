@@ -2,16 +2,18 @@
   "source": "respiratory.med.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 117,
+  "inventory_urls": 118,
   "articles": 110,
   "dispositions": {
     "collected": 110,
     "excluded": 6,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 1
+    "duplicate": 1,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://respiratory.med.ubc.ca/post-sitemap.xml",
     "Inventory: https://respiratory.med.ubc.ca/page-sitemap.xml",
     "Inventory: https://respiratory.med.ubc.ca/author-sitemap.xml",
+    "Inventory: https://respiratory.med.ubc.ca/",
     "https://respiratory.med.ubc.ca/wp-json/wp/v2/posts: 87 advertised records, 87 identified, 0 unexposed placeholders.",
     "https://respiratory.med.ubc.ca/wp-json/wp/v2/pages: 27 advertised records, 27 identified, 0 unexposed placeholders.",
     "Inventory: https://respiratory.med.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

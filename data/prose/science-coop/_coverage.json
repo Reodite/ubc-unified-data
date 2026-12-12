@@ -2,22 +2,24 @@
   "source": "science-coop",
   "status": "complete_with_unavailable",
   "mode": "drupal",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 297,
-  "articles": 145,
+  "inventory_urls": 304,
+  "articles": 194,
   "dispositions": {
-    "collected": 145,
-    "excluded": 112,
+    "collected": 194,
+    "excluded": 67,
     "unavailable": 1,
     "failed": 0,
-    "duplicate": 39,
-    "no_prose": 0
+    "duplicate": 42,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page: 89 accessible records across 2 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
+    "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page: 91 accessible records across 2 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://sciencecoop.ubc.ca/jsonapi/node/ubc_landing_page: 10 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
-    "https://sciencecoop.ubc.ca/jsonapi/node/ubc_blog: 90 accessible records across 2 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
+    "https://sciencecoop.ubc.ca/jsonapi/node/ubc_blog: 92 accessible records across 2 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://sciencecoop.ubc.ca/jsonapi/node/ubc_announcement: 0 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "Inventory: https://sciencecoop.ubc.ca/jsonapi/node/ubc_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
     "Inventory: https://sciencecoop.ubc.ca/jsonapi/node/ubc_page?page%5Boffset%5D=50&page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
@@ -25,7 +27,8 @@
     "Inventory: https://sciencecoop.ubc.ca/jsonapi/node/ubc_blog?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_blog%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
     "Inventory: https://sciencecoop.ubc.ca/jsonapi/node/ubc_blog?page%5Boffset%5D=50&page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_blog%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
     "Inventory: https://sciencecoop.ubc.ca/jsonapi/node/ubc_announcement?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_announcement%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
-    "Inventory: https://sciencecoop.ubc.ca/sitemap.xml"
+    "Inventory: https://sciencecoop.ubc.ca/sitemap.xml",
+    "Inventory: https://sciencecoop.ubc.ca/"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

@@ -1,22 +1,25 @@
 {
   "source": "precisiontransplantation.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 201,
-  "articles": 196,
+  "inventory_urls": 301,
+  "articles": 278,
   "dispositions": {
-    "collected": 196,
-    "excluded": 2,
-    "unavailable": 0,
+    "collected": 278,
+    "excluded": 5,
+    "unavailable": 3,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 3
+    "duplicate": 12,
+    "no_prose": 3,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://precisiontransplantation.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://precisiontransplantation.ubc.ca/wp-sitemap.xml",
     "Inventory: https://precisiontransplantation.ubc.ca/sitemap.xml",
+    "Inventory: https://precisiontransplantation.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://precisiontransplantation.ubc.ca/wp-json/wp/v2/types",
     "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_page: 11 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_landing_page: 7 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

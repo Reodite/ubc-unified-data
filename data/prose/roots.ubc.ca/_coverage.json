@@ -2,8 +2,9 @@
   "source": "roots.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 56,
+  "inventory_urls": 69,
   "articles": 28,
   "dispositions": {
     "collected": 28,
@@ -11,13 +12,15 @@
     "unavailable": 20,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 8
+    "no_prose": 21,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://roots.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://roots.ubc.ca/wp-sitemap.xml",
     "Sitemap endpoint unavailable: https://roots.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://roots.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
+    "Inventory: https://roots.ubc.ca/",
     "Optional discovery endpoint unavailable: https://roots.ubc.ca/wp-json/wp/v2/elementor_library: ProseFetchError: HTTP 401: https://roots.ubc.ca/wp-json/wp/v2/elementor_library?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt [https://roots.ubc.ca/wp-json/wp/v2/elementor_library?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt]",
     "https://roots.ubc.ca/wp-json/wp/v2/posts: 15 advertised records, 15 identified, 0 unexposed placeholders.",
     "https://roots.ubc.ca/wp-json/wp/v2/pages: 14 advertised records, 14 identified, 0 unexposed placeholders.",

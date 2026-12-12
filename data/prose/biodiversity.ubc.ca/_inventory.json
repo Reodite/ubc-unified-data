@@ -3,6 +3,7 @@
     "url": "https://biodiversity.ubc.ca/",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-09-17T11:13:06-07:00",
@@ -26,6 +27,7 @@
     "url": "https://biodiversity.ubc.ca/about-us",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-12-19T18:52:04+00:00",
@@ -38,6 +40,7 @@
     "url": "https://biodiversity.ubc.ca/about-us/about-us/ceiling-signatures",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-11-30T00:22:48+00:00",
@@ -50,6 +53,7 @@
     "url": "https://biodiversity.ubc.ca/about-us/greenroof-courtyard",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-05-07T23:01:19+00:00",
@@ -62,6 +66,7 @@
     "url": "https://biodiversity.ubc.ca/about-us/partners-and-outreach",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-10-20T17:53:58+00:00",
@@ -105,9 +110,21 @@
     "resolved_url": "https://biodiversity.ubc.ca/brite-internship-student-report"
   },
   {
+    "url": "https://biodiversity.ubc.ca/cluster-hire",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/announcement/oct-19-2020-ubc-biodiversity-solutions-cluster-hiring-initiative"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://biodiversity.ubc.ca/cluster-hire",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://biodiversity.ubc.ca/contact-us",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-12-19T19:26:40+00:00",
@@ -253,16 +270,6 @@
       "https://biodiversity.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-02-04T09:41:31-08:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null
-  },
-  {
-    "url": "https://biodiversity.ubc.ca/events/bc-biodiversity-conference",
-    "discovered_by": [
-      "https://biodiversity.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-08-19T13:08:01-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -3896,7 +3903,7 @@
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T08:19:03-07:00",
+    "source_modified_at": "2026-12-07T07:52:00-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -4926,7 +4933,7 @@
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-08-20T10:14:03-07:00",
+    "source_modified_at": "2026-12-07T13:55:49-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -7272,6 +7279,16 @@
     "article_id": null
   },
   {
+    "url": "https://biodiversity.ubc.ca/events/gaynor-poster-session",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-07T11:13:22-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
     "url": "https://biodiversity.ubc.ca/events/genome-bc-thriving-ecosystems-meeting",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml"
@@ -8137,7 +8154,17 @@
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-09T11:34:20-07:00",
+    "source_modified_at": "2026-12-10T07:27:27-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/events/poster-session-conference-0",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-10T07:27:41-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8429,16 +8456,6 @@
       "https://biodiversity.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-04-10T11:33:07-07:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null
-  },
-  {
-    "url": "https://biodiversity.ubc.ca/events/vanfly-symposium-kevin-wei",
-    "discovered_by": [
-      "https://biodiversity.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-11-04T09:57:52-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8778,9 +8795,108 @@
     "resolved_url": "https://biodiversity.ubc.ca/ibios-job-talks"
   },
   {
+    "url": "https://biodiversity.ubc.ca/lab-manager-resources",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:c9e06057-77a0-479c-a1dd-0a7b09c8e4d1",
+    "resolved_url": "https://biodiversity.ubc.ca/resources/mblab-molecular-biology-lab"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/media/162",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://biodiversity.ubc.ca/media/162",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/media/163",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://biodiversity.ubc.ca/media/163",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/media/164",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://biodiversity.ubc.ca/media/164",
+    "article_id": null
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/media/file/brc-5018-av-system-guide",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/resources/booking-rooms-brc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://biodiversity.ubc.ca/media/file/brc-5018-av-system-guide",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/media/file/brcmproomguidelines",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/resources/multipurpose-room-bookings"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://biodiversity.ubc.ca/media/file/brcmproomguidelines",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/media/file/evacuation-maps-2025",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://biodiversity.ubc.ca/media/file/evacuation-maps-2025",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/media/file/floor-plan-2025",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://biodiversity.ubc.ca/media/file/floor-plan-2025",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/media/file/shipping-and-receiving-brc",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://biodiversity.ubc.ca/media/file/shipping-and-receiving-brc",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://biodiversity.ubc.ca/news",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-12-19T19:17:00+00:00",
@@ -9908,11 +10024,89 @@
     "url": "https://biodiversity.ubc.ca/news/members-news",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2017-09-13T19:39:39+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:biodiversity.ubc.ca:1e51b2bb-61df-4c75-be16-869791acd728",
+    "resolved_url": "https://biodiversity.ubc.ca/news/members-news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news/members-news?page=0",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/members-news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:1e51b2bb-61df-4c75-be16-869791acd728",
+    "resolved_url": "https://biodiversity.ubc.ca/news/members-news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news/members-news?page=1",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/members-news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:1e51b2bb-61df-4c75-be16-869791acd728",
+    "resolved_url": "https://biodiversity.ubc.ca/news/members-news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news/members-news?page=2",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/members-news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:1e51b2bb-61df-4c75-be16-869791acd728",
+    "resolved_url": "https://biodiversity.ubc.ca/news/members-news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news/members-news?page=3",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/members-news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:1e51b2bb-61df-4c75-be16-869791acd728",
+    "resolved_url": "https://biodiversity.ubc.ca/news/members-news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news/members-news?page=4",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/members-news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:1e51b2bb-61df-4c75-be16-869791acd728",
+    "resolved_url": "https://biodiversity.ubc.ca/news/members-news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news/members-news?page=5",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/members-news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:1e51b2bb-61df-4c75-be16-869791acd728",
+    "resolved_url": "https://biodiversity.ubc.ca/news/members-news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news/members-news?page=6",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/members-news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:biodiversity.ubc.ca:1e51b2bb-61df-4c75-be16-869791acd728",
     "resolved_url": "https://biodiversity.ubc.ca/news/members-news"
   },
@@ -10018,7 +10212,8 @@
   {
     "url": "https://biodiversity.ubc.ca/news/september-09-2026/brc-faculty-and-grad-student-recipients-2026-peter-wall-awards",
     "discovered_by": [
-      "https://biodiversity.ubc.ca/sitemap.xml"
+      "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/"
     ],
     "source_modified_at": "2026-09-16T11:15:13-07:00",
     "status": "collected",
@@ -10040,13 +10235,135 @@
   {
     "url": "https://biodiversity.ubc.ca/news/september-09-2026/welcome-back-brc-message-interim-director-judith-mank",
     "discovered_by": [
-      "https://biodiversity.ubc.ca/sitemap.xml"
+      "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/"
     ],
     "source_modified_at": "2026-09-15T09:36:26-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:biodiversity.ubc.ca:d6e75ca71966073a0f1ea4a6",
     "resolved_url": "https://biodiversity.ubc.ca/news/september-09-2026/welcome-back-brc-message-interim-director-judith-mank"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=10",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=5",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=6",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=7",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=8",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/news?page=9",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:8e6f06d5-c9ec-4f61-8355-da9307c5ca58",
+    "resolved_url": "https://biodiversity.ubc.ca/news"
   },
   {
     "url": "https://biodiversity.ubc.ca/node/1259",
@@ -10058,6 +10375,83 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:biodiversity.ubc.ca:8baac33713243a655229c9af",
     "resolved_url": "https://biodiversity.ubc.ca/node/1259"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/node/23",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:41670c82-c0de-4f20-a159-5ecd2179ec84",
+    "resolved_url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/node/255",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:dda2c567-a6bb-4818-980e-56f9c41c3ded",
+    "resolved_url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships/current-and-past-interns"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/node/379",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:5d918d07-f1ba-4888-ad69-452ec91ba3bf",
+    "resolved_url": "https://biodiversity.ubc.ca/training-and-award-opportunities/werner-and-hildegard-hesse-research-award-ornithology"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/node/395",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities/brite"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:65fa4b17-869f-4027-8be2-bc2892febdd9",
+    "resolved_url": "https://biodiversity.ubc.ca/training-and-award-opportunities/postdoctoral-fellowship-opportunities"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/node/445",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities/brite"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:d95ef1a2-f32d-438f-9ec3-a51fa22d4ffe",
+    "resolved_url": "https://biodiversity.ubc.ca/training/brite/partner-testimonials"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/node/451",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training/brite/workshops"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:62e091a26a8e5250b3a12581",
+    "resolved_url": "https://biodiversity.ubc.ca/training/brite/workshops/brc-workshop-proposals"
+  },
+  {
+    "url": "https://biodiversity.ubc.ca/node/7",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://biodiversity.ubc.ca/people/faculty"
   },
   {
     "url": "https://biodiversity.ubc.ca/people",
@@ -11799,6 +12193,7 @@
     "url": "https://biodiversity.ubc.ca/research",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-12-19T19:01:09+00:00",
@@ -11932,6 +12327,7 @@
     "url": "https://biodiversity.ubc.ca/resources",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-09T21:10:53+00:00",
@@ -11943,7 +12339,8 @@
   {
     "url": "https://biodiversity.ubc.ca/resources/bird-strike-database",
     "discovered_by": [
-      "https://biodiversity.ubc.ca/sitemap.xml"
+      "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/"
     ],
     "source_modified_at": "2025-01-27T10:11:52-08:00",
     "status": "collected",
@@ -11955,6 +12352,7 @@
     "url": "https://biodiversity.ubc.ca/resources/booking-rooms-brc",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-01T22:23:42+00:00",
@@ -11966,7 +12364,8 @@
   {
     "url": "https://biodiversity.ubc.ca/resources/brc-community-art-proposals",
     "discovered_by": [
-      "https://biodiversity.ubc.ca/sitemap.xml"
+      "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/"
     ],
     "source_modified_at": "2025-02-27T14:37:53-08:00",
     "status": "collected",
@@ -11978,6 +12377,7 @@
     "url": "https://biodiversity.ubc.ca/resources/emergency-response-plans",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-02-04T19:13:53+00:00",
@@ -11990,6 +12390,7 @@
     "url": "https://biodiversity.ubc.ca/resources/mblab-molecular-biology-lab",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-29T19:28:05+00:00",
@@ -12002,6 +12403,7 @@
     "url": "https://biodiversity.ubc.ca/resources/multipurpose-room-bookings",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-14T17:51:38+00:00",
@@ -12014,6 +12416,7 @@
     "url": "https://biodiversity.ubc.ca/support-us",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-28T21:25:12+00:00",
@@ -12026,6 +12429,7 @@
     "url": "https://biodiversity.ubc.ca/support-us/brite-biodiversity-internships",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-12-17T19:34:44+00:00",
@@ -12049,6 +12453,7 @@
     "url": "https://biodiversity.ubc.ca/training-and-award-opportunities",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-01-30T18:18:13+00:00",
@@ -12061,6 +12466,7 @@
     "url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brc-undergraduate-diversity-research-grants-program",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-01-29T15:38:50+00:00",
@@ -12073,6 +12479,7 @@
     "url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-10-19T21:23:06+00:00",
@@ -12094,12 +12501,23 @@
     "resolved_url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships"
   },
   {
+    "url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships/2022-brite-internship-advertisements",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:biodiversity.ubc.ca:5bd4fe21-12d5-46a7-8768-603903d73764",
+    "resolved_url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships/brite-evergreen"
+  },
+  {
     "url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships/brite-evergreen",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-26T16:23:36+00:00",
+    "source_modified_at": "2026-12-10T16:55:30+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:biodiversity.ubc.ca:5bd4fe21-12d5-46a7-8768-603903d73764",
@@ -12130,9 +12548,21 @@
     "resolved_url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships/other-funding-opportunities"
   },
   {
+    "url": "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/internships/other-funding-opportunities",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/training-and-award-opportunities/brite/brite-internships"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://biodiversity.ubc.ca/training-and-award-opportunities/brite/internships/other-funding-opportunities",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://biodiversity.ubc.ca/training-and-award-opportunities/postdoctoral-fellowship-opportunities",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-12T15:19:17+00:00",
@@ -12157,6 +12587,7 @@
     "url": "https://biodiversity.ubc.ca/training-and-award-opportunities/werner-and-hildegard-hesse-research-award-ornithology",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-12-03T17:17:11+00:00",
@@ -12213,9 +12644,21 @@
     "resolved_url": "https://biodiversity.ubc.ca/training/brite/workshops/brc-workshop-proposals"
   },
   {
+    "url": "https://biodiversity.ubc.ca/training/brite/workshops/brc-workshop-proposals&nbsp",
+    "discovered_by": [
+      "https://biodiversity.ubc.ca/news/announcement/sep-6-2021-2021-2022-welcome-biodiversity-research-centre"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://biodiversity.ubc.ca/training/brite/workshops/brc-workshop-proposals&nbsp",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://biodiversity.ubc.ca/training/lewis-family-scholarship-marine-biodiversity",
     "discovered_by": [
       "https://biodiversity.ubc.ca/sitemap.xml",
+      "https://biodiversity.ubc.ca/",
       "https://biodiversity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-28T21:21:34+00:00",

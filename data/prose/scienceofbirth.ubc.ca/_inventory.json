@@ -3,6 +3,7 @@
     "url": "https://scienceofbirth.ubc.ca/",
     "discovered_by": [
       "https://scienceofbirth.ubc.ca/sitemap.xml",
+      "https://scienceofbirth.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2024-08-14T11:58:57-07:00",
@@ -14,6 +15,7 @@
   {
     "url": "https://scienceofbirth.ubc.ca/about",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-01-16T21:32:14+00:00",
@@ -25,6 +27,7 @@
   {
     "url": "https://scienceofbirth.ubc.ca/accolades",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-24T23:34:50+00:00",
@@ -36,6 +39,7 @@
   {
     "url": "https://scienceofbirth.ubc.ca/contact-us",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-05-09T17:45:45+00:00",
@@ -100,6 +104,17 @@
     "resolved_url": "https://scienceofbirth.ubc.ca/dr-wendy-norman-invited-international-womens-day-roundtable-hosted-pm-justin-trudeau"
   },
   {
+    "url": "https://scienceofbirth.ubc.ca/dr-wendy-norman-receives-king-charles-iii-coronation-medal",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/accolades"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:197e0c7b-d81d-4765-96ae-e5f91297edd6",
+    "resolved_url": "https://scienceofbirth.ubc.ca/dr-wendy-norman-awarded-king-charles-iii-coronation-medal"
+  },
+  {
     "url": "https://scienceofbirth.ubc.ca/fracking",
     "discovered_by": [
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_page"
@@ -144,8 +159,350 @@
     "resolved_url": "https://scienceofbirth.ubc.ca/media"
   },
   {
+    "url": "https://scienceofbirth.ubc.ca/media/30",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/preconceptual-health/resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/30",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/extreme-heat-during-pregnancyuottawapdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/webinar-when"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/extreme-heat-during-pregnancyuottawapdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/howells-climate-change-evolution-and-reproductive-healthpdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/heat-resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/howells-climate-change-evolution-and-reproductive-healthpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/jamapediatricspapatheodorou2026wildfire-smoke-and-autismpdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/wildfire-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/jamapediatricspapatheodorou2026wildfire-smoke-and-autismpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/moxxa-cluster-talk-guderjahnpdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/self-regulation-during-labour"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/moxxa-cluster-talk-guderjahnpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/mueller-grylka-baeschlin-20241pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/international-early-labour-research-group/publications"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/mueller-grylka-baeschlin-20241pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/particulate-matter-and-preterm-birthpdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/wildfire-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/particulate-matter-and-preterm-birthpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/qmnc-referencetablesextremeheat1808pptx",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/heat-resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/qmnc-referencetablesextremeheat1808pptx",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/rjschmidt-wf-nd-webinar-presentation-102025-post0pptx",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/wildfire-1"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/rjschmidt-wf-nd-webinar-presentation-102025-post0pptx",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/science-birth-shark-tankpdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/traineeearly-researchers/shark-tank/shark-tank-session-1"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/science-birth-shark-tankpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/science-birth-webinar-june-2025-scoping-review-birth-outcomes0pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environmental-health/webinar-health"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/science-birth-webinar-june-2025-scoping-review-birth-outcomes0pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/souranietal2020pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/acupuncture-and-acupressure/literature"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/souranietal2020pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/ubc-science-birth-fracking-webinar-june-10pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environmental-health/webinar-health"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/ubc-science-birth-fracking-webinar-june-10pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/document/willis-et-al-2024-residential-proximity-oil-and-gas-development-and-mental-health",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/fracking-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/document/willis-et-al-2024-residential-proximity-oil-and-gas-development-and-mental-health",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/advnutr-2016-elango-839s-44spdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/nutrition/literature"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/advnutr-2016-elango-839s-44spdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/dewolffetal2025pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/dewolffetal2025pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/grylka-baeschlinetal2022pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/grylka-baeschlinetal2022pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/grylka-baeschlinetal2025pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/grylka-baeschlinetal2025pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/grylka-baeschlinmueller2023apdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/grylka-baeschlinmueller2023apdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/grylka-baeschlinmueller2023pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/grylka-baeschlinmueller2023pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/human-health-effects-unconventional-oil-and-gas-development-uogd-scoping-review",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/fracking-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/human-health-effects-unconventional-oil-and-gas-development-uogd-scoping-review",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/human-health-effects-unconventional-oil-and-gas-uog-chemical-exposures-scoping-review",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/fracking-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/human-health-effects-unconventional-oil-and-gas-uog-chemical-exposures-scoping-review",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/kinshella-et-al-2025-current-evidence-around-key-underrepresented-women-s-health-topics",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/nutrition/literature"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/kinshella-et-al-2025-current-evidence-around-key-underrepresented-women-s-health-topics",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/kinshellaelangoetalhhr2020pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/nutrition/literature"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/kinshellaelangoetalhhr2020pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/kinshellaelangoetalrephealth2022pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/nutrition/literature"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/kinshellaelangoetalrephealth2022pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/muellergrylka-baeschlin2023pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/muellergrylka-baeschlin2023pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/muellergrylka-baeschlin2024apdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/muellergrylka-baeschlin2024apdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/muellergrylka-baeschlin2024bpdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/muellergrylka-baeschlin2024bpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/scherbinskyetaltsaapregnancyajcn2024pdf",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/nutrition/literature"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/scherbinskyetaltsaapregnancyajcn2024pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/what-should-public-health-policy-response-be-harmful-exposure-oil-and-gas-development",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/environment-and-pregnancy/fracking-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/what-should-public-health-policy-response-be-harmful-exposure-oil-and-gas-development",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/media/file/womb-study",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research/theme-2-managing-labour-promote-physiologic-birth/intrapartum-fetal-monitoring"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://scienceofbirth.ubc.ca/media/file/womb-study",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://scienceofbirth.ubc.ca/news",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2021-07-23T21:13:25+00:00",
@@ -157,6 +514,7 @@
   {
     "url": "https://scienceofbirth.ubc.ca/news-events/subscribe-science-birth-cluster-newsletter",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-22T16:40:00+00:00",
@@ -166,8 +524,185 @@
     "resolved_url": "https://scienceofbirth.ubc.ca/news-events/subscribe-science-birth-cluster-newsletter"
   },
   {
+    "url": "https://scienceofbirth.ubc.ca/news/april-04-2025/effects-fetal-monitoring-birth-experiences",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:6e81bafc27635a3784bb1db4",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/april-04-2025/effects-fetal-monitoring-birth-experiences"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/april-04-2025/respectful-maternity-care",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:9c231c5f0bcc64a0ca21c10f",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/april-04-2025/respectful-maternity-care"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/august-08-2026/how-artificial-intelligence-shapes-knowledge-access-and-decision-making-among",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:6c3d77889c6e6e55ee442284",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/august-08-2026/how-artificial-intelligence-shapes-knowledge-access-and-decision-making-among"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/august-08-2026/humanising-childbirth-evaluation-maternity-acupressure-training-healthcare",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:6470e64167d07b9d1ace066b",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/august-08-2026/humanising-childbirth-evaluation-maternity-acupressure-training-healthcare"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/december-12-2024/automated-assessment-psychiatric-disorders-using-speech-systematic-review",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:6c4ddb076cae670a7e118f57",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/december-12-2024/automated-assessment-psychiatric-disorders-using-speech-systematic-review"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/december-12-2024/onset-labour-primiparas",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:ac647a101a7f197cfa208d4f",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/december-12-2024/onset-labour-primiparas"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/january-01-2026/coq10-egg-quality-and-new-scope-midwifery-why-pre-conception-care-now-matters",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:ce8ba8eb120c6566cf224c97",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/january-01-2026/coq10-egg-quality-and-new-scope-midwifery-why-pre-conception-care-now-matters"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/july-07-2024/competition-how-does-physiologic-birth-transform-society",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:5faf73d96e9520c470d344ca",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/july-07-2024/competition-how-does-physiologic-birth-transform-society"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/july-07-2025/widespread-impact-fracking-preterm-birth",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:2da8ff78eeb2e7d8d5ded950",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/july-07-2025/widespread-impact-fracking-preterm-birth"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/june-06-2024/ensuring-healthy-pregnancies-role-oral-health-dr-abiola-adeniyi",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:d05a093ce11c952b9bb6492a",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/june-06-2024/ensuring-healthy-pregnancies-role-oral-health-dr-abiola-adeniyi"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/june-06-2024/pregnancy-specific-anxiety-tool-psat",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:8c0e51ebe884fe5a9693daad",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/june-06-2024/pregnancy-specific-anxiety-tool-psat"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/march-03-2026/early-labour-and-maternity-care-research-practice",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:b0e3fe1a984c72b2e569444c",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/march-03-2026/early-labour-and-maternity-care-research-practice"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/march-03-2026/measuring-progress-pregnancy-planning-and-preconception-health",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:21c4a53099ec9f1920459aa6",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/march-03-2026/measuring-progress-pregnancy-planning-and-preconception-health"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/march-03-2026/science-birth-hosts-first-shark-tank-session",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:f5dffbba318d098dc774cc84",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/march-03-2026/science-birth-hosts-first-shark-tank-session"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/october-10-2025/resources-clinicians-and-families-tylenol-and-autism",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:aa96cbe76d978dbab53954eb",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/october-10-2025/resources-clinicians-and-families-tylenol-and-autism"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/october-10-2026/cluster-members-gather-25th-international-normal-labour-and-birth-research",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:3b07e2c2cd2eab16b0bca9f2",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/october-10-2026/cluster-members-gather-25th-international-normal-labour-and-birth-research"
+  },
+  {
     "url": "https://scienceofbirth.ubc.ca/news/past-events",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-01-20T21:48:34+00:00",
@@ -177,8 +712,86 @@
     "resolved_url": "https://scienceofbirth.ubc.ca/news/past-events"
   },
   {
+    "url": "https://scienceofbirth.ubc.ca/news/past-events?page=0",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/past-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:a4dff02a-966e-4325-804f-f0bab09c1f75",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/past-events"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/past-events?page=1",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/past-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:a4dff02a-966e-4325-804f-f0bab09c1f75",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/past-events"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/september-09-2024/impacts-prenatal-exposure-endocrine-disruptive-chemicals",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:f05aa2b158f1b68251c3cda2",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/september-09-2024/impacts-prenatal-exposure-endocrine-disruptive-chemicals"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/september-09-2024/physiology-prolonged-labor",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:d60e8609fb6db466dc18779f",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/september-09-2024/physiology-prolonged-labor"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/september-09-2024/predicting-cesarean-birth-among-healthy-nullips-hospital-admission",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:3dda45fb3e9b916a98d06d0c",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/september-09-2024/predicting-cesarean-birth-among-healthy-nullips-hospital-admission"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/september-09-2025/behaviour-change-one-text-time-smartparents-impact-perinatal-support",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:1fdecd3fb9a589717db471c3",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/september-09-2025/behaviour-change-one-text-time-smartparents-impact-perinatal-support"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scienceofbirth.ubc.ca:f3131e6b65db3657ef1bf4b0",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news/september-09-2025/gebstart-tool-tool-support-women-early-labour-first-time"
+  },
+  {
     "url": "https://scienceofbirth.ubc.ca/news/upcoming-events",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2022-11-16T23:30:43+00:00",
@@ -186,6 +799,83 @@
     "reason": null,
     "article_id": "prose:scienceofbirth.ubc.ca:6a309741-cadb-4cfe-87c9-806f3bd04b3c",
     "resolved_url": "https://scienceofbirth.ubc.ca/news/upcoming-events"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:426bc23b-06d0-45fc-9c9e-d7b23d5e0218",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:426bc23b-06d0-45fc-9c9e-d7b23d5e0218",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:426bc23b-06d0-45fc-9c9e-d7b23d5e0218",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:426bc23b-06d0-45fc-9c9e-d7b23d5e0218",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:426bc23b-06d0-45fc-9c9e-d7b23d5e0218",
+    "resolved_url": "https://scienceofbirth.ubc.ca/news"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/node/451",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:72b20460a367ff00e6818f19",
+    "resolved_url": "https://scienceofbirth.ubc.ca/research/managing-labour-promote-physiologic-birth"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/node/452",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:a980aaa58cf989a760bddae9",
+    "resolved_url": "https://scienceofbirth.ubc.ca/research/preconceptual-health"
   },
   {
     "url": "https://scienceofbirth.ubc.ca/people",
@@ -221,6 +911,7 @@
   {
     "url": "https://scienceofbirth.ubc.ca/research",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-02-24T21:40:17+00:00",
@@ -232,7 +923,8 @@
   {
     "url": "https://scienceofbirth.ubc.ca/research/childbirth-education-mobile-health",
     "discovered_by": [
-      "https://scienceofbirth.ubc.ca/sitemap.xml"
+      "https://scienceofbirth.ubc.ca/sitemap.xml",
+      "https://scienceofbirth.ubc.ca/"
     ],
     "source_modified_at": "2025-01-23T09:21:23-08:00",
     "status": "collected",
@@ -298,7 +990,8 @@
   {
     "url": "https://scienceofbirth.ubc.ca/research/managing-labour-promote-physiologic-birth",
     "discovered_by": [
-      "https://scienceofbirth.ubc.ca/sitemap.xml"
+      "https://scienceofbirth.ubc.ca/sitemap.xml",
+      "https://scienceofbirth.ubc.ca/"
     ],
     "source_modified_at": "2024-05-09T10:45:47-07:00",
     "status": "collected",
@@ -331,7 +1024,8 @@
   {
     "url": "https://scienceofbirth.ubc.ca/research/preconceptual-health",
     "discovered_by": [
-      "https://scienceofbirth.ubc.ca/sitemap.xml"
+      "https://scienceofbirth.ubc.ca/sitemap.xml",
+      "https://scienceofbirth.ubc.ca/"
     ],
     "source_modified_at": "2024-05-09T10:45:47-07:00",
     "status": "collected",
@@ -371,6 +1065,17 @@
     "reason": null,
     "article_id": "prose:scienceofbirth.ubc.ca:91f55f20-af4d-4e98-8008-cd68c35862a2",
     "resolved_url": "https://scienceofbirth.ubc.ca/research/preconceptual-health/resources"
+  },
+  {
+    "url": "https://scienceofbirth.ubc.ca/research/preconceptual-health/resources-0",
+    "discovered_by": [
+      "https://scienceofbirth.ubc.ca/news/june-06-2024/ensuring-healthy-pregnancies-role-oral-health-dr-abiola-adeniyi"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scienceofbirth.ubc.ca:14ea0b23-cba0-4a73-9caa-e53564f0528a",
+    "resolved_url": "https://scienceofbirth.ubc.ca/research/theme-1-preconceptual-health/resources"
   },
   {
     "url": "https://scienceofbirth.ubc.ca/research/theme-1-preconceptual-health/resources",
@@ -826,6 +1531,7 @@
   {
     "url": "https://scienceofbirth.ubc.ca/science-birth-graduate-student-and-early-career-scholar-program",
     "discovered_by": [
+      "https://scienceofbirth.ubc.ca/",
       "https://scienceofbirth.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-05-07T22:30:43+00:00",

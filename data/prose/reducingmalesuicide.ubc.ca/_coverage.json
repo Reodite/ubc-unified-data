@@ -1,22 +1,25 @@
 {
   "source": "reducingmalesuicide.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 37,
-  "articles": 29,
+  "inventory_urls": 66,
+  "articles": 45,
   "dispositions": {
-    "collected": 29,
+    "collected": 45,
     "excluded": 6,
-    "unavailable": 0,
+    "unavailable": 4,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 2
+    "duplicate": 9,
+    "no_prose": 2,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://reducingmalesuicide.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://reducingmalesuicide.ubc.ca/wp-sitemap.xml",
     "Inventory: https://reducingmalesuicide.ubc.ca/sitemap.xml",
+    "Inventory: https://reducingmalesuicide.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://reducingmalesuicide.ubc.ca/wp-json/wp/v2/types",
     "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_page: 27 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_landing_page: 9 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

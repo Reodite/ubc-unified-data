@@ -1,0 +1,1 @@
+The Statistics Department thanks Gavin Shaddick for a wonderful seminar, Constance van Eeden for her continued support of such events, and PIMS for filming the lecture and posting it on their [website](http://www.mathtube.org/lecture/video/pumps-maps-and-pea-soup-spatio-temporal-methods-environmental-epidemiology)\.

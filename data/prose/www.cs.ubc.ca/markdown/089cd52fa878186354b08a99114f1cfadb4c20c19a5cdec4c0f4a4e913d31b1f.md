@@ -1,0 +1,1 @@
+Michael had the highest graduation average for a Computer Science Major \(BSc\)\.

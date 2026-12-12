@@ -1,0 +1,1 @@
+Dr\. Kalina Christoff, principal investigator of the Cognitive Neuroscience of Thought Laboratory, explores the science behind–and the cognitive benefits of–mind wandering\. In a Q&amp;A, Dr\. Christoff shares how she first became intrigued by mind wandering, the different types of human thought, and new research she’s excited about\.

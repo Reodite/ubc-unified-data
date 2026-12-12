@@ -2,16 +2,18 @@
   "source": "communitysafety.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 107,
+  "inventory_urls": 111,
   "articles": 71,
   "dispositions": {
     "collected": 71,
     "excluded": 36,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 4,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://communitysafety.ubc.ca/post-sitemap.xml",
     "Inventory: https://communitysafety.ubc.ca/page-sitemap.xml",
     "Inventory: https://communitysafety.ubc.ca/author-sitemap.xml",
+    "Inventory: https://communitysafety.ubc.ca/",
     "https://communitysafety.ubc.ca/wp-json/wp/v2/posts: 70 advertised records, 70 identified, 0 unexposed placeholders.",
     "https://communitysafety.ubc.ca/wp-json/wp/v2/pages: 34 advertised records, 34 identified, 0 unexposed placeholders.",
     "https://communitysafety.ubc.ca/wp-json/wp/v2/resources: 0 advertised records, 0 identified, 0 unexposed placeholders.",

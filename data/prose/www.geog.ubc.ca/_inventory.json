@@ -220,6 +220,16 @@
     "article_id": null
   },
   {
+    "url": "https://www.arts.ubc.ca/news/how-ubc-arts-scholars-are-advancing-black-studies/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-12-10T22:48:32Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
     "url": "https://www.arts.ubc.ca/news/meet-the-new-faculty-in-arts/",
     "discovered_by": [
       "https://www.geog.ubc.ca/wp-json/wp/v2/news"
@@ -284,7 +294,7 @@
     "discovered_by": [
       "https://www.geog.ubc.ca/wp-json/wp/v2/news"
     ],
-    "source_modified_at": "2026-11-26T19:48:35Z",
+    "source_modified_at": "2026-12-10T18:25:04Z",
     "status": "excluded",
     "reason": "Different source host; not traversed from this inventory.",
     "article_id": null
@@ -293,6 +303,7 @@
     "url": "https://www.geog.ubc.ca/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -347,6 +358,28 @@
     "resolved_url": "https://geog.ubc.ca/?post_type=redirect_rule&p=22446"
   },
   {
+    "url": "https://www.geog.ubc.ca/a-message-from-the-head/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/grading-options-for-students-completing-courses-in-april-2020/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:5be08a7c6a8f53e1a5f70675",
+    "resolved_url": "https://www.geog.ubc.ca/a-message-from-the-head/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/a-reading-list-of-black-geographers/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/scholar-strike-canada/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:8f32793ba1fa3a62760593a3",
+    "resolved_url": "https://www.geog.ubc.ca/a-reading-list-of-black-geographers/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/about-geography/",
     "discovered_by": [
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
@@ -394,6 +427,7 @@
     "url": "https://www.geog.ubc.ca/about/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-07-21T17:42:06Z",
@@ -406,6 +440,7 @@
     "url": "https://www.geog.ubc.ca/about/alumni/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-15T01:00:02Z",
@@ -415,14 +450,26 @@
     "resolved_url": "https://www.geog.ubc.ca/about/alumni/"
   },
   {
+    "url": "https://www.geog.ubc.ca/about/contact",
+    "discovered_by": [
+      "https://geog.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:14038",
+    "resolved_url": "https://geog.ubc.ca/about/contact-us/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/about/contact-us/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-04-24T19:55:41Z",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:www.geog.ubc.ca:14038",
     "resolved_url": "https://www.geog.ubc.ca/about/contact-us/"
   },
@@ -430,6 +477,7 @@
     "url": "https://www.geog.ubc.ca/about/donate/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-07T19:26:00Z",
@@ -442,6 +490,7 @@
     "url": "https://www.geog.ubc.ca/about/equity-and-inclusion/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-13T16:41:52Z",
@@ -455,6 +504,7 @@
     "discovered_by": [
       "https://geog.ubc.ca/post-sitemap.xml",
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages",
       "https://www.geog.ubc.ca/wp-json/wp/v2/posts"
     ],
@@ -468,6 +518,7 @@
     "url": "https://www.geog.ubc.ca/about/merchandise/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-05-09T23:20:22Z",
@@ -477,9 +528,43 @@
     "resolved_url": "https://www.geog.ubc.ca/about/merchandise/"
   },
   {
+    "url": "https://www.geog.ubc.ca/about/merchandise/attachment/geog_hoodiesgrey-758x1024/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/about/merchandise/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:272d0a4c18922ed157a48456",
+    "resolved_url": "https://www.geog.ubc.ca/about/merchandise/attachment/geog_hoodiesgrey-758x1024/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/about/merchandise/attachment/geog_hoodiesnavy-758x1024/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/about/merchandise/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:9e54f86ab2f376f2fde7e964",
+    "resolved_url": "https://www.geog.ubc.ca/about/merchandise/attachment/geog_hoodiesnavy-758x1024/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/about/merchandise/attachment/geog_mug-960x1024/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/about/merchandise/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:42bd0ae9741407537cc2d4eb",
+    "resolved_url": "https://www.geog.ubc.ca/about/merchandise/attachment/geog_mug-960x1024/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/about/safety/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-03-11T22:23:18Z",
@@ -492,6 +577,7 @@
     "url": "https://www.geog.ubc.ca/about/services/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-28T19:14:37Z",
@@ -1030,6 +1116,7 @@
     "url": "https://www.geog.ubc.ca/courses/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-10-07T21:46:33Z",
@@ -1071,6 +1158,17 @@
     "article_id": null
   },
   {
+    "url": "https://www.geog.ubc.ca/geog-379b-field-school-at-williams-lake/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/everything-you-need-to-know-about-geog379b/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:886b70d028a9debdeda2f36e",
+    "resolved_url": "https://www.geog.ubc.ca/geog-379b-field-school-at-williams-lake/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/graduate-degree/ma/",
     "discovered_by": [
       "https://geog.ubc.ca/graduate-degree-sitemap.xml"
@@ -1080,6 +1178,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/graduate-degree/ma/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/graduate-degree/ma/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/graduate-degree/ma/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:a58ff054af725a4923b54385",
+    "resolved_url": "https://www.geog.ubc.ca/graduate-degree/ma/page/2/"
   },
   {
     "url": "https://www.geog.ubc.ca/graduate-degree/msc/",
@@ -1093,6 +1202,17 @@
     "resolved_url": "https://geog.ubc.ca/graduate-degree/msc/"
   },
   {
+    "url": "https://www.geog.ubc.ca/graduate-degree/msc/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/graduate-degree/msc/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:a030988994919a940bf2e40d",
+    "resolved_url": "https://www.geog.ubc.ca/graduate-degree/msc/page/2/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/graduate-degree/phd/",
     "discovered_by": [
       "https://geog.ubc.ca/graduate-degree-sitemap.xml"
@@ -1104,10 +1224,33 @@
     "resolved_url": "https://geog.ubc.ca/graduate-degree/phd/"
   },
   {
+    "url": "https://www.geog.ubc.ca/graduate-degree/phd/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/graduate-degree/phd/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:427d31e0e3c37ecde7ca9e6f",
+    "resolved_url": "https://www.geog.ubc.ca/graduate-degree/phd/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/graduate-degree/phd/page/6/",
+    "discovered_by": [
+      "https://geog.ubc.ca/graduate-degree/phd/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:0cbf27052b227f1fd2de089b",
+    "resolved_url": "https://www.geog.ubc.ca/graduate-degree/phd/page/6/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/graduate/",
     "discovered_by": [
       "https://geog.ubc.ca/post-sitemap.xml",
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages",
       "https://www.geog.ubc.ca/wp-json/wp/v2/posts"
     ],
@@ -1121,6 +1264,7 @@
     "url": "https://www.geog.ubc.ca/graduate/admissions/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-07T16:14:15Z",
@@ -1133,6 +1277,7 @@
     "url": "https://www.geog.ubc.ca/graduate/advising/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-10-07T21:50:45Z",
@@ -1145,6 +1290,7 @@
     "url": "https://www.geog.ubc.ca/graduate/computing-resources/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-28T23:20:00Z",
@@ -1212,6 +1358,7 @@
     "url": "https://www.geog.ubc.ca/graduate/funding/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-25T16:50:06Z",
@@ -1224,6 +1371,7 @@
     "url": "https://www.geog.ubc.ca/graduate/masters-programs/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-09-10T00:31:28Z",
@@ -1233,9 +1381,21 @@
     "resolved_url": "https://www.geog.ubc.ca/graduate/masters-programs/"
   },
   {
+    "url": "https://www.geog.ubc.ca/graduate/masters-programs/careers-in-geography",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/graduate/masters-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:0b31d15adeac0d672ed01f3f",
+    "resolved_url": "https://www.geog.ubc.ca/graduate/masters-programs/careers-in-geography"
+  },
+  {
     "url": "https://www.geog.ubc.ca/graduate/masters-programs/ma-geography/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-12-10T23:33:58Z",
@@ -1248,6 +1408,7 @@
     "url": "https://www.geog.ubc.ca/graduate/masters-programs/msc-geography/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-12-10T23:35:04Z",
@@ -1260,6 +1421,7 @@
     "url": "https://www.geog.ubc.ca/graduate/phd-program/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-10-13T18:46:50Z",
@@ -1434,6 +1596,7 @@
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
       "https://geog.ubc.ca/news-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-12-20T23:40:53Z",
@@ -1446,6 +1609,7 @@
     "url": "https://www.geog.ubc.ca/news-events/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-07-27T19:26:41Z",
@@ -1621,6 +1785,19 @@
     "reason": null,
     "article_id": "prose:www.geog.ubc.ca:22673",
     "resolved_url": "https://www.geog.ubc.ca/news/2025-26-winter-session-geography-course-highlights/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/news/2026-27-winter-term-2-course-highlights/",
+    "discovered_by": [
+      "https://geog.ubc.ca/news-sitemap.xml",
+      "https://geog.ubc.ca/",
+      "https://www.geog.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-12-10T22:05:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:24555",
+    "resolved_url": "https://www.geog.ubc.ca/news/2026-27-winter-term-2-course-highlights/"
   },
   {
     "url": "https://www.geog.ubc.ca/news/2026w-course-spotlight/",
@@ -4998,9 +5175,10 @@
     "url": "https://www.geog.ubc.ca/news/putting-climate-justice-in-action-geog-495-geographies-of-social-movements-in-the-americas/",
     "discovered_by": [
       "https://geog.ubc.ca/news-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/news"
     ],
-    "source_modified_at": "2026-12-01T18:29:48Z",
+    "source_modified_at": "2026-12-10T22:00:10Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.geog.ubc.ca:24539",
@@ -5718,6 +5896,7 @@
     "url": "https://www.geog.ubc.ca/news/the-great-green-grab-philippe_le_billion/",
     "discovered_by": [
       "https://geog.ubc.ca/news-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-11-26T19:47:34Z",
@@ -6362,6 +6541,149 @@
     "article_id": null
   },
   {
+    "url": "https://www.geog.ubc.ca/persons/greg-henry/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/cfi-2015-grant-to-establish-laboratory-for-atmospheric-research/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:54f4bb898a332473d2f1ec89",
+    "resolved_url": "https://www.geog.ubc.ca/persons/greg-henry/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/jamie-peck/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/jamie-peck-named-fellow-of-the-british-academy/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:6829acdae79a384cba7a43e6",
+    "resolved_url": "https://www.geog.ubc.ca/persons/jamie-peck/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/jennifer-williams/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/jennifer-williams-receives-killam-research-fellowship/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:c9b25d8225306407cc7537e8",
+    "resolved_url": "https://www.geog.ubc.ca/persons/jennifer-williams/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/jessica-dempsey/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/what-could-a-feminist-green-and-global-response-to-covid-19-look-like/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:ed9a516dbbaba29ed1792bd5",
+    "resolved_url": "https://www.geog.ubc.ca/persons/jessica-dempsey/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/juanita-sundberg/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/what-is-geography-with-dr-juanita-sundberg/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:8523410b762a30382353410c",
+    "resolved_url": "https://www.geog.ubc.ca/persons/juanita-sundberg/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/leonora-king/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/what-does-it-mean-to-be-a-geographer/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:f1b7ac7dbf54339cd328b98a",
+    "resolved_url": "https://www.geog.ubc.ca/persons/leonora-king/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/marc-tadaki/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/what-does-it-mean-to-be-a-geographer/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:1a9a19a5c3b569c03e27c785",
+    "resolved_url": "https://www.geog.ubc.ca/persons/marc-tadaki/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/marwan-hassan/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/what-is-geography-with-dr-marwan-hassan/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:ba1559de40f68692e19eba47",
+    "resolved_url": "https://www.geog.ubc.ca/persons/marwan-hassan/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/michele-koppes/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/2020-colloquium-series/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:849b5cb64eb2c662f9eff67c",
+    "resolved_url": "https://www.geog.ubc.ca/persons/michele-koppes/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/michelle-daigle/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/michelle-daigle-new-postdoctoral-research-fellow/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:11d8ed703b7389ebd2bb0118",
+    "resolved_url": "https://www.geog.ubc.ca/persons/michelle-daigle/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/tara-cookson/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/sarah-a-whaley-book-prize-awarded-to-dr-tara-cookson/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:9907117185e2e780386994b0",
+    "resolved_url": "https://www.geog.ubc.ca/persons/tara-cookson/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/persons/zoe-panchen/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/zoe-panchen-awarded-nserc-loreal-unesco-for-women-in-science-supplement/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:35bb832003f553a86ae20899",
+    "resolved_url": "https://www.geog.ubc.ca/persons/zoe-panchen/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/ponderosa-laboratory-one-of-a-kind-in-canada/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/2013-2014-building-renovations/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:c0ba91956edbfc6066609a7d",
+    "resolved_url": "https://www.geog.ubc.ca/ponderosa-laboratory-one-of-a-kind-in-canada/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/recycle",
     "discovered_by": [
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
@@ -6377,33 +6699,99 @@
     "discovered_by": [
       "https://geog.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-10-29T17:12:31+00:00",
+    "source_modified_at": "2026-12-10T17:55:11+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/research-area/biodiversity-ecology-politics/"
   },
   {
+    "url": "https://www.geog.ubc.ca/research-area/biodiversity-ecology-politics/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/biodiversity-ecology-politics/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:d63faed1b1e12f3723b719ca",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/biodiversity-ecology-politics/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/biodiversity-ecology-politics/page/4/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/biodiversity-ecology-politics/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:d6d51f8773453e6d5298ed71",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/biodiversity-ecology-politics/page/4/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/research-area/cities-economies-transnational-flows/",
     "discovered_by": [
       "https://geog.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-18T15:48:41+00:00",
+    "source_modified_at": "2026-12-09T19:59:14+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/research-area/cities-economies-transnational-flows/"
   },
   {
+    "url": "https://www.geog.ubc.ca/research-area/cities-economies-transnational-flows/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/cities-economies-transnational-flows/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:9402dd081be25a8bbdc6e32b",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/cities-economies-transnational-flows/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/cities-economies-transnational-flows/page/4/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/cities-economies-transnational-flows/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:10a0296d61b4014ea1fc3699",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/cities-economies-transnational-flows/page/4/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/research-area/climate-science-change-action/",
     "discovered_by": [
       "https://geog.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T17:44:33+00:00",
+    "source_modified_at": "2026-12-10T17:55:11+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/research-area/climate-science-change-action/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/climate-science-change-action/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/climate-science-change-action/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:5c071aee37fb10e5e5ba39bc",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/climate-science-change-action/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/climate-science-change-action/page/5/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/climate-science-change-action/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:61ebfc4956fb25a924e15bc3",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/climate-science-change-action/page/5/"
   },
   {
     "url": "https://www.geog.ubc.ca/research-area/digital-geographies-geospatial-analysis-gis/",
@@ -6417,48 +6805,147 @@
     "resolved_url": "https://geog.ubc.ca/research-area/digital-geographies-geospatial-analysis-gis/"
   },
   {
+    "url": "https://www.geog.ubc.ca/research-area/digital-geographies-geospatial-analysis-gis/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/digital-geographies-geospatial-analysis-gis/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:1cf4525d1238c46513686c00",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/digital-geographies-geospatial-analysis-gis/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/digital-geographies-geospatial-analysis-gis/page/3/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/digital-geographies-geospatial-analysis-gis/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:824df820517ed033dd2ffb16",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/digital-geographies-geospatial-analysis-gis/page/3/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/research-area/gender-race-class/",
     "discovered_by": [
       "https://geog.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-27T16:11:57+00:00",
+    "source_modified_at": "2026-12-09T19:59:31+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/research-area/gender-race-class/"
   },
   {
+    "url": "https://www.geog.ubc.ca/research-area/gender-race-class/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/gender-race-class/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:5ad5593ada43854fb8661d93",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/gender-race-class/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/gender-race-class/page/5/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/gender-race-class/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:f06e812b4a961d0f23cb05f3",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/gender-race-class/page/5/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/research-area/knowledge-ideas-practices/",
     "discovered_by": [
       "https://geog.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-18T15:48:41+00:00",
+    "source_modified_at": "2026-12-09T19:59:31+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/research-area/knowledge-ideas-practices/"
   },
   {
+    "url": "https://www.geog.ubc.ca/research-area/knowledge-ideas-practices/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/knowledge-ideas-practices/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:b1a6737a442ec5cd070566df",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/knowledge-ideas-practices/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/knowledge-ideas-practices/page/6/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/knowledge-ideas-practices/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:f68e116638d8cecd51d6bd9b",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/knowledge-ideas-practices/page/6/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/research-area/power-colonialism-justice/",
     "discovered_by": [
       "https://geog.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-27T16:11:57+00:00",
+    "source_modified_at": "2026-12-09T19:59:31+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/research-area/power-colonialism-justice/"
   },
   {
+    "url": "https://www.geog.ubc.ca/research-area/power-colonialism-justice/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/power-colonialism-justice/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:2900069503da01503f8a1cf2",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/power-colonialism-justice/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/power-colonialism-justice/page/6/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/power-colonialism-justice/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:b16be0615b14471825831a29",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/power-colonialism-justice/page/6/"
+  },
+  {
     "url": "https://www.geog.ubc.ca/research-area/war-security-states/",
     "discovered_by": [
       "https://geog.ubc.ca/research-area-sitemap.xml"
     ],
-    "source_modified_at": "2026-09-22T23:38:20+00:00",
+    "source_modified_at": "2026-12-09T19:59:31+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/research-area/war-security-states/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/war-security-states/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/war-security-states/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:871433b6202fc6bf492bb02f",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/war-security-states/page/2/"
   },
   {
     "url": "https://www.geog.ubc.ca/research-area/water-ice-landscapes/",
@@ -6470,6 +6957,28 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://geog.ubc.ca/research-area/water-ice-landscapes/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/water-ice-landscapes/page/2/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/water-ice-landscapes/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:6c5246b5d0c922ebf9c70edb",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/water-ice-landscapes/page/2/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/research-area/water-ice-landscapes/page/4/",
+    "discovered_by": [
+      "https://geog.ubc.ca/research-area/water-ice-landscapes/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:535ce5b99fc77d898d853ca8",
+    "resolved_url": "https://www.geog.ubc.ca/research-area/water-ice-landscapes/page/4/"
   },
   {
     "url": "https://www.geog.ubc.ca/research-resources/",
@@ -6487,6 +6996,7 @@
     "discovered_by": [
       "https://geog.ubc.ca/post-sitemap.xml",
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages",
       "https://www.geog.ubc.ca/wp-json/wp/v2/posts"
     ],
@@ -6511,6 +7021,7 @@
     "url": "https://www.geog.ubc.ca/research/digital-resources/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-30T21:02:44Z",
@@ -6677,6 +7188,7 @@
     "url": "https://www.geog.ubc.ca/research/publications/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-04T18:18:51Z",
@@ -6728,12 +7240,13 @@
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:www.geog.ubc.ca:14054",
-    "resolved_url": "https://geog.ubc.ca/research/publications/"
+    "resolved_url": "https://www.geog.ubc.ca/research/publications/"
   },
   {
     "url": "https://www.geog.ubc.ca/research/research-groups/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-11-11T04:08:25Z",
@@ -6746,6 +7259,7 @@
     "url": "https://www.geog.ubc.ca/research/research-streams/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-11-23T18:14:51Z",
@@ -6782,6 +7296,7 @@
     "url": "https://www.geog.ubc.ca/research/research-streams/climate-science-change-action/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-02-11T19:55:22Z",
@@ -6868,10 +7383,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:39:09+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14026",
-    "resolved_url": "https://geog.ubc.ca/about/services/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:723439c81b6f06315f733128",
+    "resolved_url": "https://www.geog.ubc.ca/resources/cartographic-resources-unit/"
   },
   {
     "url": "https://www.geog.ubc.ca/resources/geographic-information-centre/",
@@ -6879,10 +7394,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:39:27+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14026",
-    "resolved_url": "https://geog.ubc.ca/about/services/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:81b3101b8b04b3e1d3e2f742",
+    "resolved_url": "https://www.geog.ubc.ca/resources/geographic-information-centre/"
   },
   {
     "url": "https://www.geog.ubc.ca/resources/job-search-resources-and-tools/",
@@ -6892,8 +7407,8 @@
     "source_modified_at": "2020-10-07T21:15:11+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:www.geog.ubc.ca:14014",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/opportunities/career-resources/"
+    "article_id": "prose:www.geog.ubc.ca:3f219568c25a923765048e16",
+    "resolved_url": "https://www.geog.ubc.ca/resources/job-search-resources-and-tools/"
   },
   {
     "url": "https://www.geog.ubc.ca/resources/recruitment/",
@@ -6903,8 +7418,8 @@
     "source_modified_at": "2020-10-07T21:40:20+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:www.geog.ubc.ca:14034",
-    "resolved_url": "https://geog.ubc.ca/about/job-opportunities/"
+    "article_id": "prose:www.geog.ubc.ca:f17cce1b1d59eba5e25fa74b",
+    "resolved_url": "https://www.geog.ubc.ca/resources/recruitment/"
   },
   {
     "url": "https://www.geog.ubc.ca/resources/sustainability-geography/",
@@ -6912,10 +7427,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:38:41+00:00",
-    "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 404: https://geog.ubc.ca/about/highlights/",
-    "article_id": null,
-    "http_status": 404
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:265774ba2b8fa124e40084ce",
+    "resolved_url": "https://www.geog.ubc.ca/resources/sustainability-geography/"
   },
   {
     "url": "https://www.geog.ubc.ca/resources/undergraduate-labs/",
@@ -6925,8 +7440,8 @@
     "source_modified_at": "2020-10-07T21:16:15+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:www.geog.ubc.ca:14016",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/study-resources/"
+    "article_id": "prose:www.geog.ubc.ca:9dd16b9fed357c6b21addec5",
+    "resolved_url": "https://www.geog.ubc.ca/resources/undergraduate-labs/"
   },
   {
     "url": "https://www.geog.ubc.ca/resources/undergraduate-labs/geospatial-data-2/",
@@ -6934,10 +7449,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:16:52+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14016",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/study-resources/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:285aee4bfb327d9b0aad3f02",
+    "resolved_url": "https://www.geog.ubc.ca/resources/undergraduate-labs/geospatial-data-2/"
   },
   {
     "url": "https://www.geog.ubc.ca/resources/undergraduate-labs/introduction/",
@@ -6945,10 +7460,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:16:33+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14016",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/study-resources/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:4d33af7242a99704bf1f31fe",
+    "resolved_url": "https://www.geog.ubc.ca/resources/undergraduate-labs/introduction/"
   },
   {
     "url": "https://www.geog.ubc.ca/section/geob-102-2020w-101/",
@@ -6956,10 +7471,10 @@
       "https://geog.ubc.ca/section-sitemap.xml"
     ],
     "source_modified_at": "2020-10-27T17:57:40+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/section/geob-102-2020w-101/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:b7b808098117c1cd83be442a",
+    "resolved_url": "https://www.geog.ubc.ca/section/geob-102-2020w-101/"
   },
   {
     "url": "https://www.geog.ubc.ca/section/geog-448-2020s-950/",
@@ -6967,10 +7482,10 @@
       "https://geog.ubc.ca/section-sitemap.xml"
     ],
     "source_modified_at": "2020-09-16T18:25:08+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/section/geog-448-2020s-950/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:ce4453d66c79e910db5da7af",
+    "resolved_url": "https://www.geog.ubc.ca/section/geog-448-2020s-950/"
   },
   {
     "url": "https://www.geog.ubc.ca/section/urst-400-2020w-wl2/",
@@ -6978,10 +7493,10 @@
       "https://geog.ubc.ca/section-sitemap.xml"
     ],
     "source_modified_at": "2020-09-22T21:47:07+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/section/urst-400-2020w-wl2/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:c6dfab201c41ae8591b3a4ce",
+    "resolved_url": "https://www.geog.ubc.ca/section/urst-400-2020w-wl2/"
   },
   {
     "url": "https://www.geog.ubc.ca/staff-group/av-tech-support/",
@@ -6989,10 +7504,10 @@
       "https://geog.ubc.ca/staff-group-sitemap.xml"
     ],
     "source_modified_at": "2025-09-29T17:39:42+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/staff-group/av-tech-support/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:42b8aed0fadc2f1d2fc29784",
+    "resolved_url": "https://www.geog.ubc.ca/staff-group/av-tech-support/"
   },
   {
     "url": "https://www.geog.ubc.ca/staff-group/computer-infrastructure/",
@@ -7000,10 +7515,10 @@
       "https://geog.ubc.ca/staff-group-sitemap.xml"
     ],
     "source_modified_at": "2026-06-12T16:45:42+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/staff-group/computer-infrastructure/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:39e9c67bc98281435db7ea58",
+    "resolved_url": "https://www.geog.ubc.ca/staff-group/computer-infrastructure/"
   },
   {
     "url": "https://www.geog.ubc.ca/staff-group/floor-wardens/",
@@ -7011,10 +7526,10 @@
       "https://geog.ubc.ca/staff-group-sitemap.xml"
     ],
     "source_modified_at": "2025-09-29T17:38:42+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/staff-group/floor-wardens/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:5b6ec8ac9567a9fe4218dede",
+    "resolved_url": "https://www.geog.ubc.ca/staff-group/floor-wardens/"
   },
   {
     "url": "https://www.geog.ubc.ca/staff-group/geographic-information-centre/",
@@ -7022,10 +7537,10 @@
       "https://geog.ubc.ca/staff-group-sitemap.xml"
     ],
     "source_modified_at": "2025-01-06T22:13:35+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/staff-group/geographic-information-centre/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:fed7dae4f995e4ff9323d96f",
+    "resolved_url": "https://www.geog.ubc.ca/staff-group/geographic-information-centre/"
   },
   {
     "url": "https://www.geog.ubc.ca/staff-group/key-contacts/",
@@ -7033,10 +7548,10 @@
       "https://geog.ubc.ca/staff-group-sitemap.xml"
     ],
     "source_modified_at": "2026-06-25T17:51:31+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/staff-group/key-contacts/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:d2c65ec2b061b1947e2d9309",
+    "resolved_url": "https://www.geog.ubc.ca/staff-group/key-contacts/"
   },
   {
     "url": "https://www.geog.ubc.ca/staff-group/local-safety-team/",
@@ -7044,10 +7559,21 @@
       "https://geog.ubc.ca/staff-group-sitemap.xml"
     ],
     "source_modified_at": "2025-09-29T17:39:42+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://geog.ubc.ca/staff-group/local-safety-team/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:f60ea013307ee894dffec3f6",
+    "resolved_url": "https://www.geog.ubc.ca/staff-group/local-safety-team/"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/statement-on-anti-blackness-from-the-equity-diversity-committee/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/scholar-strike-canada/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:6a09dd36f06e3b2d20753126",
+    "resolved_url": "https://www.geog.ubc.ca/statement-on-anti-blackness-from-the-equity-diversity-committee/"
   },
   {
     "url": "https://www.geog.ubc.ca/uncategorized/about-vancouver/",
@@ -7126,6 +7652,7 @@
     "discovered_by": [
       "https://geog.ubc.ca/post-sitemap.xml",
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages",
       "https://www.geog.ubc.ca/wp-json/wp/v2/posts"
     ],
@@ -7139,6 +7666,7 @@
     "url": "https://www.geog.ubc.ca/undergraduate/advising/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-14T17:39:52Z",
@@ -7151,6 +7679,7 @@
     "url": "https://www.geog.ubc.ca/undergraduate/atmospheric-science/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-31T18:05:28Z",
@@ -7167,8 +7696,8 @@
     "source_modified_at": "2020-10-07T21:18:44+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:www.geog.ubc.ca:14020",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/funding/"
+    "article_id": "prose:www.geog.ubc.ca:89e0af06b062a71403fd3c6d",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/awards-scholarships/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/awards-scholarships/awardees/",
@@ -7176,15 +7705,16 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:19:02+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14020",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/funding/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:a7f9467ea5d8d8326229f747",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/awards-scholarships/awardees/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/ba-environment-sustainability/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-09-10T00:44:33Z",
@@ -7221,6 +7751,7 @@
     "url": "https://www.geog.ubc.ca/undergraduate/ba-human-geography/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-09-10T00:45:17Z",
@@ -7269,6 +7800,7 @@
     "url": "https://www.geog.ubc.ca/undergraduate/ba-urban-studies/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-31T18:12:33Z",
@@ -7305,6 +7837,7 @@
     "url": "https://www.geog.ubc.ca/undergraduate/bsc-geographical-sciences/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-31T17:55:42Z",
@@ -7319,23 +7852,24 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:15:29+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14014",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/opportunities/career-resources/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:d1795f9bc29a5055ae021c5d",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/career-planning/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/climate-certificate/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages",
       "https://www.geog.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-03-16T22:43:44Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:18402",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/climate-certificate/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:24036",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/climate-certificate/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/climate-certificate/#new_tab",
@@ -7345,8 +7879,8 @@
     "source_modified_at": "2026-03-16T22:43:44+00:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:18402",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/climate-certificate/"
+    "article_id": "prose:www.geog.ubc.ca:24036",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/climate-certificate/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/courses/",
@@ -7354,10 +7888,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:09:43+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:17137",
-    "resolved_url": "https://geog.ubc.ca/courses/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:5852ab007d87a4ab811159b2",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/courses/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/employment-opportunities/",
@@ -7367,18 +7901,19 @@
     "source_modified_at": "2020-10-07T21:12:45+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:www.geog.ubc.ca:14010",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/opportunities/experiential-learning/"
+    "article_id": "prose:www.geog.ubc.ca:60e3f447227f4b439f78915e",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/employment-opportunities/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/funding/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-24T17:51:12Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "status": "collected",
+    "reason": null,
     "article_id": "prose:www.geog.ubc.ca:14020",
     "resolved_url": "https://www.geog.ubc.ca/undergraduate/funding/"
   },
@@ -7386,6 +7921,7 @@
     "url": "https://www.geog.ubc.ca/undergraduate/gis-geographical-computation/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-31T18:10:07Z",
@@ -7400,10 +7936,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:12:17+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14010",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/opportunities/experiential-learning/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:896ce8faf7223c63a6b2bee4",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/learning-opportunities/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/learning-opportunities/go-global/",
@@ -7411,15 +7947,16 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:13:09+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14010",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/opportunities/experiential-learning/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:13f2a2d94e75400f3c813b55",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/learning-opportunities/go-global/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/opportunities/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-23T22:23:08Z",
@@ -7435,8 +7972,8 @@
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-09-10T01:00:10Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "status": "collected",
+    "reason": null,
     "article_id": "prose:www.geog.ubc.ca:14014",
     "resolved_url": "https://www.geog.ubc.ca/undergraduate/opportunities/career-resources/"
   },
@@ -7447,8 +7984,8 @@
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-30T04:50:55Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "status": "collected",
+    "reason": null,
     "article_id": "prose:www.geog.ubc.ca:14010",
     "resolved_url": "https://www.geog.ubc.ca/undergraduate/opportunities/experiential-learning/"
   },
@@ -7472,8 +8009,8 @@
     "source_modified_at": "2020-10-07T20:37:25+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:www.geog.ubc.ca:13979",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/"
+    "article_id": "prose:www.geog.ubc.ca:5c5b9b2db4a3579f688dbe28",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/programs/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/programs/atmospheric-science/",
@@ -7481,10 +8018,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:08:01+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14002",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/atmospheric-science/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:ed0e33f24cc0bcec8d8b91e3",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/programs/atmospheric-science/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/programs/biogeosciences/",
@@ -7492,10 +8029,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T20:44:24+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14000",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/bsc-geographical-sciences/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:91ebd1355ddf4e91af8c2549",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/programs/biogeosciences/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/programs/environment-sustainability/",
@@ -7503,10 +8040,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T20:38:57+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:13994",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/ba-environment-sustainability/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:a25e8ebe350535c3e9de689c",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/programs/environment-sustainability/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/programs/human-geography/",
@@ -7514,10 +8051,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T20:38:06+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:13986",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/ba-human-geography/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:5affd24704dc80a9f54710be",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/programs/human-geography/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/programs/minor-in-urban-studies-ba/",
@@ -7525,10 +8062,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:08:39+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14004",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/ba-urban-studies/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:e8dd858605f178a7b567dee7",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/programs/minor-in-urban-studies-ba/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/programs/planning/",
@@ -7536,10 +8073,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:17:57+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14018",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/advising/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:807be5327e350aa63b738fc3",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/programs/planning/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/programs/planning/faq/",
@@ -7547,20 +8084,21 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2020-10-07T21:18:16+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14018",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/advising/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:44cdc17a9820c2acb7dac3f5",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/programs/planning/faq/"
   },
   {
     "url": "https://www.geog.ubc.ca/undergraduate/study-resources/",
     "discovered_by": [
       "https://geog.ubc.ca/page-sitemap.xml",
+      "https://geog.ubc.ca/",
       "https://www.geog.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-10T05:01:07Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "status": "collected",
+    "reason": null,
     "article_id": "prose:www.geog.ubc.ca:14016",
     "resolved_url": "https://www.geog.ubc.ca/undergraduate/study-resources/"
   },
@@ -7570,10 +8108,10 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2022-10-14T17:46:57+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14004",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/ba-urban-studies/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:a91290504d0f04955f1cd000",
+    "resolved_url": "https://www.geog.ubc.ca/undergraduate/urban-studies"
   },
   {
     "url": "https://www.geog.ubc.ca/urban",
@@ -7581,9 +8119,20 @@
       "https://geog.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2022-12-13T23:38:37+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:www.geog.ubc.ca:14004",
-    "resolved_url": "https://geog.ubc.ca/undergraduate/ba-urban-studies/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:3a0ea0c6dfe9555275f8f992",
+    "resolved_url": "https://www.geog.ubc.ca/urban"
+  },
+  {
+    "url": "https://www.geog.ubc.ca/what-does-it-mean-to-be-a-geographer/",
+    "discovered_by": [
+      "https://www.geog.ubc.ca/news/human-geography-101-workshop/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.geog.ubc.ca:916dd5039af96b4e72e43d16",
+    "resolved_url": "https://www.geog.ubc.ca/what-does-it-mean-to-be-a-geographer/"
   }
 ]

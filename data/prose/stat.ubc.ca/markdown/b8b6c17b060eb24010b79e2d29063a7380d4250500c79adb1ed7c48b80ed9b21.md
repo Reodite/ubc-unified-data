@@ -1,0 +1,1 @@
+K\. Knight, B\. Leroux, J\. Millar &amp; A\.J\. Petkau: "Air Pollution and Human Health: A Study Based on Data From Prince George, British Columbia", Nov/89\.

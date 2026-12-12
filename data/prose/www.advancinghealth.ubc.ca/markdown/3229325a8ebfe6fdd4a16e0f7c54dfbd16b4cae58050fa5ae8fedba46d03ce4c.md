@@ -1,0 +1,1 @@
+Trenaman L, Selva A, Desroches S, Singh K, Bissonnette J, Bansback N, Stacey D\. **Conceptualizing and measuring adherence in patient decision aid trials: A proposed framework and systematic review sub\-analysis\.** *J Clin Epidemiol*\. Epub ahead of print 2016 May 13\. pii: S0895\-4356\(16\)30129\-9\. doi: 10\.1016/j\.jclinepi\.2016\.03\.032\. PMID: 27185074\.

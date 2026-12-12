@@ -1,0 +1,5 @@
+In 2022 Meghan Markle Publicized her new podcast Archetypes, and announced that the aim of the podcast was to dissect, explore and subvert the labels that try to hold women back\. The podcats episodes were aired weekly and the production was essentially a success, as it received a People’s Choice  Award \.
+
+Subsequently, Archewell Audio \(her team\) filed a trademark application with the United States Patent and Trademark Office , however in January 2023 the application was rejected on the basis that the proposed registration had a likelihood of causing confusion with a mark that was already registered \. It was further added that the word “Archetypes” was similar and undistinguishable in ” appearance , sound and meaning to a mark that was registered by Project Miracle IP Holdings in May 2018\.
+
+you can read more about it here : [https://www\.mandourlaw\.com/meghan\-markle\-trademark\-archetypes\-denied/](https://www.mandourlaw.com/meghan-markle-trademark-archetypes-denied/)

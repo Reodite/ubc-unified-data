@@ -2,21 +2,24 @@
   "source": "cedar.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 15,
+  "inventory_urls": 17,
   "articles": 10,
   "dispositions": {
     "collected": 10,
     "excluded": 4,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 0
+    "duplicate": 3,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://cedar.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://cedar.ubc.ca/wp-sitemap.xml",
     "Inventory: https://cedar.ubc.ca/sitemap.xml",
+    "Inventory: https://cedar.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://cedar.ubc.ca/wp-json/wp/v2/types",
     "https://cedar.ubc.ca/jsonapi/node/ubc_page: 6 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://cedar.ubc.ca/jsonapi/node/ubc_landing_page: 4 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

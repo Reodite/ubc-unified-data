@@ -2,16 +2,18 @@
   "source": "nephrology.medicine.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 107,
-  "articles": 103,
+  "inventory_urls": 110,
+  "articles": 106,
   "dispositions": {
-    "collected": 103,
+    "collected": 106,
     "excluded": 3,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 1
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,7 +22,8 @@
     "Inventory: https://nephrology.medicine.ubc.ca/post-sitemap.xml",
     "Inventory: https://nephrology.medicine.ubc.ca/page-sitemap.xml",
     "Inventory: https://nephrology.medicine.ubc.ca/author-sitemap.xml",
-    "https://nephrology.medicine.ubc.ca/wp-json/wp/v2/posts: 87 advertised records, 87 identified, 0 unexposed placeholders.",
+    "Inventory: https://nephrology.medicine.ubc.ca/",
+    "https://nephrology.medicine.ubc.ca/wp-json/wp/v2/posts: 90 advertised records, 90 identified, 0 unexposed placeholders.",
     "https://nephrology.medicine.ubc.ca/wp-json/wp/v2/pages: 18 advertised records, 18 identified, 0 unexposed placeholders.",
     "Inventory: https://nephrology.medicine.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://nephrology.medicine.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

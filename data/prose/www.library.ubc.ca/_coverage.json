@@ -2,6 +2,7 @@
   "source": "www.library.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 1,
   "articles": 1,
@@ -11,13 +12,15 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://www.library.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://www.library.ubc.ca/sitemap.xml",
     "Sitemap endpoint unavailable: https://www.library.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://www.library.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
+    "Inventory: https://www.library.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://www.library.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://www.library.ubc.ca/jsonapi"
   ],

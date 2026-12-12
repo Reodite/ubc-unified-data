@@ -2,6 +2,7 @@
   "source": "mendthegap.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 58,
   "articles": 57,
@@ -11,7 +12,8 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://mendthegap.ubc.ca/post-sitemap.xml",
     "Inventory: https://mendthegap.ubc.ca/page-sitemap.xml",
     "Inventory: https://mendthegap.ubc.ca/author-sitemap.xml",
+    "Inventory: https://mendthegap.ubc.ca/",
     "https://mendthegap.ubc.ca/wp-json/wp/v2/posts: 41 advertised records, 41 identified, 0 unexposed placeholders.",
     "https://mendthegap.ubc.ca/wp-json/wp/v2/pages: 16 advertised records, 16 identified, 0 unexposed placeholders.",
     "Inventory: https://mendthegap.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

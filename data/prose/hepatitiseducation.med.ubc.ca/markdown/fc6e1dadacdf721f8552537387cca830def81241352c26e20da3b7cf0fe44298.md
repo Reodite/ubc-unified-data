@@ -1,0 +1,1 @@
+[Image](https://hepatitiseducation.med.ubc.ca/files/2014/07/Web-Resources-Bill-of-rights-page-1.png)

@@ -1,25 +1,31 @@
 {
   "source": "greatreads.library.ubc.ca",
-  "status": "complete_with_unavailable",
+  "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1,
-  "articles": 0,
+  "inventory_urls": 2,
+  "articles": 2,
   "dispositions": {
-    "collected": 0,
+    "collected": 2,
     "excluded": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "Sitemap endpoint unavailable: https://greatreads.library.ubc.ca/sitemap.xml: ProseFetchError: Disallowed by robots.txt: https://greatreads.library.ubc.ca/sitemap.xml",
-    "Sitemap endpoint unavailable: https://greatreads.library.ubc.ca/wp-sitemap.xml: ProseFetchError: Disallowed by robots.txt: https://greatreads.library.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://greatreads.library.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://greatreads.library.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://greatreads.library.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://greatreads.library.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
-    "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://greatreads.library.ubc.ca/wp-json/wp/v2/types",
-    "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://greatreads.library.ubc.ca/jsonapi"
+    "Inventory: https://greatreads.library.ubc.ca/",
+    "https://greatreads.library.ubc.ca/wp-json/wp/v2/posts: 0 advertised records, 0 identified, 0 unexposed placeholders.",
+    "https://greatreads.library.ubc.ca/wp-json/wp/v2/pages: 2 advertised records, 2 identified, 0 unexposed placeholders.",
+    "Inventory: https://greatreads.library.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://greatreads.library.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Optional discovery endpoint unavailable: HTTP 404: https://greatreads.library.ubc.ca/jsonapi"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

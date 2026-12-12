@@ -2,16 +2,18 @@
   "source": "www.geeringup.apsc.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 185,
-  "articles": 126,
+  "inventory_urls": 195,
+  "articles": 123,
   "dispositions": {
-    "collected": 126,
-    "excluded": 23,
-    "unavailable": 2,
+    "collected": 123,
+    "excluded": 20,
+    "unavailable": 11,
     "failed": 0,
-    "duplicate": 3,
-    "no_prose": 31
+    "duplicate": 6,
+    "no_prose": 35,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,9 +21,9 @@
     "Inventory: https://www.geeringup.apsc.ubc.ca/wp-sitemap.xml",
     "Inventory: https://geeringup.apsc.ubc.ca/post-sitemap.xml",
     "Inventory: https://geeringup.apsc.ubc.ca/page-sitemap.xml",
-    "https://www.geeringup.apsc.ubc.ca/wp-json/wp/v2/posts: 74 advertised records, 74 identified, 0 unexposed placeholders.",
+    "Inventory: https://geeringup.apsc.ubc.ca/",
+    "Optional discovery endpoint unavailable: https://www.geeringup.apsc.ubc.ca/wp-json/wp/v2/posts: TimeoutError: The operation was aborted due to timeout",
     "https://www.geeringup.apsc.ubc.ca/wp-json/wp/v2/pages: 113 advertised records, 113 identified, 0 unexposed placeholders.",
-    "Inventory: https://www.geeringup.apsc.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://www.geeringup.apsc.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://www.geeringup.apsc.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Optional discovery endpoint unavailable: HTTP 404: https://geeringup.apsc.ubc.ca/jsonapi"

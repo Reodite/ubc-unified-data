@@ -1,22 +1,25 @@
 {
   "source": "sequencing.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 53,
-  "articles": 42,
+  "inventory_urls": 75,
+  "articles": 43,
   "dispositions": {
-    "collected": 42,
-    "excluded": 10,
-    "unavailable": 0,
+    "collected": 43,
+    "excluded": 11,
+    "unavailable": 3,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 0
+    "duplicate": 18,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://sequencing.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://sequencing.ubc.ca/wp-sitemap.xml",
     "Inventory: https://sequencing.ubc.ca/sitemap.xml",
+    "Inventory: https://sequencing.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://sequencing.ubc.ca/wp-json/wp/v2/types",
     "https://sequencing.ubc.ca/jsonapi/node/ubc_page: 25 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://sequencing.ubc.ca/jsonapi/node/ubc_landing_page: 0 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

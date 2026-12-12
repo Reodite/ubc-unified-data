@@ -33,6 +33,7 @@
     "url": "https://communityengagement.ubc.ca/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -82,6 +83,7 @@
     "url": "https://communityengagement.ubc.ca/about/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-01-24T21:52:31Z",
@@ -94,6 +96,7 @@
     "url": "https://communityengagement.ubc.ca/about/contact-us/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-05-30T16:21:19Z",
@@ -106,6 +109,7 @@
     "url": "https://communityengagement.ubc.ca/about/our-team/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-09T16:15:48Z",
@@ -113,6 +117,28 @@
     "reason": null,
     "article_id": "prose:communityengagement.ubc.ca:2528",
     "resolved_url": "https://communityengagement.ubc.ca/about/our-team/"
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/announcing-the-2020-2021-cues-recipients/haidanation.ca",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/news/2020-cues-recipients/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://communityengagement.ubc.ca/announcing-the-2020-2021-cues-recipients/haidanation.ca",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/announcing-the-2020-2021-cues-recipients/www.gensqueeze.ca",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/news/2020-cues-recipients/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://communityengagement.ubc.ca/announcing-the-2020-2021-cues-recipients/www.gensqueeze.ca",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://communityengagement.ubc.ca/author/erobles/",
@@ -158,6 +184,7 @@
     "url": "https://communityengagement.ubc.ca/community-engagement-at-ubc/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-01-24T21:43:39Z",
@@ -165,6 +192,17 @@
     "reason": null,
     "article_id": "prose:communityengagement.ubc.ca:2522",
     "resolved_url": "https://communityengagement.ubc.ca/community-engagement-at-ubc/"
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/community-engagement-at-ubc/community-engagement-table/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/engage-with-ubc/networks-groups/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:5290",
+    "resolved_url": "https://communityengagement.ubc.ca/our-work/community-engagement-table/"
   },
   {
     "url": "https://communityengagement.ubc.ca/community-engagement-at-ubc/impact-stories/",
@@ -182,6 +220,7 @@
     "url": "https://communityengagement.ubc.ca/community-engagement-at-ubc/towards-a-ce-framework-at-ubc/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-19T19:56:51Z",
@@ -194,6 +233,7 @@
     "url": "https://communityengagement.ubc.ca/community-engagement-at-ubc/what-is-community-engagement-why-is-it-important/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-11-20T18:01:17Z",
@@ -813,6 +853,39 @@
     "reason": null,
     "article_id": "prose:communityengagement.ubc.ca:3872",
     "resolved_url": "https://communityengagement.ubc.ca/directory/university-industry-liaison-office/"
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/engage-with-ubc/awards-funding/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/resources/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:4022",
+    "resolved_url": "https://communityengagement.ubc.ca/resources/awards-funding/"
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/engage-with-ubc/help-desk/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/about/contact-us/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:2854",
+    "resolved_url": "https://communityengagement.ubc.ca/resources/help-desk/"
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/engage-with-ubc/help-desk/contact-help-desk/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/resources-for-community-partners/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:4716",
+    "resolved_url": "https://communityengagement.ubc.ca/resources/help-desk/contact-help-desk/"
   },
   {
     "url": "https://communityengagement.ubc.ca/engage-with-ubc/networks-groups/",
@@ -1479,6 +1552,17 @@
     "article_id": null
   },
   {
+    "url": "https://communityengagement.ubc.ca/financial-compensation-for-community-partners-toolkit/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/news/2024-annual-report/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://communityengagement.ubc.ca/financial-compensation-for-community-partners-toolkit/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://communityengagement.ubc.ca/home-page/2022-partnership-recognition-and-exploration-fund-recipients/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/post-sitemap.xml",
@@ -1514,6 +1598,17 @@
     "resolved_url": "https://communityengagement.ubc.ca/home-page/museum-of-vancouver-and-ubc-hosted-making-space-panel-to-discuss-the-complex-meanings-of-asian-heritage-month-and-asian-canadian-representation/"
   },
   {
+    "url": "https://communityengagement.ubc.ca/home-page/pir-achieving-sustainability-in-engaged-research/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/news/2024-annual-report/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:11191",
+    "resolved_url": "https://communityengagement.ubc.ca/news/pir-achieving-sustainability-in-engaged-research/"
+  },
+  {
     "url": "https://communityengagement.ubc.ca/home-page/spring-recipients-of-2024-pre-fund/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/post-sitemap.xml",
@@ -1538,6 +1633,17 @@
     "resolved_url": "https://communityengagement.ubc.ca/home-page/the-fraser-estuary-radio/"
   },
   {
+    "url": "https://communityengagement.ubc.ca/home-page/the-power-of-storytelling-in-collaborative-research/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/news/2024-annual-report/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:10776",
+    "resolved_url": "https://communityengagement.ubc.ca/news/the-power-of-storytelling-in-collaborative-research/"
+  },
+  {
     "url": "https://communityengagement.ubc.ca/honoraria-payments/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
@@ -1553,6 +1659,7 @@
     "url": "https://communityengagement.ubc.ca/mailing-list/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-04-15T19:50:50Z",
@@ -1565,6 +1672,7 @@
     "url": "https://communityengagement.ubc.ca/mailing-list/submit-an-event-or-story-for-our-newsletter/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-12-13T18:02:33Z",
@@ -1588,6 +1696,7 @@
     "url": "https://communityengagement.ubc.ca/news-events/news/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-12-07T18:46:37Z",
@@ -1600,6 +1709,7 @@
     "url": "https://communityengagement.ubc.ca/news-events/presidents-community-roundtable/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-01-24T21:45:44Z",
@@ -1722,6 +1832,7 @@
     "url": "https://communityengagement.ubc.ca/news/2024-annual-report/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/post-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2025-05-22T15:47:30Z",
@@ -2247,6 +2358,7 @@
     "url": "https://communityengagement.ubc.ca/news/meet-the-2026-recipients-of-ubcs-partnership-recognition-and-exploration-fund/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/post-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-08-06T16:20:20Z",
@@ -2903,6 +3015,7 @@
     "url": "https://communityengagement.ubc.ca/our-work/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-01-24T21:52:46Z",
@@ -2915,6 +3028,7 @@
     "url": "https://communityengagement.ubc.ca/our-work/canadian-carnegie-community-engagement-classification/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-19T20:01:41Z",
@@ -2927,6 +3041,7 @@
     "url": "https://communityengagement.ubc.ca/our-work/ce-network/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-18T18:27:52Z",
@@ -2951,6 +3066,7 @@
     "url": "https://communityengagement.ubc.ca/our-work/community-engagement-table/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-28T17:44:58Z",
@@ -2962,6 +3078,7 @@
   {
     "url": "https://communityengagement.ubc.ca/our-work/connects-at-robson-square/",
     "discovered_by": [
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-05T22:00:44Z",
@@ -2974,6 +3091,7 @@
     "url": "https://communityengagement.ubc.ca/our-work/cues-fund/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-03T22:36:42Z",
@@ -3019,9 +3137,21 @@
     "resolved_url": "https://communityengagement.ubc.ca/our-work/cues-fund/community-engagement-reporting/"
   },
   {
+    "url": "https://communityengagement.ubc.ca/our-work/cues-fund/funding-updates/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/news/community-university-engagement-support-fund-2021-22-projects/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:2820",
+    "resolved_url": "https://communityengagement.ubc.ca/mailing-list/"
+  },
+  {
     "url": "https://communityengagement.ubc.ca/our-work/partnering-in-research/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-04T19:24:13Z",
@@ -3035,6 +3165,7 @@
     "discovered_by": [
       "https://communityengagement.ubc.ca/post-sitemap.xml",
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/posts",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -3084,6 +3215,7 @@
     "url": "https://communityengagement.ubc.ca/partnership-recognition-and-exploration-fund/apply-for-the-2026-partnership-recognition-and-exploration-fund/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/post-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-08-21T00:22:05Z",
@@ -3180,6 +3312,7 @@
     "url": "https://communityengagement.ubc.ca/resources/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-24T21:50:58Z",
@@ -3192,6 +3325,7 @@
     "url": "https://communityengagement.ubc.ca/resources/awards-funding/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-24T22:47:27Z",
@@ -3204,6 +3338,7 @@
     "url": "https://communityengagement.ubc.ca/resources/campus-directory/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-24T22:47:45Z",
@@ -3216,6 +3351,7 @@
     "url": "https://communityengagement.ubc.ca/resources/financial-compensation-for-community-partners-toolkit/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-24T22:48:53Z",
@@ -3228,6 +3364,7 @@
     "url": "https://communityengagement.ubc.ca/resources/help-desk/",
     "discovered_by": [
       "https://communityengagement.ubc.ca/page-sitemap.xml",
+      "https://communityengagement.ubc.ca/",
       "https://communityengagement.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-24T22:46:02Z",
@@ -3247,6 +3384,28 @@
     "reason": null,
     "article_id": "prose:communityengagement.ubc.ca:4716",
     "resolved_url": "https://communityengagement.ubc.ca/resources/help-desk/contact-help-desk/"
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/scholarly-resources/awards-and-funding/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/resources-for-community-partners/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:4022",
+    "resolved_url": "https://communityengagement.ubc.ca/resources/awards-funding/"
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/scholarly-resources/cues/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/resources/awards-funding/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:2534",
+    "resolved_url": "https://communityengagement-2021.sites.olt.ubc.ca/our-work/cues-fund/"
   },
   {
     "url": "https://communityengagement.ubc.ca/stories/a-path-to-cultural-safety/",
@@ -3928,6 +4087,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://communityengagement.ubc.ca/uncategorized/speaker-form-for-the-ubc-2025-partnering-in-research-conference/"
+  },
+  {
+    "url": "https://communityengagement.ubc.ca/uncategorized/ubc-community-partnership-supports-people-and-pets-in-the-dtes-while-preparing-future-health-grads/",
+    "discovered_by": [
+      "https://communityengagement.ubc.ca/cues/cues-fund-stories/partner-funding-illustrates-scope-and-diversity-of-ubc-community-engagement/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:communityengagement.ubc.ca:4141",
+    "resolved_url": "https://communityengagement.ubc.ca/news/ubc-community-partnership-supports-people-and-pets-in-the-dtes-while-preparing-future-health-grads/"
   },
   {
     "url": "https://communityengagement.ubc.ca/uncategorized/ubc-connects-at-robson-square-midterm-report/",

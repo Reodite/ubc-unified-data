@@ -1,22 +1,25 @@
 {
   "source": "www.microbiology.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 384,
-  "articles": 33,
+  "inventory_urls": 407,
+  "articles": 148,
   "dispositions": {
-    "collected": 33,
-    "excluded": 350,
-    "unavailable": 0,
+    "collected": 148,
+    "excluded": 209,
+    "unavailable": 1,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 1
+    "duplicate": 47,
+    "no_prose": 2,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://www.microbiology.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://mbim.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.microbiology.ubc.ca/sitemap.xml",
+    "Inventory: https://mbim.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://mbim.ubc.ca/wp-json/wp/v2/types",
     "https://www.microbiology.ubc.ca/jsonapi/node/ubc_page: 21 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://www.microbiology.ubc.ca/jsonapi/node/ubc_landing_page: 18 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

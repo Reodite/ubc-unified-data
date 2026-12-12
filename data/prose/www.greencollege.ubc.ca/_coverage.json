@@ -1,22 +1,25 @@
 {
   "source": "www.greencollege.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1364,
-  "articles": 61,
+  "inventory_urls": 1464,
+  "articles": 318,
   "dispositions": {
-    "collected": 61,
-    "excluded": 1299,
-    "unavailable": 0,
+    "collected": 318,
+    "excluded": 982,
+    "unavailable": 10,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 4
+    "duplicate": 145,
+    "no_prose": 9,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://www.greencollege.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://greencollege.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.greencollege.ubc.ca/sitemap.xml",
+    "Inventory: https://greencollege.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://greencollege.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: https://www.greencollege.ubc.ca/jsonapi/node/ubc_page: Error: Unsafe or cyclic JSON:API next link: https://greencollege.ubc.ca/jsonapi/node/ubc_page?page%5Boffset%5D=50&page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
     "https://www.greencollege.ubc.ca/jsonapi/node/ubc_landing_page: 14 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
@@ -27,6 +30,9 @@
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
     "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
     "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "complete_with_failures": "The declared inventory was exhausted and some URLs failed conversion; each failed URL carries its reason in the inventory.",
+    "bounded": "The per-source page and time budget ended before the declared inventory was exhausted; deferred URLs stay listed with their reason for a later run.",
+    "retained": "Inventory rows kept from the earlier run for URLs this run did not fetch; each carries that note in its discovery provenance.",
     "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
   }
 }

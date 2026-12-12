@@ -1,0 +1,1 @@
+#### [Image](https://19-20ar-psych.sites.olt.ubc.ca/files/2020/07/media-300x300.png)Our research received over **293** media mentions in local, national and international media including CBC News, The Conversation, Forbes, The Economist, The Globe and Mail, Global News, The Guardian, Time Magazine, The New York Times, NPR, and The Washington Post\.

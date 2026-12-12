@@ -1,0 +1,1 @@
+R\. Fraiman &amp; J\. Meloche: "Smoothing dependent observations", April/93\.

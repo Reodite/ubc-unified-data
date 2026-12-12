@@ -1,0 +1,1 @@
+Eva KW, Munoz J, Hanson MD, Walsh A, Wakefield J\. [Which factors, personal or external, most influence students’ generation of learning goals?](https://journals.lww.com/academicmedicine/fulltext/2010/10001/which_factors,_personal_or_external,_most.27.aspx) Academic Medicine\. 2010 Oct 1;85\(10\):S102\-105\.

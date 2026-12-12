@@ -1,0 +1,23 @@
+[**Introduction**](https://lddi.educ.ubc.ca/integrating-indigenous-pedagogies-into-online-learning/) [**The 5Rs Model**](https://lddi.educ.ubc.ca/integrating-indigenous-pedagogies-into-online-learning/5rs/) [**Themes &amp; Examples**](https://lddi.educ.ubc.ca/integrating-indigenous-pedagogies-into-online-learning/themes/) [**Critical References**](https://lddi.educ.ubc.ca/integrating-indigenous-pedagogies-into-online-learning/critical-references/) [**Why a Sea Urchin?**](https://lddi.educ.ubc.ca/integrating-indigenous-pedagogies-into-online-learning/why-a-sea-urchin/) [**Acknowledgements**](https://lddi.educ.ubc.ca/integrating-indigenous-pedagogies-into-online-learning/acknowledgements/) [**Contact**](https://lddi.educ.ubc.ca/integrating-indigenous-pedagogies-into-online-learning/contact/)
+
+[Image](https://ets-educ.sites.olt.ubc.ca/files/2023/07/Urchin-1-BW-300x300.jpg)We are grateful for the funding from the [Indigenous Curriculum Enhancement Project](https://indigenous.educ.ubc.ca/curriculum-enhancement-project-gallery/) fund, provided by the [BC Ministry of Advanced Education, Skills, and Training](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/post-secondary-education-and-future-skills) and managed by the UBC Faculty of Education [Office of Indigenous Education](https://indigenous.educ.ubc.ca/) and [Teacher Education Office,](https://teach.educ.ubc.ca/) which has supported work on this project\.
+
+This project leans heavily on the scholarship and time of [Dr\. Jean\-Paul Restoule](https://www.uvic.ca/education/indigenous/research/researcher-profiles/restoule-jean-paul.php) \(University of Victoria, Canada\) and his colleagues, cited throughout, and we thank him for allowing us to make use of his model to shape this resource\. The excellent creative\-commons\-licensed Pressbook *[Facilitating online learning with the 5R’s](https://pressbooks.bccampus.ca/the5rsonline)* written by Joanna Lake and Hayley and published by [BC Campus](https://open.bccampus.ca/) beautifully elaborates Dr\. Restoule’s model and allowed us to offer further ideas without re\-inventing the wheel\.
+
+Graduate student Daniel Gallardo was an invaluable research assistant in the data gathering and synthesis phase of this work; Master of Educational Technology \(MET\) student and educator Loveleen Reen undertook much of the early web and materials development; and MET student and educator Curtis Bourassa worked with colleagues to record and edit short video interviews to share ideas\-in\-action\. Thanks also to PhD student and illustrator Andrea Hoff for her sea urchins, and LDDI’s Eduardo Rebagliati who transformed them into navigational resources\.
+
+We are especially grateful to Indigenous and non\-Indigenous colleagues at UBC and beyond who were willing to be interviewed speaking about their work integrating elements of Indigenous pedagogy into their teaching practice\. Their words help bring this resource to life:
+
+-   [Shirley Anne Swelchalot qas te Shxwha:yathel Hardman](https://blogs.ufv.ca/indigenizingtheacademy/contact-us/), Senior Advisor on Indigenous Affairs, University of the Fraser Valley
+-   [Dr\. Angelina Weenie](https://www.fnuniv.ca/academic/faculty/dr-angelina-weenie/), Associate Professor of Indigenous Education, First Nations University of Canada
+-   [Dr\. Jennifer MacDonald,](https://www.uregina.ca/education/faculty-staff/faculty/macdonald-jennifer.html) Assistant Professor, Physical Education and Outdoor/Land\-Based Education, University of Regina
+-   [Dr\. Johanna Sam](https://www.uregina.ca/education/faculty-staff/faculty/macdonald-jennifer.html), Assistant Professor, Faculty of Education The University of British Columbia
+
+In addition, we thank our many patient colleagues who generously offered their time, knowledge and experience to advise us in this work:
+
+-   [Dr\. Jan Hare](https://lled.educ.ubc.ca/jan-hare/), Professorship of Indigenous Education in Teacher Education, UBC Faculty of Education
+-   [Kory Wilson](https://www.bcit.ca/indigenous-initiatives/contact-indigenous-initiatives/), JD, Executive Director, Indigenous Initiatives and Partnerships, BC Institute of Technology
+-   Dr\. Amber Shilling, Executive Director for Indigenous Education \(K\-12\), BC Ministry of Education and Child Care
+-   [Dr\. Candace Galla](https://lled.educ.ubc.ca/candace-galla/), Associate Professor, UBC Faculty of Education
+-   [Dr\. Hartley Banack](https://pdce.educ.ubc.ca/hartley-banack-bio/), UBC Faculty of Education
+-   [Dr\. LeAnn Petherick](https://edcp.educ.ubc.ca/leanne-petherick/), Assistant Professor, UBC Faculty of Education

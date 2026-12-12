@@ -2,16 +2,18 @@
   "source": "emresidency.med.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 168,
+  "inventory_urls": 171,
   "articles": 151,
   "dispositions": {
     "collected": 151,
     "excluded": 16,
-    "unavailable": 1,
+    "unavailable": 2,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 2,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://emresidency.med.ubc.ca/post-sitemap.xml",
     "Inventory: https://emresidency.med.ubc.ca/page-sitemap.xml",
     "Inventory: https://emresidency.med.ubc.ca/author-sitemap.xml",
+    "Inventory: https://emresidency.med.ubc.ca/",
     "https://emresidency.med.ubc.ca/wp-json/wp/v2/posts: 150 advertised records, 150 identified, 0 unexposed placeholders.",
     "https://emresidency.med.ubc.ca/wp-json/wp/v2/pages: 16 advertised records, 16 identified, 0 unexposed placeholders.",
     "Inventory: https://emresidency.med.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

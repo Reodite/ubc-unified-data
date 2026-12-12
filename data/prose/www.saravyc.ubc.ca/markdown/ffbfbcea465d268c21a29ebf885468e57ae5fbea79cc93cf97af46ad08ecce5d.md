@@ -2,7 +2,7 @@
 
 Guides, support networks, and research to help you understand and support your child
 
-[Image](https://apsc-saravyc.sites.olt.ubc.ca/files/2026/05/Untitled-design-11.png)
+[Image](https://apsc-saravyc.sites.olt.ubc.ca/files/2026/05/Untitled-design-11.png)  
 
 ### Understanding Gender and Identity
 

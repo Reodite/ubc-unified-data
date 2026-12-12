@@ -3,6 +3,7 @@
     "url": "https://bioteach.ubc.ca/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/page-sitemap.xml",
+      "https://www.bioteach.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-08-10T15:39:32+00:00",
@@ -83,10 +84,20 @@
       "https://www.bioteach.ubc.ca/post-sitemap.xml"
     ],
     "source_modified_at": "2018-09-06T01:28:01+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:bioteach.ubc.ca:646",
-    "resolved_url": "https://www.bioteach.ubc.ca/646-2/"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
+  },
+  {
+    "url": "https://bioteach.ubc.ca/?p=1490",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/bioinfo2010/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:1490",
+    "resolved_url": "https://www.bioteach.ubc.ca/ambl-workshop-evaluation/"
   },
   {
     "url": "https://bioteach.ubc.ca/a-writing-activity-are-you-there-humans-its-me-plastic/",
@@ -100,14 +111,26 @@
     "resolved_url": "https://www.bioteach.ubc.ca/a-writing-activity-are-you-there-humans-its-me-plastic/"
   },
   {
+    "url": "https://bioteach.ubc.ca/about-joanne/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/catalyst2008/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.bioteach.ubc.ca/about-joanne/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://bioteach.ubc.ca/about/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2018-12-08T02:13:14+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/about/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:156",
+    "resolved_url": "https://www.bioteach.ubc.ca/about/"
   },
   {
     "url": "https://bioteach.ubc.ca/aging-and-caloric-restriction-a-brief-introduction/",
@@ -310,12 +333,14 @@
   {
     "url": "https://bioteach.ubc.ca/contact/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/page-sitemap.xml"
+      "https://www.bioteach.ubc.ca/page-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2026-08-13T23:05:01+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/contact/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2006",
+    "resolved_url": "https://www.bioteach.ubc.ca/contact/"
   },
   {
     "url": "https://bioteach.ubc.ca/decworkshop2026/",
@@ -351,6 +376,17 @@
     "resolved_url": "https://www.bioteach.ubc.ca/embrace-your-inner-nerd-science-scouts-in-the-globe-and-mail/"
   },
   {
+    "url": "https://bioteach.ubc.ca/equity-diversity-and-inclusion-projects/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/equity-diversity-and-inclusion-projects/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:3602",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/equity-diversity-and-inclusion-projects/"
+  },
+  {
     "url": "https://bioteach.ubc.ca/escapades-2015-resource-page/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/post-sitemap.xml"
@@ -360,6 +396,17 @@
     "reason": null,
     "article_id": "prose:bioteach.ubc.ca:2525",
     "resolved_url": "https://www.bioteach.ubc.ca/escapades-2015-resource-page/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/escapades-conferences/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/escapades-conferences/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2138",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/escapades-conferences/"
   },
   {
     "url": "https://bioteach.ubc.ca/faq-dose-antibiotic-resistance-consequences-n-qureshi-remix/",
@@ -428,6 +475,17 @@
     "resolved_url": "https://www.bioteach.ubc.ca/first-term-genetics-fieldtrips-now-full/"
   },
   {
+    "url": "https://bioteach.ubc.ca/game-based-stem-hackathons/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/game-based-stem-hackathons/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2561",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/game-based-stem-hackathons/"
+  },
+  {
     "url": "https://bioteach.ubc.ca/geneticist-david-ng-splices-science-literacy-with-creativity/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/post-sitemap.xml"
@@ -437,6 +495,28 @@
     "reason": null,
     "article_id": "prose:bioteach.ubc.ca:353",
     "resolved_url": "https://www.bioteach.ubc.ca/geneticist-david-ng-splices-science-literacy-with-creativity/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/genetics-fieldtrips/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/catalyst2008/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:203",
+    "resolved_url": "https://www.bioteach.ubc.ca/outreach/genetics-fieldtrips/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/genetics-fieldtrips/genomics-field-trips-for-secondary-students-grade-9-resource-page/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/fieldtrip-bookings-grade-9-program-2nd-semester-scheduling-now-open/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:1729",
+    "resolved_url": "https://www.bioteach.ubc.ca/outreach/genetics-fieldtrips/genomics-field-trips-for-secondary-students-grade-9-resource-page/"
   },
   {
     "url": "https://bioteach.ubc.ca/here-and-there/",
@@ -615,6 +695,17 @@
     "resolved_url": "https://www.bioteach.ubc.ca/human-genome-project-biology-and-computers-together/"
   },
   {
+    "url": "https://bioteach.ubc.ca/indigenous-stem-collaborations/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/indigenous-stem-collaborations/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:3530",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/indigenous-stem-collaborations/"
+  },
+  {
     "url": "https://bioteach.ubc.ca/innovation-exploration-at-the-msl/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/post-sitemap.xml"
@@ -701,6 +792,28 @@
     "reason": null,
     "article_id": "prose:bioteach.ubc.ca:267",
     "resolved_url": "https://www.bioteach.ubc.ca/legal-rights-and-the-maternal-fetal-conflict/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/maker-camp/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/maker-camp/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2478",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/maker-camp/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/mb-workshops/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/laboratory-bioinformatics-2010-spring-session/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.bioteach.ubc.ca/mb-workshops/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://bioteach.ubc.ca/michael-smith-laboratories-molecular-biology-workshop-feb-18th-to-22nd-2013-registration-now-open/",
@@ -1033,6 +1146,127 @@
     "resolved_url": "https://www.bioteach.ubc.ca/news/"
   },
   {
+    "url": "https://bioteach.ubc.ca/news//page/10",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/11",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/12",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/2",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/3",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/4",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/5",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/6",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/7",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/8",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/news//page/9",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:0151b777348c9cf9862852ea",
+    "resolved_url": "https://www.bioteach.ubc.ca/news/"
+  },
+  {
     "url": "https://bioteach.ubc.ca/odyssey-symposia/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/post-sitemap.xml"
@@ -1079,12 +1313,14 @@
   {
     "url": "https://bioteach.ubc.ca/outreach/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/page-sitemap.xml"
+      "https://www.bioteach.ubc.ca/page-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2022-01-12T19:55:54+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/outreach/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:1988",
+    "resolved_url": "https://www.bioteach.ubc.ca/outreach/"
   },
   {
     "url": "https://bioteach.ubc.ca/outreach/genetics-fieldtrips/",
@@ -1092,9 +1328,10 @@
       "https://www.bioteach.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2013-11-15T23:08:53+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/outreach/genetics-fieldtrips/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:203",
+    "resolved_url": "https://www.bioteach.ubc.ca/outreach/genetics-fieldtrips/"
   },
   {
     "url": "https://bioteach.ubc.ca/outreach/genetics-fieldtrips/genomics-field-trips-for-secondary-students-grade-9-resource-page/",
@@ -1102,9 +1339,32 @@
       "https://www.bioteach.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2013-10-29T15:54:55+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/outreach/genetics-fieldtrips/genomics-field-trips-for-secondary-students-grade-9-resource-page/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:1729",
+    "resolved_url": "https://www.bioteach.ubc.ca/outreach/genetics-fieldtrips/genomics-field-trips-for-secondary-students-grade-9-resource-page/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/pcr-dna-fingerprint-assay-grade-12/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/pcr-dna-fingerprint-assay-grade-12/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2035",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/pcr-dna-fingerprint-assay-grade-12/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/personal-genomics-fieldtrip-grade-9/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/personal-genomics-fieldtrip-grade-9/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2030",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/personal-genomics-fieldtrip-grade-9/"
   },
   {
     "url": "https://bioteach.ubc.ca/personnel/",
@@ -1112,9 +1372,10 @@
       "https://www.bioteach.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2013-09-13T16:40:05+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/personnel/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:189",
+    "resolved_url": "https://www.bioteach.ubc.ca/personnel/"
   },
   {
     "url": "https://bioteach.ubc.ca/photos-from-our-high-school-conference/",
@@ -1126,6 +1387,17 @@
     "reason": null,
     "article_id": "prose:bioteach.ubc.ca:1429",
     "resolved_url": "https://www.bioteach.ubc.ca/photos-from-our-high-school-conference/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/phylo-trading-card-game/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/phylo-trading-card-game/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2037",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/phylo-trading-card-game/"
   },
   {
     "url": "https://bioteach.ubc.ca/pilot-of-our-new-field-trip-program-aimed-at-grade-9-students-is-a-big-success/",
@@ -1144,169 +1416,224 @@
       "https://www.bioteach.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2012-05-16T21:29:03+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/pilots/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:624",
+    "resolved_url": "https://www.bioteach.ubc.ca/pilots/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/equity-diversity-and-inclusion-projects/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2026-08-13T22:12:32+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/equity-diversity-and-inclusion-projects/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:3602",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/equity-diversity-and-inclusion-projects/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/escapades-conferences/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2025-07-03T20:33:39+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/escapades-conferences/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2138",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/escapades-conferences/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/game-based-stem-hackathons/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2025-07-03T20:40:39+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/game-based-stem-hackathons/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2561",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/game-based-stem-hackathons/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/indigenous-stem-collaborations/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2025-11-12T16:54:50+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/indigenous-stem-collaborations/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:3530",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/indigenous-stem-collaborations/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/portfolio/indigenous-stem-collaborations/Kasey%20Stirling",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/indigenous-stem-collaborations/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.bioteach.ubc.ca/portfolio/indigenous-stem-collaborations/Kasey%20Stirling",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/maker-camp/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2026-06-18T17:40:33+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/maker-camp/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2478",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/maker-camp/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/pcr-dna-fingerprint-assay-grade-12/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2026-08-13T21:21:58+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/pcr-dna-fingerprint-assay-grade-12/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2035",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/pcr-dna-fingerprint-assay-grade-12/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/personal-genomics-fieldtrip-grade-9/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2022-01-11T20:59:04+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/personal-genomics-fieldtrip-grade-9/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2030",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/personal-genomics-fieldtrip-grade-9/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/phylo-trading-card-game/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2025-07-03T20:37:26+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/phylo-trading-card-game/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2037",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/phylo-trading-card-game/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/portfolio/portfolio/personal-genomics-fieldtrip-grade-9/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/science-creative-literacy-symposia/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2030",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/personal-genomics-fieldtrip-grade-9/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/professional-courses/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2026-08-10T15:30:36+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/professional-courses/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2025",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/professional-courses/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/publications-writing/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2025-07-03T20:38:39+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/publications-writing/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2140",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/publications-writing/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/science-and-creativity-venn/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2022-01-11T17:37:06+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/science-and-creativity-venn/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2019",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/science-and-creativity-venn/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/science-creative-literacy-symposia/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2026-08-13T21:22:31+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/science-creative-literacy-symposia/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:1990",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/science-creative-literacy-symposia/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/science-creative-quarterly/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2025-07-03T20:38:28+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/science-creative-quarterly/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2044",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/science-creative-quarterly/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/science-scouts/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2022-01-11T21:17:35+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/science-scouts/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:1992",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/science-scouts/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/the-ubc-terry-project/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2022-01-12T19:29:08+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/the-ubc-terry-project/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2009",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/the-ubc-terry-project/"
   },
   {
     "url": "https://bioteach.ubc.ca/portfolio/university-course/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml"
+      "https://www.bioteach.ubc.ca/portfolio-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2024-03-15T20:32:52+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/portfolio/university-course/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:1994",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/university-course/"
   },
   {
     "url": "https://bioteach.ubc.ca/press-release-ubc-researchers-seek-to-engage-students-in-stem-careers-with-science-outreach-toolkit/",
@@ -1322,12 +1649,25 @@
   {
     "url": "https://bioteach.ubc.ca/professional-and-research/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/page-sitemap.xml"
+      "https://www.bioteach.ubc.ca/page-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2025-02-18T22:31:42+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/professional-and-research/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2288",
+    "resolved_url": "https://www.bioteach.ubc.ca/professional-and-research/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/professional-courses/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/professional-courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2025",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/professional-courses/"
   },
   {
     "url": "https://bioteach.ubc.ca/professional-molecular-techniques-workshops-dates-determined-and-registration-now-game-on/",
@@ -1347,8 +1687,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/project-type/outreach/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/project-type/outreach/"
   },
   {
     "url": "https://bioteach.ubc.ca/project-type/researchprofession/",
@@ -1357,8 +1698,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/project-type/researchprofession/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/project-type/researchprofession/"
   },
   {
     "url": "https://bioteach.ubc.ca/project-type/university/",
@@ -1367,8 +1709,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/project-type/university/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/project-type/university/"
   },
   {
     "url": "https://bioteach.ubc.ca/project-type/web/",
@@ -1377,8 +1720,20 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/project-type/web/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/project-type/web/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/publications-writing/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/publications-writing/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2140",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/publications-writing/"
   },
   {
     "url": "https://bioteach.ubc.ca/registration-for-2009-msl-teacher-conference/",
@@ -1452,9 +1807,21 @@
       "https://www.bioteach.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2026-08-10T15:31:43+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/reviews-professional/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:200",
+    "resolved_url": "https://www.bioteach.ubc.ca/reviews-professional/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/science-and-creativity-venn/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/science-and-creativity-venn/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2019",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/science-and-creativity-venn/"
   },
   {
     "url": "https://bioteach.ubc.ca/science-creative-literacy-symposia-game-on/",
@@ -1490,14 +1857,37 @@
     "resolved_url": "https://www.bioteach.ubc.ca/science-creative-literacy-symposia-project-at-once-upon-a-school/"
   },
   {
+    "url": "https://bioteach.ubc.ca/science-creative-literacy-symposia/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/beatty-biodiversity-museum-ubc-visual-arts-program-and-ambl-collaborate-on-a-variant-of-the-science-creative-literacy-symposia/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:1990",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/science-creative-literacy-symposia/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/science-creative-quarterly/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/science-creative-quarterly/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2044",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/science-creative-quarterly/"
+  },
+  {
     "url": "https://bioteach.ubc.ca/science-education-conferences/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2018-12-08T02:15:37+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/science-education-conferences/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:265",
+    "resolved_url": "https://www.bioteach.ubc.ca/science-education-conferences/"
   },
   {
     "url": "https://bioteach.ubc.ca/science-outreach-fair/",
@@ -1520,6 +1910,17 @@
     "reason": null,
     "article_id": "prose:bioteach.ubc.ca:1124",
     "resolved_url": "https://www.bioteach.ubc.ca/science-scouts-redux/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/science-scouts/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/science-scouts/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:1992",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/science-scouts/"
   },
   {
     "url": "https://bioteach.ubc.ca/second-semester-2012-now-open-for-pcr-field-trip-bookings/",
@@ -1550,8 +1951,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/edi/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/edi/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/escapades/",
@@ -1560,8 +1962,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/escapades/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/escapades/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/grade12/",
@@ -1570,8 +1973,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/grade12/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/grade12/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/grade567/",
@@ -1580,8 +1984,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/grade567/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/grade567/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/grade9/",
@@ -1590,8 +1995,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/grade9/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/grade9/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/indigenous/",
@@ -1600,8 +2006,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/indigenous/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/indigenous/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/makercamp/",
@@ -1610,8 +2017,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/makercamp/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/makercamp/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/molecular-biology-workshop/",
@@ -1620,8 +2028,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/molecular-biology-workshop/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/molecular-biology-workshop/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/molecularbiologyworkshopportfolio/",
@@ -1630,8 +2039,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/molecularbiologyworkshopportfolio/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/molecularbiologyworkshopportfolio/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/outreach-2/",
@@ -1640,8 +2050,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/outreach-2/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/outreach-2/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/phyloproject/",
@@ -1650,8 +2061,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/phyloproject/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/phyloproject/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/researchprofessional/",
@@ -1660,8 +2072,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/researchprofessional/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/researchprofessional/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/sciencecreative/",
@@ -1670,8 +2083,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/sciencecreative/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/sciencecreative/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/sciencescouts/",
@@ -1680,8 +2094,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/sciencescouts/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/sciencescouts/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/stemhack/",
@@ -1690,8 +2105,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/stemhack/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/stemhack/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/terryproject/",
@@ -1700,8 +2116,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/terryproject/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/terryproject/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/university-2/",
@@ -1710,8 +2127,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/university-2/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/university-2/"
   },
   {
     "url": "https://bioteach.ubc.ca/slider-locations/webprojects/",
@@ -1720,8 +2138,9 @@
     ],
     "source_modified_at": null,
     "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/slider-locations/webprojects/",
-    "article_id": null
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.bioteach.ubc.ca/slider-locations/webprojects/"
   },
   {
     "url": "https://bioteach.ubc.ca/small-group-teacher-workshops/",
@@ -1856,6 +2275,17 @@
     "resolved_url": "https://www.bioteach.ubc.ca/the-anti-vaccine-disease-rant-or-reason/"
   },
   {
+    "url": "https://bioteach.ubc.ca/the-anti-vaccine-disease-rant-or-reason/%E2%80%9Dhttp://www.whale.to/vaccines/decline1.html%E2%80%9D",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/the-anti-vaccine-disease-rant-or-reason/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.bioteach.ubc.ca/the-anti-vaccine-disease-rant-or-reason/%E2%80%9Dhttp:/www.whale.to/vaccines/decline1.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://bioteach.ubc.ca/the-challenges-that-the-global-polio-eradication-initiative-faces/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/post-sitemap.xml"
@@ -1865,6 +2295,17 @@
     "reason": null,
     "article_id": "prose:bioteach.ubc.ca:321",
     "resolved_url": "https://www.bioteach.ubc.ca/the-challenges-that-the-global-polio-eradication-initiative-faces/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/the-ubc-terry-project/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/the-ubc-terry-project/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:2009",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/the-ubc-terry-project/"
   },
   {
     "url": "https://bioteach.ubc.ca/towards-sustainability-does-science-matter/",
@@ -1878,24 +2319,38 @@
     "resolved_url": "https://www.bioteach.ubc.ca/towards-sustainability-does-science-matter/"
   },
   {
+    "url": "https://bioteach.ubc.ca/university-course/",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/university-course/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:bioteach.ubc.ca:1994",
+    "resolved_url": "https://www.bioteach.ubc.ca/portfolio/university-course/"
+  },
+  {
     "url": "https://bioteach.ubc.ca/university-courses/",
     "discovered_by": [
       "https://www.bioteach.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2012-04-04T18:20:43+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/university-courses/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:245",
+    "resolved_url": "https://www.bioteach.ubc.ca/university-courses/"
   },
   {
     "url": "https://bioteach.ubc.ca/university/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/page-sitemap.xml"
+      "https://www.bioteach.ubc.ca/page-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2022-01-13T23:29:31+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/university/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2355",
+    "resolved_url": "https://www.bioteach.ubc.ca/university/"
   },
   {
     "url": "https://bioteach.ubc.ca/we-are-currently-under-construction/",
@@ -1911,12 +2366,14 @@
   {
     "url": "https://bioteach.ubc.ca/web-projects/",
     "discovered_by": [
-      "https://www.bioteach.ubc.ca/page-sitemap.xml"
+      "https://www.bioteach.ubc.ca/page-sitemap.xml",
+      "https://www.bioteach.ubc.ca/"
     ],
     "source_modified_at": "2022-01-12T19:44:05+00:00",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://www.bioteach.ubc.ca/web-projects/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:bioteach.ubc.ca:2328",
+    "resolved_url": "https://www.bioteach.ubc.ca/web-projects/"
   },
   {
     "url": "https://bioteach.ubc.ca/weir-elementary-visits-lab-and-collects-plant-samples-from-around-campus/",
@@ -2016,5 +2473,25 @@
     "reason": null,
     "article_id": "prose:bioteach.ubc.ca:3555",
     "resolved_url": "https://www.bioteach.ubc.ca/workshophome/"
+  },
+  {
+    "url": "https://bioteach.ubc.ca/wp-content/uploads/2009/02/globin.fasta",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/bioinfo2009/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://bioteach.ubc.ca/wp-content/uploads/2009/02/globin.fasta",
+    "article_id": null
+  },
+  {
+    "url": "https://bioteach.ubc.ca/wp-content/uploads/2026/08/EDI_BASICS.key",
+    "discovered_by": [
+      "https://www.bioteach.ubc.ca/portfolio/equity-diversity-and-inclusion-projects/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://bioteach.ubc.ca/wp-content/uploads/2026/08/EDI_BASICS.key",
+    "article_id": null
   }
 ]

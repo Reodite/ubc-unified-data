@@ -2,22 +2,25 @@
   "source": "beg.forestry.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 39,
+  "inventory_urls": 44,
   "articles": 36,
   "dispositions": {
     "collected": 36,
     "excluded": 1,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 2
+    "duplicate": 5,
+    "no_prose": 2,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Inventory: https://beg.forestry.ubc.ca/sitemap.xml",
     "Inventory: https://beg.forestry.ubc.ca/wp-sitemap.xml",
     "Inventory: https://beg.forestry.ubc.ca/page-sitemap.xml",
+    "Inventory: https://beg.forestry.ubc.ca/",
     "https://beg.forestry.ubc.ca/wp-json/wp/v2/posts: 0 advertised records, 0 identified, 0 unexposed placeholders.",
     "https://beg.forestry.ubc.ca/wp-json/wp/v2/pages: 39 advertised records, 39 identified, 0 unexposed placeholders.",
     "Inventory: https://beg.forestry.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

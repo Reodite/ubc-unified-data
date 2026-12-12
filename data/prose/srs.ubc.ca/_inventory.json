@@ -283,10 +283,11 @@
     "url": "https://srs.ubc.ca/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
-    "source_modified_at": "2026-07-14T20:20:31Z",
+    "source_modified_at": "2026-12-09T22:08:18Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:srs.ubc.ca:133",
@@ -459,6 +460,17 @@
     "reason": null,
     "article_id": "prose:srs.ubc.ca:19120",
     "resolved_url": "https://srs.ubc.ca/2022/10/06/get-ready-to-shakeout-3/"
+  },
+  {
+    "url": "https://srs.ubc.ca/2022/10/06/get-ready-to-shakeout-3/Visit%20www.gov.bc.ca/PreparedBC",
+    "discovered_by": [
+      "https://srs.ubc.ca/2022/10/06/get-ready-to-shakeout-3/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://srs.ubc.ca/2022/10/06/get-ready-to-shakeout-3/Visit%20www.gov.bc.ca/PreparedBC",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://srs.ubc.ca/2022/10/11/safety-day-was-a-huge-success/",
@@ -1229,6 +1241,17 @@
     "resolved_url": "https://srs.ubc.ca/2024/12/10/feeling-the-effects-of-the-cold-weather-learn-how-to-recognize-cold-stress/"
   },
   {
+    "url": "https://srs.ubc.ca/2025/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2025/04/25/emergency-preparedness-week-is-may-4-10-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://srs.ubc.ca/2025/"
+  },
+  {
     "url": "https://srs.ubc.ca/2025/01/08/ubc-alert-testing-on-january-17-are-you-in-the-loop/",
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
@@ -1301,6 +1324,17 @@
     "resolved_url": "https://srs.ubc.ca/2025/03/25/ubc-shines-as-best-in-class-thanks-to-our-incredible-community/"
   },
   {
+    "url": "https://srs.ubc.ca/2025/04/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2025/04/25/emergency-preparedness-week-is-may-4-10-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://srs.ubc.ca/2025/04/"
+  },
+  {
     "url": "https://srs.ubc.ca/2025/04/10/international-travel-resources/",
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
@@ -1311,6 +1345,17 @@
     "reason": null,
     "article_id": "prose:srs.ubc.ca:21211",
     "resolved_url": "https://srs.ubc.ca/2025/04/10/international-travel-resources/"
+  },
+  {
+    "url": "https://srs.ubc.ca/2025/04/25/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2025/04/25/emergency-preparedness-week-is-may-4-10-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://srs.ubc.ca/2025/04/25/"
   },
   {
     "url": "https://srs.ubc.ca/2025/04/25/emergency-preparedness-week-is-may-4-10-2025/",
@@ -1553,6 +1598,17 @@
     "resolved_url": "https://srs.ubc.ca/2025/12/18/ubc-alert-testing-in-january-are-you-in-the-loop/"
   },
   {
+    "url": "https://srs.ubc.ca/2025/page/2/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2025/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://srs.ubc.ca/2025/page/2/"
+  },
+  {
     "url": "https://srs.ubc.ca/2026/01/12/jesse-fox-joins-as-safety-associate-in-the-safety-risk-services-health-safety-faculty-of-medicine-team/",
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
@@ -1736,6 +1792,7 @@
     "url": "https://srs.ubc.ca/2026/10/21/ubc-completes-first-loss-control-site-visits/",
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-21T21:31:51Z",
@@ -1748,6 +1805,7 @@
     "url": "https://srs.ubc.ca/2026/11/13/notice-of-toxic-mushroom-exposure-on-campus/",
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-13T23:20:15Z",
@@ -1760,6 +1818,7 @@
     "url": "https://srs.ubc.ca/2026/11/19/dimithri-tharangika-joins-as-senior-insurance-coordinator-insurance-and-loss-prevention/",
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-19T16:51:19Z",
@@ -1767,6 +1826,17 @@
     "reason": null,
     "article_id": "prose:srs.ubc.ca:23874",
     "resolved_url": "https://srs.ubc.ca/2026/11/19/dimithri-tharangika-joins-as-senior-insurance-coordinator-insurance-and-loss-prevention/"
+  },
+  {
+    "url": "https://srs.ubc.ca/activethreat",
+    "discovered_by": [
+      "https://srs.ubc.ca/2025/11/25/run-hide-fight-protect-yourself-during-an-active-threat/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:22385",
+    "resolved_url": "https://srs.ubc.ca/emergency/hazards-of-concern/active-threat/"
   },
   {
     "url": "https://srs.ubc.ca/author/emmahe/",
@@ -1809,9 +1879,21 @@
     "article_id": null
   },
   {
+    "url": "https://srs.ubc.ca/cdpf",
+    "discovered_by": [
+      "https://srs.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:18670",
+    "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/communicable-disease-prevention-framework/"
+  },
+  {
     "url": "https://srs.ubc.ca/communitysafety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-17T18:04:07Z",
@@ -1824,6 +1906,7 @@
     "url": "https://srs.ubc.ca/contact-us/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-25T21:55:20Z",
@@ -1836,6 +1919,7 @@
     "url": "https://srs.ubc.ca/contact-us/about-srs/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-25T19:35:28Z",
@@ -1860,6 +1944,7 @@
     "url": "https://srs.ubc.ca/contact-us/emergency-numbers/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-17T18:10:15Z",
@@ -1872,6 +1957,7 @@
     "url": "https://srs.ubc.ca/contact-us/staff-directory/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-23T23:01:37Z",
@@ -1881,9 +1967,21 @@
     "resolved_url": "https://srs.ubc.ca/contact-us/staff-directory/"
   },
   {
+    "url": "https://srs.ubc.ca/covid-19/care-locations-or-community-care-settings/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2023/04/12/covid-19-update-change-to-mask-use-in-health-care-settings-and-other-changes-communicated-by-the-ministry-of-health-provincial-health-office/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:18670",
+    "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/communicable-disease-prevention-framework/"
+  },
+  {
     "url": "https://srs.ubc.ca/emergency/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-02T22:56:00Z",
@@ -1896,6 +1994,7 @@
     "url": "https://srs.ubc.ca/emergency/emergency-and-non-emergency-numbers/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-14T22:13:36Z",
@@ -1905,9 +2004,43 @@
     "resolved_url": "https://srs.ubc.ca/emergency/emergency-and-non-emergency-numbers/"
   },
   {
+    "url": "https://srs.ubc.ca/emergency/emergency-notifications/",
+    "discovered_by": [
+      "https://srs.ubc.ca/emergency/hazards-of-concern/earthquake/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:22374",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/emergency/get-notified/"
+  },
+  {
+    "url": "https://srs.ubc.ca/emergency/emergency-plans/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2022/08/25/are-you-prepared-for-an-emergency/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:4546",
+    "resolved_url": "https://srs.ubc.ca/emergency/emergency-response-at-ubc/emergency-planning/"
+  },
+  {
+    "url": "https://srs.ubc.ca/emergency/emergency-preparedness/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2022/08/25/are-you-prepared-for-an-emergency/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:22418",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/emergency/get-prepared/personal-and-community-preparedness/"
+  },
+  {
     "url": "https://srs.ubc.ca/emergency/emergency-response-at-ubc/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-24T18:23:41Z",
@@ -1953,9 +2086,32 @@
     "resolved_url": "https://srs.ubc.ca/emergency/emergency-response-at-ubc/ubcs-response-structure/"
   },
   {
+    "url": "https://srs.ubc.ca/emergency/emergency-response/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2022/08/25/are-you-prepared-for-an-emergency/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:20385",
+    "resolved_url": "https://srs.ubc.ca/emergency/emergency-response-at-ubc/"
+  },
+  {
+    "url": "https://srs.ubc.ca/emergency/emergency-response/take-action/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2022/08/25/are-you-prepared-for-an-emergency/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:20423",
+    "resolved_url": "https://srs.ubc.ca/emergency/hazards-of-concern/"
+  },
+  {
     "url": "https://srs.ubc.ca/emergency/events-risk-management-at-ubc/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-17T21:39:07Z",
@@ -1968,6 +2124,7 @@
     "url": "https://srs.ubc.ca/emergency/get-notified/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-03T17:23:26Z",
@@ -1980,6 +2137,7 @@
     "url": "https://srs.ubc.ca/emergency/get-prepared/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-09T22:37:19Z",
@@ -2028,6 +2186,7 @@
     "url": "https://srs.ubc.ca/emergency/get-prepared/una/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-10T18:17:58Z",
@@ -2040,6 +2199,7 @@
     "url": "https://srs.ubc.ca/emergency/hazards-of-concern/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-02T20:49:27Z",
@@ -2193,9 +2353,21 @@
     "resolved_url": "https://srs.ubc.ca/emergency/hazards-of-concern/tsunami/"
   },
   {
+    "url": "https://srs.ubc.ca/emergency/types-of-emergencies/fire/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/occupational-hygiene/wildfire-smoke-health-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:22401",
+    "resolved_url": "https://srs.ubc.ca/emergency/hazards-of-concern/fire/"
+  },
+  {
     "url": "https://srs.ubc.ca/environment/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-23T23:54:27Z",
@@ -2208,6 +2380,7 @@
     "url": "https://srs.ubc.ca/environment/drinkingwater/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-24T18:18:35Z",
@@ -2220,6 +2393,7 @@
     "url": "https://srs.ubc.ca/environment/environmental-management-system/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-24T18:15:03Z",
@@ -2232,6 +2406,7 @@
     "url": "https://srs.ubc.ca/environment/hazardous-waste-management/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-10T16:14:01Z",
@@ -2256,9 +2431,10 @@
     "url": "https://srs.ubc.ca/environment/hazardous-waste-management/hazardous-waste-inventory-system-hwis/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2025-09-25T23:06:17Z",
+    "source_modified_at": "2026-12-09T22:07:21Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:srs.ubc.ca:13658",
@@ -2280,6 +2456,7 @@
     "url": "https://srs.ubc.ca/environment/pollution-prevention/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-16T23:20:17Z",
@@ -2388,6 +2565,7 @@
     "url": "https://srs.ubc.ca/health-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-24T00:04:45Z",
@@ -2400,6 +2578,7 @@
     "url": "https://srs.ubc.ca/health-safety/dive-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-28T17:35:07Z",
@@ -2457,6 +2636,17 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/dive-safety/general-info/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/dive-safety/reporting-accidents-incidents/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/dive-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:6742",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/safety-programs/accident-incident/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/dive-safety/scientific-diver-categories/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
@@ -2469,9 +2659,54 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/dive-safety/scientific-diver-categories/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/dive-safety/types-of-scientific-diving/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/dive-safety/dive-project-planning/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:12066",
+    "resolved_url": "https://srs.ubc.ca/health-safety/dive-safety/scientific-diver-categories/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/emergency/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2024/06/20/emergency-management-collaborates-across-ubc-to-prepare-campus-for-climate-change-emergencies/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:180",
+    "resolved_url": "https://srs.ubc.ca/emergency/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/emergency/emergency-preparedness/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2024/08/07/beat-the-heat-this-summer/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:21249",
+    "resolved_url": "https://srs.ubc.ca/2025/04/25/emergency-preparedness-week-is-may-4-10-2025/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/emergency/emergency-response/take-action/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2024/05/01/emergency-preparedness-week-is-may-5-11-2024/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://srs.ubc.ca/health-safety/emergency/emergency-response/take-action/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/occupational-hygiene/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-11T22:14:02Z",
@@ -2529,6 +2764,28 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/occupational-hygiene/noise-hazards/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/occupational-hygiene/occupational-hazards/indoor-air-quality-iaq-hazards/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/occupational-hygiene/wildfire-smoke-health-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:7037",
+    "resolved_url": "https://srs.ubc.ca/health-safety/occupational-hygiene/indoor-air-quality-iaq-hazards/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/occupational-hygiene/occupational-hazards/noise-hazards/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2022/11/02/new-noise-awareness-course-available-for-workers-at-risk-of-hazardous-noise-exposure/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:7035",
+    "resolved_url": "https://srs.ubc.ca/health-safety/occupational-hygiene/noise-hazards/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/occupational-hygiene/respiratory-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
@@ -2565,6 +2822,17 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/occupational-hygiene/thermal-stress-safety/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/occupational-hygiene/thermal-stress-safety/).",
+    "discovered_by": [
+      "https://srs.ubc.ca/2024/06/04/staying-safe-in-the-heat/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:16963",
+    "resolved_url": "https://srs.ubc.ca/health-safety/occupational-hygiene/thermal-stress-safety/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/occupational-hygiene/wildfire-smoke-health-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
@@ -2582,6 +2850,7 @@
     "url": "https://srs.ubc.ca/health-safety/research-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-14T21:50:44Z",
@@ -2795,6 +3064,50 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/research-safety/research-safety-resources-documents/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/research-safety/research-safety-resources-documents/biosafety-resources-documents/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/research-safety/biosafety/general-biosafety-information/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:8556",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/research-safety/research-safety-resources-documents/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/research-safety/research-safety-resources-documents/chemical-safety-resources/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/research-safety/chemical-safety/hazard-id-labeling-sds-training/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:8556",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/research-safety/research-safety-resources-documents/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/research-safety/research-safety-resources-documents/general-research-safety-resources/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/research-safety/biosafety/biosafety-permits/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:8556",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/research-safety/research-safety-resources-documents/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/research-safety/research-safety-resources-documents/radiation-safety-resources/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/research-safety/general-lab-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:8556",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/research-safety/research-safety-resources-documents/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/research-safety/roles-responsibilities-in-laboratories/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
@@ -2807,9 +3120,21 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/research-safety/roles-responsibilities-in-laboratories/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/research-safety/scientific-diving/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2023/06/21/diving-into-biodiversity-and-sustainability-environmental-education-and-cultural-exchange-at-sta7mes-school/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:21842",
+    "resolved_url": "https://srs.ubc.ca/health-safety/dive-safety/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/safety-committees/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-23T23:30:24Z",
@@ -2819,9 +3144,21 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/safety-committees/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/safety-committees/advisory-committees/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/dive-safety/dive-project-planning/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:435",
+    "resolved_url": "https://srs.ubc.ca/health-safety/safety-committees/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/safety-programs/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-02T22:19:20Z",
@@ -2843,14 +3180,36 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/accident-incident/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/safety-programs/accident-incident/accidentincident-reporting-for-workers/",
+    "discovered_by": [
+      "https://srs.ubc.ca/insurance/insurance-programs/accident-insurance/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:6742",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/safety-programs/accident-incident/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/safety-programs/accident-incident/investigations-for-supervisors/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/understanding-your-safety-role-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:6742",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/safety-programs/accident-incident/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/safety-programs/communicable-disease-prevention-framework/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-28T20:21:00Z",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:srs.ubc.ca:18670",
     "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/communicable-disease-prevention-framework/"
   },
@@ -2892,6 +3251,17 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/field-work-safety/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/safety-programs/first-aid/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/student-safety/graduate-student-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:2544",
+    "resolved_url": "https://communitysafety.ubc.ca/our-services/first-aid/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/safety-programs/personal-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
@@ -2902,6 +3272,17 @@
     "reason": null,
     "article_id": "prose:srs.ubc.ca:537",
     "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/personal-safety/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/safety-programs/personal-safety/6969-2/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:6969",
+    "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/personal-safety/workingalone/"
   },
   {
     "url": "https://srs.ubc.ca/health-safety/safety-programs/personal-safety/pedestrian-safety-on-campus/",
@@ -3074,6 +3455,17 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/safe-work-processes/safeguarding/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/safety-programs/safe-work-processes/weather-and-thermal-stress-safety/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/occupational-hygiene/wildfire-smoke-health-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:16963",
+    "resolved_url": "https://srs.ubc.ca/health-safety/occupational-hygiene/thermal-stress-safety/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
@@ -3082,6 +3474,17 @@
     "source_modified_at": "2025-06-26T23:26:21Z",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:srs.ubc.ca:16469",
+    "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/"
+  },
+  {
+    "url": "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/bicycle-safety/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:srs.ubc.ca:16469",
     "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/"
   },
@@ -3108,6 +3511,17 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/mobile-equipment-and-atv-safety/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:16469",
+    "resolved_url": "https://srs.ubc.ca/health-safety/safety-programs/transport-equipment-and-vehicle-safety/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/safety-programs/workplace-inspections/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
@@ -3123,6 +3537,7 @@
     "url": "https://srs.ubc.ca/health-safety/student-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-02T22:23:30Z",
@@ -3168,6 +3583,17 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/student-safety/practicumclinical-placement-student-safety/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/student-safety/practicumclinical-placement-student-safety/%20target=",
+    "discovered_by": [
+      "https://riskmanagement.sites.olt.ubc.ca/health-safety/safety-programs/accident-incident/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://srs.ubc.ca/health-safety/student-safety/practicumclinical-placement-student-safety/%20target=",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/student-safety/undergraduate-student-safety/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
@@ -3180,9 +3606,21 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/student-safety/undergraduate-student-safety/"
   },
   {
+    "url": "https://srs.ubc.ca/health-safety/the-centre-for-occupational-health-safety-and-wellbeing.",
+    "discovered_by": [
+      "https://srs.ubc.ca/2024/06/24/the-centre-welcome-new-yoga-instructor-tania-clarke/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:19688",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/the-centre-for-occupational-health-safety-and-wellbeing/"
+  },
+  {
     "url": "https://srs.ubc.ca/health-safety/the-centre-for-occupational-health-safety-and-wellbeing/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-15T16:47:04Z",
@@ -3195,6 +3633,7 @@
     "url": "https://srs.ubc.ca/health-safety/ubc-safe-vancouver-app/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/posts",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -3220,6 +3659,7 @@
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/posts",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -3230,9 +3670,21 @@
     "resolved_url": "https://srs.ubc.ca/health-safety/understanding-your-safety-role-at-ubc/"
   },
   {
+    "url": "https://srs.ubc.ca/hotweather",
+    "discovered_by": [
+      "https://srs.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:16963",
+    "resolved_url": "https://srs.ubc.ca/health-safety/occupational-hygiene/thermal-stress-safety/"
+  },
+  {
     "url": "https://srs.ubc.ca/insurance/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-23T23:56:16Z",
@@ -3245,6 +3697,7 @@
     "url": "https://srs.ubc.ca/insurance/certificate-of-insurance/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-29T16:28:24Z",
@@ -3269,6 +3722,7 @@
     "url": "https://srs.ubc.ca/insurance/insurance-programs/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-29T16:31:17Z",
@@ -3276,6 +3730,17 @@
     "reason": null,
     "article_id": "prose:srs.ubc.ca:5080",
     "resolved_url": "https://srs.ubc.ca/insurance/insurance-programs/"
+  },
+  {
+    "url": "https://srs.ubc.ca/insurance/insurance-programs/%20target=",
+    "discovered_by": [
+      "https://riskmanagement.sites.olt.ubc.ca/health-safety/safety-programs/accident-incident/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://srs.ubc.ca/insurance/insurance-programs/%20target=",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://srs.ubc.ca/insurance/insurance-programs/accident-insurance/",
@@ -3437,6 +3902,7 @@
     "url": "https://srs.ubc.ca/insurance/practicum-clinical-placement-insurance-for-ubc-students/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-29T16:29:07Z",
@@ -3449,6 +3915,7 @@
     "url": "https://srs.ubc.ca/insurance/travel-insurance/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-29T16:28:48Z",
@@ -3461,6 +3928,7 @@
     "url": "https://srs.ubc.ca/insurance/waivers/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-29T16:29:17Z",
@@ -3474,6 +3942,7 @@
     "discovered_by": [
       "https://srs.ubc.ca/post-sitemap.xml",
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-25T19:35:46Z",
@@ -3483,9 +3952,98 @@
     "resolved_url": "https://srs.ubc.ca/news/"
   },
   {
+    "url": "https://srs.ubc.ca/news/page/2/",
+    "discovered_by": [
+      "https://srs.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:b501ee8efa08115846c8586a",
+    "resolved_url": "https://srs.ubc.ca/news/page/2/"
+  },
+  {
+    "url": "https://srs.ubc.ca/news/page/3/",
+    "discovered_by": [
+      "https://srs.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:f6e6ce7cd7198e901dcdfb5f",
+    "resolved_url": "https://srs.ubc.ca/news/page/3/"
+  },
+  {
+    "url": "https://srs.ubc.ca/news/page/4/",
+    "discovered_by": [
+      "https://srs.ubc.ca/news/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:c6d9f8a61366428d6599367d",
+    "resolved_url": "https://srs.ubc.ca/news/page/4/"
+  },
+  {
+    "url": "https://srs.ubc.ca/news/page/5/",
+    "discovered_by": [
+      "https://srs.ubc.ca/news/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:e95c5370cfe0070b31e709fc",
+    "resolved_url": "https://srs.ubc.ca/news/page/5/"
+  },
+  {
+    "url": "https://srs.ubc.ca/news/page/6/",
+    "discovered_by": [
+      "https://srs.ubc.ca/news/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:e51f5f6cd72c23034640da36",
+    "resolved_url": "https://srs.ubc.ca/news/page/6/"
+  },
+  {
+    "url": "https://srs.ubc.ca/news/page/7/",
+    "discovered_by": [
+      "https://srs.ubc.ca/news/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:26464282b5f46dbf671ea0be",
+    "resolved_url": "https://srs.ubc.ca/news/page/7/"
+  },
+  {
+    "url": "https://srs.ubc.ca/news/page/8/",
+    "discovered_by": [
+      "https://srs.ubc.ca/news/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:0188b1e4cd6027310f3296ef",
+    "resolved_url": "https://srs.ubc.ca/news/page/8/"
+  },
+  {
+    "url": "https://srs.ubc.ca/news/page/9/",
+    "discovered_by": [
+      "https://srs.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:e82308df4fa70970153cea4e",
+    "resolved_url": "https://srs.ubc.ca/news/page/9/"
+  },
+  {
     "url": "https://srs.ubc.ca/personal-information/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-24T00:01:10Z",
@@ -3505,14 +4063,81 @@
     "article_id": null
   },
   {
+    "url": "https://srs.ubc.ca/the-centre-online-registration/",
+    "discovered_by": [
+      "https://srs.ubc.ca/2024/12/09/the-centre-will-be-closed-dec-23-jan-3/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:19688",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/the-centre-for-occupational-health-safety-and-wellbeing/"
+  },
+  {
+    "url": "https://srs.ubc.ca/training-and-general-education-courses/",
+    "discovered_by": [
+      "https://srs.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:srs.ubc.ca:2809",
+    "resolved_url": "https://srs.ubc.ca/training/"
+  },
+  {
+    "url": "https://srs.ubc.ca/training-and-general-education-courses/environmental-training/",
+    "discovered_by": [
+      "https://srs.ubc.ca/environment/hazardous-waste-management/hazardous-waste-disposal-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:7435",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/training/environmental-training/"
+  },
+  {
+    "url": "https://srs.ubc.ca/training-and-general-education-courses/mandatory-training-for-all-ubc-workers/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/student-safety/graduate-student-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:539",
+    "resolved_url": "https://srs.ubc.ca/training/required-training-for-all-ubc-workers/"
+  },
+  {
+    "url": "https://srs.ubc.ca/training-and-general-education-courses/research-safety-training-courses/",
+    "discovered_by": [
+      "https://srs.ubc.ca/health-safety/student-safety/undergraduate-student-safety/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:2988",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/training/research-safety-training-courses/"
+  },
+  {
+    "url": "https://srs.ubc.ca/training-and-general-education-courses/safety-programs-training/",
+    "discovered_by": [
+      "https://srs.ubc.ca/emergency/get-prepared/faculty-and-departmental-readiness/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:2986",
+    "resolved_url": "https://srs.ubc.ca/training/safety-programs-training/"
+  },
+  {
     "url": "https://srs.ubc.ca/training/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-15T16:02:31Z",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:srs.ubc.ca:2809",
     "resolved_url": "https://srs.ubc.ca/training/"
   },
@@ -3520,6 +4145,7 @@
     "url": "https://srs.ubc.ca/training/emergency-training/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-02T20:46:06Z",
@@ -3532,6 +4158,7 @@
     "url": "https://srs.ubc.ca/training/environmental-training/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-01T20:33:12Z",
@@ -3539,6 +4166,17 @@
     "reason": null,
     "article_id": "prose:srs.ubc.ca:7435",
     "resolved_url": "https://srs.ubc.ca/training/environmental-training/"
+  },
+  {
+    "url": "https://srs.ubc.ca/training/laboratory-safety-training-courses/",
+    "discovered_by": [
+      "https://srs.ubc.ca/training/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:2988",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/training/research-safety-training-courses/"
   },
   {
     "url": "https://srs.ubc.ca/training/mandatory-training-for-all-ubc-workers/",
@@ -3556,6 +4194,7 @@
     "url": "https://srs.ubc.ca/training/privacy-information-security/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-24T17:47:59Z",
@@ -3568,6 +4207,7 @@
     "url": "https://srs.ubc.ca/training/required-training-for-all-ubc-workers/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-08T21:46:30Z",
@@ -3580,6 +4220,7 @@
     "url": "https://srs.ubc.ca/training/research-safety-training-courses/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-21T22:56:46Z",
@@ -3592,6 +4233,7 @@
     "url": "https://srs.ubc.ca/training/safety-programs-training/",
     "discovered_by": [
       "https://srs.ubc.ca/page-sitemap.xml",
+      "https://srs.ubc.ca/",
       "https://srs.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-24T17:47:30Z",
@@ -3599,6 +4241,28 @@
     "reason": null,
     "article_id": "prose:srs.ubc.ca:2986",
     "resolved_url": "https://srs.ubc.ca/training/safety-programs-training/"
+  },
+  {
+    "url": "https://srs.ubc.ca/ubcalert",
+    "discovered_by": [
+      "https://srs.ubc.ca/2025/01/08/ubc-alert-testing-on-january-17-are-you-in-the-loop/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:22374",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/emergency/get-notified/"
+  },
+  {
+    "url": "https://srs.ubc.ca/ubcsafe",
+    "discovered_by": [
+      "https://srs.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:srs.ubc.ca:16089",
+    "resolved_url": "https://riskmanagement.sites.olt.ubc.ca/health-safety/ubc-safe-vancouver-app/"
   },
   {
     "url": "https://ubctoday.ubc.ca/news/june-06-2024/resources-be-prepared-during-wildfire-season",

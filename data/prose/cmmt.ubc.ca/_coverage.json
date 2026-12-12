@@ -2,8 +2,9 @@
   "source": "cmmt.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 168,
+  "inventory_urls": 185,
   "articles": 167,
   "dispositions": {
     "collected": 167,
@@ -11,7 +12,8 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 1
+    "no_prose": 18,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -21,6 +23,7 @@
     "Inventory: https://cmmt.ubc.ca/wp-sitemap.xml",
     "Inventory: https://cmmt.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://cmmt.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://cmmt.ubc.ca/",
     "https://cmmt.ubc.ca/wp-json/wp/v2/posts: 102 advertised records, 102 identified, 0 unexposed placeholders.",
     "https://cmmt.ubc.ca/wp-json/wp/v2/pages: 67 advertised records, 67 identified, 0 unexposed placeholders.",
     "Inventory: https://cmmt.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

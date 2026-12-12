@@ -1,3 +1,13 @@
+### [Trauma Informed Practice Training 2027](https://ecps.educ.ubc.ca/trauma-informed-practice-training-2027/ "Trauma Informed Practice Training 2027")  
+Event Date: 2027/01/10
+
+Trauma Informed Practice Training Level 1 Trauma and the Body Upcoming Training Workshop runs from 9:30 AM – 4 PM via Zoom\. Register on Eventbrite: Trauma Informed Practice Training Level 2 Healing Trauma Experientially Upcoming Training Workshop runs from 10 AM – 4 PM via Zoom\. Register on Eventbrite    
+[Read More](https://ecps.educ.ubc.ca/trauma-informed-practice-training-2027/ "Read More")
+
+[Trauma Informed Practice Training 2027](https://ecps.educ.ubc.ca/trauma-informed-practice-training-2027/ "Trauma Informed Practice Training 2027")[Image](https://www.ecps.educ.ubc.ca/events-media/current-events/)
+
+---
+
 ### [Turning Pages, Shifting Perspectives](https://ecps.educ.ubc.ca/turning-pages-shifting-perspectives/ "Turning Pages, Shifting Perspectives")  
 Event Date: 2026/12/16
 
@@ -8,12 +18,12 @@ Event Date: 2026/12/16
 
 ---
 
-### [Trauma Informed Practice Training 2026](https://ecps.educ.ubc.ca/trauma-informed-practice-training-2026/ "Trauma Informed Practice Training 2026")  
-Event Date: 2026/04/19
+### [BC Gifted and Talented Education Day](https://ecps.educ.ubc.ca/bc-gifted-and-talented-education-day/ "BC Gifted and Talented Education Day")  
+Event Date: 2026/12/14
 
-Trauma Informed Practice Training Level 1 Trauma and the Body Upcoming Training Workshop runs from 9:30 AM – 4 PM via Zoom\. Register on Eventbrite Trauma Informed Practice Training Level 2 Healing Trauma Experientially Upcoming Training Workshop runs from 10 AM – 4 PM via Zoom\. Register on Eventbrite    
-[Read More](https://ecps.educ.ubc.ca/trauma-informed-practice-training-2026/ "Read More")
+ECPS is hosting the BC GATE \(Gifted and Talented Education\) Day on December 14th, bringing together educators working in gifted and inclusive education across the Lower Mainland, Specialist Association of Gifted Educators in BC \(SAGE\-BC\), members of the Lower Mainland Gifted Contacts \(LMGC\) network, UBC researchers, and representatives from local educational organizations\. This gathering highlights \[…\]  
+[Read More](https://ecps.educ.ubc.ca/bc-gifted-and-talented-education-day/ "Read More")
 
-[Trauma Informed Practice Training 2026](https://ecps.educ.ubc.ca/trauma-informed-practice-training-2026/ "Trauma Informed Practice Training 2026")[Image](https://www.ecps.educ.ubc.ca/events-media/current-events/)
+[BC Gifted and Talented Education Day](https://ecps.educ.ubc.ca/bc-gifted-and-talented-education-day/ "BC Gifted and Talented Education Day")[Image](https://www.ecps.educ.ubc.ca/events-media/current-events/)
 
 ---

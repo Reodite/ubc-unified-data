@@ -1,0 +1,150 @@
+[
+  {
+    "url": "https://ecohydro.ires.ubc.ca/",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ecohydro.ires.ubc.ca:143b7f1c62f7a25728406f67",
+    "resolved_url": "https://ecohydro.ires.ubc.ca/"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/about",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-16",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ecohydro.ires.ubc.ca:143b7f1c62f7a25728406f67",
+    "resolved_url": "https://ecohydro.ires.ubc.ca/"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/about-1",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-16",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ecohydro.ires.ubc.ca:79aaafa8bf1f581f4bd2a899",
+    "resolved_url": "https://ecohydro.ires.ubc.ca/about-1"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/agwit",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/sitemap.xml",
+      "https://ecohydro.ires.ubc.ca/"
+    ],
+    "source_modified_at": "2026-01-07",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ecohydro.ires.ubc.ca:7f1973926dcfda2ac09bd9ea",
+    "resolved_url": "https://ecohydro.ires.ubc.ca/agwit"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/carbondrainage",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/sitemap.xml",
+      "https://ecohydro.ires.ubc.ca/"
+    ],
+    "source_modified_at": "2026-01-07",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ecohydro.ires.ubc.ca:bf880903572e2878ac21c6d1",
+    "resolved_url": "https://ecohydro.ires.ubc.ca/carbondrainage"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/cart",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ecohydro.ires.ubc.ca/cart"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/courses",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/sitemap.xml",
+      "https://ecohydro.ires.ubc.ca/"
+    ],
+    "source_modified_at": "2026-01-07",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ecohydro.ires.ubc.ca:09c586ccecccc76ba006f630",
+    "resolved_url": "https://ecohydro.ires.ubc.ca/courses"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/dacunha",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/agwit"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ecohydro.ires.ubc.ca/dacunha",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/forwater",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/sitemap.xml",
+      "https://ecohydro.ires.ubc.ca/"
+    ],
+    "source_modified_at": "2026-01-07",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ecohydro.ires.ubc.ca:56743a0966ee98f9b77ca9f9",
+    "resolved_url": "https://ecohydro.ires.ubc.ca/forwater"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/johnson",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/agwit"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ecohydro.ires.ubc.ca/johnson",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/people",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-26",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/publications",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/sitemap.xml",
+      "https://ecohydro.ires.ubc.ca/"
+    ],
+    "source_modified_at": "2026-01-08",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ecohydro.ires.ubc.ca:19a4cc140a761d9011c9289d",
+    "resolved_url": "https://ecohydro.ires.ubc.ca/publications"
+  },
+  {
+    "url": "https://ecohydro.ires.ubc.ca/research",
+    "discovered_by": [
+      "https://ecohydro.ires.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://www.bluecarboncanada.ca/; browser escalation failed with Not a public UBC content endpoint: https://www.bluecarboncanada.ca/",
+    "article_id": null,
+    "http_status": null
+  }
+]

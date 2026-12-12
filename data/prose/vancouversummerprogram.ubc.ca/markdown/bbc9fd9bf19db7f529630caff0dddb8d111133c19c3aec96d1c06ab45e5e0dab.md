@@ -68,9 +68,6 @@ Already accepted? Congratulations\! We can’t wait to meet you\. Now it’s tim
 
 Joining our online info sessions is a great way for you to find answers to your questions about the Vancouver Summer Program—from learning about course packages to how to submit your application and more\.
 
--   December 8, 2026, 7:00 pm – 8:00 pm PST
-    
-    [Sign Up](https://ubc.zoom.us/webinar/register/WN_XbV9lsgYQfGeLxXTD8J_zg) [Embedded svg \(view source\)](https://vancouversummerprogram.ubc.ca/)
 -   January 12, 2027, 7:00 pm – 8:00 pm PST
     
     [Sign Up](https://ubc.zoom.us/webinar/register/WN_ACbfGfOmRziRSErLke914Q) [Embedded svg \(view source\)](https://vancouversummerprogram.ubc.ca/)

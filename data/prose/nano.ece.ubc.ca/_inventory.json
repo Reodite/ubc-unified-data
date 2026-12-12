@@ -1,0 +1,73 @@
+[
+  {
+    "url": "https://nano.ece.ubc.ca/",
+    "discovered_by": [
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://nano.ece.ubc.ca/",
+    "article_id": null
+  },
+  {
+    "url": "https://nano.ece.ubc.ca/index.htm",
+    "discovered_by": [
+      "https://nano.ece.ubc.ca/pub/gallery.htm"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://nano.ece.ubc.ca/index.htm",
+    "article_id": null
+  },
+  {
+    "url": "https://nano.ece.ubc.ca/priv/internal.htm",
+    "discovered_by": [
+      "https://nano.ece.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 401: https://nano.ece.ubc.ca/priv/internal.htm",
+    "article_id": null,
+    "http_status": 401
+  },
+  {
+    "url": "https://nano.ece.ubc.ca/pub/gallery.htm",
+    "discovered_by": [
+      "https://nano.ece.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://nano.ece.ubc.ca/pub/gallery.htm",
+    "article_id": null
+  },
+  {
+    "url": "https://nano.ece.ubc.ca/pub/george/georgeBio.htm",
+    "discovered_by": [
+      "https://nano.ece.ubc.ca/pub/group.htm"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://nano.ece.ubc.ca/pub/george/georgeBio.htm",
+    "article_id": null
+  },
+  {
+    "url": "https://nano.ece.ubc.ca/pub/group.htm",
+    "discovered_by": [
+      "https://nano.ece.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://nano.ece.ubc.ca/pub/group.htm",
+    "article_id": null
+  },
+  {
+    "url": "https://nano.ece.ubc.ca/pub/publications.htm",
+    "discovered_by": [
+      "https://nano.ece.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://nano.ece.ubc.ca/pub/publications.htm",
+    "article_id": null
+  }
+]

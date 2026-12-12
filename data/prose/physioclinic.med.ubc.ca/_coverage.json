@@ -2,16 +2,18 @@
   "source": "physioclinic.med.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 119,
+  "inventory_urls": 77,
   "articles": 73,
   "dispositions": {
     "collected": 73,
-    "excluded": 46,
+    "excluded": 4,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,9 +21,8 @@
     "Inventory: https://physioclinic.med.ubc.ca/wp-sitemap.xml",
     "Inventory: https://physioclinic.med.ubc.ca/post-sitemap.xml",
     "Inventory: https://physioclinic.med.ubc.ca/page-sitemap.xml",
-    "Inventory: https://physioclinic.med.ubc.ca/category-sitemap.xml",
-    "Inventory: https://physioclinic.med.ubc.ca/post_tag-sitemap.xml",
     "Inventory: https://physioclinic.med.ubc.ca/author-sitemap.xml",
+    "Inventory: https://physioclinic.med.ubc.ca/",
     "https://physioclinic.med.ubc.ca/wp-json/wp/v2/posts: 52 advertised records, 52 identified, 0 unexposed placeholders.",
     "https://physioclinic.med.ubc.ca/wp-json/wp/v2/pages: 23 advertised records, 23 identified, 0 unexposed placeholders.",
     "Inventory: https://physioclinic.med.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

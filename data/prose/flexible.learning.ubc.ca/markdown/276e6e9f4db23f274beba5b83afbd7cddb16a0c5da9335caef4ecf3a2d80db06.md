@@ -1,0 +1,7 @@
+Posted on April 14th, 2016
+
+[Tweet](https://twitter.com/intent/tweet?text=A%20Nobel%20laureate%E2%80%99s%20education%20plea:%20Revolutionize%20teaching&amp;url=https://flexible.learning.ubc.ca/news-events/a-nobel-laureates-education-plea-revolutionize-teaching/&amp;via=UBCFlexibleLearning) [Share](https://www.facebook.com/sharer/sharer.php?u=https://flexible.learning.ubc.ca/news-events/a-nobel-laureates-education-plea-revolutionize-teaching/)
+
+NPR interviewed Nobel laureate Carl Wieman about his work to promote active learning as a more effective teaching model over traditional lecturing\. Wieman cites research showing that active learning can dramatically boost learning and says that the data is so convincing it’s almost unethical to teach undergraduate students any other way\. He notes, however, that for the most part institutions still measure and value productivity and research over the quality of their teaching\. The interview highlights UBC as an institution that has broadly adopted the techniques that Wieman champions, especially in the sciences\. Wieman started the [Carl Wieman Science Education Initiative](http://www.cwsei.ubc.ca/) at UBC in 2007 to improve education across the Faculty of Science\.
+
+[http://www\.npr\.org/sections/ed/2016/04/14/465729968/a\-nobel\-laureates\-education\-plea\-revolutionize\-teaching](http://www.npr.org/sections/ed/2016/04/14/465729968/a-nobel-laureates-education-plea-revolutionize-teaching)

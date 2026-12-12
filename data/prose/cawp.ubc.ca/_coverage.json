@@ -2,16 +2,18 @@
   "source": "cawp.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 215,
-  "articles": 75,
+  "inventory_urls": 221,
+  "articles": 76,
   "dispositions": {
-    "collected": 75,
+    "collected": 76,
     "excluded": 22,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 118,
-    "no_prose": 0
+    "duplicate": 123,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://cawp.ubc.ca/post-sitemap.xml",
     "Inventory: https://cawp.ubc.ca/page-sitemap.xml",
     "Inventory: https://cawp.ubc.ca/tribe_events-sitemap.xml",
+    "Inventory: https://cawp.ubc.ca/",
     "https://cawp.ubc.ca/wp-json/wp/v2/posts: 10 advertised records, 10 identified, 0 unexposed placeholders.",
     "https://cawp.ubc.ca/wp-json/wp/v2/pages: 65 advertised records, 65 identified, 0 unexposed placeholders.",
     "https://cawp.ubc.ca/wp-json/wp/v2/tribe_venue: 62 advertised records, 62 identified, 0 unexposed placeholders.",

@@ -2,12 +2,277 @@
   {
     "url": "https://scoi.ubc.ca/",
     "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
-    "source_modified_at": null,
+    "source_modified_at": "2022-08-04T17:19:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:133",
+    "resolved_url": "https://scoi.ubc.ca/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/2013/03/04/hello-world-slider-2/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-01-16T17:16:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:137",
+    "resolved_url": "https://scoi.ubc.ca/2013/03/04/hello-world-slider-2/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/2013/03/04/hello-world-slider/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2013-03-04T19:28:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:131",
+    "resolved_url": "https://scoi.ubc.ca/2013/03/04/hello-world-slider/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/2018/01/16/hello-slider-test-2/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-01-16T17:19:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:228",
+    "resolved_url": "https://scoi.ubc.ca/2018/01/16/hello-slider-test-2/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/2018/01/16/home-page/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-01-16T17:20:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:222",
+    "resolved_url": "https://scoi.ubc.ca/2018/01/16/home-page/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/?post_type=view&p=251",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/view"
+    ],
+    "source_modified_at": "2018-04-03T18:53:22Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Disallowed by robots.txt: https://scoi.ubc.ca/",
+    "reason": "ProseFetchError: HTTP 404: https://scoi.ubc.ca/?post_type=view&p=251",
     "article_id": null,
-    "http_status": null
+    "http_status": 404
+  },
+  {
+    "url": "https://scoi.ubc.ca/?post_type=view&p=382",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/view"
+    ],
+    "source_modified_at": "2018-04-05T18:39:25Z",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://scoi.ubc.ca/?post_type=view&p=382",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://scoi.ubc.ca/about/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-19T22:54:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:172",
+    "resolved_url": "https://scoi.ubc.ca/about/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/about/identify",
+    "discovered_by": [
+      "https://scoi.ubc.ca/about/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scoi.ubc.ca:489",
+    "resolved_url": "https://scoi.ubc.ca/identify/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/contact/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-23T22:56:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:178",
+    "resolved_url": "https://scoi.ubc.ca/contact/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/declare/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-06-04T21:24:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:499",
+    "resolved_url": "https://scoi.ubc.ca/declare/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/declare/manage",
+    "discovered_by": [
+      "https://scoi.ubc.ca/declare/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:scoi.ubc.ca:503",
+    "resolved_url": "https://scoi.ubc.ca/manage/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/identify/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-05-28T17:05:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:489",
+    "resolved_url": "https://scoi.ubc.ca/identify/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/identify/conflicts-of-commitment/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-04T17:58:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:509",
+    "resolved_url": "https://scoi.ubc.ca/identify/conflicts-of-commitment/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/identify/conflicts-of-interest/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-06-04T19:07:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:506",
+    "resolved_url": "https://scoi.ubc.ca/identify/conflicts-of-interest/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/manage/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-08-14T20:58:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:503",
+    "resolved_url": "https://scoi.ubc.ca/manage/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/manage/information-for-staff/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-26T22:51:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:546",
+    "resolved_url": "https://scoi.ubc.ca/manage/information-for-staff/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/manage/information-for-supervisors/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-04T19:10:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:551",
+    "resolved_url": "https://scoi.ubc.ca/manage/information-for-supervisors/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/resources/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/",
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-23T22:42:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:176",
+    "resolved_url": "https://scoi.ubc.ca/resources/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/style-guide/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-06T02:15:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:284",
+    "resolved_url": "https://scoi.ubc.ca/style-guide/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/style-guide/content-no-sidebar/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-10T22:02:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:292",
+    "resolved_url": "https://scoi.ubc.ca/style-guide/content-no-sidebar/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/style-guide/content-sidebar/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-10T22:02:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:290",
+    "resolved_url": "https://scoi.ubc.ca/style-guide/content-sidebar/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/style-guide/content-sidebar/subnav-page/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-10T22:02:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:305",
+    "resolved_url": "https://scoi.ubc.ca/style-guide/content-sidebar/subnav-page/"
+  },
+  {
+    "url": "https://scoi.ubc.ca/style-guide/sidebar-content/",
+    "discovered_by": [
+      "https://scoi.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-04-10T22:02:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scoi.ubc.ca:288",
+    "resolved_url": "https://scoi.ubc.ca/style-guide/sidebar-content/"
   }
 ]

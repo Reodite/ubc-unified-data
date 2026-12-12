@@ -2,22 +2,25 @@
   "source": "wood.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1,
-  "articles": 1,
+  "inventory_urls": 560,
+  "articles": 532,
   "dispositions": {
-    "collected": 1,
+    "collected": 532,
     "excluded": 0,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 27,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://wood.ubc.ca/sitemap.xml: Error: Expected an XML sitemap at https://wood.ubc.ca/sitemap.xml",
     "Sitemap endpoint unavailable: https://wood.ubc.ca/wp-sitemap.xml: Error: Expected an XML sitemap at https://wood.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
+    "Inventory: https://forestry.ubc.ca/department-of-wood-science/",
     "Optional discovery endpoint unavailable: Expected JSON: https://wood.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: Expected JSON: https://wood.ubc.ca/jsonapi"
   ],

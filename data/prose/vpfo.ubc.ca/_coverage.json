@@ -1,17 +1,19 @@
 {
   "source": "vpfo.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 973,
-  "articles": 209,
+  "inventory_urls": 1064,
+  "articles": 212,
   "dispositions": {
-    "collected": 209,
-    "excluded": 703,
-    "unavailable": 0,
+    "collected": 212,
+    "excluded": 704,
+    "unavailable": 41,
     "failed": 0,
-    "duplicate": 14,
-    "no_prose": 47
+    "duplicate": 21,
+    "no_prose": 86,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -22,8 +24,9 @@
     "Inventory: https://vpfo.ubc.ca/glossary-terms-sitemap.xml",
     "Inventory: https://vpfo.ubc.ca/glossary-categories-sitemap.xml",
     "Inventory: https://vpfo.ubc.ca/author-sitemap.xml",
-    "https://vpfo.ubc.ca/wp-json/wp/v2/posts: 908 advertised records, 908 identified, 0 unexposed placeholders.",
-    "https://vpfo.ubc.ca/wp-json/wp/v2/pages: 23 advertised records, 23 identified, 0 unexposed placeholders.",
+    "Inventory: https://vpfo.ubc.ca/",
+    "https://vpfo.ubc.ca/wp-json/wp/v2/posts: 909 advertised records, 909 identified, 0 unexposed placeholders.",
+    "https://vpfo.ubc.ca/wp-json/wp/v2/pages: 22 advertised records, 22 identified, 0 unexposed placeholders.",
     "https://vpfo.ubc.ca/wp-json/wp/v2/resources: 0 advertised records, 0 identified, 0 unexposed placeholders.",
     "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://vpfo.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
@@ -43,6 +46,8 @@
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
     "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
     "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "complete_with_failures": "The declared inventory was exhausted and some URLs failed conversion; each failed URL carries its reason in the inventory.",
+    "bounded": "The per-source page and time budget ended before the declared inventory was exhausted; deferred URLs stay listed with their reason for a later run.",
     "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
   }
 }

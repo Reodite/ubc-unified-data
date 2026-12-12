@@ -1,23 +1,26 @@
 {
   "source": "www.resnet.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1,
-  "articles": 1,
+  "inventory_urls": 863,
+  "articles": 671,
   "dispositions": {
-    "collected": 1,
-    "excluded": 0,
-    "unavailable": 0,
+    "collected": 671,
+    "excluded": 32,
+    "unavailable": 26,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 133,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://www.resnet.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://it.ubc.ca/node/47/sitemap.xml",
     "Sitemap endpoint unavailable: https://www.resnet.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://it.ubc.ca/node/47/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
+    "Inventory: https://it.ubc.ca/services/email-voice-internet/resnet",
     "Optional discovery endpoint unavailable: HTTP 404: https://it.ubc.ca/node/47/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://it.ubc.ca/node/47/jsonapi"
   ],

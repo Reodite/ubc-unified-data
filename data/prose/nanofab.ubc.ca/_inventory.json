@@ -3,6 +3,7 @@
     "url": "https://nanofab.ubc.ca/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -28,6 +29,7 @@
     "url": "https://nanofab.ubc.ca/capabilities/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-09T18:42:29Z",
@@ -37,9 +39,32 @@
     "resolved_url": "https://nanofab.ubc.ca/capabilities/"
   },
   {
+    "url": "https://nanofab.ubc.ca/capabilities/equipment/etching-3/wetbench-sop/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/capabilities/processes/cleaning/rca-1-si-wafer-cleaning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://nanofab.ubc.ca/capabilities/equipment/etching-3/wetbench-sop/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://nanofab.ubc.ca/capabilities/equipment/thin-film-deposition/trion-rie-pecvd/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/capabilities/processes/cleaning/si-anisotropic-etch-koh-tmah/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://nanofab.ubc.ca/capabilities/equipment/thin-film-deposition/trion-rie-pecvd/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://nanofab.ubc.ca/capabilities/facility/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-27T18:33:17Z",
@@ -76,6 +101,7 @@
     "url": "https://nanofab.ubc.ca/capabilities/facility/facility-status/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-11T17:14:22Z",
@@ -100,6 +126,7 @@
     "url": "https://nanofab.ubc.ca/capabilities/processes/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-09T21:18:07Z",
@@ -412,6 +439,7 @@
     "url": "https://nanofab.ubc.ca/contact-us/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-29T18:50:10Z",
@@ -455,6 +483,94 @@
     "reason": null,
     "article_id": "prose:nanofab.ubc.ca:301",
     "resolved_url": "https://nanofab.ubc.ca/education/mech555/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment-type/etching/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment-type/etching/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment-type/lithography/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment-type/lithography/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment-type/metrology/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment-type/metrology/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment-type/packaging/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment-type/packaging/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment-type/thermal-treatment/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment-type/thermal-treatment/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment-type/thin-film-deposition/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment-type/thin-film-deposition/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment-type/wet-chemistry/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment-type/wet-chemistry/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment/"
   },
   {
     "url": "https://nanofab.ubc.ca/equipment/4-point-probe/",
@@ -697,6 +813,28 @@
     "resolved_url": "https://nanofab.ubc.ca/equipment/oxford-cobra-icp-etcher/"
   },
   {
+    "url": "https://nanofab.ubc.ca/equipment/page/2/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment/page/2/"
+  },
+  {
+    "url": "https://nanofab.ubc.ca/equipment/page/3/",
+    "discovered_by": [
+      "https://nanofab.ubc.ca/equipment/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://nanofab.ubc.ca/equipment/page/3/"
+  },
+  {
     "url": "https://nanofab.ubc.ca/equipment/parylene_coater/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
@@ -844,6 +982,7 @@
     "url": "https://nanofab.ubc.ca/fabricating-qubits-for-d-wave-quantum/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-07-24T17:46:11Z",
@@ -868,6 +1007,7 @@
     "url": "https://nanofab.ubc.ca/manufacturing-precision-cryo-em-grids-for-brain-health-tech/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-07-24T17:46:11Z",
@@ -880,6 +1020,7 @@
     "url": "https://nanofab.ubc.ca/news/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-01T22:52:11Z",
@@ -892,6 +1033,7 @@
     "url": "https://nanofab.ubc.ca/partners/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-27T02:15:42Z",
@@ -1045,6 +1187,7 @@
     "url": "https://nanofab.ubc.ca/rapid-prototyping-for-sonus-microsystems/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-07-24T17:46:11Z",
@@ -1057,6 +1200,7 @@
     "url": "https://nanofab.ubc.ca/reserve-equipment/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-17T19:29:42Z",
@@ -1069,6 +1213,7 @@
     "url": "https://nanofab.ubc.ca/safety/",
     "discovered_by": [
       "https://nanofab.ubc.ca/sitemap.xml",
+      "https://nanofab.ubc.ca/",
       "https://nanofab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-12T21:32:41Z",

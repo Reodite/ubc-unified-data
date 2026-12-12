@@ -2,16 +2,18 @@
   "source": "ces.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 132,
+  "inventory_urls": 144,
   "articles": 102,
   "dispositions": {
     "collected": 102,
     "excluded": 16,
-    "unavailable": 5,
+    "unavailable": 10,
     "failed": 0,
-    "duplicate": 6,
-    "no_prose": 3
+    "duplicate": 13,
+    "no_prose": 3,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -23,6 +25,7 @@
     "Inventory: https://ces.ubc.ca/news-sitemap.xml",
     "Inventory: https://ces.ubc.ca/staff-group-sitemap.xml",
     "Inventory: https://ces.ubc.ca/author-sitemap.xml",
+    "Inventory: https://ces.ubc.ca/",
     "https://ces.ubc.ca/wp-json/wp/v2/posts: 44 advertised records, 44 identified, 0 unexposed placeholders.",
     "https://ces.ubc.ca/wp-json/wp/v2/pages: 26 advertised records, 26 identified, 0 unexposed placeholders.",
     "https://ces.ubc.ca/wp-json/wp/v2/news: 43 advertised records, 43 identified, 0 unexposed placeholders.",

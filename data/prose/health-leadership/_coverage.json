@@ -2,6 +2,7 @@
   "source": "health-leadership",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 525,
   "articles": 7,
@@ -11,11 +12,15 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 8,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
+    "Sitemap endpoint unavailable: https://apscpp.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://apscpp.ubc.ca/wp-sitemap.xml",
     "Inventory: https://apscpp.ubc.ca/sitemap.xml",
+    "Inventory: https://apscpp.ubc.ca/why-ubc-mel-mhlp",
+    "Inventory: https://apscpp.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://apscpp.ubc.ca/wp-json/wp/v2/types",
     "https://apscpp.ubc.ca/jsonapi/node/ubc_page: 10 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://apscpp.ubc.ca/jsonapi/node/ubc_landing_page: 68 accessible records across 2 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

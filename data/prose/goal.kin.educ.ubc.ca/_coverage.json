@@ -1,0 +1,29 @@
+{
+  "source": "goal.kin.educ.ubc.ca",
+  "status": "complete_with_unavailable",
+  "mode": "auto",
+  "pipeline": "combined-links-v1",
+  "format": "markdown",
+  "inventory_urls": 1,
+  "articles": 0,
+  "dispositions": {
+    "collected": 0,
+    "excluded": 0,
+    "unavailable": 1,
+    "failed": 0,
+    "duplicate": 0,
+    "no_prose": 0,
+    "deferred": 0
+  },
+  "discovery_errors": [],
+  "discovery_notes": [
+    "Optional discovery endpoint unavailable: HTTP 403: https://goal.kin.educ.ubc.ca/robots.txt",
+    "Host tier keeps this source out of the combined crawl: HTTP 403; rendered fetch failed: HTTP 403: https://goal.kin.educ.ubc.ca/robots.txt"
+  ],
+  "definitions": {
+    "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
+    "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
+    "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
+  }
+}

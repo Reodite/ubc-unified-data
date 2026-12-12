@@ -11,27 +11,33 @@ External Link
 
 ### [View more updates, news and stories](https://ubctoday.ubc.ca/updates-news-and-stories)
 
--   [Updates for leadership: UBC Bulletin](https://ubctoday.ubc.ca/themes/custom/ubctoday/img/svg/ubc-bulletin-large-card.svg)
+-   [Holiday message from the President](https://ubctoday.ubc.ca/sites/default/files/styles/vertical_card_crop_320/public/card-images/2026-12/UBC%20Year-End%20Video%202026_thumbnail_640x457_2_0.jpg?h=4ea66ff9&amp;itok=Zd0SFTWx)
     
     UBCV &amp; UBCO
     
-    December 3, 2026 \| UBC Bulletin \| *Faculty &amp; Staff*
+    December 10, 2026 \| Announcement \| *Faculty &amp; Staff*
     
-    ## [Updating UBC’s hybrid work approach](https://ubctoday.ubc.ca/news/december-12-2026/updating-ubcs-hybrid-work-approach)
+    ## [A year\-end message from President and Vice\-Chancellor Benoit\-Antoine Bacon](https://president.ubc.ca/communications/2026/12/10/what-made-2026-special-at-ubc-a-year-end-message-from-dr-benoit-antoine-bacon/)
     
-    As you may have heard, the provincial government has announced plans to increase the onsite presence of core government employees, with the goal of moving to five days per week by 2028\. The government also asked public sector organizations, including research universities, to align with the public service direction where operationally feasible and within respective regulatory frameworks\.
+-   [Dr\. Karen Cheung appointed as UBC Faculty Research Advisor for NSERC](https://ubctoday.ubc.ca/sites/default/files/styles/vertical_card_crop_320/public/card-images/2026-12/2026-10-KC-headshot%20EDIT.jpg?h=32379e68&amp;itok=a8CuMdjb)
     
--   [Research lab technicians](https://ubctoday.ubc.ca/sites/default/files/styles/vertical_card_crop_320/public/card-images/2026-11/WL.jpg?h=858010e3&amp;itok=LbtFjuRk)
+    UBCV &amp; UBCO
     
-    UBCV
+    December 7, 2026 \| Announcement \| *Faculty*
     
-    December 2, 2026 \| Announcement \| *Faculty*
-    
-    ## [Call for proposals – Work Learn International Undergraduate Research Awards](https://campuspartners.vpstudents.ubc.ca/campus-partner-resources/funding-research-awards/work-learn-international-undergraduate-research-awards/)
+    ## [Dr\. Karen Cheung appointed as UBC Faculty Research Advisor for natural sciences and engineering research](https://research.ubc.ca/news/nserc-advisor2026)
     
 
 ### See more…
 
+-   [17 ways UBC research and innovation advanced knowledge in 2026](https://ubctoday.ubc.ca/sites/default/files/styles/vertical_card_crop_320/public/card-images/2026-12/MR%20-%20dec%202%2C%202026%20EDIT.jpeg?h=42f6d035&amp;itok=x1drjKWx)
+    
+    UBCV &amp; UBCO
+    
+    December 2, 2026 \| Media release \| *Faculty*
+    
+    ## [17 ways UBC research and innovation advanced knowledge in 2026](https://news.ubc.ca/2026/12/17-ways-ubc-research-and-innovation-advanced-knowledge-in-2026/?utm_source=Email_marketing&amp;utm_campaign=Tuesday_December_8_2026&amp;cmp=1&amp;utm_medium=HTMLEmail)
+    
 -   [NITEP](https://ubctoday.ubc.ca/sites/default/files/styles/vertical_card_crop_320/public/card-images/2026-11/babine2.jpg?h=1188e71b&amp;itok=YZZMOM7_)
     
     Other UBC Sites
@@ -55,11 +61,3 @@ External Link
     October 16, 2026 \| Media release \| *Faculty &amp; Staff*
     
     ## [How Dream Photonics is helping to transform advanced tech manufacturing in B\.C\.](https://news.ubc.ca/2026/10/how-dream-photonics-is-helping-to-transform-advanced-tech-manufacturing-in-b-c/)
-    
--   [Dr\. Lisa Tobber and Dr\. Perry Adebar](https://ubctoday.ubc.ca/sites/default/files/styles/vertical_card_crop_320/public/card-images/2026-10/bigone.jpg?h=32379e68&amp;itok=DKdH7pJ6)
-    
-    UBCV &amp; UBCO
-    
-    October 15, 2026 \| Media release \| *Faculty &amp; Staff*
-    
-    ## [When “The Big One” hits, which BC high\-rises are most at risk?](https://news.ok.ubc.ca/2026/10/15/when-the-big-one-hits-which-bc-high-rises-are-most-at-risk/)

@@ -1,0 +1,1 @@
+Veerapen K, McAleer S\. [Students’ perception of the learning environment in a distributed medical programme](https://www.tandfonline.com/doi/full/10.3402/meo.v15i0.5168)\. Medical Education Online\. 2010 Jan 1;15\(1\):5168\.

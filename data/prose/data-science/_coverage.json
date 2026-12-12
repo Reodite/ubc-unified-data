@@ -2,6 +2,7 @@
   "source": "data-science",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 29,
   "articles": 25,
@@ -11,12 +12,14 @@
     "unavailable": 1,
     "failed": 0,
     "duplicate": 2,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at conventional endpoint: https://datascience.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://datascience.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://datascience.ubc.ca/wp-sitemap.xml",
     "Inventory: https://datascience.ubc.ca/sitemap.xml",
+    "Inventory: https://datascience.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://datascience.ubc.ca/wp-json/wp/v2/types",
     "https://datascience.ubc.ca/jsonapi/node/ubc_page: 15 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://datascience.ubc.ca/jsonapi/node/ubc_landing_page: 4 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

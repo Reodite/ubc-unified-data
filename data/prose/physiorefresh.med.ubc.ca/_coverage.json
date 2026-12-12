@@ -2,16 +2,18 @@
   "source": "physiorefresh.med.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 23,
+  "inventory_urls": 21,
   "articles": 16,
   "dispositions": {
     "collected": 16,
-    "excluded": 6,
+    "excluded": 4,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 1
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,8 +21,8 @@
     "Inventory: https://physiorefresh.med.ubc.ca/wp-sitemap.xml",
     "Inventory: https://physiorefresh.med.ubc.ca/post-sitemap.xml",
     "Inventory: https://physiorefresh.med.ubc.ca/page-sitemap.xml",
-    "Inventory: https://physiorefresh.med.ubc.ca/category-sitemap.xml",
     "Inventory: https://physiorefresh.med.ubc.ca/author-sitemap.xml",
+    "Inventory: https://physiorefresh.med.ubc.ca/",
     "https://physiorefresh.med.ubc.ca/wp-json/wp/v2/posts: 4 advertised records, 4 identified, 0 unexposed placeholders.",
     "https://physiorefresh.med.ubc.ca/wp-json/wp/v2/pages: 15 advertised records, 15 identified, 0 unexposed placeholders.",
     "Inventory: https://physiorefresh.med.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

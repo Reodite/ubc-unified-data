@@ -3,6 +3,7 @@
     "url": "https://www.iam.ubc.ca/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -13,9 +14,21 @@
     "resolved_url": "https://www.iam.ubc.ca/"
   },
   {
+    "url": "https://www.iam.ubc.ca/aaron-berk/",
+    "discovered_by": [
+      "https://www.iam.ubc.ca/about-us/student-committees-news/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.iam.ubc.ca/aaron-berk/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.iam.ubc.ca/about-us/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-14T17:01:23Z",
@@ -28,6 +41,7 @@
     "url": "https://www.iam.ubc.ca/about-us/contact-us/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-01T19:07:53Z",
@@ -76,6 +90,7 @@
     "url": "https://www.iam.ubc.ca/about-us/student-committees-news/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-14T17:18:22Z",
@@ -194,6 +209,7 @@
     "url": "https://www.iam.ubc.ca/awards-1/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-10-26T21:02:22Z",
@@ -241,10 +257,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/2013-caims-research-prize/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2013-04-03T15:50:00Z",
+    "source_modified_at": "2013-04-03T15:50:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:632",
@@ -253,10 +268,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/2014-caims-research-award/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2014-08-08T09:14:00Z",
+    "source_modified_at": "2014-08-08T09:14:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:630",
@@ -265,10 +279,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/2014-ubc-mathematics-department-graduate-research-awards/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2014-11-08T06:14:00Z",
+    "source_modified_at": "2014-11-08T06:14:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:629",
@@ -277,10 +290,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/2019-20-iam-pims-distinguished-lecture-series/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2019-09-05T21:18:31Z",
+    "source_modified_at": "2019-09-05T21:18:31+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:3826",
@@ -289,10 +301,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/alumnus-marc-mangel-elected-american-academy-arts-and-sciences/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2019-02-08T00:14:25Z",
+    "source_modified_at": "2019-02-08T00:14:25+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:625",
@@ -301,10 +312,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/april-2011-2011-caims-mitacs-industrial-mathematics-prize/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2012-09-06T15:45:00Z",
+    "source_modified_at": "2012-09-06T15:45:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:637",
@@ -313,10 +323,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/april-2011-2011-caims-research-prize/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2012-09-06T15:43:00Z",
+    "source_modified_at": "2012-09-06T15:43:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:638",
@@ -325,10 +334,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/awm-service-award/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2013-04-03T15:38:00Z",
+    "source_modified_at": "2013-04-03T15:38:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:633",
@@ -337,10 +345,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/cgsm-fellowships/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2012-11-01T14:25:00Z",
+    "source_modified_at": "2012-11-01T14:25:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:639",
@@ -349,10 +356,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/dr-deepak-kaura-endows-graduate-award-in-the-mathematics-of-medicine/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2019-04-01T02:27:55Z",
+    "source_modified_at": "2019-04-01T02:27:55+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:3261",
@@ -361,10 +367,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/fifteenth-annual-iam-retreat-2019/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2019-05-24T20:43:56Z",
+    "source_modified_at": "2019-05-24T20:43:56+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:3241",
@@ -373,10 +378,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/iam-alumnus-wins-siggraphs-2021-computer-graphics-achievement-award/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-07-15T17:08:54Z",
+    "source_modified_at": "2021-07-15T17:08:54+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4151",
@@ -385,10 +389,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/iam-faculty-member-khanh-dao-duc-awarded-wall-fellowship/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-10-28T20:05:40Z",
+    "source_modified_at": "2021-10-28T20:05:40+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4214",
@@ -397,10 +400,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/iam-member-dong-li-wins-coxeter-james-prize/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2015-04-17T09:13:00Z",
+    "source_modified_at": "2015-04-17T09:13:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:642",
@@ -409,10 +411,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/iam-member-michael-doebeli-wins-guggenheim-fellowship/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2015-05-19T06:33:00Z",
+    "source_modified_at": "2015-05-19T06:33:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:628",
@@ -421,10 +422,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/iam-welcomes-new-director/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2026-07-14T16:49:06Z",
+    "source_modified_at": "2026-07-14T16:49:06+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4795",
@@ -433,10 +433,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/julia-workshop-series/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2022-02-10T20:20:34Z",
+    "source_modified_at": "2022-02-10T20:20:34+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4251",
@@ -445,10 +444,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/july-2011-work-ubc-alumnus-ryan-lukeman-phd-2009-collective-behavior-was-featured-german-weekly-news/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2012-11-01T05:05:00Z",
+    "source_modified_at": "2012-11-01T05:05:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:641",
@@ -457,10 +455,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/leah-edelstein-keshet-prize/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2016-03-04T11:05:00Z",
+    "source_modified_at": "2016-03-04T11:05:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:627",
@@ -469,10 +466,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/march-2012-201011-peter-larkin-award/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2012-09-06T15:48:00Z",
+    "source_modified_at": "2012-09-06T15:48:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:635",
@@ -481,10 +477,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/maryam-tayyab-receives-2019-kaura-award/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2019-09-16T20:03:20Z",
+    "source_modified_at": "2019-09-16T20:03:20+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:3904",
@@ -493,10 +488,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/mathematics-departments-graduate-research-award-applied-mathematics-2017/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2017-11-03T08:11:00Z",
+    "source_modified_at": "2017-11-03T08:11:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:626",
@@ -505,10 +499,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/may-2011-president-caims-board/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2012-09-06T15:46:00Z",
+    "source_modified_at": "2012-09-06T15:46:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:636",
@@ -517,10 +510,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/peter-wall-distinguished-scholars-residence-award/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2013-08-27T15:10:00Z",
+    "source_modified_at": "2013-08-27T15:10:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:631",
@@ -529,45 +521,42 @@
   {
     "url": "https://www.iam.ubc.ca/blog/queen-elizabeth-ii-diamond-jubilee-medal/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2013-04-03T15:33:00Z",
+    "source_modified_at": "2013-04-03T15:33:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:634",
     "resolved_url": "https://www.iam.ubc.ca/blog/queen-elizabeth-ii-diamond-jubilee-medal/"
   },
   {
+    "url": "https://www.iam.ubc.ca/blog/rebecca-bonham-carter-wins-kaura-award/",
+    "discovered_by": [
+      "https://www.iam.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.iam.ubc.ca:4273",
+    "resolved_url": "https://www.iam.ubc.ca/blog/rebecca-bonham-carter-wins-kaura-award/"
+  },
+  {
     "url": "https://www.iam.ubc.ca/blog/sarafa-iyaniwura-receives-2020-kaura-award/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2020-11-20T19:08:08Z",
+    "source_modified_at": "2020-11-20T19:08:08+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4078",
     "resolved_url": "https://www.iam.ubc.ca/blog/sarafa-iyaniwura-receives-2020-kaura-award/"
   },
   {
-    "url": "https://www.iam.ubc.ca/blog/tag/faculty/",
-    "discovered_by": [
-      "https://www.iam.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2021-09-17T23:25:06+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://www.iam.ubc.ca/blog/tag/faculty/"
-  },
-  {
     "url": "https://www.iam.ubc.ca/blog/uri-ascher-former-iam-director-elected-fellow-royal-society-canada/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2019-03-22T17:54:21Z",
+    "source_modified_at": "2019-03-22T17:54:21+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:624",
@@ -576,10 +565,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/vanier-fellowship/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2012-11-01T15:19:00Z",
+    "source_modified_at": "2012-11-01T15:19:00+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:640",
@@ -588,10 +576,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/wanxin-li-wins-2026-kaura-award/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2026-05-11T20:16:45Z",
+    "source_modified_at": "2026-05-11T20:16:45+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4786",
@@ -600,10 +587,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-new-iam-faculty-affiliates/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2019-12-05T20:10:03Z",
+    "source_modified_at": "2019-12-05T20:10:03+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:3959",
@@ -612,10 +598,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-christoph-ortner/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-09-17T23:25:06Z",
+    "source_modified_at": "2021-09-17T23:25:06+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4172",
@@ -624,10 +609,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-christos-thrampoulidis/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-02-04T02:12:11Z",
+    "source_modified_at": "2021-02-04T02:12:11+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4102",
@@ -636,10 +620,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-giovanni-gallipoli/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-09-15T21:18:46Z",
+    "source_modified_at": "2021-09-15T21:18:46+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4175",
@@ -648,10 +631,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-jesse-perla/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-03-25T20:13:32Z",
+    "source_modified_at": "2021-03-25T20:13:32+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4137",
@@ -660,10 +642,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-mark-cembrowski/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2020-09-01T17:27:38Z",
+    "source_modified_at": "2020-09-01T17:27:38+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4040",
@@ -672,10 +653,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-maryam-kamgarpour/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-02-03T19:39:03Z",
+    "source_modified_at": "2021-02-03T19:39:03+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4025",
@@ -684,10 +664,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-rajeev-jaiman/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-09-24T20:14:52Z",
+    "source_modified_at": "2021-09-24T20:14:52+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4189",
@@ -696,10 +675,9 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-sven-bachmann/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-09-15T20:59:15Z",
+    "source_modified_at": "2021-09-15T20:59:15+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4160",
@@ -708,14 +686,35 @@
   {
     "url": "https://www.iam.ubc.ca/blog/welcome-to-professor-vadim-marmer/",
     "discovered_by": [
-      "https://www.iam.ubc.ca/post-sitemap.xml",
-      "https://www.iam.ubc.ca/wp-json/wp/v2/posts"
+      "https://www.iam.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2021-03-13T00:19:12Z",
+    "source_modified_at": "2021-03-13T00:19:12+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.iam.ubc.ca:4122",
     "resolved_url": "https://www.iam.ubc.ca/blog/welcome-to-professor-vadim-marmer/"
+  },
+  {
+    "url": "https://www.iam.ubc.ca/bookingsystem",
+    "discovered_by": [
+      "https://www.iam.ubc.ca/resources/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 500: https://www.iam.ubc.ca/bookingsystem/; browser escalation failed with Rendered HTTP 500: https://www.iam.ubc.ca/bookingsystem/",
+    "article_id": null,
+    "http_status": 500
+  },
+  {
+    "url": "https://www.iam.ubc.ca/calendar/",
+    "discovered_by": [
+      "https://www.iam.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.iam.ubc.ca/calendar/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.iam.ubc.ca/charu-datt/",
@@ -927,10 +926,9 @@
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2018-10-17T09:30:31Z",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://www.iam.ubc.ca/events_asr_past/"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://www.iam.ubc.ca/events_bc_data_science_col_past/",
@@ -943,6 +941,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://www.iam.ubc.ca/events_bc_data_science_col_past/"
+  },
+  {
+    "url": "https://www.iam.ubc.ca/events_bc_data_science_upcoming",
+    "discovered_by": [
+      "https://www.iam.ubc.ca/news/event-categories/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.iam.ubc.ca/events_bc_data_science_upcoming",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.iam.ubc.ca/events_fluids_past/",
@@ -1003,6 +1012,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://www.iam.ubc.ca/events_other_iam_events_past/"
+  },
+  {
+    "url": "https://www.iam.ubc.ca/events_other_iam_events_upcoming",
+    "discovered_by": [
+      "https://www.iam.ubc.ca/news/event-categories/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.iam.ubc.ca/events_other_iam_events_upcoming",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.iam.ubc.ca/events_ris_past/",
@@ -1102,6 +1122,7 @@
     "url": "https://www.iam.ubc.ca/graduate-studies/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-05-06T20:19:20Z",
@@ -1114,6 +1135,7 @@
     "url": "https://www.iam.ubc.ca/graduate-studies/course-information-0/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-26T18:22:09Z",
@@ -1126,6 +1148,7 @@
     "url": "https://www.iam.ubc.ca/graduate-studies/graduate-student-forms/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-29T23:42:06Z",
@@ -1138,6 +1161,7 @@
     "url": "https://www.iam.ubc.ca/graduate-studies/graduate-student-handbook/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-17T22:08:35Z",
@@ -1150,6 +1174,7 @@
     "url": "https://www.iam.ubc.ca/graduate-studies/how-apply-iam/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-02-07T23:11:26Z",
@@ -1162,6 +1187,7 @@
     "url": "https://www.iam.ubc.ca/graduate-studies/research-opportunities/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-05-13T20:35:27Z",
@@ -1174,6 +1200,7 @@
     "url": "https://www.iam.ubc.ca/graduate-studies/thesis-preparation-tips-0/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-05-08T21:41:32Z",
@@ -1234,6 +1261,7 @@
     "url": "https://www.iam.ubc.ca/iam-related-graduate-programmes/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2018-10-01T08:01:10Z",
@@ -1519,9 +1547,21 @@
     "resolved_url": "https://www.iam.ubc.ca/navid-ghadermarzy/"
   },
   {
+    "url": "https://www.iam.ubc.ca/news-and-events/calendar",
+    "discovered_by": [
+      "https://www.iam.ubc.ca/news/event-categories/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.iam.ubc.ca:2037",
+    "resolved_url": "https://www.iam.ubc.ca/news/calendar/"
+  },
+  {
     "url": "https://www.iam.ubc.ca/news/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-01-11T19:29:09Z",
@@ -1717,6 +1757,17 @@
     "resolved_url": "https://www.iam.ubc.ca/rebeca-rebs/"
   },
   {
+    "url": "https://www.iam.ubc.ca/recommended-course-list-2019-2020",
+    "discovered_by": [
+      "https://www.iam.ubc.ca/graduate-studies/course-information-0/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.iam.ubc.ca/recommended-course-list-2019-2020",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.iam.ubc.ca/recommended-course-list-2020-2021/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
@@ -1780,6 +1831,7 @@
     "url": "https://www.iam.ubc.ca/research-groups/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-05-10T21:53:57Z",
@@ -1792,6 +1844,7 @@
     "url": "https://www.iam.ubc.ca/research-groups/fluid-mechanics/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-07-17T19:12:27Z",
@@ -1804,6 +1857,7 @@
     "url": "https://www.iam.ubc.ca/research-groups/image-data-processing/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-05-13T18:02:37Z",
@@ -1816,6 +1870,7 @@
     "url": "https://www.iam.ubc.ca/research-groups/mathematical-biology/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-05-13T18:24:57Z",
@@ -1828,6 +1883,7 @@
     "url": "https://www.iam.ubc.ca/research-groups/nonlinear-dynamics-applied-pdes/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-05-13T18:26:26Z",
@@ -1840,6 +1896,7 @@
     "url": "https://www.iam.ubc.ca/research-groups/optimisation-control/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-08-01T15:41:07Z",
@@ -1852,6 +1909,7 @@
     "url": "https://www.iam.ubc.ca/research-groups/scientific-computing/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-02-07T23:01:39Z",
@@ -1864,6 +1922,7 @@
     "url": "https://www.iam.ubc.ca/resources/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-03-22T19:16:59Z",
@@ -1876,6 +1935,7 @@
     "url": "https://www.iam.ubc.ca/resources/graduate-theses/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-01-22T00:33:28Z",
@@ -1888,6 +1948,7 @@
     "url": "https://www.iam.ubc.ca/resources/iam-books/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-28T00:04:51Z",
@@ -1900,6 +1961,7 @@
     "url": "https://www.iam.ubc.ca/resources/links/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2018-10-01T07:59:01Z",
@@ -2020,6 +2082,7 @@
     "url": "https://www.iam.ubc.ca/visitors/",
     "discovered_by": [
       "https://www.iam.ubc.ca/page-sitemap.xml",
+      "https://www.iam.ubc.ca/",
       "https://www.iam.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2018-10-01T08:02:19Z",

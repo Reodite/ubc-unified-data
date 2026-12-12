@@ -52,12 +52,6 @@ I believe that my persistence and willingness to take on new challenges have bee
 
 Congratulations to Arts recipients Anna Baird \(BA’07, Political Science\), Barbora Samieian \(BA’05, International Relations\), Jacky Chan \(BA’04, Geography\), and Natasha Jeshani \(BA’05, Sociology\)\.
 
-Learn more about the winners
-
-*launch*
-
-[Source link](https://biv.com/forty-under-40#2022-winner-profiles)
-
 ---
 
 *[Image](https://www.arts.ubc.ca/wp-content/uploads/sites/24/2023/06/gk-2.png)Georgia Krombein is a 5th\-year Arts student, majoring in Psychology\. She was a WorkLearn student with the Arts Compass Student Engagement Hub for the 22/23 academic year\.*

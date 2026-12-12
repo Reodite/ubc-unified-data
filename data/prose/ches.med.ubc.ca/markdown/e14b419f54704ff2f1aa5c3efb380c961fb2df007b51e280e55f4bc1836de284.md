@@ -1,0 +1,1 @@
+Boulet JR, Jeffries PR, Hatala RA, Korndorffer Jr JR, Feinstein DM, Roche JP\. [Research regarding methods of assessing learning outcomes](https://journals.lww.com/simulationinhealthcare/Abstract/2011/08001/Research_Regarding_Methods_of_Assessing_Learning.8.aspx)\. Simulation in Healthcare\. 2011 Aug 1;6\(7\):S48\-51\.

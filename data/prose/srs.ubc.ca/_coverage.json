@@ -1,17 +1,19 @@
 {
   "source": "srs.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 311,
-  "articles": 266,
+  "inventory_urls": 367,
+  "articles": 276,
   "dispositions": {
-    "collected": 266,
+    "collected": 276,
     "excluded": 39,
-    "unavailable": 0,
+    "unavailable": 4,
     "failed": 0,
-    "duplicate": 6,
-    "no_prose": 0
+    "duplicate": 44,
+    "no_prose": 4,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://srs.ubc.ca/post-sitemap.xml",
     "Inventory: https://srs.ubc.ca/page-sitemap.xml",
     "Inventory: https://srs.ubc.ca/author-sitemap.xml",
+    "Inventory: https://srs.ubc.ca/",
     "https://srs.ubc.ca/wp-json/wp/v2/posts: 164 advertised records, 164 identified, 0 unexposed placeholders.",
     "https://srs.ubc.ca/wp-json/wp/v2/pages: 149 advertised records, 149 identified, 0 unexposed placeholders.",
     "https://srs.ubc.ca/wp-json/wp/v2/resources: 0 advertised records, 0 identified, 0 unexposed placeholders.",

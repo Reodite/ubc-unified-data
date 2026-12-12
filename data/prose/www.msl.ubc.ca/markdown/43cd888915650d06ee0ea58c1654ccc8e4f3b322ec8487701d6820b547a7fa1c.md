@@ -1,0 +1,1 @@
+[collage of various people's head shots](https://www.msl.ubc.ca/wp-content/uploads/2021/08/FoM-John-R-Evans-Leaders-Fund-awards-photo-collage.png)

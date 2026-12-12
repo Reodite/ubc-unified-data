@@ -1,0 +1,1 @@
+C\. Gu: "Generalized Spline Models: A Bayesian Analysis", July/89\.

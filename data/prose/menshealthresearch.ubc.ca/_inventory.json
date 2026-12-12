@@ -9,8 +9,8 @@
       "Declared public source root"
     ],
     "source_modified_at": "2026-10-19T17:46:56Z",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:menshealthresearch.ubc.ca:9063",
     "resolved_url": "https://menshealthresearch.ubc.ca/"
   },
@@ -862,39 +862,6 @@
     "http_status": null
   },
   {
-    "url": "https://menshealthresearch.ubc.ca/?attachment_id=2680",
-    "discovered_by": [
-      "https://menshealthresearch.ubc.ca/image-sitemap-1.xml"
-    ],
-    "source_modified_at": "2021-01-20T05:07:57Z",
-    "status": "excluded",
-    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://menshealthresearch.ubc.ca/wp-content/uploads/2021/01/jeremy-bishop-G9i_plbfDgk-unsplash.jpg",
-    "article_id": null,
-    "http_status": null
-  },
-  {
-    "url": "https://menshealthresearch.ubc.ca/?attachment_id=2681",
-    "discovered_by": [
-      "https://menshealthresearch.ubc.ca/image-sitemap-1.xml"
-    ],
-    "source_modified_at": "2021-01-20T05:09:10Z",
-    "status": "excluded",
-    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://menshealthresearch.ubc.ca/wp-content/uploads/2021/01/henrik-donnestad-t2Sai-AqIpI-unsplash.jpg",
-    "article_id": null,
-    "http_status": null
-  },
-  {
-    "url": "https://menshealthresearch.ubc.ca/?attachment_id=2692",
-    "discovered_by": [
-      "https://menshealthresearch.ubc.ca/image-sitemap-1.xml"
-    ],
-    "source_modified_at": "2021-01-20T05:30:51Z",
-    "status": "excluded",
-    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://menshealthresearch.ubc.ca/wp-content/uploads/2021/01/sarandy-westfall-L6lA84MaEdw-unsplash.jpg",
-    "article_id": null,
-    "http_status": null
-  },
-  {
     "url": "https://menshealthresearch.ubc.ca/?p=3304",
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/image-sitemap-1.xml"
@@ -1218,6 +1185,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-19T17:15:40Z",
@@ -1869,6 +1837,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-23T18:29:29Z",
@@ -2784,6 +2753,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-01T17:07:20Z",
@@ -2930,6 +2900,7 @@
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/image-sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-05T18:22:44Z",
@@ -3047,6 +3018,17 @@
     "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://menshealthresearch.ubc.ca/wp-content/uploads/2025/12/Hockey-Fans-in-Training.png",
     "article_id": null,
     "http_status": null
+  },
+  {
+    "url": "https://menshealthresearch.ubc.ca/homenew-2/",
+    "discovered_by": [
+      "https://menshealthresearch.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:menshealthresearch.ubc.ca:9063",
+    "resolved_url": "https://menshealthresearch.ubc.ca/"
   },
   {
     "url": "https://menshealthresearch.ubc.ca/hooman-salavati-copy/",
@@ -3262,6 +3244,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T17:28:02Z",
@@ -4233,6 +4216,7 @@
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/image-sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-27T08:58:17Z",
@@ -4334,6 +4318,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-23T18:48:23Z",
@@ -4860,6 +4845,17 @@
     "http_status": null
   },
   {
+    "url": "https://menshealthresearch.ubc.ca/movember-report-2/",
+    "discovered_by": [
+      "https://menshealthresearch.ubc.ca/ongoing_projects/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:menshealthresearch.ubc.ca:10118",
+    "resolved_url": "https://menshealthresearch.ubc.ca/the-real-face-of-mens-health-report/"
+  },
+  {
     "url": "https://menshealthresearch.ubc.ca/movember-report/",
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/image-sitemap-1.xml"
@@ -4919,6 +4915,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-27T08:48:55Z",
@@ -5212,6 +5209,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-29T16:22:09Z",
@@ -5225,6 +5223,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-20T19:59:39Z",
@@ -5238,6 +5237,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-19T17:21:54Z",
@@ -5425,6 +5425,17 @@
     "reason": null,
     "article_id": "prose:menshealthresearch.ubc.ca:8976",
     "resolved_url": "https://menshealthresearch.ubc.ca/people_researchers/"
+  },
+  {
+    "url": "https://menshealthresearch.ubc.ca/people_researchers/qollab.ca",
+    "discovered_by": [
+      "https://menshealthresearch.ubc.ca/people_researchers/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://menshealthresearch.ubc.ca/people_researchers/qollab.ca",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://menshealthresearch.ubc.ca/people_team/",
@@ -5777,6 +5788,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-12T18:13:55Z",
@@ -6363,6 +6375,7 @@
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/image-sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T17:21:38Z",
@@ -6624,6 +6637,7 @@
     "discovered_by": [
       "https://menshealthresearch.ubc.ca/sitemap-1.xml",
       "https://menshealthresearch.ubc.ca/page-sitemap.xml",
+      "https://menshealthresearch.ubc.ca/",
       "https://menshealthresearch.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-04T22:34:04Z",
@@ -8915,8 +8929,8 @@
       "https://menshealthresearch.ubc.ca/image-sitemap-1.xml"
     ],
     "source_modified_at": "2020-10-19T06:38:17Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "status": "collected",
+    "reason": null,
     "article_id": "prose:menshealthresearch.ubc.ca:9063",
     "resolved_url": "https://menshealthresearch.ubc.ca/"
   },

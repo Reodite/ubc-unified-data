@@ -2,6 +2,7 @@
   "source": "graduation",
   "status": "complete_with_unavailable",
   "mode": "wordpress",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 120,
   "articles": 113,
@@ -11,7 +12,8 @@
     "unavailable": 2,
     "failed": 0,
     "duplicate": 3,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -22,7 +24,8 @@
     "Inventory: https://graduation.ubc.ca/sitemap_index.xml",
     "Inventory: https://graduation.ubc.ca/post-sitemap.xml",
     "Inventory: https://graduation.ubc.ca/page-sitemap.xml",
-    "Inventory: https://graduation.ubc.ca/author-sitemap.xml"
+    "Inventory: https://graduation.ubc.ca/author-sitemap.xml",
+    "Inventory: https://graduation.ubc.ca/"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

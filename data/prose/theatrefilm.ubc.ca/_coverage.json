@@ -2,22 +2,25 @@
   "source": "theatrefilm.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1,
-  "articles": 1,
+  "inventory_urls": 36,
+  "articles": 36,
   "dispositions": {
-    "collected": 1,
+    "collected": 36,
     "excluded": 0,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://theatrefilm.ubc.ca/sitemap.xml: Error: Expected an XML sitemap at https://theatrefilm.ubc.ca/sitemap.xml",
     "Sitemap endpoint unavailable: https://theatrefilm.ubc.ca/wp-sitemap.xml: Error: Expected an XML sitemap at https://theatrefilm.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
+    "Inventory: https://theatrefilm.ubc.ca/",
     "Optional discovery endpoint unavailable: Expected JSON: https://theatrefilm.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: Expected JSON: https://theatrefilm.ubc.ca/jsonapi"
   ],

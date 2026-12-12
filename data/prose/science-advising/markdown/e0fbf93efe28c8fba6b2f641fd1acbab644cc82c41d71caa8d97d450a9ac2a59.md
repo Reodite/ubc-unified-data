@@ -45,26 +45,26 @@ For morel hunters, this year’s burn areas are the ones to mark on your calenda
 
 ## Read about other news\.\.\.
 
-1.  [Students gather outside the Earth Sciences Building](https://science.ubc.ca/sites/default/files/styles/medium/public/feature-images/2026-09/Article%20-%20Welcome%20to%20UBC%20Science%20-%20group%20at%20ESB.jpg?itok=HlItloz0)
+1.  [Dr\. Corinna Schindler standing in her office in front of a monitor\.](https://science.ubc.ca/sites/default/files/styles/medium/public/feature-images/2026-11/Screenshot%202026-11-02%20at%203.32.48%20PM.png?itok=_YypPjlB)
+    
+    ### [UBC synthetic chemist named one of Canada's top young researchers](https://science.ubc.ca/news/2026-10/ubc-synthetic-chemist-named-one-canadas-top-young-researchers)
+    
+    October 26, 2026
+    
+    Dr\. Corinna Schindler uses catalytic and photochemical reactions to construct complex molecules—often in order to improve medicines\. read more
+    
+2.  [Mosaic of needles and data chart\.](https://science.ubc.ca/sites/default/files/styles/medium/public/feature-images/2026-09/iStock-1354213336.jpg?itok=xxT1c3v4)
+    
+    ### [Even modest post\-infection complications can make expanded vaccine coverage cost effective: New modelling](https://science.ubc.ca/news/2026-10/even-modest-post-infection-complications-can-make-expanded-vaccine-coverage-cost)
+    
+    October 5, 2026
+    
+    New modelling led by scientists at UBC could help public health officials better factor in the long\-term impacts of infectious disease\. read more
+    
+3.  [Students gather outside the Earth Sciences Building](https://science.ubc.ca/sites/default/files/styles/medium/public/feature-images/2026-09/Article%20-%20Welcome%20to%20UBC%20Science%20-%20group%20at%20ESB.jpg?itok=HlItloz0)
     
     ### [Welcome to UBC Science\!](https://science.ubc.ca/students)
     
     September 3, 2026
     
     Everything undergraduates need to know about getting started, navigating classes, academic and study resources, and connecting with on\-campus supports\. read more
-    
-2.  [An orchard in BC's Okanagan region\.](https://science.ubc.ca/sites/default/files/styles/medium/public/feature-images/2026-03/Credit%20%20UBC%20Okanagan.jpeg?itok=RcpWABMw)
-    
-    ### [Plants pause, play and fast forward growth depending on types of climate stress](https://science.ubc.ca/news/2026-03/plants-pause-play-and-fast-forward-growth-depending-types-climate-stress)
-    
-    March 17, 2026
-    
-    Plants pause their growth during stress, then press play when conditions improve, helping them recover and live on to produce food, according to a new study\. read more
-    
-3.  [Simulation of a binary black hole merger\.](https://science.ubc.ca/sites/default/files/styles/medium/public/feature-images/2025-08/Screenshot%202025-08-25%20at%208.43.55%E2%80%AFPM.png?itok=C4c0GM8Z)
-    
-    ### [UBC astronomers help unveil 128 new gravitational wave signal candidates](https://science.ubc.ca/news/2025-08/ubc-astronomers-help-unveil-128-new-gravitational-wave-signal-candidates)
-    
-    August 26, 2025
-    
-    UBC astrophysicists are part of an international collaboration that has just unveiled 128 new significant gravitational wave signal candidates\. read more

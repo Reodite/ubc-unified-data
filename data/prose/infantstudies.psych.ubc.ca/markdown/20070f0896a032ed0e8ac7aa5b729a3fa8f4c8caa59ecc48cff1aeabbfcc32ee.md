@@ -1,0 +1,2 @@
+-   [Previous](https://infantstudies.psych.ubc.ca/2019/08/22/publication-request-de-la-cruz-pavia-werker-vatikiotis-bateson-gervain-2019/)
+-   [Next](https://infantstudies.psych.ubc.ca/2020/05/22/dr-werker-elected-member-of-the-nas/)

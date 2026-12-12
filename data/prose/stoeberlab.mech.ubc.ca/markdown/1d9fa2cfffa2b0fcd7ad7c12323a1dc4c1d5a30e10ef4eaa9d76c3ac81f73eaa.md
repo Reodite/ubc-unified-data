@@ -1,0 +1,1 @@
+Strain profiles throughout a porcine skin sample due to water flowing top down for driving pressures from 16 mbar \(black\) to 270 mbar \(teal\) shown 0\.4 s \(x\) until 5 minutes \(o\) after pressure increase\. Editor’s Pick in **Physics of Fluids**, 35\(8\), 081902, 2023\.

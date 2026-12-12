@@ -1,22 +1,25 @@
 {
   "source": "cancerprevention.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 92,
+  "inventory_urls": 93,
   "articles": 22,
   "dispositions": {
     "collected": 22,
     "excluded": 68,
-    "unavailable": 0,
+    "unavailable": 1,
     "failed": 0,
     "duplicate": 1,
-    "no_prose": 1
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://cancerprevention.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://cancerprevention.ubc.ca/wp-sitemap.xml",
     "Inventory: https://cancerprevention.ubc.ca/sitemap.xml",
+    "Inventory: https://cancerprevention.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://cancerprevention.ubc.ca/wp-json/wp/v2/types",
     "https://cancerprevention.ubc.ca/jsonapi/node/ubc_page: 12 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://cancerprevention.ubc.ca/jsonapi/node/ubc_landing_page: 13 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

@@ -713,6 +713,7 @@
     "url": "https://publichumanities.ubc.ca/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -773,6 +774,7 @@
     "url": "https://publichumanities.ubc.ca/about/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-03T19:14:59Z",
@@ -786,6 +788,7 @@
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -799,6 +802,7 @@
     "url": "https://publichumanities.ubc.ca/about/donate/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-16T20:37:36Z",
@@ -811,6 +815,7 @@
     "url": "https://publichumanities.ubc.ca/about/partnerships/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-15T00:55:12Z",
@@ -823,6 +828,7 @@
     "url": "https://publichumanities.ubc.ca/about/what-are-the-public-humanities/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-21T23:49:13Z",
@@ -931,6 +937,7 @@
     "url": "https://publichumanities.ubc.ca/artivism/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-20T14:55:33Z",
@@ -1237,6 +1244,7 @@
     "url": "https://publichumanities.ubc.ca/contact/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-16T20:52:54Z",
@@ -1249,6 +1257,7 @@
     "url": "https://publichumanities.ubc.ca/contact/newsletter-archive/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-23T21:58:49Z",
@@ -1280,6 +1289,17 @@
     "reason": null,
     "article_id": "prose:publichumanities.ubc.ca:22278",
     "resolved_url": "https://publichumanities.ubc.ca/contact/newsletter-archive/phh-newsletter-spring-2020/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/contact/submit-your-public-humanities-scholarship/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/contact/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:27542",
+    "resolved_url": "https://publichumanities.ubc.ca/programs/submit-your-public-humanities-scholarship/"
   },
   {
     "url": "https://publichumanities.ubc.ca/contemporary-inuit-art-curating-and-making-heather-igloliorte-and-taqralik-partridge-in-conversation/",
@@ -1830,6 +1850,7 @@
     "url": "https://publichumanities.ubc.ca/funding/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-14T17:50:38Z",
@@ -1866,6 +1887,7 @@
     "url": "https://publichumanities.ubc.ca/funding/conference-support/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-12T19:04:08Z",
@@ -1875,10 +1897,22 @@
     "resolved_url": "https://publichumanities.ubc.ca/funding/conference-support/"
   },
   {
+    "url": "https://publichumanities.ubc.ca/funding/conference-support/=",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/funding/conference-support/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://publichumanities.ubc.ca/funding/conference-support/=",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://publichumanities.ubc.ca/funding/past-award-recipients/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -2218,6 +2252,7 @@
     "url": "https://publichumanities.ubc.ca/funding/public-humanities-hub-graduate-research-fellowships/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-12T19:05:01Z",
@@ -2249,6 +2284,17 @@
     "reason": null,
     "article_id": "prose:publichumanities.ubc.ca:27692",
     "resolved_url": "https://publichumanities.ubc.ca/funding/public-humanities-hub-graduate-research-fellowships/explore-graduate-research-fellowship-projects-awarded-2025-2026/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/funding/public-humanities-seed-grant/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/i-know-well-meet-again/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:24475",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/funding/past-award-recipients/public-humanities-research-seed-grants/public-humanities-seed-grant-awardees-2023/"
   },
   {
     "url": "https://publichumanities.ubc.ca/funding/research-incubator-cluster-grant/",
@@ -2302,9 +2348,10 @@
     "url": "https://publichumanities.ubc.ca/gerry-ambers-glen-coulthard-red-powers-legacies/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-11-24T23:11:57Z",
+    "source_modified_at": "2026-12-08T05:41:51Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:publichumanities.ubc.ca:31526",
@@ -2374,6 +2421,7 @@
     "url": "https://publichumanities.ubc.ca/graphic-theory-on-the-production-of-knowledge-and-culture-for-palestine-today/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-23T17:10:32Z",
@@ -2745,6 +2793,17 @@
     "resolved_url": "https://publichumanities.ubc.ca/julen-etxabe-encourages-us-to-bring-our-own-minds-to-the-law/"
   },
   {
+    "url": "https://publichumanities.ubc.ca/julen-etxabe/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/julen-etxabe-encourages-us-to-bring-our-own-minds-to-the-law/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:26179",
+    "resolved_url": "https://publichumanities.ubc.ca/julen-etxabe-2/"
+  },
+  {
     "url": "https://publichumanities.ubc.ca/key-messaging-effectively-articulating-the-whys-and-hows-of-your-research/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
@@ -2820,6 +2879,7 @@
     "url": "https://publichumanities.ubc.ca/lets-talk-humanities-does-ai-love-me-back/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-05T20:58:44Z",
@@ -2844,6 +2904,7 @@
     "url": "https://publichumanities.ubc.ca/lets-talk-humanities-the-future-of-indigenous-rights-in-bc/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-25T21:57:49Z",
@@ -3216,6 +3277,7 @@
     "url": "https://publichumanities.ubc.ca/new-insights-on-migration-and-mobilities-graduate-research-showcase/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-19T19:29:48Z",
@@ -3393,6 +3455,19 @@
     "resolved_url": "https://publichumanities.ubc.ca/participatory-action-research/"
   },
   {
+    "url": "https://publichumanities.ubc.ca/patti-ayukawa-ayaka-yoshimizu-shinobu-tsudoi/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
+      "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-10T22:07:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:publichumanities.ubc.ca:31753",
+    "resolved_url": "https://publichumanities.ubc.ca/patti-ayukawa-ayaka-yoshimizu-shinobu-tsudoi/"
+  },
+  {
     "url": "https://publichumanities.ubc.ca/pena-room-irving-k-barber-learning-centre/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
@@ -3451,6 +3526,28 @@
     "article_id": null
   },
   {
+    "url": "https://publichumanities.ubc.ca/person/heather-tam/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/heather-tam-program-assistant-receives-dean-of-arts-award-for-staff-excellence/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:23886",
+    "resolved_url": "https://publichumanities.ubc.ca/heather-tam/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/person/heidi-rennert/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/scholar-spotlight-dr-heidi-tworek/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://publichumanities.ubc.ca/heidi-rennert",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://publichumanities.ubc.ca/personal-histories-in-the-public-archive-archiving-the-klaus-zwilsky-story/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
@@ -3461,6 +3558,28 @@
     "reason": null,
     "article_id": "prose:publichumanities.ubc.ca:27682",
     "resolved_url": "https://publichumanities.ubc.ca/personal-histories-in-the-public-archive-archiving-the-klaus-zwilsky-story/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/phh-newsletter-fall-2019/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/contact/newsletter-archive/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://publichumanities.ubc.ca/phh-newsletter-fall-2019/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/phh-newsletter-spring-2020/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/contact/newsletter-archive/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://publichumanities.ubc.ca/phh-newsletter-spring-2020/"
   },
   {
     "url": "https://publichumanities.ubc.ca/phh-noted-scholar-lecture-condemned-how-americas-courts-and-prisons-terrorized-black-children/",
@@ -3490,6 +3609,7 @@
     "url": "https://publichumanities.ubc.ca/phh-resource-library/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-15T16:55:50Z",
@@ -3632,6 +3752,7 @@
     "url": "https://publichumanities.ubc.ca/programs/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-16T21:01:05Z",
@@ -3639,6 +3760,17 @@
     "reason": null,
     "article_id": "prose:publichumanities.ubc.ca:29927",
     "resolved_url": "https://publichumanities.ubc.ca/programs/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/programs/digital-humanities-advising/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/phh-resource-library/graduate-student-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://publichumanities.ubc.ca/programs/digital-humanities-advising/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://publichumanities.ubc.ca/programs/digital-humanities/",
@@ -3665,6 +3797,50 @@
     "resolved_url": "https://publichumanities.ubc.ca/programs/humaniseries/"
   },
   {
+    "url": "https://publichumanities.ubc.ca/programs/public-engagement-award/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/funding/public-engagement-award/public-engagement-award-winners-2021/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:21962",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/funding/public-engagement-award/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/programs/public-humanities-faculty-fellowships/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/quick-links/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:20991",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/funding/past-award-recipients/public-humanities-faculty-fellowships/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/programs/public-scholarship-series/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/creative-writing-for-academics/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/events/public-scholarship-series/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/programs/research-clusters/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/phh-resource-library/graduate-student-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:21090",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/funding/past-award-recipients/research-clusters/"
+  },
+  {
     "url": "https://publichumanities.ubc.ca/programs/research-networks/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
@@ -3680,6 +3856,7 @@
     "url": "https://publichumanities.ubc.ca/programs/scholar-spotlight/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-16T20:53:32Z",
@@ -3689,9 +3866,21 @@
     "resolved_url": "https://publichumanities.ubc.ca/programs/scholar-spotlight/"
   },
   {
+    "url": "https://publichumanities.ubc.ca/programs/scholar-spotlight/_wp_link_placeholder",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/programs/scholar-spotlight/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://publichumanities.ubc.ca/programs/scholar-spotlight/_wp_link_placeholder",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://publichumanities.ubc.ca/programs/submit-your-public-humanities-scholarship/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-16T20:53:59Z",
@@ -3699,6 +3888,39 @@
     "reason": null,
     "article_id": "prose:publichumanities.ubc.ca:27542",
     "resolved_url": "https://publichumanities.ubc.ca/programs/submit-your-public-humanities-scholarship/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/public-engagement-award/public-engagement-award-winners-2024/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/funding/public-engagement-award/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:26363",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/funding/public-engagement-award/public-engagement-award-winners-2024/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/public-engagement-awards-2021-winners/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/spotlight-joash-gambarage/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:23235",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/funding/public-engagement-award/public-engagement-award-winners-2021/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/public-humanities-faculty-fellowships/public-humanities-hub-faculty-fellows-2024-25/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/life-and-death-off-the-record/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:26045",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/funding/past-award-recipients/public-humanities-faculty-fellowships/public-humanities-hub-faculty-fellows-2024-25/"
   },
   {
     "url": "https://publichumanities.ubc.ca/public-humanities-hub-event-bulletin-september-13-25-2023/",
@@ -3920,6 +4142,7 @@
     "url": "https://publichumanities.ubc.ca/research-through-film-with-jessica-hallenbeck/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-22T17:38:20Z",
@@ -3989,6 +4212,17 @@
     "resolved_url": "https://publichumanities.ubc.ca/resistories-reimagining-refugee-memoirs/"
   },
   {
+    "url": "https://publichumanities.ubc.ca/resources/graduate-student-resources/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/graduate-students-survey/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:28431",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/phh-resource-library/graduate-student-resources/"
+  },
+  {
     "url": "https://publichumanities.ubc.ca/resources/phh-resource-library/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/page-sitemap.xml",
@@ -3999,6 +4233,17 @@
     "reason": null,
     "article_id": "prose:publichumanities.ubc.ca:21361",
     "resolved_url": "https://publichumanities.ubc.ca/resources/phh-resource-library/"
+  },
+  {
+    "url": "https://publichumanities.ubc.ca/resources/toolkits/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/curating-exhibitions-as-public-scholarship/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:30385",
+    "resolved_url": "https://publichumanities.ubc.ca/phh-resource-library/"
   },
   {
     "url": "https://publichumanities.ubc.ca/responsible-innovation-within-the-social-contract-for-science/",
@@ -4088,6 +4333,7 @@
     "url": "https://publichumanities.ubc.ca/scholarly-podcasting/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-24T23:12:28Z",
@@ -4160,6 +4406,7 @@
     "url": "https://publichumanities.ubc.ca/shari-graydon-op-ed-workshop/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-24T23:11:32Z",
@@ -4396,6 +4643,17 @@
     "resolved_url": "https://publichumanities.ubc.ca/the-art-of-testimony-in-the-classroom/"
   },
   {
+    "url": "https://publichumanities.ubc.ca/the-art-of-unsilencing-research-testimony-and-the-stories-we-tell/",
+    "discovered_by": [
+      "https://publichumanities.ubc.ca/graduate-seminar-with-lilia-topouzova/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:publichumanities.ubc.ca:31032",
+    "resolved_url": "https://publichumanities.sites.olt.ubc.ca/lilia-topouzova-the-art-of-unsilencing-research-testimony-and-the-stories-we-tell/"
+  },
+  {
     "url": "https://publichumanities.ubc.ca/the-backstory-to-exclusion-a-conversation-between-curator-catherine-clement-and-dr-henry-yu/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
@@ -4614,6 +4872,7 @@
     "url": "https://publichumanities.ubc.ca/ubc-press-demystifying-scholarly-book-publishing/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-04T21:34:20Z",
@@ -4724,9 +4983,10 @@
     "url": "https://publichumanities.ubc.ca/we-all-need-a-home/",
     "discovered_by": [
       "https://publichumanities.ubc.ca/post-sitemap.xml",
+      "https://publichumanities.ubc.ca/",
       "https://publichumanities.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-12-04T18:37:27Z",
+    "source_modified_at": "2026-12-07T20:53:42Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:publichumanities.ubc.ca:31625",

@@ -1,21 +1,25 @@
 {
   "source": "cwsei.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 65,
+  "inventory_urls": 71,
   "articles": 55,
   "dispositions": {
     "collected": 55,
     "excluded": 10,
-    "unavailable": 0,
+    "unavailable": 2,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 4,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
+    "Sitemap endpoint unavailable: https://cwsei.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://cwsei.ubc.ca/wp-sitemap.xml",
     "Inventory: https://cwsei.ubc.ca/sitemap.xml",
+    "Inventory: https://cwsei.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://cwsei.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://cwsei.ubc.ca/jsonapi"
   ],

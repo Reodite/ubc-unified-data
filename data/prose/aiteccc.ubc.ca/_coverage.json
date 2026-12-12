@@ -2,23 +2,26 @@
   "source": "aiteccc.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 112,
-  "articles": 16,
+  "inventory_urls": 117,
+  "articles": 17,
   "dispositions": {
-    "collected": 16,
-    "excluded": 93,
+    "collected": 17,
+    "excluded": 94,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 2
+    "duplicate": 4,
+    "no_prose": 2,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://aiteccc.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://aiteccc.ubc.ca/wp-sitemap.xml",
     "Inventory: https://aiteccc.ubc.ca/sitemap.xml",
+    "Inventory: https://aiteccc.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://aiteccc.ubc.ca/wp-json/wp/v2/types",
-    "https://aiteccc.ubc.ca/jsonapi/node/ubc_page: 11 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
+    "https://aiteccc.ubc.ca/jsonapi/node/ubc_page: 10 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://aiteccc.ubc.ca/jsonapi/node/ubc_landing_page: 5 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "Inventory: https://aiteccc.ubc.ca/jsonapi/node/ubc_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
     "Inventory: https://aiteccc.ubc.ca/jsonapi/node/ubc_landing_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_landing_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus"

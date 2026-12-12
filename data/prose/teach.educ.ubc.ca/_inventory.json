@@ -55,6 +55,7 @@
     "url": "https://teach.educ.ubc.ca/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -63,6 +64,17 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:76716",
     "resolved_url": "https://teach.educ.ubc.ca/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/2014-animal-rescue-book-sale-proceeds",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/book-sale-2015/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/2014-animal-rescue-book-sale-proceeds",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://teach.educ.ubc.ca/2016-animal-rescue-used-book-sale/",
@@ -87,6 +99,17 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:27825",
     "resolved_url": "https://teach.educ.ubc.ca/2017-alumni-teacher-award/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/2017-teacher-candidate-mini-conference-workshop-proposal/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/proposals-2017-mini-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/2017-teacher-candidate-mini-conference-workshop-proposal/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://teach.educ.ubc.ca/2018-2019-viewbook/",
@@ -286,6 +309,7 @@
     "url": "https://teach.educ.ubc.ca/2026-murray-elliott-recipient-beth-applewhite/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-25T21:05:17Z",
@@ -346,6 +370,7 @@
     "url": "https://teach.educ.ubc.ca/about/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-10T18:10:41Z",
@@ -358,6 +383,7 @@
     "url": "https://teach.educ.ubc.ca/about/guiding-principles/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-04T20:56:27Z",
@@ -370,6 +396,7 @@
     "url": "https://teach.educ.ubc.ca/about/welcome/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:55Z",
@@ -377,6 +404,17 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:4507",
     "resolved_url": "https://teach.educ.ubc.ca/about/welcome/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/absence-form",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/bed-guidelines/attendance-participation/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_1S1iRngKIHt64KO; browser escalation failed with Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_1S1iRngKIHt64KO",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://teach.educ.ubc.ca/admissions-faqs-covid/",
@@ -404,6 +442,7 @@
     "url": "https://teach.educ.ubc.ca/admissions-newsletter/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-01T16:43:02Z",
@@ -440,6 +479,7 @@
     "url": "https://teach.educ.ubc.ca/admissions/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-24T18:18:15Z",
@@ -449,9 +489,21 @@
     "resolved_url": "https://teach.educ.ubc.ca/admissions/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/admissions/academic-requirements/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/admissions/faqs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:53536",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/admissions/apply/academic-requirements/"
+  },
+  {
     "url": "https://teach.educ.ubc.ca/admissions/accessibility/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:57Z",
@@ -461,10 +513,22 @@
     "resolved_url": "https://teach.educ.ubc.ca/admissions/accessibility/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/admissions/advising/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/bachelor-of-education-program/wktep/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:67833",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/admissions/info/"
+  },
+  {
     "url": "https://teach.educ.ubc.ca/admissions/apply/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -475,9 +539,21 @@
     "resolved_url": "https://teach.educ.ubc.ca/admissions/apply/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/admissions/apply/academic-and-experience-requirements/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/admissions/apply/academic-requirements/check-your-eligibility/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:53536",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/admissions/apply/academic-requirements/"
+  },
+  {
     "url": "https://teach.educ.ubc.ca/admissions/apply/academic-requirements/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-28T19:38:55Z",
@@ -538,6 +614,7 @@
     "url": "https://teach.educ.ubc.ca/admissions/apply/experience-requirements/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-29T16:45:10Z",
@@ -545,6 +622,17 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:53559",
     "resolved_url": "https://teach.educ.ubc.ca/admissions/apply/experience-requirements/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/admissions/apply/language-proficiency-assessments/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/admissions/apply/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:31354",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/admissions/apply/language-requirements/"
   },
   {
     "url": "https://teach.educ.ubc.ca/admissions/apply/language-requirements/",
@@ -574,6 +662,7 @@
     "url": "https://teach.educ.ubc.ca/admissions/apply/personal-profile/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-27T22:36:14Z",
@@ -586,6 +675,7 @@
     "url": "https://teach.educ.ubc.ca/admissions/apply/references/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-01T19:53:25Z",
@@ -598,6 +688,7 @@
     "url": "https://teach.educ.ubc.ca/admissions/apply/transcripts/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-22T18:58:54Z",
@@ -611,6 +702,7 @@
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -624,6 +716,7 @@
     "url": "https://teach.educ.ubc.ca/admissions/former-youth-in-care-applicants/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-21T21:08:16Z",
@@ -636,6 +729,7 @@
     "url": "https://teach.educ.ubc.ca/admissions/indigenous-applicants/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:57Z",
@@ -649,6 +743,7 @@
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -707,16 +802,38 @@
     "http_status": 404
   },
   {
+    "url": "https://teach.educ.ubc.ca/alumni/hear-from-our-grads/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/greg-zimmerman-bogota/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:4102",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/hear-from-our-grads/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/alumni/hear-from-our-grads/submit-your-story/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/greg-zimmerman-bogota/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/alumni/hear-from-our-grads/submit-your-story/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://teach.educ.ubc.ca/alumni/update-address/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2018-10-25T19:32:59Z",
-    "status": "unavailable",
-    "reason": "ProseFetchError: Disallowed by robots.txt: https://www.alumni.ubc.ca/address-update/",
-    "article_id": null,
-    "http_status": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teach.educ.ubc.ca:38438",
+    "resolved_url": "https://alumni.ubc.ca/address-update/"
   },
   {
     "url": "https://teach.educ.ubc.ca/announcement-pms-202408/",
@@ -807,18 +924,6 @@
     "article_id": null
   },
   {
-    "url": "https://teach.educ.ubc.ca/auto-11-12-and-power-tech-9-10-cariboo-chilcotin-school-district-27/",
-    "discovered_by": [
-      "https://teach.educ.ubc.ca/post-sitemap.xml",
-      "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
-    ],
-    "source_modified_at": "2026-11-20T20:44:46Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:teach.educ.ubc.ca:80045",
-    "resolved_url": "https://teach.educ.ubc.ca/auto-11-12-and-power-tech-9-10-cariboo-chilcotin-school-district-27/"
-  },
-  {
     "url": "https://teach.educ.ubc.ca/award-nominations-open/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
@@ -834,6 +939,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-23T21:51:15Z",
@@ -858,6 +964,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/community-field-experience/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-14T17:34:24Z",
@@ -870,6 +977,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/dual-degree/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2015-02-16T18:44:09Z",
@@ -882,6 +990,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/elementary-middle-years/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-18T17:00:20Z",
@@ -891,9 +1000,21 @@
     "resolved_url": "https://teach.educ.ubc.ca/bachelor-of-education-program/elementary-middle-years/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/french-options/enseignez-le-francais/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/options-en-francais/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/bachelor-of-education-program/french-options/enseignez-le-francais/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/french/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-22T17:20:24Z",
@@ -901,6 +1022,17 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:2565",
     "resolved_url": "https://teach.educ.ubc.ca/bachelor-of-education-program/french/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/french/core-french-option/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/students/practicum-placement/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/bachelor-of-education-program/french/core-french-option/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/french/pourquoi/",
@@ -918,6 +1050,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/international-baccalaureate/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-12T21:42:16Z",
@@ -930,6 +1063,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/nitep/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:56Z",
@@ -942,6 +1076,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/practicum/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-28T21:00:39Z",
@@ -954,6 +1089,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/practicum/school-advisor-resources/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T20:32:09Z",
@@ -978,6 +1114,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/rural-and-remote-program/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-29T21:56:21Z",
@@ -990,6 +1127,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/secondary/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-18T17:01:22Z",
@@ -1013,6 +1151,7 @@
     "url": "https://teach.educ.ubc.ca/bachelor-of-education-program/wktep/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-29T21:10:38Z",
@@ -1037,6 +1176,7 @@
     "url": "https://teach.educ.ubc.ca/bed-guidelines/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-26T17:49:00Z",
@@ -1073,6 +1213,7 @@
     "url": "https://teach.educ.ubc.ca/bed-guidelines/appeals/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-13T21:13:27Z",
@@ -1322,6 +1463,17 @@
     "resolved_url": "https://teach.educ.ubc.ca/bed-guidelines/instructor-guidelines/teacher-education-program-support/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/bed-guidelines/practicum-cfe/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/bed-guidelines/advancement-withdrawal/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:52142",
+    "resolved_url": "https://teach.educ.ubc.ca/bed-guidelines/practicum/"
+  },
+  {
     "url": "https://teach.educ.ubc.ca/bed-guidelines/practicum/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
@@ -1440,6 +1592,17 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:51258",
     "resolved_url": "https://teach.educ.ubc.ca/bed-guidelines/professional-conduct/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/bed-guidelines/professional-conduct/responding-to-allegations-of-unprofessional-conduct/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/faculty/resources/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/bed-guidelines/professional-conduct/responding-to-allegations-of-unprofessional-conduct/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://teach.educ.ubc.ca/bed-guidelines/records-confidentiality/",
@@ -1635,6 +1798,7 @@
     "url": "https://teach.educ.ubc.ca/call-for-nominations-2026-27-killam-teaching-prize/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-26T22:32:26Z",
@@ -1647,6 +1811,7 @@
     "url": "https://teach.educ.ubc.ca/call-for-nominations-2026-27-sessional-and-lecturer-faculty-teaching-prize/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-26T22:32:30Z",
@@ -1720,6 +1885,7 @@
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -1745,6 +1911,7 @@
     "url": "https://teach.educ.ubc.ca/careers/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-04T15:04:30Z",
@@ -1757,6 +1924,7 @@
     "url": "https://teach.educ.ubc.ca/careers/education/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-10T18:19:28Z",
@@ -1769,6 +1937,7 @@
     "url": "https://teach.educ.ubc.ca/careers/post-a-paid-opportunity/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:59Z",
@@ -1781,6 +1950,7 @@
     "url": "https://teach.educ.ubc.ca/careers/post-a-volunteer-opportunity/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:59Z",
@@ -1793,6 +1963,7 @@
     "url": "https://teach.educ.ubc.ca/careers/teacher-education/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-01T16:48:43Z",
@@ -1826,6 +1997,17 @@
     "resolved_url": "https://teach.educ.ubc.ca/celebrating-25-years-john-yamamoto/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/cfe",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/bachelor-of-education-program/wktep/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:2789",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/bachelor-of-education-program/community-field-experience/"
+  },
+  {
     "url": "https://teach.educ.ubc.ca/cfe-projects/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
@@ -1836,18 +2018,6 @@
     "reason": "ProseFetchError: Repeated or excessive redirects: https://teach.educ.ubc.ca/cfe-projects/",
     "article_id": null,
     "http_status": null
-  },
-  {
-    "url": "https://teach.educ.ubc.ca/child-centered-learning-transition-project-lead-bc-mongolian-community-society/",
-    "discovered_by": [
-      "https://teach.educ.ubc.ca/post-sitemap.xml",
-      "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
-    ],
-    "source_modified_at": "2026-11-25T19:10:31Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:teach.educ.ubc.ca:80274",
-    "resolved_url": "https://teach.educ.ubc.ca/child-centered-learning-transition-project-lead-bc-mongolian-community-society/"
   },
   {
     "url": "https://teach.educ.ubc.ca/chrissy-smith-joins-the-teo-as-interim-program-manager-student-services-secondary/",
@@ -1887,6 +2057,7 @@
     "url": "https://teach.educ.ubc.ca/contact/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-29T22:53:08Z",
@@ -1899,6 +2070,7 @@
     "url": "https://teach.educ.ubc.ca/contact/hello/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:59Z",
@@ -1911,6 +2083,7 @@
     "url": "https://teach.educ.ubc.ca/contact/our-people/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-31T16:40:05Z",
@@ -1987,7 +2160,7 @@
     ],
     "source_modified_at": "2019-08-09T21:46:37Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_d7mQfgPduqYztz0",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_d7mQfgPduqYztz0; browser escalation failed with Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_d7mQfgPduqYztz0",
     "article_id": null,
     "http_status": null
   },
@@ -2122,6 +2295,17 @@
     "resolved_url": "https://teach.educ.ubc.ca/encroaching-cities-rural-school-governance-in-urban-times/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/end-of-%20year-faculty-advisor-meeting/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/breakfast-with-accolades-20230605/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://teach.educ.ubc.ca/end-of-year-faculty-advisor-meeting/"
+  },
+  {
     "url": "https://teach.educ.ubc.ca/end-of-year-faculty-advisor-meeting/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
@@ -2132,18 +2316,6 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://teach.educ.ubc.ca/end-of-year-faculty-advisor-meeting/"
-  },
-  {
-    "url": "https://teach.educ.ubc.ca/english-tutors-wanted-flexible-independent-contract-k-12-english-at-the-ready/",
-    "discovered_by": [
-      "https://teach.educ.ubc.ca/post-sitemap.xml",
-      "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
-    ],
-    "source_modified_at": "2026-11-20T20:43:04Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:teach.educ.ubc.ca:80052",
-    "resolved_url": "https://teach.educ.ubc.ca/english-tutors-wanted-flexible-independent-contract-k-12-english-at-the-ready/"
   },
   {
     "url": "https://teach.educ.ubc.ca/equity-and-quality-in-teacher-education-for-rural-and-remote-communities/",
@@ -2184,6 +2356,7 @@
     "url": "https://teach.educ.ubc.ca/esa-nominations-and-election/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-17T21:37:45Z",
@@ -2329,9 +2502,10 @@
     "url": "https://teach.educ.ubc.ca/faculty/committees/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-10-20T22:45:18Z",
+    "source_modified_at": "2026-12-07T23:04:29Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:18902",
@@ -2341,6 +2515,7 @@
     "url": "https://teach.educ.ubc.ca/faculty/faculty-awards/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-26T22:32:04Z",
@@ -2353,6 +2528,7 @@
     "url": "https://teach.educ.ubc.ca/faculty/resources/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-26T17:57:27Z",
@@ -2490,6 +2666,18 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:74562",
     "resolved_url": "https://teach.educ.ubc.ca/hear-from-our-grads-amy-stewart/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/hear-from-our-grads-andy-brar/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/post-sitemap.xml",
+      "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-07T20:48:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teach.educ.ubc.ca:80377",
+    "resolved_url": "https://teach.educ.ubc.ca/hear-from-our-grads-andy-brar/"
   },
   {
     "url": "https://teach.educ.ubc.ca/hear-from-our-grads-ben-o-flynn/",
@@ -2664,14 +2852,26 @@
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-20T22:22:39Z",
+    "source_modified_at": "2026-12-07T20:48:06Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:4102",
     "resolved_url": "https://teach.educ.ubc.ca/hear-from-our-grads/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/hello/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/admissions/info/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:5662",
+    "resolved_url": "https://teach.educ.ubc.ca/contact/hello/"
   },
   {
     "url": "https://teach.educ.ubc.ca/here2talk/",
@@ -2768,6 +2968,17 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:59591",
     "resolved_url": "https://teach.educ.ubc.ca/inclusive-making-panel-20230131/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/info-sessions/french-options-webinar-7-dec-2016/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/options-en-francais/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/info-sessions/french-options-webinar-7-dec-2016/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://teach.educ.ubc.ca/international-curriculum-ap-ib-a-level-teacher-new-oriental-international-education/",
@@ -3070,6 +3281,7 @@
     "url": "https://teach.educ.ubc.ca/news/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:56Z",
@@ -3247,6 +3459,7 @@
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -3284,6 +3497,7 @@
     "url": "https://teach.educ.ubc.ca/professional-development/diplomas-and-certificates-in-education/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:58Z",
@@ -3296,6 +3510,7 @@
     "url": "https://teach.educ.ubc.ca/professional-development/unclassified-and-visiting-students/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:58Z",
@@ -3392,6 +3607,7 @@
     "url": "https://teach.educ.ubc.ca/rent-a-locker/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-08-19T20:50:38Z",
@@ -3399,6 +3615,17 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:53296",
     "resolved_url": "https://teach.educ.ubc.ca/rent-a-locker/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/rred",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/highlights-from-the-teo-fall-2026/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:54403",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/bachelor-of-education-program/rural-and-remote-program/"
   },
   {
     "url": "https://teach.educ.ubc.ca/rural-and-remote-program/",
@@ -3471,6 +3698,17 @@
     "resolved_url": "https://teach.educ.ubc.ca/sejour-2021/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/self-assessment-worksheets-for-secondary-bed-applicants/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/bachelor-of-education-program/french/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:41003",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/admissions/apply/academic-requirements/self-assessment-worksheets-secondary/"
+  },
+  {
     "url": "https://teach.educ.ubc.ca/selina-boan-wins-2022-pat-lowther-memorial-award/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
@@ -3510,6 +3748,7 @@
     "url": "https://teach.educ.ubc.ca/students/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-01T17:41:49Z",
@@ -3522,6 +3761,7 @@
     "url": "https://teach.educ.ubc.ca/students/advising/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-25T22:54:05Z",
@@ -3534,6 +3774,7 @@
     "url": "https://teach.educ.ubc.ca/students/attendance/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:57Z",
@@ -3546,6 +3787,7 @@
     "url": "https://teach.educ.ubc.ca/students/awards/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:58Z",
@@ -3579,9 +3821,21 @@
     "resolved_url": "https://teach.educ.ubc.ca/students/awards/emily-longworth-memorial-award/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/students/awards/forms/emily-longworth-memorial-award/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/students/awards/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/students/awards/forms/emily-longworth-memorial-award/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://teach.educ.ubc.ca/students/calendar/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-25T20:57:04Z",
@@ -3606,6 +3860,7 @@
     "url": "https://teach.educ.ubc.ca/students/certification/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T23:09:57Z",
@@ -3618,6 +3873,7 @@
     "url": "https://teach.educ.ubc.ca/students/courses/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-23T23:12:41Z",
@@ -3630,6 +3886,7 @@
     "url": "https://teach.educ.ubc.ca/students/fees/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-01T17:43:48Z",
@@ -3639,9 +3896,21 @@
     "resolved_url": "https://teach.educ.ubc.ca/students/fees/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/students/forms/absence/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/students/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_1S1iRngKIHt64KO; browser escalation failed with Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_1S1iRngKIHt64KO",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://teach.educ.ubc.ca/students/graduation/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-25T16:18:39Z",
@@ -3655,6 +3924,7 @@
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -3668,6 +3938,7 @@
     "url": "https://teach.educ.ubc.ca/students/practicum-placement/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-08T17:42:10Z",
@@ -3680,6 +3951,7 @@
     "url": "https://teach.educ.ubc.ca/students/registration/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T22:36:45Z",
@@ -3687,6 +3959,28 @@
     "reason": null,
     "article_id": "prose:teach.educ.ubc.ca:3039",
     "resolved_url": "https://teach.educ.ubc.ca/students/registration/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/students/registration/faqs/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/students/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:1807",
+    "resolved_url": "https://teach.educ.ubc.ca/admissions/faqs/"
+  },
+  {
+    "url": "https://teach.educ.ubc.ca/students/registration/summer-session/",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/2025-summer-session-registration-guides-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:3039",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/students/registration/"
   },
   {
     "url": "https://teach.educ.ubc.ca/students/registration/summer-session/elementary-middle-years/",
@@ -3908,6 +4202,7 @@
     "url": "https://teach.educ.ubc.ca/students/resources/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/page-sitemap.xml",
+      "https://teach.educ.ubc.ca/",
       "https://teach.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-30T23:39:14Z",
@@ -4513,6 +4808,17 @@
     "resolved_url": "https://teach.educ.ubc.ca/westcast-2027-applications/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/wktep",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/hear-from-our-grads-amanda-spadafora/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teach.educ.ubc.ca:2399",
+    "resolved_url": "https://teach-educ.sites.olt.ubc.ca/bachelor-of-education-program/wktep/"
+  },
+  {
     "url": "https://teach.educ.ubc.ca/wktep-career-fair-professional-development-day-2025/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
@@ -4549,6 +4855,17 @@
     "resolved_url": "https://teach.educ.ubc.ca/wktep-launches-new-makerspace-for-future-educators/"
   },
   {
+    "url": "https://teach.educ.ubc.ca/wktep-nameplate",
+    "discovered_by": [
+      "https://teach.educ.ubc.ca/nameplate"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://teach.educ.ubc.ca/wktep-nameplate",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://teach.educ.ubc.ca/wktep-nelson-opening/",
     "discovered_by": [
       "https://teach.educ.ubc.ca/post-sitemap.xml",
@@ -4579,10 +4896,9 @@
       "https://teach.educ.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2019-09-27T17:51:51Z",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://teach.educ.ubc.ca/wktep-promo-slide/"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://teach.educ.ubc.ca/world-teachers-day-2022/",

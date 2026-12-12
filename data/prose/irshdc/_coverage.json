@@ -2,6 +2,7 @@
   "source": "irshdc",
   "status": "complete_with_unavailable",
   "mode": "wordpress",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 534,
   "articles": 152,
@@ -11,7 +12,8 @@
     "unavailable": 13,
     "failed": 0,
     "duplicate": 14,
-    "no_prose": 4
+    "no_prose": 4,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -25,7 +27,8 @@
     "Non-article author/taxonomy sitemap excluded: https://irshdc.ubc.ca/wp-sitemap-users-1.xml",
     "Inventory: https://irshdc.ubc.ca/sitemap.xml",
     "Inventory: https://irshdc.ubc.ca/wp-sitemap-posts-post-1.xml",
-    "Inventory: https://irshdc.ubc.ca/wp-sitemap-posts-page-1.xml"
+    "Inventory: https://irshdc.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://irshdc.ubc.ca/"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

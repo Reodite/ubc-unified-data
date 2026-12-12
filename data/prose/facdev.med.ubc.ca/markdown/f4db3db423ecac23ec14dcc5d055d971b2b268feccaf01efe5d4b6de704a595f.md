@@ -1,0 +1,3 @@
+One of four mini modules that introduce key concepts in clinical teaching and integrates them with best teaching practices in single\-learner teaching environments and multi\-learner “layered learning” environments\. This module looks at how direct observation and feedback can serve as a guide to help learners improve clinical skills\.
+
+[**Open the module:** Direct Observation and Feedback in a Clinical Setting\.](https://share.articulate.com/U0AAJ0PqregyNNZreSs2H)

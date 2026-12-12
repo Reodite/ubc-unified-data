@@ -1,0 +1,3 @@
+“Sell yourself first, if you want to sell anything\.” – Burt Lancaster  
+   
+At a loss for what to talk about on the first day of class besides the syllabus? When students are introducing themselves, don’t forget to tell the students about who you are and what you have accomplished in your career\. This background information humanizes you and lets students know the added value you bring to the classroom\.

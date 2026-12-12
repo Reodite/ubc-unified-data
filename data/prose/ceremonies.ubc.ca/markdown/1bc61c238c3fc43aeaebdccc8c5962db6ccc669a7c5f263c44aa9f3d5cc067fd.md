@@ -1,0 +1,3 @@
+The **BC****, Musqueam and UBC flags** \(at the North Plaza of the [Life Building](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790) \(the Old SUB\) will be lowered on **Wedne**s**day, April 17**, in remembrance\.
+
+[Professor Emeritus Stanley Brown](http://kin.educ.ubc.ca/dr-stanley-r-brown-1923-2019-professor-emeritus/) of the School of Kinesiology \(PE &amp; Recreation\), passed away on March 13, 2019\. There will be a Celebration of Life at the University Golf Club, University Boulevard, on Wednesday April 17\[th\], 2019, 2:00pm – 4:00pm\.

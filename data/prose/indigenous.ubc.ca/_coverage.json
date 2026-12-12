@@ -1,17 +1,19 @@
 {
   "source": "indigenous.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 229,
-  "articles": 218,
+  "inventory_urls": 242,
+  "articles": 220,
   "dispositions": {
-    "collected": 218,
-    "excluded": 8,
-    "unavailable": 0,
+    "collected": 220,
+    "excluded": 9,
+    "unavailable": 1,
     "failed": 0,
     "duplicate": 3,
-    "no_prose": 0
+    "no_prose": 9,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,7 +22,8 @@
     "Inventory: https://indigenous.ubc.ca/post-sitemap.xml",
     "Inventory: https://indigenous.ubc.ca/page-sitemap.xml",
     "Inventory: https://indigenous.ubc.ca/author-sitemap.xml",
-    "https://indigenous.ubc.ca/wp-json/wp/v2/posts: 198 advertised records, 198 identified, 0 unexposed placeholders.",
+    "Inventory: https://indigenous.ubc.ca/",
+    "https://indigenous.ubc.ca/wp-json/wp/v2/posts: 200 advertised records, 200 identified, 0 unexposed placeholders.",
     "https://indigenous.ubc.ca/wp-json/wp/v2/pages: 34 advertised records, 34 identified, 0 unexposed placeholders.",
     "Inventory: https://indigenous.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://indigenous.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

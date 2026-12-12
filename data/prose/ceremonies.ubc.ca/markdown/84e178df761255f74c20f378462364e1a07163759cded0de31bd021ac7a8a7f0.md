@@ -1,0 +1,3 @@
+The **BC, Musqueam and UBC flags** \(at the North Plaza of the [Life Building](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790) \(the Old SUB\) will be lowered on **Monday, July 22**, in remembrance\.
+
+[**Mr\. Robert Boyes**](https://vancouversunandprovince.remembering.ca/obituary/robert-boyes-1075563557) passed away on June 27, 2019\. Mr\. Boyes worked at the UBC Bookstore for 35 years, and was inducted into the 25 Year Club in 2001\.

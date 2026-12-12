@@ -1,0 +1,1 @@
+ICICS research projects were featured at NextBC 2, along with the most innovative, game\-changing technologies produced by BC companies\. For more information, please see the [NextBC 2 website](https://www.picatic.com/event14268904247467012)

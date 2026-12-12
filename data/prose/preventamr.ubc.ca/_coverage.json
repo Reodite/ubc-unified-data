@@ -1,22 +1,25 @@
 {
   "source": "preventamr.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 47,
+  "inventory_urls": 51,
   "articles": 28,
   "dispositions": {
     "collected": 28,
-    "excluded": 18,
-    "unavailable": 0,
+    "excluded": 19,
+    "unavailable": 1,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 0
+    "duplicate": 3,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://preventamr.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://preventamr.ubc.ca/wp-sitemap.xml",
     "Inventory: https://preventamr.ubc.ca/sitemap.xml",
+    "Inventory: https://preventamr.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://preventamr.ubc.ca/wp-json/wp/v2/types",
     "https://preventamr.ubc.ca/jsonapi/node/ubc_page: 2 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://preventamr.ubc.ca/jsonapi/node/ubc_landing_page: 5 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

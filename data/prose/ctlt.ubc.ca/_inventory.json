@@ -31,6 +31,16 @@
     "article_id": null
   },
   {
+    "url": "https://academicintegrity.ubc.ca/csai2027/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-10T17:14:24Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
     "url": "https://ai.ctlt.ubc.ca/ai-and-assessments/",
     "discovered_by": [
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts"
@@ -174,10 +184,11 @@
     "url": "https://ctlt.ubc.ca/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
-    "source_modified_at": "2026-11-24T23:54:28Z",
+    "source_modified_at": "2026-12-10T16:42:19Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:39678",
@@ -1672,6 +1683,17 @@
     "resolved_url": "https://ctlt.ubc.ca/2010/11/04/2010-learning-conference-videos/"
   },
   {
+    "url": "https://ctlt.ubc.ca/2010/11/23/10th-annual-ubc-learning-conference-%E2%80%93-morning-sessions/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/11/29/10th-annual-ubc-learning-conference-afternoon-sessions/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2010/11/23/10th-annual-ubc-learning-conference-%E2%80%93-morning-sessions/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/2010/11/23/10th-annual-ubc-learning-conference-morning-sessions/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -1682,6 +1704,17 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:11350",
     "resolved_url": "https://ctlt.ubc.ca/2010/11/23/10th-annual-ubc-learning-conference-morning-sessions/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2010/11/29/10th-annual-ubc-learning-conference-%E2%80%93-afternoon-sessions/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/11/23/10th-annual-ubc-learning-conference-morning-sessions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:11384",
+    "resolved_url": "https://ctlt.ubc.ca/2010/11/29/10th-annual-ubc-learning-conference-afternoon-sessions/"
   },
   {
     "url": "https://ctlt.ubc.ca/2010/11/29/10th-annual-ubc-learning-conference-afternoon-sessions/",
@@ -2452,6 +2485,17 @@
     "resolved_url": "https://ctlt.ubc.ca/2012/09/27/introducing-connect/"
   },
   {
+    "url": "https://ctlt.ubc.ca/2012/09/27/lets-celebrate-learning",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/27/faculty-spotlight-shona-ellis-professor-of-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2012/09/27/lets-celebrate-learning",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/2012/09/27/new-course-profile-phys-333-energy-and-climate/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -2464,6 +2508,17 @@
     "resolved_url": "https://ctlt.ubc.ca/2012/09/27/new-course-profile-phys-333-energy-and-climate/"
   },
   {
+    "url": "https://ctlt.ubc.ca/2012/09/27/other-professional-development-events-at-ubc",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/27/faculty-spotlight-shona-ellis-professor-of-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2012/09/27/other-professional-development-events-at-ubc",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/2012/09/27/ubc-to-offer-free-online-courses-through-coursera/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -2474,6 +2529,28 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:16698",
     "resolved_url": "https://ctlt.ubc.ca/2012/09/27/ubc-to-offer-free-online-courses-through-coursera/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2012/09/27/welcome-simon-bates",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/27/faculty-spotlight-shona-ellis-professor-of-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2012/09/27/welcome-simon-bates",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2012/09/27/welcome-to-the-ctlt-e-newsletter",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/27/faculty-spotlight-shona-ellis-professor-of-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2012/09/27/welcome-to-the-ctlt-e-newsletter",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/2012/10/11/delegates-from-the-university-of-calgary-visit-ctlt/",
@@ -2572,6 +2649,17 @@
     "resolved_url": "https://ctlt.ubc.ca/2012/11/29/communities-of-practice-at-ubc-2/"
   },
   {
+    "url": "https://ctlt.ubc.ca/2012/11/29/faculty-spotlight-daniel-heath-justice-and-lisa-nathan",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/11/29/communities-of-practice-at-ubc-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2012/11/29/faculty-spotlight-daniel-heath-justice-and-lisa-nathan",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/2012/11/29/new-teaching-and-learning-resources/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -2582,6 +2670,28 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:17552",
     "resolved_url": "https://ctlt.ubc.ca/2012/11/29/new-teaching-and-learning-resources/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2012/11/29/other-professional-development-events-at-ubc-2",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/11/29/communities-of-practice-at-ubc-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2012/11/29/other-professional-development-events-at-ubc-2",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2012/11/29/peer-review-of-teaching-whats-in-it-for-me",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/11/29/communities-of-practice-at-ubc-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2012/11/29/peer-review-of-teaching-whats-in-it-for-me",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/2012/12/13/midterm-evaluations-of-teaching-forum/",
@@ -2690,6 +2800,17 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:18587",
     "resolved_url": "https://ctlt.ubc.ca/2013/01/31/massive-open-online-courses-at-ubc/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2013/01/31/new-faculty-and-staff-welcome-orientation/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2013/01/31/massive-open-online-courses-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:10425",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/faculty-orientations/"
   },
   {
     "url": "https://ctlt.ubc.ca/2013/01/31/open-education-interview/",
@@ -3063,6 +3184,17 @@
     "resolved_url": "https://ctlt.ubc.ca/2013/07/25/truth-and-reconciliation-at-ubc-confronting-our-legacies-2/"
   },
   {
+    "url": "https://ctlt.ubc.ca/2013/07/25/truth-and-reconciliation-at-ubc-confronting-our-legacies/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2013/07/25/connect-research-project-results-of-an-innovative-study-on-user-experience/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:20039",
+    "resolved_url": "https://ctlt.ubc.ca/2013/07/25/truth-and-reconciliation-at-ubc-confronting-our-legacies-2/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/2013/09/06/truth-and-reconciliation-at-ubc/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -3339,6 +3471,17 @@
     "resolved_url": "https://ctlt.ubc.ca/2014/02/11/teaching-to-learn-learning-to-teach-using-digital-media-to-teach-science/"
   },
   {
+    "url": "https://ctlt.ubc.ca/2014/02/19/h%C9%99m%CC%93l%C9%99s%C9%99m%CC%93-and-q%CC%93%C9%99l%C9%99%CF%87%C9%99n-house-films-released/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/03/27/new-online-course-profile-relg-306-archaeology-and-the-bible/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:21431",
+    "resolved_url": "https://ctlt.ubc.ca/2014/02/19/h%C9%99m%CC%93l%C9%99s%C9%99m%CC%93-and-q%CC%93%C9%99l%C9%99%CF%87%C9%99n-house-films-released/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/2014/02/19/h%c9%99m%cc%93l%c9%99s%c9%99m%cc%93-and-q%cc%93%c9%99l%c9%99%cf%87%c9%99n-house-films-released/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -3445,6 +3588,28 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:22184",
     "resolved_url": "https://ctlt.ubc.ca/2014/05/16/ctlt-partners-with-the-deans-office-on-the-arts-outcomes-project/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2014/05/16/looking-for-an-engaging-learning-resource-for-your-students-create-it/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/05/22/team-based-learning-effectively-flipping-your-course/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2014/05/16/looking-for-an-engaging-learning-resource-for-your-students-create-it/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2014/05/20/flexible-learning-open-house-june-9-10/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/05/22/2014-ctlt-institute-june-3-10/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2014/05/20/flexible-learning-open-house-june-9-10/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/2014/05/22/2014-ctlt-institute-june-3-10/",
@@ -3661,6 +3826,17 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:23117",
     "resolved_url": "https://ctlt.ubc.ca/2014/07/31/new-ctlt-events-registration-database-launched/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2014/07/31/reshaping-the-campus-experience-learning-environment-design-workshop/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/09/18/celebrate-learning-week-2014/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2014/07/31/reshaping-the-campus-experience-learning-environment-design-workshop/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/2014/08/15/2014-ctlt-summer-institute-25-29-august-2/",
@@ -4095,6 +4271,17 @@
     "resolved_url": "https://ctlt.ubc.ca/2015/03/16/registration-now-open-for-stlhe-2015/"
   },
   {
+    "url": "https://ctlt.ubc.ca/2015/03/25/biology-121-using-community-based-experiential-learning-to-engage-students-outside-the-classroom/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/03/16/registration-now-open-for-stlhe-2015/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2015/03/25/biology-121-using-community-based-experiential-learning-to-engage-students-outside-the-classroom/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/2015/03/25/exploring-the-city-before-the-city/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -4177,6 +4364,17 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:26908",
     "resolved_url": "https://ctlt.ubc.ca/2015/05/11/launch-of-new-flexible-learning-website/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2015/05/11/now-accepting-proposals-for-the-sotl-research-fund/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/04/21/we-want-to-hear-from-you/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2015/05/11/now-accepting-proposals-for-the-sotl-research-fund/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/2015/05/11/register-now-for-stlhe-2015/",
@@ -4357,6 +4555,17 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:27873",
     "resolved_url": "https://ctlt.ubc.ca/2015/10/01/learning-technology-hub-launches-new-website-and-new-location/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2015/10/01/physics-course-adopts-an-open-textbook-and-saves-students-90000/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/10/01/2015-ctlt-annual-report-highlights/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/2015/10/01/physics-course-adopts-an-open-textbook-and-saves-students-90000/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/2015/10/01/teaching-and-learning-enhancement-fund-call-for-proposals/",
@@ -6447,6 +6656,17 @@
     "resolved_url": "https://ctlt.ubc.ca/2020/07/31/guiding-principles-for-teaching-in-the-fall/"
   },
   {
+    "url": "https://ctlt.ubc.ca/2020/08/19/celebration-of-teaching-excellence-at-ubc-erin-lindenberg/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2020/06/24/celebration-of-teaching-excellence-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:34718",
+    "resolved_url": "https://ctlt.ubc.ca/2020/07/25/celebration-of-teaching-excellence-at-ubc-erin-lindenberg/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/2020/08/27/edubytes-reorientations-small-strategies-to-support-new-learners-including-ourselves/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -6457,6 +6677,28 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:34821",
     "resolved_url": "https://ctlt.ubc.ca/2020/08/27/edubytes-reorientations-small-strategies-to-support-new-learners-including-ourselves/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2020/08/27/reorientations-small-strategies-to-support-new-learners-including-ourselves/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2020/12/17/edubytes-2020-in-review-or-the-12-days-of-edubytes/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:34821",
+    "resolved_url": "https://ctlt.ubc.ca/2020/08/27/edubytes-reorientations-small-strategies-to-support-new-learners-including-ourselves/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2020/09/24/anti-racism-in-academia/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/about/newsletters/edubytes-newsletter/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:35017",
+    "resolved_url": "https://ctlt.ubc.ca/2020/09/24/edubytes-anti-racism-in-academia/"
   },
   {
     "url": "https://ctlt.ubc.ca/2020/09/24/beyond-emergency-teaching-support-to-level-up-your-online-classes/",
@@ -6743,6 +6985,17 @@
     "source_modified_at": "2022-02-24T19:32:40Z",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:ctlt.ubc.ca:36765",
+    "resolved_url": "https://ctlt.ubc.ca/2022/01/09/edubytes-beyond-covid-the-future-of-teaching-and-learning/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/2022/01/27/edubytes-beyond-covid-the-future-of-teaching-and-learning/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/about/newsletters/edubytes-newsletter/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ctlt.ubc.ca:36765",
     "resolved_url": "https://ctlt.ubc.ca/2022/01/09/edubytes-beyond-covid-the-future-of-teaching-and-learning/"
   },
@@ -8513,6 +8766,7 @@
     "url": "https://ctlt.ubc.ca/2026/10/27/edubytes-building-neuroinclusive-classrooms-why-instructors-play-a-critical-role/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-04T18:51:57Z",
@@ -8525,13 +8779,91 @@
     "url": "https://ctlt.ubc.ca/2026/11/25/edubytes-lessons-in-trust-alternative-grading-in-the-age-of-ai/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-12-03T21:37:14Z",
+    "source_modified_at": "2026-12-10T16:40:33Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:45465",
     "resolved_url": "https://ctlt.ubc.ca/2026/11/25/edubytes-lessons-in-trust-alternative-grading-in-the-age-of-ai/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/?p=23302",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/09/17/reshaping-the-campus-experience-learning-environment-design-workshop/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:23302",
+    "resolved_url": "https://ctlt.ubc.ca/2014/09/18/ecar-study-of-faculty-and-technology-2014/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/?p=23667",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/09/17/reshaping-the-campus-experience-learning-environment-design-workshop/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:23667",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/2014/09/18/celebrate-learning-week-2014/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/?p=24035",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/09/17/reshaping-the-campus-experience-learning-environment-design-workshop/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24035",
+    "resolved_url": "https://ctlt.ubc.ca/2014/09/18/cuban-delights-visit-cuba-in-aprilmay-2015/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/?p=24145",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/09/17/reshaping-the-campus-experience-learning-environment-design-workshop/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24145",
+    "resolved_url": "https://ctlt.ubc.ca/2014/09/18/time-and-place-at-ubc-our-histories-and-relations/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about-isotl",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/03/25/giving-ownership-of-learning-back-to-the-students-flat-space-deep-learning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/about-isotl",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about-isotl/programs-events/ubc-3m-national-teaching-fellows-council/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/02/08/2011-3m-national-teaching-fellows-legacy-project/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/about-isotl/programs-events/ubc-3m-national-teaching-fellows-council/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about-isotl/programs-events/ubc-peer-review-of-teaching-initiative/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/graduate-peer-review-of-presentations/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:11468",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/ubc-peer-review-of-teaching-initiative/"
   },
   {
     "url": "https://ctlt.ubc.ca/about-isotl/resources-archives/the-cognitive-science-of-learning-enhancement-optimizing-long-term-retention/",
@@ -8549,6 +8881,7 @@
     "url": "https://ctlt.ubc.ca/about/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-16T19:11:36Z",
@@ -8562,6 +8895,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -8587,6 +8921,7 @@
     "url": "https://ctlt.ubc.ca/about/contact-us/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-30T23:17:39Z",
@@ -8680,6 +9015,17 @@
     "resolved_url": "https://ctlt.ubc.ca/about/contact-us/learning-design/"
   },
   {
+    "url": "https://ctlt.ubc.ca/about/contact-us/strategic-curriculum-services/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/learning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/about/contact-us/strategic-curriculum-services/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/about/contact-us/teaching-learning-professional-development/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -8704,9 +9050,54 @@
     "resolved_url": "https://ctlt.ubc.ca/about/ctlt-external-review/"
   },
   {
+    "url": "https://ctlt.ubc.ca/about/dialogues-newsletter/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/08/27/__frontpage_tab_content/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:15650",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/about/newsletters/dialogues-newsletter/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/events-newsletter/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/08/27/__frontpage_tab_content/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:27050",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/about/newsletters/events-newsletter/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/location/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2019/12/17/why-sexual-assault-awareness-month-should-matter-to-us-all/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/about/location/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/newsletter/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/01/27/a-space-to-learn-reshaping-the-campus-experience/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:31524",
+    "resolved_url": "https://ctlt.ubc.ca/about/newsletters/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/about/newsletters/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-10-08T20:53:06Z",
@@ -8719,6 +9110,7 @@
     "url": "https://ctlt.ubc.ca/about/newsletters/dialogues-newsletter/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-21T20:48:00Z",
@@ -8731,6 +9123,7 @@
     "url": "https://ctlt.ubc.ca/about/newsletters/edubytes-newsletter/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-04T21:29:51Z",
@@ -8743,6 +9136,7 @@
     "url": "https://ctlt.ubc.ca/about/newsletters/events-newsletter/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-21T20:46:42Z",
@@ -8752,9 +9146,109 @@
     "resolved_url": "https://ctlt.ubc.ca/about/newsletters/events-newsletter/"
   },
   {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/communities-of-practice/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:8313",
+    "resolved_url": "https://ctlt.ubc.ca/programs/communities-of-practice/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/consultations-unit-course-individual/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:18281",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/professional-development/consultations-unit-course-individual/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/customized-workshops-and-training/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:9304",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/professional-development/customized-workshops-and-training/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/facilitation-and-process-consultation/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/about/services/professional-development/facilitation-and-process-consultation/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/learning-design-and-consultation/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:1960",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/professional-development/learning-design-and-consultation/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/peer-coaching/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:8286",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/professional-development/peer-coaching/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/resource-room/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/about/services/professional-development/resource-room/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/resource-sharing-and-development/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:18320",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/professional-development/resource-sharing-and-development/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/about/services/professional-development/small-group-instructional-feedback/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:9215",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/professional-development/small-group-instructional-feedback/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/about/vision-mission-and-values/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-03-05T18:48:11Z",
@@ -8767,6 +9261,7 @@
     "url": "https://ctlt.ubc.ca/academic-leadership/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-03T20:09:27Z",
@@ -8774,6 +9269,94 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:40284",
     "resolved_url": "https://ctlt.ubc.ca/academic-leadership/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/anti-racist-teaching-and-learning-programming/resources/a-rtl-ecosystems-tables/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:37950",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/anti-racist-teaching-and-learning-programming/resources/a-rtl-ecosystems-tables/campus-resources/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:37989",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/a-rtl-ecosystems-tables/campus-resources/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/anti-racist-teaching-and-learning-programming/resources/a-rtl-ecosystems-tables/community-connections-and-communities-of-practice/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:38024",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/a-rtl-ecosystems-tables/community-connections-and-communities-of-practice/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/anti-racist-teaching-and-learning-programming/resources/a-rtl-ecosystems-tables/funding/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:38034",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/a-rtl-ecosystems-tables/funding/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/anti-racist-teaching-and-learning-programming/resources/a-rtl-ecosystems-tables/resources-and-guides/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:38009",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/a-rtl-ecosystems-tables/resources-and-guides/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/anti-racist-teaching-and-learning-programming/resources/a-rtl-ecosystems-tables/services-and-support/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:38027",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/a-rtl-ecosystems-tables/services-and-support/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/anti-racist-teaching-and-learning-programming/resources/a-rtl-ecosystems-tables/strategies-toolkits-and-self-assessment/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:38019",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/a-rtl-ecosystems-tables/strategies-toolkits-and-self-assessment/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/anti-racist-teaching-and-learning-programming/resources/a-rtl-ecosystems-tables/workshops-courses-and-modules/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:38003",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/ecosystem/a-rtl-ecosystems-tables/workshops-courses-and-modules/"
   },
   {
     "url": "https://ctlt.ubc.ca/appointment-of-senior-advisor-teaching-and-learning-and-academic-director-ctlt/",
@@ -8886,6 +9469,17 @@
     "article_id": null
   },
   {
+    "url": "https://ctlt.ubc.ca/ctlt-external-review/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/about/annual-report/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:30009",
+    "resolved_url": "https://ctlt.ubc.ca/about/ctlt-external-review/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/ctlt-intake-form/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -8910,6 +9504,28 @@
     "resolved_url": "https://ctlt.ubc.ca/curriculum-and-course-services/"
   },
   {
+    "url": "https://ctlt.ubc.ca/curriculum-and-course-services/program-renewal/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2021/11/25/edubytes-curriculum-renewal/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:35995",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/curriculum-and-course-services/program-renewal/program-renewal-approaches/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/program-renewal-approaches/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:36021",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/program-renewal-approaches/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/curriculum-consulting-and-scholarship/ubc-curriculum-renewal-program-level-outcomes/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -8920,6 +9536,688 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:13879",
     "resolved_url": "https://ctlt.ubc.ca/curriculum-consulting-and-scholarship/ubc-curriculum-renewal-program-level-outcomes/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2016/02/01/online-courses-receive-funding-for-redesign/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:1368",
+    "resolved_url": "https://students.ubc.ca/enrolment/courses/course-modes-delivery/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2013/01/31/whats-new-at-ctlt/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctlt.ubc.ca:1368",
+    "resolved_url": "https://students.ubc.ca/enrolment/courses/course-modes-delivery/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/apbi/apbi200/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/12/03/lets-celebrate-soil-the-canadian-soil-web-collaborative/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/apbi/apbi200/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/arst/arst556e/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2011/12/07/january-april-2012-distance-education-course-guide-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/arst/arst556e/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/audi/audi402/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/audi/audi402/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/audi/audi403/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/audi/audi403/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/biol/biol200/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2009/11/18/pondering-the-cell/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/biol/biol200/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/dhyg/dhyg401/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/12/16/distance-and-blended-learning-showcase/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/dhyg/dhyg401/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/engl/engl303/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/engl/engl303/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/engl/engl321/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/15/personal-ownership-in-online-course/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/engl/engl321/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/engl/engl330a/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/engl/engl330a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/engl/engl468a/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2011/01/10/a-ferry-ride-cant-stop-this-student-from-learning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/engl/engl468a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc-315/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/15/personal-ownership-in-online-course/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc-315/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc114/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/06/04/discovering-the-earths-complexities-through-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc114/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc116/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/06/04/discovering-the-earths-complexities-through-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc116/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc310/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/15/personal-ownership-in-online-course/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc310/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc311/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/06/28/been-there-done-that-faculty-experience-using-connect/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc311/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc314/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/eosc/eosc314/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/fist/fist332/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/10/going-the-distance-to-reach-the-dream/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/fist/fist332/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/fnh/fnh200/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2009/12/04/completing-prerequisites-making-the-time-with-distance-learning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/fnh/fnh200/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/fren/fren348/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/fren/fren348/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/fren/fren349/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/fren/fren349/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/hist/hist102/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/01/16/a-stumble-upon-a-positive-experience/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/hist/hist102/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/hist/hist104/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/05/14/one-ubc-staff-member-gains-more-than-knowledge-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/hist/hist104/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/hist/hist432/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/07/27/its-never-too-late-to-learn-something-new-finishing-your-degree-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/hist/hist432/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/hist/hist444/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/03/08/teach-and-be-taught-a-teacher-uses-distance-education-to-move-up/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/hist/hist444/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/hist/hist451/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2013/01/04/taking-a-step-in-the-distance-direction-one-student-shares-her-experience-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/hist/hist451/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/hist/hist480/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/03/13/taking-courses-while-traveling-abroad-how-distance-education-benefitted-ely-golvin/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/hist/hist480/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/hist/hist481/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/03/08/teach-and-be-taught-a-teacher-uses-distance-education-to-move-up/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/hist/hist481/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/japn",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/02/16/new-introductory-japanese-course-offered-via-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/japn",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/japn/japn100/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/02/16/new-introductory-japanese-course-offered-via-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/japn/japn100/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/japn/japn101/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2011/12/07/january-april-2012-distance-education-course-guide-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/japn/japn101/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/lfs/lfs302a/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/12/16/distance-and-blended-learning-showcase/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/lfs/lfs302a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/libr/libr529/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/06/19/september-december-2012-distance-education-course-guide-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/libr/libr529/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/musc/musc103/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/15/personal-ownership-in-online-course/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/musc/musc103/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/path/path417/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/12/16/distance-and-blended-learning-showcase/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/path/path417/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/path/path427/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/09/01/how-one-health-care-professional-advanced-in-the-field-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/path/path427/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/path/path467/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/09/01/how-one-health-care-professional-advanced-in-the-field-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/path/path467/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/path/path477/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/09/01/how-one-health-care-professional-advanced-in-the-field-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/path/path477/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/phil/phil220a/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2013/01/04/taking-a-step-in-the-distance-direction-one-student-shares-her-experience-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/phil/phil220a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/phil/phil434a/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/02/05/flexibility-abound-one-biotechnology-students-experience-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/phil/phil434a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/phil/phil435a/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/02/05/flexibility-abound-one-biotechnology-students-experience-with-distance-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/phil/phil435a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/phys/phys100/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/06/19/september-december-2012-distance-education-course-guide-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/phys/phys100/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/phys/phys333/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/06/19/september-december-2012-distance-education-course-guide-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/phys/phys333/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc304-2/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/01/09/how-distance-education-benefitted-bens-busy-life-and-an-insight-into-psyc-304/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc304-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc307/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2011/01/10/a-ferry-ride-cant-stop-this-student-from-learning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc307/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc308a/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/04/13/how-distance-education-leaves-one-psychology-student-pleasantly-surprised/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc308a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc309b/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/04/13/how-distance-education-leaves-one-psychology-student-pleasantly-surprised/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc309b/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc314/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc314/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc320/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/psyc/psyc320/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/relg/relg306/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/03/27/new-online-course-profile-relg-306-archaeology-and-the-bible/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/relg/relg306/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/soci/soci100a/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/06/19/september-december-2012-distance-education-course-guide-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/soci/soci100a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/soci/soci100b/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/06/19/september-december-2012-distance-education-course-guide-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/soci/soci100b/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/soci/soci430/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/01/04/11-distance-courses-and-counting/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/soci/soci430/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/sowk/sowk320/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/06/19/september-december-2012-distance-education-course-guide-now-available/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/sowk/sowk320/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/sowk/sowk570e/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2010/12/16/distance-and-blended-learning-showcase/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/sowk/sowk570e/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/distance-learning/courses/wmst/wmst224c/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2011/04/12/instructor-profile-carellin-brooks-wmst-224c/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/distance-learning/courses/wmst/wmst224c/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/ecar-study-of-faculty-technology-2014/conclusion/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/ecar_report/technology-for-research-and-scholarship/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24079",
+    "resolved_url": "https://ctlt.ubc.ca/resources/ecar_report/conclusion/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/ecar-study-of-faculty-technology-2014/learning-environments/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/ecar_report/technology-for-research-and-scholarship/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24075",
+    "resolved_url": "https://ctlt.ubc.ca/resources/ecar_report/learning-environments/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/ecar-study-of-faculty-technology-2014/technology-for-research-and-scholarship/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/ecar_report/conclusion/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24077",
+    "resolved_url": "https://ctlt.ubc.ca/resources/ecar_report/technology-for-research-and-scholarship/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/ecar-survey-comments/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2017/04/13/ecar-survey/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/ecar-survey-comments/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/educational-technologies/ecar-study-of-faculty-and-technology-2014/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/09/18/ecar-study-of-faculty-and-technology-2014/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:23302",
+    "resolved_url": "https://ctlt.ubc.ca/2014/09/18/ecar-study-of-faculty-and-technology-2014/"
   },
   {
     "url": "https://ctlt.ubc.ca/faculty-primer/",
@@ -8935,6 +10233,7 @@
     "url": "https://ctlt.ubc.ca/faculty/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-09T20:33:22Z",
@@ -8959,6 +10258,7 @@
     "url": "https://ctlt.ubc.ca/grad-students/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-12T22:08:20Z",
@@ -9014,6 +10314,17 @@
     "resolved_url": "https://ctlt.ubc.ca/resources/keep-teaching-series/bridging-the-accessibility-gap-through-universal-design-for-learning/"
   },
   {
+    "url": "https://ctlt.ubc.ca/keep-teaching-series/rewarding-integrity-changing-the-conversation-on-cheating/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/keep-teaching-series/bridging-the-accessibility-gap-through-universal-design-for-learning/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:36672",
+    "resolved_url": "https://ctlt.ubc.ca/resources/keep-teaching-series/rewarding-integrity-changing-the-conversation-on-cheating/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/learning-technologies/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -9026,9 +10337,65 @@
     "resolved_url": "https://ctlt.ubc.ca/learning-technologies/"
   },
   {
+    "url": "https://ctlt.ubc.ca/learning-technologies/blogs/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/10/15/ubc-lightboards-light-up-the-classroom/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/learning-technologies/blogs/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/learning-technologies/camtasia/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2016/02/01/lt-hub-changes-how-technical-support-is-delivered-on-campus/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:23277",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/2014/07/31/camtasia-and-snagit-now-available-to-ubc-students-faculty-and-staff/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/learning-technologies/clas/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2016/02/01/online-courses-receive-funding-for-redesign/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:27826",
+    "resolved_url": "https://ctlt.ubc.ca/resources/teaching-practices-survey/2014-tps-report/class-size/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/learning-technologies/connect/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/10/10/learning-technology-hub-now-open-for-faculty-and-iss-staff/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:17936",
+    "resolved_url": "https://ctlt.ubc.ca/2013/01/09/connect-all-day-drop-in-january-21/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/learning-technologies/wiki/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/10/15/ubc-lightboards-light-up-the-classroom/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:21962",
+    "resolved_url": "https://ctlt.ubc.ca/2009/01/23/wikieducator/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/learning-technology/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-30T22:55:43Z",
@@ -9036,6 +10403,39 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:42861",
     "resolved_url": "https://ctlt.ubc.ca/learning-technology/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/new-faculty-orientation-guide/ai-in-teaching-and-learning/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:40519",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/ai-in-teaching-and-learning/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/new-faculty-orientation-guide/first-day-of-class/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/classroom-climate/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:42006",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/first-day-of-class/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/new-faculty-orientation-guide/wellbeing-for-you-and-your-students/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:42193",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/wellbeing-for-you-and-your-students/"
   },
   {
     "url": "https://ctlt.ubc.ca/new-loop-shortcode/",
@@ -9048,6 +10448,28 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:12955",
     "resolved_url": "https://ctlt.ubc.ca/new-loop-shortcode/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/newsletter/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/27/faculty-spotlight-shona-ellis-professor-of-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:31524",
+    "resolved_url": "https://ctlt.ubc.ca/about/newsletters/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/nftoeducational-leadership/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:40621",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/nftoeducational-leadership/"
   },
   {
     "url": "https://ctlt.ubc.ca/nftog_test/",
@@ -9077,6 +10499,7 @@
     "url": "https://ctlt.ubc.ca/programs/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-09T21:15:42Z",
@@ -9086,9 +10509,54 @@
     "resolved_url": "https://ctlt.ubc.ca/programs/"
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/aboriginal-initiatives-programs/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/03/26/supporting-aboriginal-students/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/aboriginal-initiatives-programs/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/aboriginal-initiatives/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/25/aboriginal-initiatives-classroom-climate-series/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/aboriginal-initiatives/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/aboriginal-initiatives/consultations-collaborations/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/11/10/classroom-climate-language-matters/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctlt.ubc.ca:211",
+    "resolved_url": "https://indigenousinitiatives.ctlt.ubc.ca/consultations-services/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/aboriginal-initiatives/resources/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/03/27/where-are-we-in-the-world-announcing-a-new-film-series/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:8362",
+    "resolved_url": "https://ctlt.ubc.ca/resources/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-01T23:29:30Z",
@@ -9113,6 +10581,7 @@
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-03T17:08:40Z",
@@ -9288,6 +10757,17 @@
     "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/anti-racist-teaching-and-learning-programming/updates/"
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/classroom-climate-series/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/25/aboriginal-initiatives-classroom-climate-series/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctlt.ubc.ca:236",
+    "resolved_url": "https://indigenousinitiatives.ctlt.ubc.ca/programming/classroom-climate-series/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/course-design-institute/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -9298,6 +10778,17 @@
     "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/all-our-programs/course-design-institute/",
     "article_id": null,
     "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/course-design-intensive/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2017/04/04/course-design-intensive-helps-instructors-gain-perspective-on-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:10417",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/programs/faculty-programs/course-design-intensive/"
   },
   {
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/ctlt-institute/",
@@ -9328,6 +10819,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -9374,6 +10866,39 @@
     "http_status": 404
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/graduate-formative-peer-review/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/grad-students/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:25620",
+    "resolved_url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/graduate-formative-peer-review/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/graduate-formative-peer-review/graduate-peer-review-of-presentations/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:25468",
+    "resolved_url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/graduate-formative-peer-review/graduate-peer-review-of-presentations/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/graduate-formative-peer-review/peer-review-of-teaching-for-graduate-students/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/grad-students/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:25138",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/programs/graduate-student-ta-programs/graduate-formative-peer-review/peer-review-of-teaching-for-graduate-students/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/graduate-program-in-advanced-teaching-and-learning/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -9398,6 +10923,17 @@
     "http_status": 404
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/instructional-skills-workshops/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2013/01/31/teaching-and-learning-spotlight/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:9760",
+    "resolved_url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/instructional-skills-workshops/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/learning-technology-institute-lti/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -9408,6 +10944,17 @@
     "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/all-our-programs/learning-technology-institute-lti/",
     "article_id": null,
     "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/liberating-structures-workshop/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/10/30/liberating-structures-workshop/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:28497",
+    "resolved_url": "https://ctlt.ubc.ca/2015/10/30/liberating-structures-workshop/"
   },
   {
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/living-lab/",
@@ -9438,6 +10985,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -9537,6 +11085,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -9658,6 +11207,7 @@
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/summative-peer-review-of-teaching-copy-for-isabeau/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-16T23:30:58Z",
@@ -9665,6 +11215,28 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:45165",
     "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/summative-peer-review-of-teaching-copy-for-isabeau/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/ta-training-program/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/all-our-programs/reading-break-refresher-weeks/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:9784",
+    "resolved_url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/ta-training-program/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/ta-training-program/ta-training-support/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:38953",
+    "resolved_url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/ta-training-program/ta-training-support/"
   },
   {
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/tble/",
@@ -9677,6 +11249,39 @@
     "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/all-our-programs/tble/",
     "article_id": null,
     "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/teaching-and-educational-leadership/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/08/27/__frontpage_box_1/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:29748",
+    "resolved_url": "https://ctlt.ubc.ca/resources/teaching/teaching-and-educational-leadership/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/teaching-and-educational-leadership/an-educational-leadership-mapping-elm-tool-for-teaching-and-educational-leadership/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2020/03/05/improving-accessibility-with-open-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:30228",
+    "resolved_url": "https://ctlt.ubc.ca/resources/teaching/teaching-and-educational-leadership/an-educational-leadership-mapping-elm-tool-for-teaching-and-educational-leadership/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/all-our-programs/teaching-and-educational-leadership/next-steps-evidence-for-impact/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2020/03/05/improving-accessibility-with-open-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:30230",
+    "resolved_url": "https://ctlt.ubc.ca/resources/teaching/teaching-and-educational-leadership/next-steps-evidence-for-impact/"
   },
   {
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/teaching-learning-with-technology-tlt-series/",
@@ -9706,6 +11311,7 @@
     "url": "https://ctlt.ubc.ca/programs/all-our-programs/ubc-peer-review-of-teaching-initiative/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-09T20:53:58Z",
@@ -9766,6 +11372,7 @@
     "url": "https://ctlt.ubc.ca/programs/communities-of-practice/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-22T17:54:36Z",
@@ -9773,6 +11380,17 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:8313",
     "resolved_url": "https://ctlt.ubc.ca/programs/communities-of-practice/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/aboriginal-initiatives/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/aboriginal-initiatives/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/programs/communities-of-practice/arts-in-health-research-ahr/",
@@ -9787,6 +11405,17 @@
     "resolved_url": "https://ctlt.ubc.ca/programs/communities-of-practice/arts-in-health-research-ahr/"
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/community-service-learning/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/community-service-learning/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/communities-of-practice/contract-faculty-community-of-practice-cfcop/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -9797,6 +11426,28 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:27917",
     "resolved_url": "https://ctlt.ubc.ca/programs/communities-of-practice/contract-faculty-community-of-practice-cfcop/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/course-design/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/21/communities-of-practice-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:42274",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/course-design/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/global-citizenship-in-teaching-and-learning/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/publications/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/all-our-programs/global-citizenship/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/programs/communities-of-practice/instructional-design/",
@@ -9811,6 +11462,149 @@
     "resolved_url": "https://ctlt.ubc.ca/programs/communities-of-practice/instructional-design/"
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/international-learning-programs/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/international-learning-programs/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/isw-instructional-skills-workshop-community-of-practice/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/isw-instructional-skills-workshop-community-of-practice/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/library-engagement/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/library-engagement/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/new-faculty/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:10425",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/faculty-orientations/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/newjunior-faculty/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/21/communities-of-practice-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/newjunior-faculty/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/open-education/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:33513",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/2019/10/24/open-education/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/peer-review-of-teaching/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/21/communities-of-practice-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:33517",
+    "resolved_url": "https://ctlt.ubc.ca/2019/11/28/peer-review-of-teaching/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/portfolio/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/21/communities-of-practice-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:9532",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/resources/teaching/portfolios/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/problem-based-learning-network/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/21/communities-of-practice-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/problem-based-learning-network/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/professing-english/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/professing-english/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/qualitative-data-analysis-groups/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/21/communities-of-practice-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/qualitative-data-analysis-groups/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/scholarship-of-teaching-and-learning-sotl/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/05/22/ctlt-journal-clubs-on-sotl-and-mooc-open-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/scholarship-of-teaching-and-learning-sotl/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/sustainability-across-the-curriculum-working-group/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/21/communities-of-practice-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/sustainability-across-the-curriculum-working-group/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/communities-of-practice/ta-training/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -9821,6 +11615,17 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:14786",
     "resolved_url": "https://ctlt.ubc.ca/programs/communities-of-practice/ta-training/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/teaching-and-learning-for-the-heart-and-mind/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2012/09/21/communities-of-practice-at-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/programs/communities-of-practice/teaching-and-learning-for-the-heart-and-mind/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt.ubc.ca/programs/communities-of-practice/teaching-and-wellbeing-community-of-practice/",
@@ -9835,9 +11640,21 @@
     "resolved_url": "https://ctlt.ubc.ca/programs/communities-of-practice/teaching-and-wellbeing-community-of-practice/"
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/communities-of-practice/team-based-learning/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/professional-development/communities-of-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:22221",
+    "resolved_url": "https://ctlt.ubc.ca/2014/05/22/team-based-learning-effectively-flipping-your-course/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/faculty-programs/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-08T22:23:47Z",
@@ -9850,6 +11667,7 @@
     "url": "https://ctlt.ubc.ca/programs/faculty-programs/course-design-intensive/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-27T23:00:49Z",
@@ -9955,6 +11773,17 @@
     "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/course-design-intensive/your-course-context-situational-factors/"
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/faculty-programs/educational-leadership/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:29748",
+    "resolved_url": "https://ctlt.ubc.ca/resources/teaching/teaching-and-educational-leadership/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/faculty-programs/faculty-orientations/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -9979,10 +11808,22 @@
     "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/"
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/scholarship-of-teaching-and-learning/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:43587",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/scholarship-of-teaching-and-learning/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/teaching-development-program-for-new-faculty/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -10137,9 +11978,21 @@
     "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/working-with-tas/"
   },
   {
+    "url": "https://ctlt.ubc.ca/programs/faculty-programs/teaching-practitioner/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:15195",
+    "resolved_url": "https://ctlt.ubc.ca/teaching-practitioner/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-18T18:32:09Z",
@@ -10152,6 +12005,7 @@
     "url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/graduate-formative-peer-review/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-09T21:06:37Z",
@@ -10188,6 +12042,7 @@
     "url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/graduate-program-in-advanced-teaching-and-learning/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-03T16:20:55Z",
@@ -10200,6 +12055,7 @@
     "url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/instructional-skills-workshops/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-18T22:40:23Z",
@@ -10212,6 +12068,7 @@
     "url": "https://ctlt.ubc.ca/programs/graduate-student-ta-programs/ta-training-program/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-09T20:36:52Z",
@@ -10236,6 +12093,7 @@
     "url": "https://ctlt.ubc.ca/programs/staff-programs/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-22T17:39:37Z",
@@ -10243,6 +12101,28 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:8310",
     "resolved_url": "https://ctlt.ubc.ca/programs/staff-programs/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/projects/share/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2016/09/29/learning-technology-enhancing-wordpress-as-a-learning-technology/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:39686",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/2024/06/20/share-your-thoughts-on-the-ctlt-homepage-redesign/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/pub",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/about/annual-report/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:3174",
+    "resolved_url": "https://ctlt.ubc.ca/resources/publications/"
   },
   {
     "url": "https://ctlt.ubc.ca/resources-card-filtering-test/",
@@ -10268,6 +12148,7 @@
     "url": "https://ctlt.ubc.ca/resources/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-20T21:03:03Z",
@@ -10281,6 +12162,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -10366,6 +12248,7 @@
     "url": "https://ctlt.ubc.ca/resources/ecar_report/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-06T21:58:05Z",
@@ -10447,6 +12330,17 @@
     "resolved_url": "https://ctlt.ubc.ca/resources/ecar_report/technology-for-teaching-and-learning/"
   },
   {
+    "url": "https://ctlt.ubc.ca/resources/ecar_report/technology-for-teaching-and-learning/learning-environments/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/ecar_report/technology-for-teaching-and-learning/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24075",
+    "resolved_url": "https://ctlt.ubc.ca/resources/ecar_report/learning-environments/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/resources/isotl/sotl-seed-fund/sotl-awarded-projects/2015-projects/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
@@ -10463,6 +12357,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -10578,6 +12473,7 @@
     "url": "https://ctlt.ubc.ca/resources/learning/hybrid-teaching-and-learning/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-07T21:38:00Z",
@@ -10587,10 +12483,33 @@
     "resolved_url": "https://ctlt.ubc.ca/resources/learning/hybrid-teaching-and-learning/"
   },
   {
+    "url": "https://ctlt.ubc.ca/resources/learning/learning-resource-design/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/learning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/resources/learning/learning-resource-design/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/resources/learning/learning-resources/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/learning/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/resources/learning/learning-resources/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/resources/new-faculty-orientation-guide/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -10616,6 +12535,7 @@
     "url": "https://ctlt.ubc.ca/resources/publications/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-06T22:01:23Z",
@@ -10628,6 +12548,7 @@
     "url": "https://ctlt.ubc.ca/resources/research-data/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-12T23:30:01Z",
@@ -10640,6 +12561,7 @@
     "url": "https://ctlt.ubc.ca/resources/research-data/ubcs-pivot-to-emergency-remote-teaching-and-learning/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-06T22:52:19Z",
@@ -10649,10 +12571,22 @@
     "resolved_url": "https://ctlt.ubc.ca/resources/research-data/ubcs-pivot-to-emergency-remote-teaching-and-learning/"
   },
   {
+    "url": "https://ctlt.ubc.ca/resources/resource-room/ask-a-reference-question/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2011/12/09/resources-available-at-ctlt/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/resources/resource-room/ask-a-reference-question/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ctlt.ubc.ca/resources/strategies-supporting-temp-remote-students/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -10666,6 +12600,7 @@
     "url": "https://ctlt.ubc.ca/resources/student-experience-of-online-learning-recommendations-for-faculty/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-06T21:54:26Z",
@@ -10679,6 +12614,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -10777,6 +12713,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -11015,6 +12952,7 @@
     "url": "https://ctlt.ubc.ca/resources/teaching/course-syllabus/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -11039,6 +12977,7 @@
     "url": "https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-08T00:34:21Z",
@@ -11048,9 +12987,21 @@
     "resolved_url": "https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/"
   },
   {
+    "url": "https://ctlt.ubc.ca/resources/teaching/evaluation-tools/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:30342",
+    "resolved_url": "https://ctlt.ubc.ca/programs/all-our-programs/ubc-peer-review-of-teaching-initiative/archived-materials/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/resources/teaching/learner-centered-syllabus-toolkit/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-06T22:05:58Z",
@@ -11063,6 +13014,7 @@
     "url": "https://ctlt.ubc.ca/resources/teaching/learning-centres/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-04-07T22:05:07Z",
@@ -11072,9 +13024,21 @@
     "resolved_url": "https://ctlt.ubc.ca/resources/teaching/learning-centres/"
   },
   {
+    "url": "https://ctlt.ubc.ca/resources/teaching/new-faculty/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2021/08/26/edubytes-support-for-new-faculty/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:10425",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/faculty-orientations/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/resources/teaching/portfolios/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-15T18:28:34Z",
@@ -11087,6 +13051,7 @@
     "url": "https://ctlt.ubc.ca/resources/teaching/professional-development-opportunities/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-04-08T18:19:26Z",
@@ -11099,6 +13064,7 @@
     "url": "https://ctlt.ubc.ca/resources/teaching/teaching-and-educational-leadership/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-07T21:37:14Z",
@@ -11132,6 +13098,28 @@
     "resolved_url": "https://ctlt.ubc.ca/resources/teaching/teaching-and-educational-leadership/next-steps-evidence-for-impact/"
   },
   {
+    "url": "https://ctlt.ubc.ca/resources/teaching/teaching-and-learning-journals/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/resources/teaching/teaching-and-learning-journals/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/resources/teaching/teaching-assistants/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/publications/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:33468",
+    "resolved_url": "https://ctlt.ubc.ca/2019/05/23/teaching-assistantship-as-teaching-preparation/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/resources/tps-report/",
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
@@ -11140,6 +13128,39 @@
     "source_modified_at": "2015-11-26T22:45:54Z",
     "status": "unavailable",
     "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/resources/tps-report/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/sotl-journal-club/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2014/05/22/ctlt-journal-clubs-on-sotl-and-mooc-open-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/sotl-journal-club/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ctlt.ubc.ca/support/lt-hub/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2016/11/04/developing-original-learning-technology/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:29006",
+    "resolved_url": "https://ctlt2013.sites.olt.ubc.ca/2016/02/01/lt-hub-changes-how-technical-support-is-delivered-on-campus/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/tble-application/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/2015/05/11/join-us-in-teaching-in-a-blended-learning-environment/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/tble-application/",
     "article_id": null,
     "http_status": 404
   },
@@ -11182,6 +13203,7 @@
     "url": "https://ctlt.ubc.ca/teaching-practitioner/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-20T17:37:38Z",
@@ -11191,9 +13213,65 @@
     "resolved_url": "https://ctlt.ubc.ca/teaching-practitioner/"
   },
   {
+    "url": "https://ctlt.ubc.ca/technology-adoption-and-use/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/ecar_report/technology-for-teaching-and-learning/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24066",
+    "resolved_url": "https://ctlt.ubc.ca/resources/ecar_report/technology-adoption-and-use/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/technology-for-research-and-scholarship/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/ecar_report/learning-environments/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24077",
+    "resolved_url": "https://ctlt.ubc.ca/resources/ecar_report/technology-for-research-and-scholarship/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/technology-for-teaching-and-learning/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/ecar_report/learning-environments/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:24071",
+    "resolved_url": "https://ctlt.ubc.ca/resources/ecar_report/technology-for-teaching-and-learning/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/welcome-to-teaching/course-design/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/digital-tools/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:42274",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/course-design/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/welcome-to-teaching/open-educational-resources-and-practices/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:42199",
+    "resolved_url": "https://ctlt.ubc.ca/programs/faculty-programs/new-to-ubc/welcome-to-teaching/open-educational-resources-and-practices/"
+  },
+  {
     "url": "https://ctlt.ubc.ca/what-we-do/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-20T16:33:37Z",
@@ -11206,6 +13284,7 @@
     "url": "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-04-04T22:50:49Z",
@@ -11266,6 +13345,7 @@
     "url": "https://ctlt.ubc.ca/what-we-do/educational-evaluation-and-research/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-06-13T21:56:20Z",
@@ -11279,6 +13359,7 @@
     "discovered_by": [
       "https://ctlt.ubc.ca/post-sitemap.xml",
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/posts",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -11292,6 +13373,7 @@
     "url": "https://ctlt.ubc.ca/what-we-do/professional-development/",
     "discovered_by": [
       "https://ctlt.ubc.ca/page-sitemap.xml",
+      "https://ctlt.ubc.ca/",
       "https://ctlt.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-10-23T21:41:52Z",
@@ -11383,6 +13465,61 @@
     "reason": null,
     "article_id": "prose:ctlt.ubc.ca:9215",
     "resolved_url": "https://ctlt.ubc.ca/what-we-do/professional-development/small-group-instructional-feedback/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/what-we-do/strategic-curriculum-services/program-renewal/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:35995",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/what-we-do/strategic-curriculum-services/program-renewal/program-renewal-approaches/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:36021",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/program-renewal-approaches/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/what-we-do/strategic-curriculum-services/program-renewal/program-renewal-approaches/curriculum-mapping/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:37798",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/program-renewal-approaches/curriculum-mapping/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/what-we-do/strategic-curriculum-services/program-renewal/program-renewal-approaches/program-learning-outcomes/",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ctlt.ubc.ca:37313",
+    "resolved_url": "https://ctlt.ubc.ca/what-we-do/academic-program-design-and-renewal/program-renewal/program-renewal-approaches/program-learning-outcomes/"
+  },
+  {
+    "url": "https://ctlt.ubc.ca/working-ubc/faculty-collective-agreement",
+    "discovered_by": [
+      "https://ctlt.ubc.ca/resources/teaching/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ctlt.ubc.ca/working-ubc/faculty-collective-agreement",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ctlt2013.sites.olt.ubc.ca/2020/06/24/celebration-of-teaching-excellence-at-ubc/",

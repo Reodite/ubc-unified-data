@@ -2,12 +2,340 @@
   {
     "url": "https://ctbr.ubc.ca/",
     "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
+    "source_modified_at": "2015-07-31T18:59:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:133",
+    "resolved_url": "https://ctbr.ubc.ca/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2011/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/2011/03/01/world-tb-day/"
+    ],
     "source_modified_at": null,
-    "status": "unavailable",
-    "reason": "ProseFetchError: Disallowed by robots.txt: https://ctbr.ubc.ca/",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
-    "http_status": null
+    "resolved_url": "https://ctbr.ubc.ca/2011/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2011/03/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/2011/03/01/world-tb-day/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ctbr.ubc.ca/2011/03/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2011/03/01/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/2011/03/01/world-tb-day/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ctbr.ubc.ca/2011/03/01/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2011/03/01/world-tb-day/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2011-03-01T18:16:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:238",
+    "resolved_url": "https://ctbr.ubc.ca/2011/03/01/world-tb-day/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/2015/07/08/homepage/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ctbr.ubc.ca/2015/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/2015/07/08/homepage/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/01/podcast/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T18:08:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:537",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/01/podcast/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/02/ramon-gracia/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T18:07:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:535",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/02/ramon-gracia/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/04/eltis-mohn/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T17:52:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:533",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/04/eltis-mohn/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/05/poirier/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T18:05:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:531",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/05/poirier/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/06/sorrentino/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T18:04:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:527",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/06/sorrentino/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/07/gardychairs/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T18:01:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:525",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/07/gardychairs/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/08/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/2015/07/08/homepage/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/08/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/08/casabon/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T17:58:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:523",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/08/casabon/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/08/homepage/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T18:24:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:539",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/08/homepage/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/09/gardykeynote/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T17:57:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:521",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/09/gardykeynote/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/10/gardy/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T17:55:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:519",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/10/gardy/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/11/scholarship/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-07-21T17:54:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:504",
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/11/scholarship/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/07/page/2/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/2015/07/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ctbr.ubc.ca/2015/07/page/2/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/2015/page/2/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/2015/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ctbr.ubc.ca/2015/page/2/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/about-2/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-07-21T15:34:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:115",
+    "resolved_url": "https://ctbr.ubc.ca/about-2/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/about/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2013-03-04T19:38:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:140",
+    "resolved_url": "https://ctbr.ubc.ca/about/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/about/location/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2013-03-04T19:37:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:143",
+    "resolved_url": "https://ctbr.ubc.ca/about/location/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/contact/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-07-21T16:51:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:121",
+    "resolved_url": "https://ctbr.ubc.ca/contact/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/events/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2011-02-17T19:36:46Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://ctbr.ubc.ca/news/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-07-21T15:34:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:516",
+    "resolved_url": "https://ctbr.ubc.ca/news/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/pi/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-08-04T17:06:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:130",
+    "resolved_url": "https://ctbr.ubc.ca/pi/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/publications/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-08-18T22:48:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:126",
+    "resolved_url": "https://ctbr.ubc.ca/publications/"
+  },
+  {
+    "url": "https://ctbr.ubc.ca/world-tb-day/",
+    "discovered_by": [
+      "https://ctbr.ubc.ca/",
+      "https://ctbr.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-08-04T20:57:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ctbr.ubc.ca:202",
+    "resolved_url": "https://ctbr.ubc.ca/world-tb-day/"
   }
 ]

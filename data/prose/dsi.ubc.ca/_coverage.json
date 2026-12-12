@@ -1,22 +1,25 @@
 {
   "source": "dsi.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 156,
-  "articles": 93,
+  "inventory_urls": 268,
+  "articles": 138,
   "dispositions": {
-    "collected": 93,
-    "excluded": 62,
-    "unavailable": 0,
+    "collected": 138,
+    "excluded": 71,
+    "unavailable": 7,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 0
+    "duplicate": 52,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://dsi.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://dsi.ubc.ca/wp-sitemap.xml",
     "Inventory: https://dsi.ubc.ca/sitemap.xml",
+    "Inventory: https://dsi.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://dsi.ubc.ca/wp-json/wp/v2/types",
     "https://dsi.ubc.ca/jsonapi/node/ubc_page: 25 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://dsi.ubc.ca/jsonapi/node/ubc_landing_page: 8 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

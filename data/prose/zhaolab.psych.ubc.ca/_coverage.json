@@ -2,6 +2,7 @@
   "source": "zhaolab.psych.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 6,
   "articles": 6,
@@ -11,13 +12,15 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://zhaolab.psych.ubc.ca/sitemap.xml",
-    "No sitemap at advertised endpoint: https://zhaolab.psych.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://zhaolab.psych.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://zhaolab.psych.ubc.ca/sitemap.xml",
+    "Sitemap endpoint unavailable: https://zhaolab.psych.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://zhaolab.psych.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
+    "Inventory: https://zhaolab.psych.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://zhaolab.psych.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://zhaolab.psych.ubc.ca/jsonapi"
   ],

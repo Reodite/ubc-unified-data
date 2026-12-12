@@ -1,1 +1,0 @@
-We are upgraded to 3\.1\.3 this was a bug/security release no functional changes\.

@@ -1,0 +1,1 @@
+Chan, K\. M\. A\., T\. Satterfield and J\. Goldstein \(2012\)\. “Rethinking ecosystem services to better address and navigate cultural values\.” Ecological Economics 74: 8\-18\. [http://www\.sciencedirect\.com/science/article/pii/S0921800911004927](http://www.sciencedirect.com/science/article/pii/S0921800911004927) [pdf](http://hdl.handle.net/2429/45385)

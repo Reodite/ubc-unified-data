@@ -1,0 +1,7 @@
+The Centre4Growth is an initiative of the BC Technology Industry Association \(BCTIA\) and helps  entrepreneurs validate their opportunity, tell their story, make connections and grow their companies\.  The CEO\-in\-Residence program matches entrepreneurs to seasoned tech executives who have earned the scars of success and can help with any business issue\.
+
+Centre4Growth is a one\-stop resource of complimentary services and programs, available to BC tech entrepreneurs\.  The core of Centre4Growth is the [CEO\-in\-Residence](http://www.bctia.org/Centre4Growth/CEO-in-Residence-Program) program, where entrepreneurs meet for confidential one\-on\-one coaching sessions with seasoned technology executives \(CIRs\) to discuss company growth issues\.   
+
+Entrepreneurs also have access to support services, including [GrowthWorkshops](http://www.bctia.org/Community/Events-Workshops/GrowthWorkshops), an [E\-Library](http://www.bctia.org/Resources/eLibrary) of online resources, [Business Opportunities](http://www.bctia.org/Resources/Business-Opportunities) listings, and [Business Clinics](http://www.bctia.org/Centre4Growth/Business-Clinics) to assist in the growth of their companies\. 
+
+Centre4Growth is made possible through [partnerships](http://www.bctia.org/About/Our-Corporate-Partners) with the Government of Canada, the Province of British Columbia, and industry\.

@@ -273,6 +273,7 @@
     "url": "https://www.civil.ubc.ca/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -341,6 +342,28 @@
     "reason": null,
     "article_id": "prose:www.civil.ubc.ca:8789",
     "resolved_url": "https://www.civil.ubc.ca/2021-term-1-student-advising-protocol/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/2022/",
+    "discovered_by": [
+      "https://civil.ubc.ca/equity-diversity-and-inclusion-feedback/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://civil.ubc.ca/2022/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/2023/",
+    "discovered_by": [
+      "https://civil.ubc.ca/equity-diversity-and-inclusion-feedback/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://civil.ubc.ca/2023/"
   },
   {
     "url": "https://www.civil.ubc.ca/2026-keith-robinson-in-geotechnical-engineering-featured-prof-misko-cubrinovski-from-the-university-of-cantebury/",
@@ -413,6 +436,28 @@
     "reason": null,
     "article_id": "prose:www.civil.ubc.ca:13129",
     "resolved_url": "https://www.civil.ubc.ca/aamer-bhutta/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/academic-programs/graduate-program/forms",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/new-phd-page/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:3341",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/graduate/forms/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/academic-programs/undergraduate-program/undergraduate-advisors",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/alex-sandbox/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:2704",
+    "resolved_url": "https://civil.ubc.ca/undergraduate/academic-advising/"
   },
   {
     "url": "https://www.civil.ubc.ca/adjunct-professor-alex-sy-honoured-by-the-engineering-institute-of-canada/",
@@ -610,6 +655,7 @@
     "url": "https://www.civil.ubc.ca/alumni-industry/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-17T21:04:32Z",
@@ -622,6 +668,7 @@
     "url": "https://www.civil.ubc.ca/alumni-industry/alumni/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-17T22:34:56Z",
@@ -634,6 +681,7 @@
     "url": "https://www.civil.ubc.ca/alumni-industry/capstone-design-project/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-22T16:43:59Z",
@@ -658,6 +706,7 @@
     "url": "https://www.civil.ubc.ca/alumni-industry/giving/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-06-30T20:01:26Z",
@@ -670,6 +719,7 @@
     "url": "https://www.civil.ubc.ca/alumni-industry/hire-ubc-civil/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-14T17:45:03Z",
@@ -679,9 +729,21 @@
     "resolved_url": "https://www.civil.ubc.ca/alumni-industry/hire-ubc-civil/"
   },
   {
+    "url": "https://www.civil.ubc.ca/alumni-industry/hire-ubc-civil/submit-a-job/",
+    "discovered_by": [
+      "https://civil.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://civil.ubc.ca/alumni-industry/hire-ubc-civil/submit-a-job/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.civil.ubc.ca/alumni-industry/industry/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-07-23T20:11:19Z",
@@ -859,6 +921,17 @@
     "resolved_url": "https://www.civil.ubc.ca/bcwwa-ubc-students-win-top-prize-at-weftec-student-design-competition-second-year-in-a-row/"
   },
   {
+    "url": "https://www.civil.ubc.ca/bernard-%20laval/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/annual-undergraduate-student-orientation-welcomes-new-civil-engineering-majors/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13080",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/bernard-laval/"
+  },
+  {
     "url": "https://www.civil.ubc.ca/bernard-laval/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
@@ -1001,6 +1074,17 @@
     "reason": null,
     "article_id": "prose:www.civil.ubc.ca:19042",
     "resolved_url": "https://www.civil.ubc.ca/carlos-ventura-2/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/carlos-ventura/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/earthquake-preparedness-and-resilience-ubc-civil-engineerings-latest-insights-for-bc-shakeout-day/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:19042",
+    "resolved_url": "https://civil.ubc.ca/carlos-ventura-2/"
   },
   {
     "url": "https://www.civil.ubc.ca/cbc-radio-features-self-healing-road-technology/",
@@ -2335,6 +2419,17 @@
     "resolved_url": "https://www.civil.ubc.ca/congratulations-to-harald-schrempp-on-his-retirement/"
   },
   {
+    "url": "https://www.civil.ubc.ca/course-registration-form/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/alex-coursework/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://civil.ubc.ca/course-registration-form/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.civil.ubc.ca/courses/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
@@ -2472,6 +2567,7 @@
     "url": "https://www.civil.ubc.ca/department/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-28T17:40:42Z",
@@ -2484,6 +2580,7 @@
     "url": "https://www.civil.ubc.ca/department/100-years-of-civil-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-17T20:55:44Z",
@@ -2496,6 +2593,7 @@
     "url": "https://www.civil.ubc.ca/department/about-us/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-17T21:24:43Z",
@@ -2530,6 +2628,7 @@
     "url": "https://www.civil.ubc.ca/department/contact-us/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-22T17:19:14Z",
@@ -2539,9 +2638,32 @@
     "resolved_url": "https://www.civil.ubc.ca/department/contact-us/"
   },
   {
+    "url": "https://www.civil.ubc.ca/department/equity-diversity-and-inclusion/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/student-life/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:8736",
+    "resolved_url": "https://civil.ubc.ca/equity-diversity-and-inclusion-feedback/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/department/equity-diversity-inclusion-indigeneity/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/why-ubc-civil/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:16649",
+    "resolved_url": "https://civil.ubc.ca/equity-diversity-inclusion-indigeneity/"
+  },
+  {
     "url": "https://www.civil.ubc.ca/department/health-safety-environment-hse/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-20T20:10:13Z",
@@ -2551,9 +2673,21 @@
     "resolved_url": "https://www.civil.ubc.ca/department/health-safety-environment-hse/"
   },
   {
+    "url": "https://www.civil.ubc.ca/department/health-safety-environment-hse/workplace-training/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/department/health-safety-environment-hse/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:18166",
+    "resolved_url": "https://civil.ubc.ca/department/workplace-training/"
+  },
+  {
     "url": "https://www.civil.ubc.ca/department/strategic-plan/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-17T21:53:33Z",
@@ -2566,6 +2700,7 @@
     "url": "https://www.civil.ubc.ca/department/workplace-training/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-08T22:03:01Z",
@@ -2854,6 +2989,7 @@
     "url": "https://www.civil.ubc.ca/dr-rachel-scholes-awarded-prestigious-wall-fellowship/",
     "discovered_by": [
       "https://civil.ubc.ca/post-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-15T16:40:27Z",
@@ -2986,6 +3122,7 @@
     "url": "https://www.civil.ubc.ca/dr-tarek-sayed-elected-to-the-royal-society-of-canada/",
     "discovered_by": [
       "https://civil.ubc.ca/post-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-09T19:55:34Z",
@@ -3351,6 +3488,314 @@
     "resolved_url": "https://www.civil.ubc.ca/faculty-seminar-series-dr-nemy-banthia-recaps-ic-impacts-progress-to-date-shares-plans-for-the-future/"
   },
   {
+    "url": "https://www.civil.ubc.ca/faculty/alex-bigazzi",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/professor-alex-bigazzi-challenges-the-concept-of-ideological-war-on-transportation-in-vancouver/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13075",
+    "resolved_url": "https://civil.ubc.ca/alex-bigazzi/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/amy-kim",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/ubc-civil-engineering-welcomes-new-faculty-members-amy-kim-and-zhengbo-zou/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13079",
+    "resolved_url": "https://civil.ubc.ca/amy-kim/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/bernard-laval",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-club-honours-top-undergraduate-professors/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13080",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/bernard-laval/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/carlos-molina-hutt",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/dr-carlos-molina-hutt-awarded-the-shah-prize-by-the-eeri/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13087",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/carlos-molina-hutt/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/carlos-ventura",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-in-the-news-dr-carlos-ventura-on-alert-for-the-big-one/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:19042",
+    "resolved_url": "https://civil.ubc.ca/carlos-ventura-2/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/dharma-wijewickreme",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-professor-leads-ic-impacts-to-prevent-disease-and-ensure-water-supply-in-india-and-canada/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13098",
+    "resolved_url": "https://civil.ubc.ca/dharma-wijewickreme/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/donald-mavinic",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-engineering-research-recognized-at-bc-legislative-assembly/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13114",
+    "resolved_url": "https://civil.ubc.ca/donald-mavinic/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/gregory-lawrence",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-club-honours-top-undergraduate-professors/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13081",
+    "resolved_url": "https://civil.ubc.ca/gregory-lawrence/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/jongho-lee",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/assistant-professor-jongho-lee-sole-canadian-elected-to-journal-of-membrane-science-editorial-board/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13084",
+    "resolved_url": "https://civil.ubc.ca/jongho-lee/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/ken-elwood",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-club-honours-top-undergraduate-professors/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13122",
+    "resolved_url": "https://civil.ubc.ca/ken-elwood/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/liam-finn",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-researchers-develop-award-winning-seismic-retrofit-guidelines-for-bc-schools/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://civil.ubc.ca/liam-finn/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/loretta-li",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-engineerings-dr-loretta-li-speaks-at-young-wise-event/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13086",
+    "resolved_url": "https://civil.ubc.ca/loretta-li/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/mahdi-taiebat",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-engineering-welcomes-new-department-head-associate-heads/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13095",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/mahdi-taiebat/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/marc-parlange",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-engineering-welcomes-the-new-dean/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://civil.ubc.ca/marc-parlange/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/nemkumar-banthia",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-professor-leads-ic-impacts-to-prevent-disease-and-ensure-water-supply-in-india-and-canada/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13070",
+    "resolved_url": "https://civil.ubc.ca/nemkumar-banthia/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/noboru-yonemitsu",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/ubc-civil-teams-wins-2018-weftec-student-design-competition/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13066",
+    "resolved_url": "https://civil.ubc.ca/noboru-yonemitsu/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/omar-swei/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/research/research-areas/project-construction-management/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13094",
+    "resolved_url": "https://civil.ubc.ca/omar-swei/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/pamela-wolf/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/joyously-welcoming-pamela-wolf-receives-first-ubc-applied-science-inclusion-and-belonging-award/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13099",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/pamela-wolf/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/pierre-berube",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-engineering-graduate-students-get-ready-to-take-clean-drinking-water-technology-to-san-francisco-in-competition-for-the-hult-prize/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13074",
+    "resolved_url": "https://civil.ubc.ca/pierre-berube/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/rachel-scholes/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/interview-dr-rachel-scholes-featured-as-emerging-investigator-by-the-royal-society-of-chemistry-for-work-on-reactive-nitrogen-species-in-drinking-water/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13091",
+    "resolved_url": "https://civil.ubc.ca/rachel-scholes/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/ryan-ziels",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/ubc-civil-engineering-professor-ryan-ziels-to-develop-wastewater-testing-for-covid-19/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13101",
+    "resolved_url": "https://civil.ubc.ca/ryan-ziels/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/sara-beck",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/dr-sara-beck-brings-global-collaboration-to-ubc-civil-engineering/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13072",
+    "resolved_url": "https://civil.ubc.ca/sara-beck/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/sietan-chieng",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/professor-sietan-chieng-retires/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13106",
+    "resolved_url": "https://civil.ubc.ca/sietan-chieng/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/tamara-etmannski",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/dr-tamara-etmannski-receives-killam-teaching-prize/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13071",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/tamara-etmannski/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/tarek-sayed/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-engineering-faculty-and-students-win-best-paper-awards-at-canadian-society-of-civil-engineering-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13090",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/tarek-sayed/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/tony-yang",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-engineering-unveils-new-structural-teaching-lab/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13100",
+    "resolved_url": "https://civil.ubc.ca/tony-yang/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/victor-lo",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/civil-research-associate-listed-in-cbc-environmentalist-roundup/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13113",
+    "resolved_url": "https://civil.ubc.ca/victor-lo/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/faculty/yahya-nazhat",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/celebrating-the-3rd-annual-ubc-design-innovation-day/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:13088",
+    "resolved_url": "https://civil.ubc.ca/yahya-nazhat/"
+  },
+  {
     "url": "https://www.civil.ubc.ca/female-led-ubc-engineering-student-team-wins-first-place-at-solar-decathlon/",
     "discovered_by": [
       "https://civil.ubc.ca/post-sitemap.xml",
@@ -3471,6 +3916,28 @@
     "resolved_url": "https://www.civil.ubc.ca/go-eng-girl-outreach-event-a-great-success/"
   },
   {
+    "url": "https://www.civil.ubc.ca/graduate-admissions/deadlines/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/graduate/admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:9363",
+    "resolved_url": "https://civil.ubc.ca/graduate/admissions/deadlines/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/graduate-admissions/requirements/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/graduate/admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.civil.ubc.ca:9365",
+    "resolved_url": "https://ce-civil-2020.sites.olt.ubc.ca/graduate/admissions/requirements/"
+  },
+  {
     "url": "https://www.civil.ubc.ca/graduate-programs/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
@@ -3498,6 +3965,7 @@
     "url": "https://www.civil.ubc.ca/graduate/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-16T16:52:56Z",
@@ -3510,6 +3978,7 @@
     "url": "https://www.civil.ubc.ca/graduate/academic-advising/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-02T17:29:05Z",
@@ -3522,6 +3991,7 @@
     "url": "https://www.civil.ubc.ca/graduate/admissions/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-06T16:36:05Z",
@@ -3560,7 +4030,7 @@
       "https://civil.ubc.ca/page-sitemap.xml",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2022-02-22T18:39:25Z",
+    "source_modified_at": "2026-12-06T22:07:51Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.civil.ubc.ca:9377",
@@ -3582,6 +4052,7 @@
     "url": "https://www.civil.ubc.ca/graduate/doctor-of-philosophy/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-14T18:11:34Z",
@@ -3594,6 +4065,7 @@
     "url": "https://www.civil.ubc.ca/graduate/faq/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-22T23:56:37Z",
@@ -3606,6 +4078,7 @@
     "url": "https://www.civil.ubc.ca/graduate/forms/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-27T15:35:29Z",
@@ -3618,6 +4091,7 @@
     "url": "https://www.civil.ubc.ca/graduate/funding/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-14T15:23:13Z",
@@ -3630,6 +4104,7 @@
     "url": "https://www.civil.ubc.ca/graduate/graduate-handbook/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-06T22:12:43Z",
@@ -3642,6 +4117,7 @@
     "url": "https://www.civil.ubc.ca/graduate/master-of-applied-science/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-05T17:44:54Z",
@@ -3654,6 +4130,7 @@
     "url": "https://www.civil.ubc.ca/graduate/master-of-engineering-leadership/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-11T17:06:10Z",
@@ -3666,6 +4143,7 @@
     "url": "https://www.civil.ubc.ca/graduate/master-of-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-06T22:08:28Z",
@@ -3678,6 +4156,7 @@
     "url": "https://www.civil.ubc.ca/graduate/thesis-completion-graduation/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-11-21T00:42:39Z",
@@ -3870,6 +4349,7 @@
     "url": "https://www.civil.ubc.ca/in-memoriam-dr-frank-navin-ph-d-d-sc-hon-p-eng/",
     "discovered_by": [
       "https://civil.ubc.ca/post-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-22T20:56:47Z",
@@ -4469,6 +4949,7 @@
     "url": "https://www.civil.ubc.ca/news-events/news/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-10T18:58:43Z",
@@ -4481,6 +4962,7 @@
     "url": "https://www.civil.ubc.ca/news-events/newsletters/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-11-10T01:00:27Z",
@@ -4493,6 +4975,7 @@
     "url": "https://www.civil.ubc.ca/news-events/student-alumni-profiles/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-09T20:39:29Z",
@@ -5730,6 +6213,7 @@
     "url": "https://www.civil.ubc.ca/research/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-16T16:53:17Z",
@@ -5742,6 +6226,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-16T17:41:12Z",
@@ -5754,6 +6239,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/environmental-fluid-mechanics/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-05T22:46:54Z",
@@ -5766,6 +6252,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/environmental-systems-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-14T17:07:48Z",
@@ -5778,6 +6265,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/geo-environmental-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-02T20:55:13Z",
@@ -5790,6 +6278,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/geotechnical-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-22T03:43:31Z",
@@ -5802,6 +6291,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/hydrotechnical-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-05T22:45:56Z",
@@ -5814,6 +6304,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/project-construction-management/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-02T21:38:27Z",
@@ -5826,6 +6317,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/structural-earthquake-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-01T15:37:46Z",
@@ -5838,6 +6330,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/structural-materials-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-02T22:12:33Z",
@@ -5850,6 +6343,7 @@
     "url": "https://www.civil.ubc.ca/research/research-areas/transportation-engineering/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-12T16:49:23Z",
@@ -5862,6 +6356,7 @@
     "url": "https://www.civil.ubc.ca/research/research-facilities/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-16T16:53:05Z",
@@ -6378,6 +6873,7 @@
     "url": "https://www.civil.ubc.ca/student-life/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-17T17:03:42Z",
@@ -6390,6 +6886,7 @@
     "url": "https://www.civil.ubc.ca/student-life/student-engineering-teams/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-11-01T19:28:51Z",
@@ -6474,6 +6971,7 @@
     "url": "https://www.civil.ubc.ca/student-life/student-facilities/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-08-17T17:12:17Z",
@@ -6510,6 +7008,7 @@
     "url": "https://www.civil.ubc.ca/student-life/student-safety-abroad/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-17T20:59:33Z",
@@ -6522,6 +7021,7 @@
     "url": "https://www.civil.ubc.ca/student-life/student-societies-chapters/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-06-03T23:33:40Z",
@@ -7134,6 +7634,7 @@
     "url": "https://www.civil.ubc.ca/ubc-civil-engineering-research-documents-permanent-loss-of-canadas-last-arctic-epishelf-lake/",
     "discovered_by": [
       "https://civil.ubc.ca/post-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-17T02:11:25Z",
@@ -7938,6 +8439,7 @@
     "url": "https://www.civil.ubc.ca/undergraduate",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-21T18:04:45Z",
@@ -7950,6 +8452,7 @@
     "url": "https://www.civil.ubc.ca/undergraduate/academic-advising/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-21T16:24:55Z",
@@ -7962,6 +8465,7 @@
     "url": "https://www.civil.ubc.ca/undergraduate/admissions/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-14T18:52:32Z",
@@ -7986,6 +8490,7 @@
     "url": "https://www.civil.ubc.ca/undergraduate/awards-funding/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-19T22:07:11Z",
@@ -7998,6 +8503,7 @@
     "url": "https://www.civil.ubc.ca/undergraduate/forms/",
     "discovered_by": [
       "https://civil.ubc.ca/page-sitemap.xml",
+      "https://civil.ubc.ca/",
       "https://www.civil.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-13T18:22:54Z",
@@ -8005,6 +8511,39 @@
     "reason": null,
     "article_id": "prose:www.civil.ubc.ca:2734",
     "resolved_url": "https://www.civil.ubc.ca/undergraduate/forms/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/undergraduate/program-guide/civl-201/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/alex-sandbox/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://civil.ubc.ca/undergraduate/program-guide/civl-201/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.civil.ubc.ca/undergraduate/program-guide/civl-235/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/alex-sandbox/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://civil.ubc.ca/undergraduate/program-guide/civl-235/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.civil.ubc.ca/undergraduate/program-guide/fourth-year-technical-electives/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/alex-sandbox/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://civil.ubc.ca/undergraduate/program-guide/fourth-year-technical-electives/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.civil.ubc.ca/vancouver-fulfils-promise-to-hire-seismic-manager/",
@@ -8209,6 +8748,17 @@
     "reason": null,
     "article_id": "prose:www.civil.ubc.ca:7444",
     "resolved_url": "https://www.civil.ubc.ca/why-we-need-more-women-engineers-qa-with-sheryl-staub-french/"
+  },
+  {
+    "url": "https://www.civil.ubc.ca/william-caselton/",
+    "discovered_by": [
+      "https://www.civil.ubc.ca/in-memoriam-dr-william-caselton/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://civil.ubc.ca/william-caselton/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.civil.ubc.ca/yahya-nazhat/",

@@ -3,9 +3,10 @@
     "url": "https://languagesciences.ubc.ca/",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "Declared public source root"
     ],
-    "source_modified_at": "2026-11-17T12:49:50-07:00",
+    "source_modified_at": "2026-12-08T11:12:28-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:50b2ee428a81819dca76f77c",
@@ -37,6 +38,7 @@
     "url": "https://languagesciences.ubc.ca/abcs-book",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-02-22T00:33:18+00:00",
@@ -72,6 +74,7 @@
     "url": "https://languagesciences.ubc.ca/about",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-07-16T23:37:55+00:00",
@@ -84,6 +87,7 @@
     "url": "https://languagesciences.ubc.ca/about/co-directors-message",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-13T07:09:21+00:00",
@@ -96,6 +100,7 @@
     "url": "https://languagesciences.ubc.ca/about/departments-schools-and-programs",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-16T23:37:56+00:00",
@@ -108,6 +113,7 @@
     "url": "https://languagesciences.ubc.ca/about/join-language-sciences",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-09T22:35:38+00:00",
@@ -120,6 +126,7 @@
     "url": "https://languagesciences.ubc.ca/about/our-strategic-plan-and-reports",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-20T23:31:02+00:00",
@@ -144,6 +151,7 @@
     "url": "https://languagesciences.ubc.ca/contact-us",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-22T16:48:26+00:00",
@@ -164,9 +172,21 @@
     "resolved_url": "https://languagesciences.ubc.ca/contact-us/feedback-language-sciences"
   },
   {
+    "url": "https://languagesciences.ubc.ca/course",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-17-2020-puppies-versus-pupa-how-does-stress"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:345542a9-6abe-42b6-abea-f190cb70584a",
+    "resolved_url": "https://languagesciences.ubc.ca/courses-opportunities"
+  },
+  {
     "url": "https://languagesciences.ubc.ca/courses-opportunities",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-20T18:06:07+00:00",
@@ -506,7 +526,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-18T13:15:01-07:00",
+    "source_modified_at": "2026-12-08T14:51:48-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -1004,6 +1024,17 @@
     "resolved_url": "https://languagesciences.ubc.ca/film-series"
   },
   {
+    "url": "https://languagesciences.ubc.ca/home-page",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/event-programme-coda-film-screening-and-expert-panel"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/home-page",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://languagesciences.ubc.ca/http%3A//artisynth.magic.ubc.ca/artisynth",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
@@ -1039,7 +1070,8 @@
   {
     "url": "https://languagesciences.ubc.ca/join-us",
     "discovered_by": [
-      "https://languagesciences.ubc.ca/sitemap.xml"
+      "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/"
     ],
     "source_modified_at": "2022-11-10T16:05:45-08:00",
     "status": "no_prose",
@@ -1057,6 +1089,39 @@
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:80f63cb46dc0520117d7a2da",
     "resolved_url": "https://languagesciences.ubc.ca/language-sciences-graduate-teaching-assistantship"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-emoji-based-apps-aid-mental-health-access",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/courses-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-emoji-based-apps-aid-mental-health-access",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-letters-santa",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/courses-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-letters-santa",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/languagesciences.ubc.ca/news-events/announcement-story-student-news/may-21-2021-there-still-so-much-we-dont-know-about",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/courses-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/languagesciences.ubc.ca/news-events/announcement-story-student-news/may-21-2021-there-still-so-much-we-dont-know-about",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://languagesciences.ubc.ca/lsi-people/administration",
@@ -1086,9 +1151,10 @@
     "url": "https://languagesciences.ubc.ca/lsi-people/all-members",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2017-08-08T22:47:05+00:00",
+    "source_modified_at": "2026-12-08T22:08:52+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:98278300-6415-4352-9c8b-311b897cf586",
@@ -1119,9 +1185,32 @@
     "resolved_url": "https://languagesciences.ubc.ca/lsi-people/student-members"
   },
   {
+    "url": "https://languagesciences.ubc.ca/media/document/2026-2027-langsci-funding-request-formv2docx",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/member-funding-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://languagesciences.ubc.ca/media/document/2026-2027-langsci-funding-request-formv2docx",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/media/document/2026-2027-langsci-funding-request-formv2pdf",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/member-funding-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://languagesciences.ubc.ca/media/document/2026-2027-langsci-funding-request-formv2pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://languagesciences.ubc.ca/member-spotlights",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-04-09T18:09:32+00:00",
@@ -1131,9 +1220,186 @@
     "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
   },
   {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=0",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=1",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=10",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=11",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=12",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=13",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=14",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=15",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=2",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=3",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=4",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=5",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=6",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=7",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=8",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/member-spotlights?page=9",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/member-spotlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6f5ad223-d977-419c-b62c-7ae38cafd9f6",
+    "resolved_url": "https://languagesciences.ubc.ca/member-spotlights"
+  },
+  {
     "url": "https://languagesciences.ubc.ca/news",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-16T23:37:53+00:00",
@@ -2131,6 +2397,39 @@
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:9022f628973bcbb5433deda0",
     "resolved_url": "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-letters-santa"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-pupa-versus-puppies-how-language-can-be-used",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-17-2020-puppies-versus-pupa-how-does-stress"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-pupa-versus-puppies-how-language-can-be-used",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-puppies-versus-pupa-how-does-stress",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-19-2020-pupa-versus-puppies-how-language-can-be-used"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-18-2020-puppies-versus-pupa-how-does-stress",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-19-2020-emoji-based-apps-aid-mental-health-access",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-19-2020-pupa-versus-puppies-how-language-can-be-used"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-19-2020-emoji-based-apps-aid-mental-health-access",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/may-19-2020-pupa-versus-puppies-how-language-can-be-used",
@@ -7559,7 +7858,8 @@
   {
     "url": "https://languagesciences.ubc.ca/news-events/submit-event-or-announcement",
     "discovered_by": [
-      "https://languagesciences.ubc.ca/sitemap.xml"
+      "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/"
     ],
     "source_modified_at": "2023-11-24T12:03:03-08:00",
     "status": "no_prose",
@@ -7587,6 +7887,17 @@
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:1b7c10182e232a1f5f85b4a8",
     "resolved_url": "https://languagesciences.ubc.ca/news/april-04-2024/congratulations-dr-stefan-dollinger-garnering-ubcs-killam-faculty-research-prize"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news/april-04-2024/language-sciences-hiring-teaching-assistant-living-language-science-and-society",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/language-sciences-graduate-teaching-assistantship"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/news/april-04-2024/language-sciences-hiring-teaching-assistant-living-language-science-and-society; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/news/april-04-2024/language-sciences-hiring-teaching-assistant-living-language-science-and-society",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://languagesciences.ubc.ca/news/april-04-2024/language-sciences-welcome-new-research-engagement-and-operations-manager",
@@ -7807,6 +8118,17 @@
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:c61aab3b5a7cb51f7e81f27b",
     "resolved_url": "https://languagesciences.ubc.ca/news/february-02-2025/mar-31-apply-graduate-student-seat-language-sciences-institute-steering"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news/graduate-student-and-postdoctoral-fellow-research-day/bilingualism-panel",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/schedule"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/news/graduate-student-and-postdoctoral-fellow-research-day/bilingualism-panel",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://languagesciences.ubc.ca/news/january-01-2024/call-abstracts-grad-student-postdoc-research-day-24",
@@ -8038,6 +8360,17 @@
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:2cd0c8b8b55b045373c429f6",
     "resolved_url": "https://languagesciences.ubc.ca/news/june-06-2025/best-poster-laurie-he-child-language-brokering-clinical-contexts"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news/june-06-2025/best-poster-laurie-he-remote-recording-methods-phonetic-fieldwork",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news/june-06-2025/best-poster-laurie-he-child-language-brokering-clinical-contexts"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:1dbefb4160e872f1c8b99bf6",
+    "resolved_url": "https://languagesciences.ubc.ca/news/june-06-2025/best-talk-danica-reid-remote-recording-methods-phonetic-fieldwork"
   },
   {
     "url": "https://languagesciences.ubc.ca/news/june-06-2025/best-talk-danica-reid-remote-recording-methods-phonetic-fieldwork",
@@ -8274,7 +8607,8 @@
   {
     "url": "https://languagesciences.ubc.ca/news/november-11-2025/sustaining-heritage-languages-and-multilingualism-conversation-about",
     "discovered_by": [
-      "https://languagesciences.ubc.ca/sitemap.xml"
+      "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/"
     ],
     "source_modified_at": "2026-10-21T11:12:52-07:00",
     "status": "collected",
@@ -8350,7 +8684,8 @@
   {
     "url": "https://languagesciences.ubc.ca/news/october-10-2025/qa-dr-elena-nicoladis-her-study-do-gestures-and-props-help-communication-older",
     "discovered_by": [
-      "https://languagesciences.ubc.ca/sitemap.xml"
+      "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/"
     ],
     "source_modified_at": "2026-10-21T11:13:08-07:00",
     "status": "collected",
@@ -8436,6 +8771,325 @@
     "resolved_url": "https://languagesciences.ubc.ca/news/september-09-2025/interim-co-director-dr-joanna-cannon-language-sciences-short-qa"
   },
   {
+    "url": "https://languagesciences.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=10",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=11",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=12",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=13",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=14",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=15",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=16",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=17",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=18",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=19",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=20",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=21",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=22",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=23",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=24",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=25",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=26",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=27",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=28",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=5",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=6",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=7",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=8",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/news?page=9",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:effeebb9-a9e1-41b5-8e61-5270c48cb64c",
+    "resolved_url": "https://languagesciences.ubc.ca/news"
+  },
+  {
     "url": "https://languagesciences.ubc.ca/newsletter-confirmation-page",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
@@ -8460,6 +9114,170 @@
     "resolved_url": "https://languagesciences.ubc.ca/newsletter-subscription-error"
   },
   {
+    "url": "https://languagesciences.ubc.ca/node",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node/1750"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://languagesciences.ubc.ca/node",
+    "article_id": null
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/1",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/sponsors"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/node/1",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/105",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/voices-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/barbara-may-bernhardt"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/111",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/111; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/111",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/123",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/laurel-brinton"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/131",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/student-member/jennifer-campbell"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/143",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/voices-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/valter-ciocca"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/151",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/voices-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/151; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/151",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/153",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/affiliate/alexandra-darcy"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/1536",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jan-31-2023-seeking-teaching-assistant-living-language-course-september"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/elena-nicoladis"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/161",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/161; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/161",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/163",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-20-2018-language-sciences-members-featured-ubc-arts-faces-research"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/163; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/163",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/1667",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news/language-science-talks"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/news-events/events/aug-25-2022-langsci-talks-dr-david-gramling"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/1688",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news/language-science-talks"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/news-events/events/oct-12-2022-language-science-talks-dr-elena-nicoladis-when-cows-and-pencils-are"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/17",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/feb-16-2016-new-affiliates-update"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:1367d2fc-be01-4589-8bca-6786fc2788dc",
+    "resolved_url": "https://languagesciences.ubc.ca/lsi-people/faculty-members"
+  },
+  {
     "url": "https://languagesciences.ubc.ca/node/1750",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
@@ -8475,7 +9293,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-17T12:49:50-07:00",
+    "source_modified_at": "2026-12-08T11:12:28-07:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:languagesciences.ubc.ca:50b2ee428a81819dca76f77c",
@@ -8504,6 +9322,413 @@
     "resolved_url": "https://languagesciences.ubc.ca/node/1782"
   },
   {
+    "url": "https://languagesciences.ubc.ca/node/187",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/affiliate/ashley-farris-trimble"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/19",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/aug-31-2017-new-site-launch"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:ed3e9771-3a6a-4e0f-bad0-b5dd48cb5326",
+    "resolved_url": "https://languagesciences.ubc.ca/research/projects"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/201",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/affiliate/henny-yeung"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/209",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/209; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/209",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/211",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/211; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/211",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/243",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/lee-gunderson"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/253",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-20-2018-language-sciences-members-featured-ubc-arts-faces-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/kiley-hamlin"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/263",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/leadership-steering-committee/anthony-herdman"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/277",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/carla-hudson-kam"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/283",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/oct-22-2018-storybooks-canada-launch-friday-nov-2nd-300pm"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/janet-jamieson"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/291",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/affiliate/padmapriya-kandhadai"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/303",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-7-2018-cantonese-worlds-2-workshop-june-21st-22nd-di-er-jie-tang-ren"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/zoe-lam"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/305",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/memory/carl-leggo"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/319",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/319; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/319",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/323",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/bryan-gick"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/325",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/leadership-faculty/janet-werker"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/327",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/leadership-steering-committee/heidi-tworek"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/331",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/mark-turin"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/35",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/feb-16-2016-new-affiliates-update"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:67c34a9f-14f3-49fa-8d37-1493ab0650eb",
+    "resolved_url": "https://languagesciences.ubc.ca/lsi-people/student-members"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/353",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/voices-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/353; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/353",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/357",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-20-2018-language-sciences-members-featured-ubc-arts-faces-research"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/357; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/357",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/365",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/voices-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/365; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/365",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/373",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/voices-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/stacey-skoretz"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/383",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/383; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/383",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/387",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/voices-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/murray-schellenberg"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/39",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/bonny-norton"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/395",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/leadership-steering-committee/daisy-rosenblum"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/405",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-8-2018-congratulations-recent-tri-council-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/faculty/darko-odic"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/411",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-7-2018-cantonese-worlds-2-workshop-june-21st-22nd-di-er-jie-tang-ren"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/411; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/411",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/419",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/419; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/419",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/43",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jun-7-2018-cantonese-worlds-2-workshop-june-21st-22nd-di-er-jie-tang-ren"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/student-member/liam-doherty"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/5",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/jan-11-2016-mondays-new-language-sciences-affiliates"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:c35e1971-99d2-4959-ac1a-f1719c96f434",
+    "resolved_url": "https://languagesciences.ubc.ca/about"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/55",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/aug-31-2017-new-site-launch"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/565",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/affiliate/drew-weatherhead"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/567",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/567; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/567",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/579",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement/oct-22-2018-storybooks-canada-launch-friday-nov-2nd-300pm"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:a2c86fad0fff0c50de00b312",
+    "resolved_url": "https://languagesciences.ubc.ca/projects/storybooks-canada"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/639",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/node/639",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://languagesciences.ubc.ca/node/657",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
@@ -8515,6 +9740,17 @@
     "resolved_url": "https://languagesciences.ubc.ca/node/657"
   },
   {
+    "url": "https://languagesciences.ubc.ca/node/695",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/695; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/695",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://languagesciences.ubc.ca/node/709",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
@@ -8524,6 +9760,296 @@
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:771d1067fdca384dc782dbd3",
     "resolved_url": "https://languagesciences.ubc.ca/node/709"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/715",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/member-funding-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/research/member-funding-opportunities/graduate-student-travel-funding-request-form"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/75",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/sponsors"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/marietta-hurst"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/779",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/news-events/announcement-story-student-news/aug-18-2021-langsci-after-grad-phd-platform-transform"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/node/779; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/node/779",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/79",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/envisioning-language-science-literacy/organizers-and-attendees-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/leadership-steering-committee/muhammad-abdul-mageed"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/802",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/voices-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://languagesciences.ubc.ca/people/student-member/ilse-labuschagne"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node/827",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/about/join-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://languagesciences.ubc.ca/node/827",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=0",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://languagesciences.ubc.ca/node?page=0",
+    "article_id": null
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=1",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=10",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node?page=6"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=11",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node?page=7"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=12",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://languagesciences.ubc.ca/node?page=12",
+    "article_id": null
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=13",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://languagesciences.ubc.ca/node?page=13",
+    "article_id": null
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=14",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://languagesciences.ubc.ca/node?page=14",
+    "article_id": null
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=15",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://languagesciences.ubc.ca/node?page=15",
+    "article_id": null
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=16",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=17",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=18",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=19",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=2",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=20",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=3",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=4",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=5",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=6",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://languagesciences.ubc.ca/node?page=6",
+    "article_id": null
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=7",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://languagesciences.ubc.ca/node?page=7",
+    "article_id": null
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=8",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/node?page=9",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:8d45ec9d20286bc71e5de84f",
+    "resolved_url": "https://languagesciences.ubc.ca/node"
   },
   {
     "url": "https://languagesciences.ubc.ca/opportunities/host-lab-visit",
@@ -8587,7 +10113,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:48:09-07:00",
+    "source_modified_at": "2026-12-08T16:17:28-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8597,7 +10123,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:49:27-07:00",
+    "source_modified_at": "2026-12-08T16:17:34-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8607,7 +10133,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-08T16:06:21-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8617,7 +10143,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:37:45-07:00",
+    "source_modified_at": "2026-12-10T12:35:25-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8637,7 +10163,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:36-07:00",
+    "source_modified_at": "2026-12-08T16:11:41-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8647,7 +10173,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T14:34:31-07:00",
+    "source_modified_at": "2026-12-08T16:07:06-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8657,7 +10183,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:14:58-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8667,7 +10193,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:47:59-07:00",
+    "source_modified_at": "2026-12-08T16:16:52-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8677,7 +10203,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:06:42-07:00",
+    "source_modified_at": "2026-12-08T16:20:59-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8687,7 +10213,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:07:36-07:00",
+    "source_modified_at": "2026-12-08T16:21:18-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8697,7 +10223,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-10T12:30:18-07:00",
+    "source_modified_at": "2026-12-08T16:20:30-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8707,7 +10233,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-06-10T12:05:47-07:00",
+    "source_modified_at": "2026-12-08T16:12:03-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8717,7 +10243,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-08-12T12:07:08-07:00",
+    "source_modified_at": "2026-12-08T16:04:34-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8727,7 +10253,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T14:33:57-07:00",
+    "source_modified_at": "2026-12-08T16:06:47-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8737,7 +10263,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-22T10:35:39-07:00",
+    "source_modified_at": "2026-12-08T16:21:27-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8747,7 +10273,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:38:18-07:00",
+    "source_modified_at": "2026-12-08T16:16:12-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8757,7 +10283,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:51:57-07:00",
+    "source_modified_at": "2026-12-08T16:18:09-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8767,7 +10293,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:04:40-07:00",
+    "source_modified_at": "2026-12-08T16:19:57-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8777,7 +10303,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-02T13:09:33-07:00",
+    "source_modified_at": "2026-12-08T16:17:45-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8787,7 +10313,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:12:21-07:00",
+    "source_modified_at": "2026-12-08T16:13:20-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8797,7 +10323,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:13:06-07:00",
+    "source_modified_at": "2026-12-09T14:09:17-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8807,7 +10333,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T14:09:47-07:00",
+    "source_modified_at": "2026-12-08T16:04:06-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8817,7 +10343,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-12-09T16:42:39-08:00",
+    "source_modified_at": "2026-12-08T16:16:28-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8827,7 +10353,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:05:58-07:00",
+    "source_modified_at": "2026-12-08T16:20:39-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8837,7 +10363,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:04:18-07:00",
+    "source_modified_at": "2026-12-09T14:25:10-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8847,7 +10373,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T15:13:59-07:00",
+    "source_modified_at": "2026-12-08T16:14:48-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8857,7 +10383,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T14:42:16-07:00",
+    "source_modified_at": "2026-12-09T14:04:25-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8867,7 +10393,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:36-07:00",
+    "source_modified_at": "2026-12-08T16:15:39-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8877,7 +10403,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-10T12:25:38-07:00",
+    "source_modified_at": "2026-12-09T14:09:34-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8887,7 +10413,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:08:50-07:00",
+    "source_modified_at": "2026-12-09T14:35:22-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8897,7 +10423,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:04:29-07:00",
+    "source_modified_at": "2026-12-08T16:18:40-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8907,7 +10433,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-22T10:25:21-07:00",
+    "source_modified_at": "2026-12-08T16:04:11-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8917,7 +10443,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:08:40-07:00",
+    "source_modified_at": "2026-12-08T16:21:55-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8927,7 +10453,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-05-08T16:06:14-07:00",
+    "source_modified_at": "2026-12-08T16:20:48-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8937,7 +10463,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-01-12T07:27:08-08:00",
+    "source_modified_at": "2026-12-08T16:23:29-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8958,7 +10484,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:53-07:00",
+    "source_modified_at": "2026-12-09T14:14:25-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8979,7 +10505,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:13:30-07:00",
+    "source_modified_at": "2026-12-08T16:24:11-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8989,7 +10515,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:07:41-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -8999,7 +10525,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:09-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9009,7 +10535,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:25:24-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9019,7 +10545,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:17:44-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9029,7 +10555,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-07-31T12:16:37-07:00",
+    "source_modified_at": "2026-12-08T16:33:06-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9039,7 +10565,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:12:13-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9049,7 +10575,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:53:00-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9059,7 +10585,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:45:44-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9069,7 +10595,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:53-07:00",
+    "source_modified_at": "2026-12-09T14:18:03-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9079,7 +10605,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-09T14:09:42-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9089,7 +10615,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:18:40-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9099,7 +10625,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:18:27-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9109,7 +10635,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:11:24-07:00",
+    "source_modified_at": "2026-12-08T16:24:16-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9119,7 +10645,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:14:01-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9129,7 +10655,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:51:19-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9139,7 +10665,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:07:07-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9149,7 +10675,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:09:56-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9159,7 +10685,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:18:18-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9169,7 +10695,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-09T14:05:16-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9179,7 +10705,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-06-01T14:44:50-07:00",
+    "source_modified_at": "2026-12-08T16:52:18-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9189,7 +10715,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:34:49-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9199,7 +10725,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:20:43-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9209,7 +10735,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-02-15T17:02:50-08:00",
+    "source_modified_at": "2026-12-08T16:32:58-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9219,7 +10745,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:17:58-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9229,7 +10755,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:24:51-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9239,7 +10765,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-07-31T12:05:43-07:00",
+    "source_modified_at": "2026-12-08T16:33:02-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9249,7 +10775,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:20:49-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9259,7 +10785,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:18:52-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9269,7 +10795,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-09-20T10:12:27-07:00",
+    "source_modified_at": "2026-12-08T16:32:46-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9279,7 +10805,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-09T14:06:39-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9289,7 +10815,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:13-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9299,7 +10825,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:15:10-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9309,7 +10835,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-22T10:39:53-07:00",
+    "source_modified_at": "2026-12-09T14:07:24-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9319,7 +10845,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:10:33-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9329,7 +10855,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-08T16:53:03-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9339,7 +10865,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-09-09T09:47:54-07:00",
+    "source_modified_at": "2026-12-08T16:33:09-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9349,7 +10875,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:46:16-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9359,7 +10885,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:53:18-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9369,7 +10895,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-05T16:24:44-07:00",
+    "source_modified_at": "2026-12-09T14:10:28-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9379,7 +10905,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:24:33-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9389,7 +10915,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:22-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9399,7 +10925,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-11-10T11:58:47-08:00",
+    "source_modified_at": "2026-12-08T16:33:13-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9409,7 +10935,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:05:09-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9419,7 +10945,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-12-05T13:26:23-08:00",
+    "source_modified_at": "2026-12-08T16:32:54-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9429,7 +10955,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:10:08-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9439,7 +10965,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:18:11-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9449,7 +10975,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-09T14:06:49-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9459,7 +10985,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:45:10-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9469,7 +10995,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-09T14:06:56-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9479,7 +11005,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-08-09T16:12:31-07:00",
+    "source_modified_at": "2026-12-09T14:12:52-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9489,7 +11015,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-03-13T09:57:41-07:00",
+    "source_modified_at": "2026-12-08T16:45:54-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9499,7 +11025,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:46:21-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9509,7 +11035,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-09T14:05:53-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9519,7 +11045,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-06-05T16:27:19-07:00",
+    "source_modified_at": "2026-12-09T14:32:49-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9529,7 +11055,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:15:20-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9539,7 +11065,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-09T14:11:51-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9549,7 +11075,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:03-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9559,7 +11085,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:25:47-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9569,7 +11095,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:45:50-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9579,7 +11105,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-20T14:35:57-07:00",
+    "source_modified_at": "2026-12-09T14:25:31-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9589,7 +11115,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:33:50-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9599,7 +11125,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-21T17:55:45-07:00",
+    "source_modified_at": "2026-12-09T14:34:10-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9609,7 +11135,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-09T14:05:35-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9619,7 +11145,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-02-13T14:50:34-08:00",
+    "source_modified_at": "2026-12-08T16:45:30-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9629,7 +11155,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:17:24-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9639,7 +11165,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:23:43-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9649,7 +11175,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-09T14:08:48-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9659,7 +11185,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-09T14:14:17-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9669,7 +11195,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:00:35-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9679,7 +11205,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:23:58-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9689,7 +11215,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:17:17-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9699,7 +11225,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:45:34-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9709,7 +11235,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:33:20-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9719,7 +11245,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:54-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9729,7 +11255,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:45:47-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9739,7 +11265,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-09T14:12:29-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9749,7 +11275,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:36-07:00",
+    "source_modified_at": "2026-12-09T11:45:06-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9759,7 +11285,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:24:26-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9769,7 +11295,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-09T11:44:52-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9779,7 +11305,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:46:05-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9789,7 +11315,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:46:09-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9799,7 +11325,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-29T14:38:08-07:00",
+    "source_modified_at": "2026-12-08T16:32:50-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9819,7 +11345,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-09-20T09:37:17-07:00",
+    "source_modified_at": "2026-12-08T16:32:43-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9829,7 +11355,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-22T10:08:32-07:00",
+    "source_modified_at": "2026-12-09T14:34:42-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9839,7 +11365,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:46-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9849,7 +11375,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:24:14-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9859,7 +11385,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-09T14:13:00-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9869,7 +11395,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-09T14:10:47-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9890,7 +11416,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:13:01-07:00",
+    "source_modified_at": "2026-12-08T16:24:24-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9900,7 +11426,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:14:10-07:00",
+    "source_modified_at": "2026-12-08T16:23:50-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9910,7 +11436,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:11:49-07:00",
+    "source_modified_at": "2026-12-09T14:17:50-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9920,7 +11446,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:09:56-07:00",
+    "source_modified_at": "2026-12-09T11:47:23-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9930,7 +11456,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:10:31-07:00",
+    "source_modified_at": "2026-12-08T16:25:49-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9940,7 +11466,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:12:23-07:00",
+    "source_modified_at": "2026-12-08T16:25:38-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9950,7 +11476,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-10-01T18:44:43-07:00",
+    "source_modified_at": "2026-12-08T16:23:23-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9960,7 +11486,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-04-17T10:29:11-07:00",
+    "source_modified_at": "2026-12-09T14:25:39-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9970,7 +11496,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-28T14:45:58-07:00",
+    "source_modified_at": "2026-12-08T16:33:53-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9980,7 +11506,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:17:36-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -9990,7 +11516,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2021-06-07T14:16:29-07:00",
+    "source_modified_at": "2026-12-09T14:10:03-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10000,7 +11526,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:35-07:00",
+    "source_modified_at": "2026-12-08T16:29:27-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10010,7 +11536,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:29:53-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10020,7 +11546,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:29:10-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10030,7 +11556,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:29:22-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10040,7 +11566,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:26:34-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10050,7 +11576,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-10T13:16:29-07:00",
+    "source_modified_at": "2026-12-08T16:26:20-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10060,7 +11586,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-30T14:07:45-07:00",
+    "source_modified_at": "2026-12-08T16:26:11-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10070,7 +11596,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-21T15:53:01-07:00",
+    "source_modified_at": "2026-12-08T16:24:42-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10080,17 +11606,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-06-01T11:51:45-07:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null
-  },
-  {
-    "url": "https://languagesciences.ubc.ca/people/staff/alexandra-ayala",
-    "discovered_by": [
-      "https://languagesciences.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-22T11:09:53-07:00",
+    "source_modified_at": "2026-12-08T16:25:08-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10100,7 +11616,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-06-01T11:52:23-07:00",
+    "source_modified_at": "2026-12-08T16:25:01-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10110,7 +11626,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-15T15:53:53-07:00",
+    "source_modified_at": "2026-12-10T11:14:44-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10120,7 +11636,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:45:19-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10130,7 +11646,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:55-07:00",
+    "source_modified_at": "2026-12-09T14:17:08-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10140,7 +11656,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-11-30T11:06:30-08:00",
+    "source_modified_at": "2026-12-08T16:31:31-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10150,7 +11666,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:31-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10160,7 +11676,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-07-31T12:03:05-07:00",
+    "source_modified_at": "2026-12-08T16:30:53-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10170,7 +11686,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-07-31T12:01:52-07:00",
+    "source_modified_at": "2026-12-08T16:30:58-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10180,7 +11696,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:48:37-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10190,7 +11706,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-09-26T10:57:27-07:00",
+    "source_modified_at": "2026-12-09T14:34:01-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10200,7 +11716,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:16:36-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10210,7 +11726,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-09-29T14:44:05-07:00",
+    "source_modified_at": "2026-12-08T16:31:48-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10220,7 +11736,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:00:00-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10230,7 +11746,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-26T10:13:33-07:00",
+    "source_modified_at": "2026-12-09T14:07:36-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10240,7 +11756,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-11-15T11:18:45-08:00",
+    "source_modified_at": "2026-12-08T16:31:40-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10250,7 +11766,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:50-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10260,7 +11776,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:23:36-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10270,7 +11786,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-12-05T13:35:44-08:00",
+    "source_modified_at": "2026-12-08T16:31:27-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10280,7 +11796,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-05-28T18:08:33-07:00",
+    "source_modified_at": "2026-12-09T14:34:58-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10290,7 +11806,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-09-22T12:38:27-07:00",
+    "source_modified_at": "2026-12-09T14:12:21-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10300,7 +11816,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-09-20T10:32:34-07:00",
+    "source_modified_at": "2026-12-09T14:16:24-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10310,7 +11826,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-05-29T12:14:45-07:00",
+    "source_modified_at": "2026-12-09T14:22:57-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10320,7 +11836,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:46:01-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10330,7 +11846,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-07-31T12:13:44-07:00",
+    "source_modified_at": "2026-12-08T16:30:50-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10340,7 +11856,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-16T16:33:35-08:00",
+    "source_modified_at": "2026-12-09T14:23:24-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10350,7 +11866,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:12:45-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10360,7 +11876,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:51:32-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10370,7 +11886,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-11-20T17:01:34-08:00",
+    "source_modified_at": "2026-12-08T16:31:36-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10380,7 +11896,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-03-17T10:15:27-07:00",
+    "source_modified_at": "2026-12-09T14:01:10-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10390,7 +11906,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:35-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10400,7 +11916,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-07-16T16:37:53-07:00",
+    "source_modified_at": "2026-12-08T16:53:11-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10410,7 +11926,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-02-22T13:21:17-08:00",
+    "source_modified_at": "2026-12-08T16:52:39-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10420,7 +11936,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:33:08-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10430,7 +11946,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:05:23-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10440,7 +11956,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:23:06-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10450,7 +11966,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:00:43-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10460,7 +11976,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-10T13:11:26-07:00",
+    "source_modified_at": "2026-12-08T16:26:45-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10470,7 +11986,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-07-31T12:24:15-07:00",
+    "source_modified_at": "2026-12-08T16:30:41-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10480,7 +11996,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-10T11:22:17-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10490,7 +12006,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:32:42-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10500,7 +12016,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:33:00-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10510,7 +12026,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:14:31-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10520,7 +12036,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:25:17-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10530,7 +12046,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-28T15:33:59-07:00",
+    "source_modified_at": "2026-12-09T14:14:39-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10540,7 +12056,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-08T16:52:27-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10550,7 +12066,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:32:34-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10560,7 +12076,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-09-29T14:48:52-07:00",
+    "source_modified_at": "2026-12-08T16:31:44-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10570,7 +12086,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:24:42-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10580,7 +12096,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-09-26T10:01:49-07:00",
+    "source_modified_at": "2026-12-09T14:13:10-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10590,7 +12106,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:23:51-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10600,7 +12116,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2023-06-01T16:03:57-07:00",
+    "source_modified_at": "2026-12-08T16:52:42-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10610,7 +12126,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:48:48-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10620,7 +12136,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:12:00-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10640,7 +12156,7 @@
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2022-11-10T11:25:44-08:00",
+    "source_modified_at": "2026-12-09T14:24:59-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -10816,6 +12332,7 @@
     "url": "https://languagesciences.ubc.ca/reimagining-public-discourse-repd",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-29T21:52:52+00:00",
@@ -10828,6 +12345,7 @@
     "url": "https://languagesciences.ubc.ca/research",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-20T19:30:18+00:00",
@@ -10835,6 +12353,17 @@
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
     "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research-day",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/about/co-directors-message"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/research-day; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/research-day",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://languagesciences.ubc.ca/research-groups",
@@ -10849,9 +12378,21 @@
     "resolved_url": "https://languagesciences.ubc.ca/research-groups"
   },
   {
+    "url": "https://languagesciences.ubc.ca/research/find-collaborator",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/about/join-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/research/find-collaborator; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/research/find-collaborator",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://languagesciences.ubc.ca/research/member-funding-opportunities",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-15T19:27:19+00:00",
@@ -10872,9 +12413,21 @@
     "resolved_url": "https://languagesciences.ubc.ca/research/member-funding-opportunities/graduate-student-travel-funding-request-form"
   },
   {
+    "url": "https://languagesciences.ubc.ca/research/member-funding-opportunities/language-sciences-funding-request-form",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/about/join-language-sciences"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://languagesciences.ubc.ca/research/member-funding-opportunities/language-sciences-funding-request-form; browser escalation failed with Rendered HTTP 403: https://languagesciences.ubc.ca/research/member-funding-opportunities/language-sciences-funding-request-form",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://languagesciences.ubc.ca/research/participate-study",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-02T21:18:16+00:00",
@@ -10887,11 +12440,34 @@
     "url": "https://languagesciences.ubc.ca/research/projects",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-16T23:37:53+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:languagesciences.ubc.ca:ed3e9771-3a6a-4e0f-bad0-b5dd48cb5326",
+    "resolved_url": "https://languagesciences.ubc.ca/research/projects"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research/projects?page=0",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:ed3e9771-3a6a-4e0f-bad0-b5dd48cb5326",
+    "resolved_url": "https://languagesciences.ubc.ca/research/projects"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research/projects?page=1",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research/projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:languagesciences.ubc.ca:ed3e9771-3a6a-4e0f-bad0-b5dd48cb5326",
     "resolved_url": "https://languagesciences.ubc.ca/research/projects"
   },
@@ -10906,6 +12482,545 @@
     "reason": null,
     "article_id": "prose:languagesciences.ubc.ca:e51ab11d-70d9-4079-bae2-453a36c98d93",
     "resolved_url": "https://languagesciences.ubc.ca/research/voices-language-sciences"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=0",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=1",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=10",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=11",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=12",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=13",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=14",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=15",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=16",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=17",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=18",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=19",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=2",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=20",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=21",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=22",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=23",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=24",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=25",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=26",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=27",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=28",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=29",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=3",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=30",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=31",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=32",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=33",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=34",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=35",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=36",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=37",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=38",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=39",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=4",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=40",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=41",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=42",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=43",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=44",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=45",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=46",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=47",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=48",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=5",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=6",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=7",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=8",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
+  },
+  {
+    "url": "https://languagesciences.ubc.ca/research?page=9",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:6efbf57e-cb62-445e-bb27-cb4e1e6d89cd",
+    "resolved_url": "https://languagesciences.ubc.ca/research"
   },
   {
     "url": "https://languagesciences.ubc.ca/schedule",
@@ -10935,6 +13050,7 @@
     "url": "https://languagesciences.ubc.ca/subscribe-our-newsletter",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-16T23:37:53+00:00",
@@ -10947,6 +13063,7 @@
     "url": "https://languagesciences.ubc.ca/supporting-community-engaged-language-survivance-scels",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
+      "https://languagesciences.ubc.ca/",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-09-12T21:20:55+00:00",
@@ -10956,15 +13073,26 @@
     "resolved_url": "https://languagesciences.ubc.ca/supporting-community-engaged-language-survivance-scels"
   },
   {
+    "url": "https://languagesciences.ubc.ca/synergy-progam",
+    "discovered_by": [
+      "https://languagesciences.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:languagesciences.ubc.ca:40ae9bcc91ba5e06be53e41e",
+    "resolved_url": "https://languagesciences.ubc.ca/synergy-program"
+  },
+  {
     "url": "https://languagesciences.ubc.ca/synergy-program",
     "discovered_by": [
       "https://languagesciences.ubc.ca/sitemap.xml",
       "https://languagesciences.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-09T22:25:37+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:languagesciences.ubc.ca:bdc5de0f-6019-4b86-8571-267f5dfab295",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:languagesciences.ubc.ca:40ae9bcc91ba5e06be53e41e",
     "resolved_url": "https://languagesciences.ubc.ca/synergy-program"
   },
   {

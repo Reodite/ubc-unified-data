@@ -1,0 +1,1 @@
+Pan SW, Ruan Y, Spittal PM, Pearce ME, Qian HZ, Li D, Zhang Z, Shao Y\. **HIV vulnerabilities and coercive sex at same\-sex sexual debut among men who have sex with men in Beijing, China**\. *AIDS Care*\. 2013 Oct 8\. Epub ahead of print\. PMID: 24099311\.

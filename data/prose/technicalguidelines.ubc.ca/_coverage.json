@@ -2,21 +2,24 @@
   "source": "technicalguidelines.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 125,
   "articles": 23,
   "dispositions": {
     "collected": 23,
-    "excluded": 101,
-    "unavailable": 1,
+    "excluded": 78,
+    "unavailable": 24,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "No sitemap at advertised endpoint: https://technicalguidelines.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://technicalguidelines.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://technicalguidelines.ubc.ca/wp-sitemap.xml",
     "Inventory: https://technicalguidelines.ubc.ca/sitemap.xml",
+    "Inventory: https://technicalguidelines.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://technicalguidelines.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://technicalguidelines.ubc.ca/jsonapi"
   ],

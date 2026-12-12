@@ -337,6 +337,7 @@
     "url": "https://help.library.ubc.ca/",
     "discovered_by": [
       "https://help.library.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://www.library.ubc.ca/help/",
       "Declared public source root"
     ],
     "source_modified_at": null,
@@ -361,6 +362,7 @@
     "url": "https://help.library.ubc.ca/evaluating-and-citing-sources/evaluating-information-sources/",
     "discovered_by": [
       "https://help.library.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://www.library.ubc.ca/help/",
       "https://help.library.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2010-08-10T23:33:01Z",
@@ -368,6 +370,28 @@
     "reason": null,
     "article_id": "prose:help.library.ubc.ca:98",
     "resolved_url": "https://help.library.ubc.ca/evaluating-and-citing-sources/evaluating-information-sources/"
+  },
+  {
+    "url": "https://help.library.ubc.ca/evaluating-and-citing-sources/how-to-cite/",
+    "discovered_by": [
+      "https://www.library.ubc.ca/help/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:help.library.ubc.ca:7766d585f0df98910b679fa6",
+    "resolved_url": "https://guides.library.ubc.ca/howtocite"
+  },
+  {
+    "url": "https://help.library.ubc.ca/evaluating-and-citing-sources/scholarly-versus-popular-sources/",
+    "discovered_by": [
+      "https://help.library.ubc.ca/evaluating-and-citing-sources/evaluating-information-sources/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:help.library.ubc.ca:73c47464d247400a43655776",
+    "resolved_url": "https://www.library.ubc.ca/help/"
   },
   {
     "url": "https://help.library.ubc.ca/finding-resources/",
@@ -385,6 +409,7 @@
     "url": "https://help.library.ubc.ca/finding-resources/government-publications/",
     "discovered_by": [
       "https://help.library.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://www.library.ubc.ca/help/",
       "https://help.library.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-11-03T01:13:11Z",
@@ -418,9 +443,21 @@
     "resolved_url": "https://help.library.ubc.ca/finding-resources/government-publications/cansim-guide/"
   },
   {
+    "url": "https://help.library.ubc.ca/finding-resources/journal-articles/",
+    "discovered_by": [
+      "https://www.library.ubc.ca/help/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:help.library.ubc.ca:252d6acb6015b4930a4c98e0",
+    "resolved_url": "https://guides.library.ubc.ca/JournalArticles"
+  },
+  {
     "url": "https://help.library.ubc.ca/finding-resources/sound-recordings/",
     "discovered_by": [
       "https://help.library.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://www.library.ubc.ca/help/",
       "https://help.library.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-11-03T01:11:54Z",
@@ -466,6 +503,17 @@
     "resolved_url": "https://help.library.ubc.ca/planning-your-research/basic-library-tutorials/"
   },
   {
+    "url": "https://help.library.ubc.ca/planning-your-research/getting-started-on-your-research",
+    "discovered_by": [
+      "https://www.library.ubc.ca/help/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:help.library.ubc.ca:73c47464d247400a43655776",
+    "resolved_url": "https://www.library.ubc.ca/help/"
+  },
+  {
     "url": "https://help.library.ubc.ca/planning-your-research/resource-type-tutorials/",
     "discovered_by": [
       "https://help.library.ubc.ca/wp-sitemap-posts-page-1.xml",
@@ -502,9 +550,32 @@
     "resolved_url": "https://www.library.ubc.ca/help/"
   },
   {
+    "url": "https://help.library.ubc.ca/publishing-research/building-your-academic-profile/",
+    "discovered_by": [
+      "https://www.library.ubc.ca/help/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:help.library.ubc.ca:a32766ae5aee5d273e40bd2f",
+    "resolved_url": "https://guides.library.ubc.ca/academic_profile"
+  },
+  {
+    "url": "https://help.library.ubc.ca/publishing-research/citation-analysis-and-impact-factors/",
+    "discovered_by": [
+      "https://guides.library.ubc.ca/academic_profile"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:help.library.ubc.ca:e697b231640822711e59fe80",
+    "resolved_url": "https://guides.library.ubc.ca/researchimpact"
+  },
+  {
     "url": "https://help.library.ubc.ca/publishing-research/getting-started-with-circle/",
     "discovered_by": [
       "https://help.library.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://www.library.ubc.ca/help/",
       "https://help.library.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-05-19T18:36:32Z",
@@ -545,5 +616,16 @@
     "status": "excluded",
     "reason": "Different source host; not traversed from this inventory.",
     "article_id": null
+  },
+  {
+    "url": "https://www.library.ubc.ca/",
+    "discovered_by": [
+      "https://www.library.ubc.ca/help/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:help.library.ubc.ca:f14462ab26db0c8a6b803424",
+    "resolved_url": "https://www.library.ubc.ca/"
   }
 ]

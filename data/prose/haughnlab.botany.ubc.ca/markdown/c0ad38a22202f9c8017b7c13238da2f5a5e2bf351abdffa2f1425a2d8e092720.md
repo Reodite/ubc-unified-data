@@ -1,0 +1,1 @@
+Fly1 mutant seeds stained with Ruthenium Red\-Tadashi Kunieda

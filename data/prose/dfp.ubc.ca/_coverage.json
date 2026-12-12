@@ -1,23 +1,26 @@
 {
   "source": "dfp.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1,
-  "articles": 1,
+  "inventory_urls": 183,
+  "articles": 171,
   "dispositions": {
-    "collected": 1,
+    "collected": 171,
     "excluded": 0,
-    "unavailable": 0,
+    "unavailable": 5,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 6,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://dfp.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://dfp.ubc.ca/sitemap.xml",
     "Sitemap endpoint unavailable: https://dfp.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://dfp.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
+    "Inventory: https://dfp.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://dfp.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://dfp.ubc.ca/jsonapi"
   ],

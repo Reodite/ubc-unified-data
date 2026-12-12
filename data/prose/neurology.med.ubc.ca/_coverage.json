@@ -1,17 +1,19 @@
 {
   "source": "neurology.med.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 137,
+  "inventory_urls": 142,
   "articles": 133,
   "dispositions": {
     "collected": 133,
     "excluded": 1,
-    "unavailable": 0,
+    "unavailable": 1,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 3
+    "duplicate": 4,
+    "no_prose": 3,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://neurology.med.ubc.ca/wp-sitemap.xml",
     "Inventory: https://neurology.med.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://neurology.med.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://neurology.med.ubc.ca/",
     "https://neurology.med.ubc.ca/wp-json/wp/v2/posts: 26 advertised records, 26 identified, 0 unexposed placeholders.",
     "https://neurology.med.ubc.ca/wp-json/wp/v2/pages: 111 advertised records, 111 identified, 0 unexposed placeholders.",
     "Inventory: https://neurology.med.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

@@ -2,16 +2,18 @@
   "source": "hrc.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 63,
+  "inventory_urls": 68,
   "articles": 62,
   "dispositions": {
     "collected": 62,
-    "excluded": 1,
+    "excluded": 6,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,6 +21,7 @@
     "Inventory: https://hrc.ubc.ca/wp-sitemap.xml",
     "Inventory: https://hrc.ubc.ca/page-sitemap.xml",
     "Inventory: https://hrc.ubc.ca/author-sitemap.xml",
+    "Inventory: https://hrc.ubc.ca/",
     "https://hrc.ubc.ca/wp-json/wp/v2/posts: 6 advertised records, 6 identified, 0 unexposed placeholders.",
     "https://hrc.ubc.ca/wp-json/wp/v2/pages: 8 advertised records, 8 identified, 0 unexposed placeholders.",
     "https://hrc.ubc.ca/wp-json/wp/v2/foundry_comp_block: 48 advertised records, 48 identified, 0 unexposed placeholders.",

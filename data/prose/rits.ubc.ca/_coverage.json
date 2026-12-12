@@ -2,6 +2,7 @@
   "source": "rits.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 3,
   "articles": 2,
@@ -11,16 +12,17 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "Non-article author/taxonomy sitemap excluded: https://rits.ubc.ca/wp-sitemap-taxonomies-category-1.xml",
     "Non-article author/taxonomy sitemap excluded: https://rits.ubc.ca/wp-sitemap-users-1.xml",
     "Inventory: https://rits.ubc.ca/sitemap.xml",
     "Inventory: https://rits.ubc.ca/wp-sitemap.xml",
     "Inventory: https://rits.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://rits.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://rits.ubc.ca/",
     "https://rits.ubc.ca/wp-json/wp/v2/posts: 2 advertised records, 2 identified, 0 unexposed placeholders.",
     "https://rits.ubc.ca/wp-json/wp/v2/pages: 1 advertised records, 1 identified, 0 unexposed placeholders.",
     "Inventory: https://rits.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

@@ -1,0 +1,3 @@
+The University of British Columbia has one of the most advanced wireless IT networks in North America\.  We strive to have 100% wireless coverage inside of campus buildings and are also working on adding expanded outdoor coverage\.  There are over 14,000 wireless access points at UBC\.
+
+UBC IT can add additional wireless access points to areas not currently covered or to areas that need additional wireless coverage\.  Please contact us for a price estimate and to answer any of your questions\.

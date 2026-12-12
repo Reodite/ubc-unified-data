@@ -1,22 +1,25 @@
 {
   "source": "qmlab.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 207,
-  "articles": 206,
+  "inventory_urls": 228,
+  "articles": 205,
   "dispositions": {
-    "collected": 206,
+    "collected": 205,
     "excluded": 1,
-    "unavailable": 0,
+    "unavailable": 1,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 21,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://qmlab.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://qmlab.ubc.ca/wp-sitemap.xml",
     "Inventory: https://qmlab.ubc.ca/sitemap.xml",
+    "Inventory: https://qmlab.ubc.ca/",
     "Optional discovery endpoint unavailable: https://qmlab.ubc.ca/wp-json/wp/v2/spectra-popup: ProseFetchError: HTTP 401: https://qmlab.ubc.ca/wp-json/wp/v2/spectra-popup?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt [https://qmlab.ubc.ca/wp-json/wp/v2/spectra-popup?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt]",
     "Optional discovery endpoint unavailable: https://qmlab.ubc.ca/wp-json/wp/v2/astra-advanced-hook: ProseFetchError: HTTP 401: https://qmlab.ubc.ca/wp-json/wp/v2/astra-advanced-hook?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt [https://qmlab.ubc.ca/wp-json/wp/v2/astra-advanced-hook?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt]",
     "https://qmlab.ubc.ca/wp-json/wp/v2/posts: 0 advertised records, 0 identified, 0 unexposed placeholders.",

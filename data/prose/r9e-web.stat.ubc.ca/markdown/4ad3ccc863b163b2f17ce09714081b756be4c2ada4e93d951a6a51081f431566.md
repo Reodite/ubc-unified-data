@@ -1,0 +1,1 @@
+Jianqing Fan, N\.E\. Heckman, M\.P\. Wand: "Local polynomial kernel regression for generalized linear models and quasi\- likelihood functions\.", June, 1993\.

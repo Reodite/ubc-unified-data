@@ -3,6 +3,7 @@
     "url": "https://rbtlab.ubc.ca/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -16,6 +17,7 @@
     "url": "https://rbtlab.ubc.ca/about/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-10T17:04:54Z",
@@ -28,6 +30,7 @@
     "url": "https://rbtlab.ubc.ca/about/research-themes/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-26T21:33:21Z",
@@ -74,6 +77,7 @@
     "url": "https://rbtlab.ubc.ca/calendar-of-events/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-10T17:01:27Z",
@@ -86,6 +90,7 @@
     "url": "https://rbtlab.ubc.ca/contact-us/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-15T17:16:35Z",
@@ -122,6 +127,7 @@
     "url": "https://rbtlab.ubc.ca/funding/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-15T17:12:31Z",
@@ -170,6 +176,7 @@
     "url": "https://rbtlab.ubc.ca/news/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-10T17:19:23Z",
@@ -177,6 +184,17 @@
     "reason": null,
     "article_id": "prose:rbtlab.ubc.ca:3032",
     "resolved_url": "https://rbtlab.ubc.ca/news/"
+  },
+  {
+    "url": "https://rbtlab.ubc.ca/node/503",
+    "discovered_by": [
+      "https://rbtlab.ubc.ca/calendar-of-events/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://rbtlab.ubc.ca/node/503",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://rbtlab.ubc.ca/people/",
@@ -204,6 +222,7 @@
     "url": "https://rbtlab.ubc.ca/publications/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-10T20:09:09Z",
@@ -216,6 +235,7 @@
     "url": "https://rbtlab.ubc.ca/publications/presentations/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-12T22:17:41Z",
@@ -228,6 +248,7 @@
     "url": "https://rbtlab.ubc.ca/publications/videos/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-15T16:46:18Z",
@@ -237,9 +258,43 @@
     "resolved_url": "https://rbtlab.ubc.ca/publications/videos/"
   },
   {
+    "url": "https://rbtlab.ubc.ca/puzzles-and-practices-series-session-1",
+    "discovered_by": [
+      "https://rbtlab.ubc.ca/calendar-of-events/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://rbtlab.ubc.ca/puzzles-and-practices-series-session-1",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://rbtlab.ubc.ca/puzzles-and-practices-series-session-2",
+    "discovered_by": [
+      "https://rbtlab.ubc.ca/calendar-of-events/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://rbtlab.ubc.ca/puzzles-and-practices-series-session-2",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://rbtlab.ubc.ca/puzzles-and-practices-series-session-3",
+    "discovered_by": [
+      "https://rbtlab.ubc.ca/calendar-of-events/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://rbtlab.ubc.ca/puzzles-and-practices-series-session-3",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://rbtlab.ubc.ca/rbt-conversation-series/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-04T20:44:10Z",
@@ -249,9 +304,21 @@
     "resolved_url": "https://rbtlab.ubc.ca/rbt-conversation-series/"
   },
   {
+    "url": "https://rbtlab.ubc.ca/register-2022-rbt-lab-institute",
+    "discovered_by": [
+      "https://rbtlab.ubc.ca/calendar-of-events/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://rbtlab.ubc.ca/register-2022-rbt-lab-institute",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://rbtlab.ubc.ca/research-projects/",
     "discovered_by": [
       "https://rbtlab.ubc.ca/page-sitemap.xml",
+      "https://rbtlab.ubc.ca/",
       "https://rbtlab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-10T17:00:23Z",
@@ -295,35 +362,5 @@
     "reason": null,
     "article_id": "prose:rbtlab.ubc.ca:2691",
     "resolved_url": "https://rbtlab.ubc.ca/sylvester-james/"
-  },
-  {
-    "url": "https://rbtlab.ubc.ca/tag/cluster-lead/",
-    "discovered_by": [
-      "https://rbtlab.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2025-07-23T21:45:56+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://rbtlab.ubc.ca/tag/members/",
-    "discovered_by": [
-      "https://rbtlab.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2025-07-23T21:52:56+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://rbtlab.ubc.ca/tag/staff/",
-    "discovered_by": [
-      "https://rbtlab.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2025-07-25T20:51:19+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
   }
 ]

@@ -1,0 +1,1 @@
+H\. Joe: "Estimation of the Extremal Index Function and the Distribution of the Maximum of a Stationary Dependent Sequence", Oct/91\.

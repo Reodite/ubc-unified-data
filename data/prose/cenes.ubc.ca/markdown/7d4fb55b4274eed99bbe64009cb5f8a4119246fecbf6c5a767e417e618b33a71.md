@@ -1,0 +1,3 @@
+Polish novelist and activist Olga Tokarczuk was awarded the 2018 Nobel Prize in Literature on Friday\. CENES Associate Professor Dr\. Bozena Karwowska wrote about Tokarczuk in [“Being Poland\. A New History of Polish Literature and Culture since 2018\.”](https://utorontopress.com/ca/being-poland-2?fbclid=IwAR0sgD5HDBWNPkxkvjlAZZpqOE6EdIw40_Lx3bv3Y6HabtEsA8hfkLyq_9Y)
+
+Photo by [Andrea Anastasakis](https://unsplash.com/@destinationeu?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/s/photos/poland?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)

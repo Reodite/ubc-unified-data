@@ -3,6 +3,7 @@
     "url": "https://hrc.ubc.ca/",
     "discovered_by": [
       "https://hrc.ubc.ca/page-sitemap.xml",
+      "https://hrc.ubc.ca/",
       "https://hrc.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -551,9 +552,21 @@
     "article_id": null
   },
   {
+    "url": "https://hrc.ubc.ca/confronting-sweeps-report/",
+    "discovered_by": [
+      "https://hrc.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hrc.ubc.ca/wp-content/uploads/2025/12/Confronting-Sweeps-Report.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://hrc.ubc.ca/covid-19-global-housing-policies-database/",
     "discovered_by": [
       "https://hrc.ubc.ca/page-sitemap.xml",
+      "https://hrc.ubc.ca/",
       "https://hrc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-07-03T17:32:43Z",
@@ -561,6 +574,28 @@
     "reason": null,
     "article_id": "prose:hrc.ubc.ca:730",
     "resolved_url": "https://hrc.ubc.ca/covid-19-global-housing-policies-database/"
+  },
+  {
+    "url": "https://hrc.ubc.ca/covid-19-global-housing-policies/",
+    "discovered_by": [
+      "https://hrc.ubc.ca/covid-19-global-housing-policies-database/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hrc.ubc.ca/wp-content/uploads/2024/07/COVID-19-Global-Housing-Policies.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hrc.ubc.ca/creating-opportunities-for-pbr-housing/",
+    "discovered_by": [
+      "https://hrc.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hrc.ubc.ca/wp-content/uploads/2024/11/Creating-Opportunities-for-PBR-Housing.pdf",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://hrc.ubc.ca/financialization-of-canadian-housing-impacts-and-solutions/",
@@ -599,6 +634,7 @@
     "url": "https://hrc.ubc.ca/hrc-archive/",
     "discovered_by": [
       "https://hrc.ubc.ca/page-sitemap.xml",
+      "https://hrc.ubc.ca/",
       "https://hrc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-19T22:09:16Z",
@@ -633,6 +669,7 @@
     "url": "https://hrc.ubc.ca/metropolitan-mindset-how-regional-governments-can-help-solve-the-housing-crisis/",
     "discovered_by": [
       "https://hrc.ubc.ca/page-sitemap.xml",
+      "https://hrc.ubc.ca/",
       "https://hrc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-02-27T00:17:02Z",
@@ -645,6 +682,7 @@
     "url": "https://hrc.ubc.ca/newsletter/",
     "discovered_by": [
       "https://hrc.ubc.ca/page-sitemap.xml",
+      "https://hrc.ubc.ca/",
       "https://hrc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-01-08T00:10:31Z",
@@ -657,6 +695,7 @@
     "url": "https://hrc.ubc.ca/privacy-policy/",
     "discovered_by": [
       "https://hrc.ubc.ca/page-sitemap.xml",
+      "https://hrc.ubc.ca/",
       "https://hrc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-05-23T22:48:36Z",
@@ -677,9 +716,32 @@
     "resolved_url": "https://hrc.ubc.ca/residential-rental-tenure-zoning-rrtz-in-the-capital-region/"
   },
   {
+    "url": "https://hrc.ubc.ca/sheltering-in-parks-report/",
+    "discovered_by": [
+      "https://hrc.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hrc.ubc.ca/wp-content/uploads/2026/05/Sheltering-in-Parks-Report.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hrc.ubc.ca/tarnawsky_k_capstone_final-1/",
+    "discovered_by": [
+      "https://hrc.ubc.ca/hrc-archive/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hrc.ubc.ca/wp-content/uploads/2026/01/Tarnawsky_K_Capstone_Final-1.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://hrc.ubc.ca/terms-and-conditions/",
     "discovered_by": [
       "https://hrc.ubc.ca/page-sitemap.xml",
+      "https://hrc.ubc.ca/",
       "https://hrc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-05-23T22:51:59Z",

@@ -1,0 +1,3 @@
+The **BC, Musqueam and UBC flags** \(at the North Plaza of the [Life Building](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790) \(the Old SUB\) will be lowered **on Friday****,** **August 30**, in remembrance\.
+
+[Professor C\. S\. “Buzz” Holling](https://www.gainesville.com/news/20190824/buzz-holling-uf-pioneer-in-ecological-resilience-has-died?fbclid=IwAR39VSxedoDZR7gtZYDj6vatrCHzgm_yuxY5YOg2-YrMSlB_5Xrazzvcrlk) passed away on August 16, 2019\. Dr\. Holling was a former UBC professor, UBC senator and director of the Institute for Animal Research Ecology\. Dr\. Holling received an Honorary degree from UBC in 2007\.

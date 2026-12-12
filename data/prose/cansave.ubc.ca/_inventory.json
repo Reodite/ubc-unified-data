@@ -3,6 +3,7 @@
     "url": "https://cansave.ubc.ca/",
     "discovered_by": [
       "https://cansave.ubc.ca/sitemap.xml",
+      "https://cansave.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2025-01-06T09:07:12-08:00",
@@ -91,6 +92,7 @@
   {
     "url": "https://cansave.ubc.ca/contact-us",
     "discovered_by": [
+      "https://cansave.ubc.ca/",
       "https://cansave.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2022-02-01T22:46:12+00:00",
@@ -177,6 +179,28 @@
     "resolved_url": "https://cansave.ubc.ca/kensington-market-community-land-trust"
   },
   {
+    "url": "https://cansave.ubc.ca/media/61",
+    "discovered_by": [
+      "https://cansave.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://cansave.ubc.ca/media/61",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://cansave.ubc.ca/media/document/cansave-strategic-symposium-report-2025pdf",
+    "discovered_by": [
+      "https://cansave.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://cansave.ubc.ca/media/document/cansave-strategic-symposium-report-2025pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://cansave.ubc.ca/neighbourhood-land-trust",
     "discovered_by": [
       "https://cansave.ubc.ca/sitemap.xml"
@@ -190,6 +214,7 @@
   {
     "url": "https://cansave.ubc.ca/news",
     "discovered_by": [
+      "https://cansave.ubc.ca/",
       "https://cansave.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-11-10T18:07:45+00:00",
@@ -207,6 +232,39 @@
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
+  },
+  {
+    "url": "https://cansave.ubc.ca/node/302",
+    "discovered_by": [
+      "https://cansave.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cansave.ubc.ca:2e64f003c993d9df36aed9f3",
+    "resolved_url": "https://cansave.ubc.ca/research/rapid-recognition-sudden-cardiac-arrest"
+  },
+  {
+    "url": "https://cansave.ubc.ca/node/303",
+    "discovered_by": [
+      "https://cansave.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cansave.ubc.ca:257400370e433f212c9de7b6",
+    "resolved_url": "https://cansave.ubc.ca/research/rapid-response-sudden-cardiac-arrest"
+  },
+  {
+    "url": "https://cansave.ubc.ca/node/442",
+    "discovered_by": [
+      "https://cansave.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cansave.ubc.ca:5839860c7230d84ca2f03e2e",
+    "resolved_url": "https://cansave.ubc.ca/research/recovering-life-sudden-cardiac-arrest"
   },
   {
     "url": "https://cansave.ubc.ca/optimizing-dispatcher-recognition-sca",
@@ -244,6 +302,7 @@
   {
     "url": "https://cansave.ubc.ca/people-behind-mission",
     "discovered_by": [
+      "https://cansave.ubc.ca/",
       "https://cansave.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2022-10-20T17:09:54+00:00",
@@ -255,6 +314,7 @@
   {
     "url": "https://cansave.ubc.ca/people-behind-mission/partner-organizations",
     "discovered_by": [
+      "https://cansave.ubc.ca/",
       "https://cansave.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2022-04-21T19:29:32+00:00",
@@ -277,6 +337,7 @@
   {
     "url": "https://cansave.ubc.ca/publications",
     "discovered_by": [
+      "https://cansave.ubc.ca/",
       "https://cansave.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-05-29T18:39:26+00:00",
@@ -288,6 +349,7 @@
   {
     "url": "https://cansave.ubc.ca/research",
     "discovered_by": [
+      "https://cansave.ubc.ca/",
       "https://cansave.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-02-14T18:00:30+00:00",
@@ -297,9 +359,74 @@
     "resolved_url": "https://cansave.ubc.ca/research"
   },
   {
+    "url": "https://cansave.ubc.ca/research-theme/rapid-recognition-sudden-cardiac-arrest",
+    "discovered_by": [
+      "https://cansave.ubc.ca/optimizing-dispatcher-recognition-sca"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:cansave.ubc.ca:cd00ddfe564eb8df05a3b71e",
+    "resolved_url": "https://cansave.ubc.ca/research-theme/rapid-recognition-sudden-cardiac-arrest"
+  },
+  {
+    "url": "https://cansave.ubc.ca/research-theme/rapid-recognition-sudden-cardiac-arrest?page=0",
+    "discovered_by": [
+      "https://cansave.ubc.ca/research-theme/rapid-recognition-sudden-cardiac-arrest"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cansave.ubc.ca:cd00ddfe564eb8df05a3b71e",
+    "resolved_url": "https://cansave.ubc.ca/research-theme/rapid-recognition-sudden-cardiac-arrest"
+  },
+  {
+    "url": "https://cansave.ubc.ca/research-theme/rapid-recognition-sudden-cardiac-arrest?page=1",
+    "discovered_by": [
+      "https://cansave.ubc.ca/research-theme/rapid-recognition-sudden-cardiac-arrest"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cansave.ubc.ca:cd00ddfe564eb8df05a3b71e",
+    "resolved_url": "https://cansave.ubc.ca/research-theme/rapid-recognition-sudden-cardiac-arrest"
+  },
+  {
+    "url": "https://cansave.ubc.ca/research-theme/recovering-life-sudden-cardiac-arrest",
+    "discovered_by": [
+      "https://cansave.ubc.ca/improving-neurological-outcomes-after-sca"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://cansave.ubc.ca/research-theme/recovering-life-sudden-cardiac-arrest",
+    "article_id": null
+  },
+  {
+    "url": "https://cansave.ubc.ca/research-theme/recovering-life-sudden-cardiac-arrest?page=0",
+    "discovered_by": [
+      "https://cansave.ubc.ca/research-theme/recovering-life-sudden-cardiac-arrest"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://cansave.ubc.ca/research-theme/recovering-life-sudden-cardiac-arrest?page=0",
+    "article_id": null
+  },
+  {
+    "url": "https://cansave.ubc.ca/research-theme/recovering-life-sudden-cardiac-arrest?page=1",
+    "discovered_by": [
+      "https://cansave.ubc.ca/research-theme/recovering-life-sudden-cardiac-arrest"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:cansave.ubc.ca:75a750a97fbefec68d07555c",
+    "resolved_url": "https://cansave.ubc.ca/research-theme/recovering-life-sudden-cardiac-arrest"
+  },
+  {
     "url": "https://cansave.ubc.ca/research/rapid-recognition-sudden-cardiac-arrest",
     "discovered_by": [
-      "https://cansave.ubc.ca/sitemap.xml"
+      "https://cansave.ubc.ca/sitemap.xml",
+      "https://cansave.ubc.ca/"
     ],
     "source_modified_at": "2025-01-27T14:50:22-08:00",
     "status": "collected",
@@ -310,7 +437,8 @@
   {
     "url": "https://cansave.ubc.ca/research/rapid-response-sudden-cardiac-arrest",
     "discovered_by": [
-      "https://cansave.ubc.ca/sitemap.xml"
+      "https://cansave.ubc.ca/sitemap.xml",
+      "https://cansave.ubc.ca/"
     ],
     "source_modified_at": "2021-11-19T11:21:00-08:00",
     "status": "collected",
@@ -321,7 +449,8 @@
   {
     "url": "https://cansave.ubc.ca/research/recovering-life-sudden-cardiac-arrest",
     "discovered_by": [
-      "https://cansave.ubc.ca/sitemap.xml"
+      "https://cansave.ubc.ca/sitemap.xml",
+      "https://cansave.ubc.ca/"
     ],
     "source_modified_at": "2021-12-09T15:50:03-08:00",
     "status": "collected",
@@ -365,6 +494,7 @@
   {
     "url": "https://cansave.ubc.ca/transformative-research/all-research-areas",
     "discovered_by": [
+      "https://cansave.ubc.ca/",
       "https://cansave.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2021-06-04T15:54:07+00:00",
@@ -376,6 +506,7 @@
   {
     "url": "https://cansave.ubc.ca/vision-and-mission",
     "discovered_by": [
+      "https://cansave.ubc.ca/",
       "https://cansave.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-05-29T18:42:03+00:00",

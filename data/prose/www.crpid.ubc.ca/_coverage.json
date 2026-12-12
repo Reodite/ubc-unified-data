@@ -1,24 +1,28 @@
 {
   "source": "www.crpid.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 69,
-  "articles": 68,
+  "inventory_urls": 67,
+  "articles": 60,
   "dispositions": {
-    "collected": 68,
+    "collected": 60,
     "excluded": 0,
-    "unavailable": 0,
+    "unavailable": 5,
     "failed": 0,
     "duplicate": 1,
-    "no_prose": 0
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
+    "Sitemap endpoint unavailable: https://www.crpid.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://www.crpid.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.crpid.ubc.ca/sitemap.xml",
     "Inventory: https://www.crpid.ubc.ca/blog-posts-sitemap.xml",
     "Inventory: https://www.crpid.ubc.ca/blog-categories-sitemap.xml",
     "Inventory: https://www.crpid.ubc.ca/pages-sitemap.xml",
+    "Inventory: https://www.crpid.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://www.crpid.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://www.crpid.ubc.ca/jsonapi"
   ],

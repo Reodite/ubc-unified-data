@@ -2,6 +2,7 @@
   "source": "www.childcare.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 69,
   "articles": 65,
@@ -11,7 +12,8 @@
     "unavailable": 2,
     "failed": 0,
     "duplicate": 2,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,11 +21,13 @@
     "Non-article author/taxonomy sitemap excluded: https://childcare.ubc.ca/wp-sitemap-taxonomies-areas-1.xml",
     "Non-article author/taxonomy sitemap excluded: https://childcare.ubc.ca/wp-sitemap-taxonomies-hours-1.xml",
     "Non-article author/taxonomy sitemap excluded: https://childcare.ubc.ca/wp-sitemap-users-1.xml",
+    "Inventory: https://childcare.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.childcare.ubc.ca/sitemap.xml",
     "Inventory: https://www.childcare.ubc.ca/wp-sitemap.xml",
     "Inventory: https://childcare.ubc.ca/wp-sitemap-posts-page-1.xml",
     "Inventory: https://childcare.ubc.ca/wp-sitemap-posts-kadence_element-1.xml",
     "Inventory: https://childcare.ubc.ca/wp-sitemap-posts-settings-1.xml",
+    "Inventory: https://childcare.ubc.ca/",
     "Optional discovery endpoint unavailable: https://www.childcare.ubc.ca/wp-json/wp/v2/kadence_form: ProseFetchError: HTTP 500: https://childcare.ubc.ca/wp-json/wp/v2/kadence_form?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt [https://childcare.ubc.ca/wp-json/wp/v2/kadence_form?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt]",
     "Optional discovery endpoint unavailable: https://www.childcare.ubc.ca/wp-json/wp/v2/kadence_navigation: ProseFetchError: HTTP 500: https://childcare.ubc.ca/wp-json/wp/v2/kadence_navigation?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt [https://childcare.ubc.ca/wp-json/wp/v2/kadence_navigation?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt]",
     "Optional discovery endpoint unavailable: https://www.childcare.ubc.ca/wp-json/wp/v2/kadence_header: ProseFetchError: HTTP 500: https://childcare.ubc.ca/wp-json/wp/v2/kadence_header?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt [https://childcare.ubc.ca/wp-json/wp/v2/kadence_header?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt]",

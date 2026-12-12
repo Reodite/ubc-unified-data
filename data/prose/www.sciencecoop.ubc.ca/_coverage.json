@@ -1,22 +1,25 @@
 {
   "source": "www.sciencecoop.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 322,
-  "articles": 61,
+  "inventory_urls": 304,
+  "articles": 194,
   "dispositions": {
-    "collected": 61,
-    "excluded": 261,
-    "unavailable": 0,
+    "collected": 194,
+    "excluded": 67,
+    "unavailable": 1,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 42,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://www.sciencecoop.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://sciencecoop.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.sciencecoop.ubc.ca/sitemap.xml",
+    "Inventory: https://sciencecoop.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://sciencecoop.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: https://www.sciencecoop.ubc.ca/jsonapi/node/ubc_page: Error: Unsafe or cyclic JSON:API next link: https://sciencecoop.ubc.ca/jsonapi/node/ubc_page?page%5Boffset%5D=50&page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
     "https://www.sciencecoop.ubc.ca/jsonapi/node/ubc_landing_page: 10 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

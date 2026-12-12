@@ -3,6 +3,7 @@
     "url": "https://characterization.ubc.ca/",
     "discovered_by": [
       "https://characterization.ubc.ca/sitemap.xml",
+      "https://characterization.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-11-18T08:46:40-07:00",
@@ -15,6 +16,7 @@
     "url": "https://characterization.ubc.ca/contact-us",
     "discovered_by": [
       "https://characterization.ubc.ca/sitemap.xml",
+      "https://characterization.ubc.ca/",
       "https://characterization.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-08-29T20:47:14+00:00",
@@ -417,7 +419,8 @@
   {
     "url": "https://characterization.ubc.ca/home",
     "discovered_by": [
-      "https://characterization.ubc.ca/sitemap.xml"
+      "https://characterization.ubc.ca/sitemap.xml",
+      "https://characterization.ubc.ca/"
     ],
     "source_modified_at": "2026-11-18T08:46:40-07:00",
     "status": "duplicate",
@@ -426,9 +429,76 @@
     "resolved_url": "https://characterization.ubc.ca/home"
   },
   {
+    "url": "https://characterization.ubc.ca/media/file/2026-aug-round-robin-study-xrd",
+    "discovered_by": [
+      "https://characterization.ubc.ca/news/august-08-2026/inside-clusters-first-inter-facility-xrd-round-robin-study"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://characterization.ubc.ca/media/file/2026-aug-round-robin-study-xrd",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://characterization.ubc.ca/media/file/2026-gibeon-round-robin",
+    "discovered_by": [
+      "https://characterization.ubc.ca/news/october-10-2026/unlocking-45-billion-years-history-our-second-round-robin-study-gibeon"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://characterization.ubc.ca/media/file/2026-gibeon-round-robin",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://characterization.ubc.ca/media/file/cluster-intro-slide",
+    "discovered_by": [
+      "https://characterization.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://characterization.ubc.ca/media/file/cluster-intro-slide",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://characterization.ubc.ca/media/file/facilities-data-report-jan-2026",
+    "discovered_by": [
+      "https://characterization.ubc.ca/news/february-02-2026/inside-ubcs-characterization-facilities-supporting-research-and-innovation"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://characterization.ubc.ca/media/file/facilities-data-report-jan-2026",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://characterization.ubc.ca/media/file/gibeon-round-robin-ver2",
+    "discovered_by": [
+      "https://characterization.ubc.ca/news/october-10-2026/unlocking-45-billion-years-history-our-second-round-robin-study-gibeon"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://characterization.ubc.ca/media/file/gibeon-round-robin-ver2",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://characterization.ubc.ca/media/file/micro-access-applicationv2",
+    "discovered_by": [
+      "https://characterization.ubc.ca/micro-grants/micro-access"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://characterization.ubc.ca/media/file/micro-access-applicationv2",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://characterization.ubc.ca/micro-grants",
     "discovered_by": [
       "https://characterization.ubc.ca/sitemap.xml",
+      "https://characterization.ubc.ca/",
       "https://characterization.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-15T01:53:22+00:00",
@@ -441,6 +511,7 @@
     "url": "https://characterization.ubc.ca/micro-grants/micro-access",
     "discovered_by": [
       "https://characterization.ubc.ca/sitemap.xml",
+      "https://characterization.ubc.ca/",
       "https://characterization.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-04-13T18:46:24+00:00",
@@ -453,6 +524,7 @@
     "url": "https://characterization.ubc.ca/micro-grants/micro-travel",
     "discovered_by": [
       "https://characterization.ubc.ca/sitemap.xml",
+      "https://characterization.ubc.ca/",
       "https://characterization.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-23T16:42:38+00:00",
@@ -465,6 +537,7 @@
     "url": "https://characterization.ubc.ca/news",
     "discovered_by": [
       "https://characterization.ubc.ca/sitemap.xml",
+      "https://characterization.ubc.ca/",
       "https://characterization.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-12-03T06:16:08+00:00",
@@ -879,6 +952,7 @@
     "url": "https://characterization.ubc.ca/resources",
     "discovered_by": [
       "https://characterization.ubc.ca/sitemap.xml",
+      "https://characterization.ubc.ca/",
       "https://characterization.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-29T17:20:59+00:00",

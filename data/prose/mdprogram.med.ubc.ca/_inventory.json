@@ -93,6 +93,7 @@
     "url": "https://mdprogram.med.ubc.ca/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -536,7 +537,7 @@
     ],
     "source_modified_at": "2013-04-03T22:10:59Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.publicaffairs.ubc.ca/2013/04/03/growing-rural-medicine/?src=email",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.publicaffairs.ubc.ca/2013/04/03/growing-rural-medicine/?src=email; browser escalation failed with Not a public UBC content endpoint: http://www.publicaffairs.ubc.ca/2013/04/03/growing-rural-medicine/?src=email",
     "article_id": null,
     "http_status": null
   },
@@ -1037,7 +1038,7 @@
     ],
     "source_modified_at": "2013-05-31T22:32:00Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://med.ubc.ca/md-class-of-2015-donation-gives-a-lift-to-low-income-patients/",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://med.ubc.ca/md-class-of-2015-donation-gives-a-lift-to-low-income-patients/; browser escalation failed with Rendered HTTP 404: https://www.med.ubc.ca/md-class-of-2015-donation-gives-a-lift-to-low-income-patients/",
     "article_id": null,
     "http_status": null
   },
@@ -1319,10 +1320,10 @@
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2014-05-13T20:15:41Z",
-    "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://ourstories.ok.ubc.ca/diannev/",
+    "status": "excluded",
+    "reason": "UBC Okanagan host is outside Vancouver scope.",
     "article_id": null,
-    "http_status": null
+    "resolved_url": "https://news.ok.ubc.ca/2016/08/31/where-everybody-knows-your-name/"
   },
   {
     "url": "https://mdprogram.med.ubc.ca/2014/05/27/donna-rota/",
@@ -1451,10 +1452,10 @@
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2014-09-03T20:31:59Z",
-    "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.ubc.ca/stories/2014-fall/a-road-less-travelled.html",
-    "article_id": null,
-    "http_status": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:mdprogram.med.ubc.ca:4946",
+    "resolved_url": "https://beyond.ubc.ca/"
   },
   {
     "url": "https://mdprogram.med.ubc.ca/2014/11/04/a-helping-hand-an-empathetic-ear-honouring-dr-andrew-seals-mentorship-to-md-students/",
@@ -1570,10 +1571,10 @@
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2015-01-20T19:32:20Z",
-    "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://med.ubc.ca/northern-medical-program-celebrates-10-years-of-md-education/",
-    "article_id": null,
-    "http_status": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:mdprogram.med.ubc.ca:5229",
+    "resolved_url": "https://www.med.ubc.ca/news/northern-medical-program-celebrates-10-years-of-md-education/"
   },
   {
     "url": "https://mdprogram.med.ubc.ca/2015/02/11/medplay/",
@@ -1619,7 +1620,7 @@
     ],
     "source_modified_at": "2015-03-03T20:56:52Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.unbc.ca/northern-medical-program/meet-some-our-newest-nmp-students",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.unbc.ca/northern-medical-program/meet-some-our-newest-nmp-students; browser escalation failed with Not a public UBC content endpoint: https://www.unbc.ca/node/36422",
     "article_id": null,
     "http_status": null
   },
@@ -1835,7 +1836,7 @@
     ],
     "source_modified_at": "2015-05-12T22:21:51Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.unbc.ca/news/36976/northern-medical-program-class-2015-grad-spotlight",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.unbc.ca/news/36976/northern-medical-program-class-2015-grad-spotlight; browser escalation failed with Not a public UBC content endpoint: https://www.unbc.ca/node/36976",
     "article_id": null,
     "http_status": null
   },
@@ -1858,10 +1859,10 @@
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2015-05-19T18:38:20Z",
-    "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://imp.uvic.ca/blog/blog-entries/05-15-katrina-genuis.php",
-    "article_id": null,
-    "http_status": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:mdprogram.med.ubc.ca:5615",
+    "resolved_url": "https://imp.med.ubc.ca/"
   },
   {
     "url": "https://mdprogram.med.ubc.ca/2015/05/26/meet-the-class-of-2015-southern-medical-program/",
@@ -3873,9 +3874,22 @@
     "resolved_url": "https://mdprogram.med.ubc.ca/2026/09/15/oas-website-issues-september-15th-2026/"
   },
   {
+    "url": "https://mdprogram.med.ubc.ca/2026/12/09/pre-interview-evaluation-information-faqs-2026-2027/",
+    "discovered_by": [
+      "https://mdprogram.med.ubc.ca/post-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-09T18:07:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:mdprogram.med.ubc.ca:14216",
+    "resolved_url": "https://mdprogram.med.ubc.ca/2026/12/09/pre-interview-evaluation-information-faqs-2026-2027/"
+  },
+  {
     "url": "https://mdprogram.med.ubc.ca/about/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-12T23:12:14Z",
@@ -3888,6 +3902,7 @@
     "url": "https://mdprogram.med.ubc.ca/about/cacms-accreditation/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-12T23:09:23Z",
@@ -3911,6 +3926,7 @@
     "url": "https://mdprogram.med.ubc.ca/about/curriculum/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-14T16:41:35Z",
@@ -3923,6 +3939,7 @@
     "url": "https://mdprogram.med.ubc.ca/about/distributed-program-sites/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-16T20:19:30Z",
@@ -3935,6 +3952,7 @@
     "url": "https://mdprogram.med.ubc.ca/about/integrated-community-clerkships/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-25T22:27:13Z",
@@ -4055,6 +4073,7 @@
     "url": "https://mdprogram.med.ubc.ca/about/medical-education-research-requests/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-18T20:23:43Z",
@@ -4067,6 +4086,7 @@
     "url": "https://mdprogram.med.ubc.ca/about/news/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-11-06T19:47:29Z",
@@ -4079,6 +4099,7 @@
     "url": "https://mdprogram.med.ubc.ca/about/teaching-opportunities/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-27T17:28:06Z",
@@ -4101,6 +4122,7 @@
     "url": "https://mdprogram.med.ubc.ca/admissions/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-16T21:47:28Z",
@@ -4124,6 +4146,7 @@
     "url": "https://mdprogram.med.ubc.ca/admissions/admissions-blog/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-12-14T21:16:06Z",
@@ -4147,6 +4170,7 @@
     "url": "https://mdprogram.med.ubc.ca/admissions/after-you-apply/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-06-25T06:46:07Z",
@@ -4217,6 +4241,7 @@
     "url": "https://mdprogram.med.ubc.ca/admissions/before-you-apply/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-26T18:44:14Z",
@@ -4243,7 +4268,7 @@
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-07-07T15:57:39Z",
+    "source_modified_at": "2026-12-09T16:33:17Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mdprogram.med.ubc.ca:155",
@@ -4299,7 +4324,7 @@
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-06-25T22:03:12Z",
+    "source_modified_at": "2026-12-07T15:10:25Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mdprogram.med.ubc.ca:2956",
@@ -4311,7 +4336,7 @@
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-09-23T17:31:28Z",
+    "source_modified_at": "2026-12-08T20:38:11Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mdprogram.med.ubc.ca:148",
@@ -4416,6 +4441,7 @@
     "url": "https://mdprogram.med.ubc.ca/admissions/faq-contact/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-06-25T07:22:45Z",
@@ -4507,6 +4533,7 @@
     "url": "https://mdprogram.med.ubc.ca/admissions/when-you-apply/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-06-25T06:44:36Z",
@@ -4656,116 +4683,6 @@
     "article_id": null
   },
   {
-    "url": "https://mdprogram.med.ubc.ca/category/admissions-blog/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-15T22:45:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/admissions-blog/general/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-15T22:45:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/admissions-blog/interview/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-11T22:59:55+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/admissions-blog/post-interview/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2026-06-16T21:24:33+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/admissions-blog/pre-interview/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-15T22:45:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/education-update/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-07T21:46:25+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/home-banner/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-31T22:55:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/newsandevents/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2026-08-12T17:48:05+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/newsletter/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2015-10-29T17:08:03+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/slideshow/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2026-08-12T17:48:05+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/category/uncategorized/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2025-06-26T22:16:59+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
     "url": "https://mdprogram.med.ubc.ca/chat/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
@@ -4793,6 +4710,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-06-25T05:46:55Z",
@@ -4805,9 +4723,10 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/admission-requirements/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-10-21T16:40:21Z",
+    "source_modified_at": "2026-12-08T22:08:57Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mdprogram.med.ubc.ca:527",
@@ -4829,6 +4748,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/awards-financial-aid-and-research-funding-opportunities/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-01T20:55:12Z",
@@ -4841,6 +4761,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/contacts/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-01T21:04:11Z",
@@ -4865,6 +4786,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/faculty/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-21T20:22:41Z",
@@ -4877,6 +4799,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/links/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-08T22:40:15Z",
@@ -4889,6 +4812,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/mdphd-program-research-forum-and-open-house/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-18T23:09:44Z",
@@ -4901,6 +4825,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/news/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-05T22:40:31Z",
@@ -4913,6 +4838,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/program-overview/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-01T20:59:31Z",
@@ -4925,6 +4851,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/publications/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-14T22:49:14Z",
@@ -4937,6 +4864,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/research/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-08T23:13:52Z",
@@ -4949,9 +4877,10 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/seminars/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-09-08T21:21:58Z",
+    "source_modified_at": "2026-12-10T18:10:46Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mdprogram.med.ubc.ca:700",
@@ -4961,6 +4890,7 @@
     "url": "https://mdprogram.med.ubc.ca/mdphd/students/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-19T22:44:25Z",
@@ -5007,6 +4937,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-08T17:51:15Z",
@@ -5031,6 +4962,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/academic-support/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-06T22:21:23Z",
@@ -5055,6 +4987,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/career-planning/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-23T22:26:28Z",
@@ -5067,6 +5000,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/contact-student-affairs/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-14T22:33:38Z",
@@ -5091,6 +5025,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/financial-support/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-12-09T18:14:36Z",
@@ -5199,6 +5134,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/health-wellbeing/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-21T17:51:19Z",
@@ -5211,6 +5147,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/indigenous-students/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-08-03T16:22:15Z",
@@ -5223,6 +5160,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/mentorship/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-06T22:26:15Z",
@@ -5247,6 +5185,7 @@
     "url": "https://mdprogram.med.ubc.ca/student-affairs/safety-emergency-management/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-06T22:29:11Z",
@@ -5400,1366 +5339,6 @@
     "resolved_url": "https://mdprogram.med.ubc.ca/student-affairs/safety-emergency-management/"
   },
   {
-    "url": "https://mdprogram.med.ubc.ca/tag/2017-graduation-sers/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-29T16:51:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/aboriginal-education/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-06-19T16:32:52+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/aboriginal-health/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-07-14T18:01:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/admission-myths-medical-school/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-02-07T19:02:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/afmc/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-02-06T18:24:04+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/anatomy/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-11-02T00:16:14+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/art-and-medicine/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-28T16:36:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/awards/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-21T22:30:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/back-to-school-2016/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-10-11T21:12:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/bc-cancer-centre-for-the-north/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-01-12T17:23:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/bc-health/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-28T16:36:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/bc-midwives/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-09T18:09:05+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/bc-public-service/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-21T22:30:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/bcmd10/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-16T16:50:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/brett-baumann/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:09+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/cancer-awareness/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-04-08T19:44:01+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/cancer/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-07-06T18:50:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/carms-2017/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-03-10T00:13:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/carms-match-2015/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-06T17:20:16+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/carms/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-03-17T21:48:51+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/clerkships/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-07-25T21:41:12+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/clinical-services-building-at-royal-inland-hospital/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-09-28T22:46:37+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/community-mental-health-journal/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-08-08T18:13:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/daybreak-north-cbc/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-28T16:36:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/distributed-medical-education/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-27T16:32:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/distribution/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-05-28T17:37:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/dpas/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-08-08T18:13:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/dr-allan-jones/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-12-03T18:43:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/dr-claudia-krebs/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-12-13T01:29:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/dr-paul-winwood/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-01-12T17:23:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/dr-roger-wong/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-02-06T18:24:04+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/dr-sarah-de-leeuw/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-28T16:36:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/dr-sarah-roberts/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-01-12T17:23:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/dr-willa-henry/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-12-03T18:43:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/educational-technology/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-07-04T16:29:58+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ellie-parton/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:27+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/emergency-medicine/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:02+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/faculty-of-medicines-standardized-patient-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-12-13T01:29:16+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/family-medicine/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-06T17:20:16+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/flexible-learning/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-07-04T16:29:58+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/funding/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-27T16:32:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/fundraising/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-12-19T22:19:04+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/graduation-2017/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:51+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/gross-anatomy/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-11-02T00:16:14+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/hatching-health/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-03-24T17:36:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/hope-air/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-31T22:32:00+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/imp/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:09+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/indigenous-health/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-05-22T16:25:21+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/innovation/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-21T22:30:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/island-medical-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:36+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/kootenay-boundary-family-practice-residency-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-12-03T18:43:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/kootenay-lake-hospital/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-12-03T18:43:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/learning-through-art/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-23T18:21:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/liam-brunham/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-11-02T00:15:46+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/lindsay-wainwright/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:21+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/md-admissions/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-01-28T23:35:35+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/md-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:27+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/md-students/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-17T16:59:53+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/md-undergraduate-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-07-14T18:01:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/mdup-vfmp/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-09-01T21:12:56+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/mdup/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:51+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/medical-art/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-23T18:21:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/medical-drawings/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-23T18:21:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/medical-education/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-11-02T00:16:14+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/medical-school-admisson/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-02-07T19:02:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/medplay/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-01-27T19:15:48+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/medplay2018/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2018-01-25T22:59:33+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/melissa-dekker/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:44+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/mental-health/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-08-08T18:13:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/mental-illness/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-08-08T18:13:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/michiko-maruyama/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-23T18:21:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/nathan-stefani/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:02+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/neuroanatomy/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-12-13T01:29:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/northern-medical-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-10-11T21:12:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/oncology/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-04-08T19:44:01+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/panic-devices-sex-trade-workers/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-04T17:58:39+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/partnerships/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-21T22:30:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/prince-george/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-01-12T17:23:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/prostitution-vancouver/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-04T17:58:39+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/radiology/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-11-02T00:16:14+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/residency/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-06T17:20:16+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/residents/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-02-19T16:43:51+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/run-for-rural-medicine/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-12-19T22:18:37+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/rural-doctors-british-columbia/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-05T20:15:03+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/rural-medicine/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-31T22:32:00+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/saimi-ali/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:51+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/sex-workers-safety/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-04T17:58:39+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/shirley-rudecki/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:36+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/skin-cancer/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-07-06T18:50:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/sophia-dalla/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:16+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/southern-medical-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-10-11T21:11:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/staff/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-05-28T17:37:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/stigma/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-08-08T18:13:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/student-events/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-12-19T22:19:04+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/student-news/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-03-31T21:32:44+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/student-profiles/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-03-31T21:30:14+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/student-research/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-07-06T18:50:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/student-stories/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-06-19T16:32:52+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/students/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-02-23T20:56:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/support/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-27T16:32:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/the-colin-lois-pritchard-foundation/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-03-15T18:05:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-aboriginal-md-admissions-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-07-14T18:01:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-faculty-of-medicine-curriculum-renewal/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-04T18:12:39+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-faculty-of-medicine-students/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-31T22:32:00+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-healthcare-travelling-roadshow/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-11-02T00:15:55+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-island-medical-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-10-11T21:12:02+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-md-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-03-24T17:36:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-md-vfmp/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-10-11T21:11:44+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-md/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-06-30T16:56:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-mdphd-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-09-15T22:17:59+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-mdup-vfmp/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-09-01T21:12:56+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-mdup/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-03-10T00:13:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-medical-journal/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-03-06T23:30:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-medical-school/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-03-10T00:13:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-medical-students/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-01-27T19:15:48+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-medicine-events/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-04T18:12:39+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-medicine/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-23T18:21:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-midwifery/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-09T18:09:05+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-northern-medical-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-28T16:36:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-okanagan/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-27T16:32:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-postgraduate-medical-education/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-03-10T00:13:34+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-research/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-03-06T23:30:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-southern-medical-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-03-15T18:05:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-student-events/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-05T20:15:03+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-student-projects/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-04T17:58:39+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-student-research/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-03-06T23:30:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-trail-integrated-community-clerkship-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-12-03T18:43:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-undergraduate-medical-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-04-27T23:15:08+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubc-visiting-student-electives/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-02-06T18:24:04+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubcfom2016/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-05-02T18:47:27+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ubcmd/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2014-08-08T18:13:13+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/ultrasound/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2016-03-15T18:05:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/unbc/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-05-28T16:36:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/vancouver-fraser-medical-program/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:51+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/vancouver-sex-trade-workers/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2013-04-04T17:58:39+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://mdprogram.med.ubc.ca/tag/vfmp/",
-    "discovered_by": [
-      "https://mdprogram.med.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2017-05-19T19:39:27+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
     "url": "https://mdprogram.med.ubc.ca/test-page/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
@@ -6785,9 +5364,10 @@
     "url": "https://mdprogram.med.ubc.ca/visiting-student-elective-program/",
     "discovered_by": [
       "https://mdprogram.med.ubc.ca/page-sitemap.xml",
+      "https://mdprogram.med.ubc.ca/",
       "https://mdprogram.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-30T16:10:49Z",
+    "source_modified_at": "2026-12-07T18:23:01Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mdprogram.med.ubc.ca:1857",

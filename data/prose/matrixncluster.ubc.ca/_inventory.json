@@ -3,6 +3,7 @@
     "url": "https://matrixncluster.ubc.ca/",
     "discovered_by": [
       "https://matrixncluster.ubc.ca/sitemap.xml",
+      "https://matrixncluster.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2022-12-01T18:04:30-08:00",
@@ -14,6 +15,7 @@
   {
     "url": "https://matrixncluster.ubc.ca/about",
     "discovered_by": [
+      "https://matrixncluster.ubc.ca/",
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2022-12-03T20:30:56+00:00",
@@ -21,6 +23,17 @@
     "reason": null,
     "article_id": "prose:matrixncluster.ubc.ca:e2b88afa-5329-4b84-b633-e596994f5a7d",
     "resolved_url": "https://matrixncluster.ubc.ca/about"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/announcements",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://matrixncluster.ubc.ca/announcements",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://matrixncluster.ubc.ca/attend-career-paths-translational-research",
@@ -54,6 +67,17 @@
     "reason": null,
     "article_id": "prose:matrixncluster.ubc.ca:0d0eff3a-f3ba-4a08-b99d-e3cf10ce1e16",
     "resolved_url": "https://matrixncluster.ubc.ca/contact-us/join-cluster"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/contact-us/send-us-message",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:63c9138fa98fe98b3fa51b4b",
+    "resolved_url": "https://matrixncluster.ubc.ca/send-us-message"
   },
   {
     "url": "https://matrixncluster.ubc.ca/current-projects",
@@ -107,6 +131,17 @@
     "article_id": null
   },
   {
+    "url": "https://matrixncluster.ubc.ca/join-cluster",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:matrixncluster.ubc.ca:0d0eff3a-f3ba-4a08-b99d-e3cf10ce1e16",
+    "resolved_url": "https://matrixncluster.ubc.ca/contact-us/join-cluster"
+  },
+  {
     "url": "https://matrixncluster.ubc.ca/junior-scholars-2526",
     "discovered_by": [
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_page"
@@ -120,6 +155,7 @@
   {
     "url": "https://matrixncluster.ubc.ca/news",
     "discovered_by": [
+      "https://matrixncluster.ubc.ca/",
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-04-06T20:42:39+00:00",
@@ -129,8 +165,185 @@
     "resolved_url": "https://matrixncluster.ubc.ca/news"
   },
   {
+    "url": "https://matrixncluster.ubc.ca/news/april-04-2023/apply-our-community-advisory-group",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:79b87e18c898ce8f520176f9",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/april-04-2023/apply-our-community-advisory-group"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/april-04-2023/calling-students-and-trainees-looking-explore-career-paths",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:729e62dcdb149e976eac5c74",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/april-04-2023/calling-students-and-trainees-looking-explore-career-paths"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/april-04-2023/cluster-funding-renewal",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:5c5c7ce4ffcbb3eb243dee34",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/april-04-2023/cluster-funding-renewal"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/april-04-2023/forms.gle/EKCiTCve7TayVXdE9",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news/april-04-2023/apply-our-community-advisory-group"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://matrixncluster.ubc.ca/news/april-04-2023/forms.gle/EKCiTCve7TayVXdE9",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/april-04-2025/join-us-our-monthly-rounds-mon-april-28th-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:34ec7f3a6efe456713e7b54b",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/april-04-2025/join-us-our-monthly-rounds-mon-april-28th-330-5pm"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/february-02-2025/join-us-our-monthly-rounds-mon-feb-24-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:3ba1be95d0a48ea88a075624",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/february-02-2025/join-us-our-monthly-rounds-mon-feb-24-330-5pm"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/february-02-2025/matrix-n-welcomes-six-new-junior-scholars-202425",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:cbbd279bb7dcf05bf95f9965",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/february-02-2025/matrix-n-welcomes-six-new-junior-scholars-202425"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/february-02-2026/join-us-our-monthly-rounds-mon-feb-23rd-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:3c117d10782cbd936dc3daf1",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/february-02-2026/join-us-our-monthly-rounds-mon-feb-23rd-330-5pm"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/january-01-2026/join-us-our-monthly-rounds-mon-january-26th-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:6209c919cb05843631768b8e",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/january-01-2026/join-us-our-monthly-rounds-mon-january-26th-330-5pm"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/july-07-2023/apply-2324-junior-scholars-cohort",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:f89713f1dd1c3da505a0411f",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/july-07-2023/apply-2324-junior-scholars-cohort"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/july-07-2023/good-brain-health-cognition-and-wellbeing-lecture-dr-barbara-sahakian",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:e562b35da433ff73db0bf0f6",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/july-07-2023/good-brain-health-cognition-and-wellbeing-lecture-dr-barbara-sahakian"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/july-07-2023/neural-basis-compulsive-behavior-implications-neuropsychiatry-lecture-dr-trevor",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:cbe7a92021a6d51ecdb92c70",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/july-07-2023/neural-basis-compulsive-behavior-implications-neuropsychiatry-lecture-dr-trevor"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/july-07-2024/applications-2425-junior-scholars-cohort-are-open",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:99f493d8993917116dc74ea4",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/july-07-2024/applications-2425-junior-scholars-cohort-are-open"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/march-03-2025/join-us-our-monthly-rounds-mon-march-24-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:5303fb68a450113f6cafbd6e",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/march-03-2025/join-us-our-monthly-rounds-mon-march-24-330-5pm"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/march-03-2026/join-us-our-monthly-rounds-mon-mar-23rd-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:5e10e2fa36ebacb94f6f67ed",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/march-03-2026/join-us-our-monthly-rounds-mon-mar-23rd-330-5pm"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/may-05-2022/welcome-our-new-site",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:b0bd5aee92d44791ffb663d3",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/may-05-2022/welcome-our-new-site"
+  },
+  {
     "url": "https://matrixncluster.ubc.ca/news/newsletter",
     "discovered_by": [
+      "https://matrixncluster.ubc.ca/",
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-03-16T21:25:33+00:00",
@@ -140,8 +353,53 @@
     "resolved_url": "https://matrixncluster.ubc.ca/news/newsletter"
   },
   {
+    "url": "https://matrixncluster.ubc.ca/news/november-11-2025/join-us-our-monthly-rounds-mon-november-24th-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:ef0fe1c7538629cba1364b2a",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/november-11-2025/join-us-our-monthly-rounds-mon-november-24th-330-5pm"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/october-10-2025/join-us-our-monthly-rounds-mon-october-27th-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:10f397cee96744535f6bd10e",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/october-10-2025/join-us-our-monthly-rounds-mon-october-27th-330-5pm"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/october-10-2025/matrix-n-welcomes-six-new-junior-scholars-202526",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:1967e4900b79004afb4f2421",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/october-10-2025/matrix-n-welcomes-six-new-junior-scholars-202526"
+  },
+  {
+    "url": "https://matrixncluster.ubc.ca/news/september-09-2025/join-us-our-monthly-rounds-mon-september-22nd-330-5pm",
+    "discovered_by": [
+      "https://matrixncluster.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:matrixncluster.ubc.ca:9ca7d36914dbb14ec8669263",
+    "resolved_url": "https://matrixncluster.ubc.ca/news/september-09-2025/join-us-our-monthly-rounds-mon-september-22nd-330-5pm"
+  },
+  {
     "url": "https://matrixncluster.ubc.ca/partners",
     "discovered_by": [
+      "https://matrixncluster.ubc.ca/",
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-03-12T22:13:13+00:00",
@@ -234,6 +492,7 @@
   {
     "url": "https://matrixncluster.ubc.ca/research",
     "discovered_by": [
+      "https://matrixncluster.ubc.ca/",
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-03-22T17:19:06+00:00",
@@ -245,6 +504,7 @@
   {
     "url": "https://matrixncluster.ubc.ca/research/recent-publications",
     "discovered_by": [
+      "https://matrixncluster.ubc.ca/",
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-04-09T03:03:28+00:00",
@@ -256,17 +516,19 @@
   {
     "url": "https://matrixncluster.ubc.ca/send-us-message",
     "discovered_by": [
+      "https://matrixncluster.ubc.ca/",
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2022-12-02T18:48:03+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:matrixncluster.ubc.ca:f33fe3a0-76cc-4b54-b2dc-6383beb1e74a",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:matrixncluster.ubc.ca:63c9138fa98fe98b3fa51b4b",
     "resolved_url": "https://matrixncluster.ubc.ca/send-us-message"
   },
   {
     "url": "https://matrixncluster.ubc.ca/social-media-0",
     "discovered_by": [
+      "https://matrixncluster.ubc.ca/",
       "https://matrixncluster.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-03-12T22:33:02+00:00",

@@ -1,0 +1,3 @@
+The **BC, Musqueam and UBC flags** \(at the North Plaza of the [Life Building](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790) \(the Old SUB\) will be lowered on **Thursday, August 8**, in remembrance\.
+
+[Professor Emerita Martha Salcudean](https://vancouversunandprovince.remembering.ca/obituary/martha-salcudean-1075803831) OC, OBC, passed away on July 17, 2019\. Dr\. Salcudean received an Honorary Degree \(DSc\) from UBC in 2001\.  A celebration of life will be held at UBC on Thursday, September 12 at 5 pm in the Old Auditorium – all are welcome to attend\.

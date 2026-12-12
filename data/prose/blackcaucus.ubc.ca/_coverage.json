@@ -2,16 +2,18 @@
   "source": "blackcaucus.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 45,
-  "articles": 30,
+  "inventory_urls": 46,
+  "articles": 31,
   "dispositions": {
-    "collected": 30,
+    "collected": 31,
     "excluded": 15,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,7 +22,8 @@
     "Inventory: https://blackcaucus.ubc.ca/wp-sitemap.xml",
     "Inventory: https://blackcaucus.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://blackcaucus.ubc.ca/wp-sitemap-posts-page-1.xml",
-    "https://blackcaucus.ubc.ca/wp-json/wp/v2/posts: 35 advertised records, 35 identified, 0 unexposed placeholders.",
+    "Inventory: https://blackcaucus.ubc.ca/",
+    "https://blackcaucus.ubc.ca/wp-json/wp/v2/posts: 36 advertised records, 36 identified, 0 unexposed placeholders.",
     "https://blackcaucus.ubc.ca/wp-json/wp/v2/pages: 7 advertised records, 7 identified, 0 unexposed placeholders.",
     "Inventory: https://blackcaucus.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://blackcaucus.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

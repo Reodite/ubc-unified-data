@@ -1,0 +1,1 @@
+Schrewe B\. [From history to myth: productive engagement with the Flexnerian metanarrative in medical education](https://link.springer.com/article/10.1007/s10459-012-9438-0)\. Advances in Health Sciences Education\. 2013 Dec;18\(5\):1121\-1138\.

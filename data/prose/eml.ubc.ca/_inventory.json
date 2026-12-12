@@ -13,6 +13,7 @@
     "url": "https://eml.ubc.ca/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -1456,7 +1457,7 @@
       "https://eml.ubc.ca/post-sitemap.xml",
       "https://eml.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-12-02T23:56:22Z",
+    "source_modified_at": "2026-12-10T17:30:16Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:eml.ubc.ca:14863",
@@ -1490,6 +1491,7 @@
     "url": "https://eml.ubc.ca/about/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-15T00:26:36Z",
@@ -1600,6 +1602,7 @@
     "url": "https://eml.ubc.ca/call-for-proposals/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-16T23:50:19Z",
@@ -1612,6 +1615,7 @@
     "url": "https://eml.ubc.ca/collaborators/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-11-12T20:36:44Z",
@@ -1623,6 +1627,7 @@
   {
     "url": "https://eml.ubc.ca/contact-us/",
     "discovered_by": [
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-13T23:40:32Z",
@@ -1635,6 +1640,7 @@
     "url": "https://eml.ubc.ca/contact-us/get-involved/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-21T23:56:48Z",
@@ -1884,6 +1890,17 @@
     "resolved_url": "https://eml.ubc.ca/eml-hive/holobrain-webvr/"
   },
   {
+    "url": "https://eml.ubc.ca/eml-hive/holobrain/",
+    "discovered_by": [
+      "https://eml.ubc.ca/2019/08/07/emerging-media-lab-summer-showcase-2019/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:eml.ubc.ca:7964",
+    "resolved_url": "https://eml.sites.olt.ubc.ca/projects/holobrain/"
+  },
+  {
     "url": "https://eml.ubc.ca/eml-hive/pocket-pelvis/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
@@ -2014,6 +2031,7 @@
     "url": "https://eml.ubc.ca/faculty/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-08T23:33:59Z",
@@ -2035,6 +2053,17 @@
     "resolved_url": "https://eml.ubc.ca/font-test/"
   },
   {
+    "url": "https://eml.ubc.ca/home-page/",
+    "discovered_by": [
+      "https://eml.ubc.ca/2019/03/06/metanaut-ceo-peter-kaos-5-tips-for-students-to-get-started-in-vr/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:eml.ubc.ca:4118",
+    "resolved_url": "https://eml.sites.olt.ubc.ca/"
+  },
+  {
     "url": "https://eml.ubc.ca/html-workshop/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
@@ -2047,6 +2076,17 @@
     "resolved_url": "https://eml.ubc.ca/html-workshop/"
   },
   {
+    "url": "https://eml.ubc.ca/immersive-ikb",
+    "discovered_by": [
+      "https://eml.ubc.ca/demos/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://hubs.mozilla.com/i3EBmm9/immersive-ikb; browser escalation failed with Not a public UBC content endpoint: https://support.mozilla.org/en-US/kb/end-support-mozilla-hubs",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://eml.ubc.ca/individual-project-template/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
@@ -2057,6 +2097,28 @@
     "reason": null,
     "article_id": "prose:eml.ubc.ca:7311",
     "resolved_url": "https://eml.ubc.ca/individual-project-template/"
+  },
+  {
+    "url": "https://eml.ubc.ca/industry-partners/",
+    "discovered_by": [
+      "https://eml.ubc.ca/contact-us/get-involved/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://eml.ubc.ca/people/industry-partners/"
+  },
+  {
+    "url": "https://eml.ubc.ca/interactive-orchestra/",
+    "discovered_by": [
+      "https://eml.ubc.ca/2019/01/04/project-spotlight-interactive-orchestra-with-serena-chao/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:eml.ubc.ca:7413",
+    "resolved_url": "https://eml.sites.olt.ubc.ca/projects/interactive-orchestra/"
   },
   {
     "url": "https://eml.ubc.ca/kiosk/",
@@ -2086,6 +2148,7 @@
     "url": "https://eml.ubc.ca/locations/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-21T23:49:34Z",
@@ -2281,6 +2344,17 @@
     "article_id": null
   },
   {
+    "url": "https://eml.ubc.ca/pocket-pelvis/",
+    "discovered_by": [
+      "https://eml.ubc.ca/2019/03/07/eml-showcase-2019/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:eml.ubc.ca:7960",
+    "resolved_url": "https://eml.ubc.ca/eml-hive/pocket-pelvis/"
+  },
+  {
     "url": "https://eml.ubc.ca/professor-onos-visit/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
@@ -2291,6 +2365,17 @@
     "reason": null,
     "article_id": "prose:eml.ubc.ca:3670",
     "resolved_url": "https://eml.ubc.ca/professor-onos-visit/"
+  },
+  {
+    "url": "https://eml.ubc.ca/project-team/",
+    "discovered_by": [
+      "https://eml.ubc.ca/contact-us/get-involved/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://eml.ubc.ca/people/project-team/"
   },
   {
     "url": "https://eml.ubc.ca/projects-test/",
@@ -2308,6 +2393,7 @@
     "url": "https://eml.ubc.ca/projects/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-17T21:16:29Z",
@@ -2737,6 +2823,17 @@
     "resolved_url": "https://eml.ubc.ca/projects/immersive-education-in-mining/"
   },
   {
+    "url": "https://eml.ubc.ca/projects/immersive-education-in-mining/PHASE_2_GITHUB_URL",
+    "discovered_by": [
+      "https://eml.ubc.ca/projects/immersive-education-in-mining/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://eml.ubc.ca/projects/immersive-education-in-mining/PHASE_2_GITHUB_URL",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://eml.ubc.ca/projects/immersive-fertility-awareness-training/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
@@ -2807,6 +2904,17 @@
     "reason": null,
     "article_id": "prose:eml.ubc.ca:7558",
     "resolved_url": "https://eml.ubc.ca/projects/jupyter-3d/"
+  },
+  {
+    "url": "https://eml.ubc.ca/projects/jupyter-vr/",
+    "discovered_by": [
+      "https://eml.ubc.ca/2019/08/07/emerging-media-lab-summer-showcase-2019/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://eml.ubc.ca/projects/jupyter-vr/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://eml.ubc.ca/projects/language-chatsim/",
@@ -2881,6 +2989,17 @@
     "resolved_url": "https://eml.ubc.ca/projects/mdia-470/"
   },
   {
+    "url": "https://eml.ubc.ca/projects/medical-volumetric-video/",
+    "discovered_by": [
+      "https://eml.ubc.ca/2019/08/07/emerging-media-lab-summer-showcase-2019/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://eml.ubc.ca/projects/medical-volumetric-video/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://eml.ubc.ca/projects/mobile-vr-livestream/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
@@ -2915,6 +3034,50 @@
     "reason": null,
     "article_id": "prose:eml.ubc.ca:12303",
     "resolved_url": "https://eml.ubc.ca/projects/nurse-practitioner-vr-tool/"
+  },
+  {
+    "url": "https://eml.ubc.ca/projects/nurse-practitioner-vr-tool/screen-shot-2025-10-21-at-4-13-41-pm/",
+    "discovered_by": [
+      "https://eml.ubc.ca/projects/nurse-practitioner-vr-tool/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://eml.ubc.ca/files/2025/10/Screen-Shot-2025-10-21-at-4.13.41-PM.png",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://eml.ubc.ca/projects/nurse-practitioner-vr-tool/springshowcase2025_461/",
+    "discovered_by": [
+      "https://eml.ubc.ca/projects/nurse-practitioner-vr-tool/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://eml.ubc.ca/files/2025/10/SpringShowcase2025_461-scaled.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://eml.ubc.ca/projects/nurse-practitioner-vr-tool/summer-showcase-2025_70-1/",
+    "discovered_by": [
+      "https://eml.ubc.ca/projects/nurse-practitioner-vr-tool/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://eml.ubc.ca/files/2025/10/Summer-Showcase-2025_70-1-scaled.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://eml.ubc.ca/projects/nurse-practitioner/",
+    "discovered_by": [
+      "https://eml.ubc.ca/2024/03/18/annual-spring-showcase-2024/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:eml.ubc.ca:12303",
+    "resolved_url": "https://eml.sites.olt.ubc.ca/projects/nurse-practitioner-vr-tool/"
   },
   {
     "url": "https://eml.ubc.ca/projects/oer-geomatics/",
@@ -3303,6 +3466,7 @@
     "url": "https://eml.ubc.ca/staff/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-18T00:02:59Z",
@@ -3327,6 +3491,7 @@
     "url": "https://eml.ubc.ca/stories/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-22T18:18:44Z",
@@ -3409,6 +3574,7 @@
     "url": "https://eml.ubc.ca/visit-eml/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-23T17:21:59Z",
@@ -3457,6 +3623,7 @@
     "url": "https://eml.ubc.ca/workshop-and-lecture-series/",
     "discovered_by": [
       "https://eml.ubc.ca/page-sitemap.xml",
+      "https://eml.ubc.ca/",
       "https://eml.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-26T22:37:56Z",

@@ -2,21 +2,24 @@
   "source": "youth-overdose-prevention.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 78,
+  "inventory_urls": 92,
   "articles": 24,
   "dispositions": {
     "collected": 24,
-    "excluded": 52,
+    "excluded": 64,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 1
+    "duplicate": 3,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://youth-overdose-prevention.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://youth-overdose-prevention.ubc.ca/wp-sitemap.xml",
     "Inventory: https://youth-overdose-prevention.ubc.ca/sitemap.xml",
+    "Inventory: https://youth-overdose-prevention.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://youth-overdose-prevention.ubc.ca/wp-json/wp/v2/types",
     "https://youth-overdose-prevention.ubc.ca/jsonapi/node/ubc_page: 8 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://youth-overdose-prevention.ubc.ca/jsonapi/node/ubc_landing_page: 5 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

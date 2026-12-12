@@ -2,7 +2,7 @@
 
 **\[PERS\_V 480\]**
 
-[Image](https://pips.sites.olt.ubc.ca/files/2024/01/Post-Featured-Image-Placeholder.jpg)
+[Course banner for PERS 480, Topics in Classical Persian Language and Culture, Monday and Wednesday 5:00–6:30 p\.m\. A painting of a lion and a hare at a well, with Persian text below\.](https://pips.sites.olt.ubc.ca/files/2026/12/Course-Banner-%E2%80%93-PERS-480.png)
 
 ## Course Overview
 

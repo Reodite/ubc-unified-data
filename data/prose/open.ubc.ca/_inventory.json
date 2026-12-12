@@ -45,6 +45,7 @@
     "url": "https://open.ubc.ca/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -250,6 +251,7 @@
     "url": "https://open.ubc.ca/2026-27-oer-grant-proposal-development-sessions/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-29T19:27:22Z",
@@ -310,6 +312,7 @@
     "url": "https://open.ubc.ca/2027-oer-awards-call-for-nominations/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-26T17:38:37Z",
@@ -382,6 +385,7 @@
     "url": "https://open.ubc.ca/about-us/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-22T19:43:26Z",
@@ -406,6 +410,7 @@
     "url": "https://open.ubc.ca/access/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-17T22:38:45Z",
@@ -449,6 +454,28 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:4091",
     "resolved_url": "https://open.ubc.ca/access/get-started-access/"
+  },
+  {
+    "url": "https://open.ubc.ca/access/toolkits-access/",
+    "discovered_by": [
+      "https://open.ubc.ca/access/get-started-access/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:8797",
+    "resolved_url": "https://open.ubc.ca/toolkits/"
+  },
+  {
+    "url": "https://open.ubc.ca/access/toolkits-access/oer-accessibility-toolkit/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-education-workshop-archives/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:9175",
+    "resolved_url": "https://open.ubc.ca/oer-accessibility-toolkit/"
   },
   {
     "url": "https://open.ubc.ca/acj-versus/",
@@ -667,6 +694,17 @@
     "resolved_url": "https://open.ubc.ca/attend-the-art-feminism-wikipedia-edit-a-thon-on-march-12/"
   },
   {
+    "url": "https://open.ubc.ca/attend-the-david-lam-chair-in-multicultural-education-speakers-series-from-open-education-to-epistemic-and-social-justice/",
+    "discovered_by": [
+      "https://open.ubc.ca/join-us-open-education-week-2024/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:11210",
+    "resolved_url": "https://open.ubc.ca/the-david-lam-chair-in-multicultural-education-speakers-series/"
+  },
+  {
     "url": "https://open.ubc.ca/author-rights/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -689,6 +727,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:9145",
     "resolved_url": "https://open.ubc.ca/authors-guide-to-self-archiving-publication-versions-and-permissions/"
+  },
+  {
+    "url": "https://open.ubc.ca/awards",
+    "discovered_by": [
+      "https://open.ubc.ca/oer-excellence-and-impact-award-call-for-nominations/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/awards",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://open.ubc.ca/basiclti-war/",
@@ -790,6 +839,7 @@
     "url": "https://open.ubc.ca/call-for-proposals-for-2027-oer-grants/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-29T19:26:07Z",
@@ -1138,6 +1188,7 @@
     "url": "https://open.ubc.ca/consultations/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-14T23:42:59Z",
@@ -1145,6 +1196,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:7065",
     "resolved_url": "https://open.ubc.ca/consultations/"
+  },
+  {
+    "url": "https://open.ubc.ca/content/",
+    "discovered_by": [
+      "https://open.ubc.ca/projects/code/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/content/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://open.ubc.ca/creating-a-data-management-plan/",
@@ -1334,7 +1396,7 @@
     ],
     "source_modified_at": "2021-09-02T16:14:41Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: https://doaj.org/",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://doaj.org/; browser escalation failed with Not a public UBC content endpoint: https://doaj.org/",
     "article_id": null,
     "http_status": null
   },
@@ -1401,6 +1463,7 @@
     "url": "https://open.ubc.ca/education/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-17T22:37:23Z",
@@ -1432,6 +1495,61 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:4288",
     "resolved_url": "https://open.ubc.ca/education/get-started-education/"
+  },
+  {
+    "url": "https://open.ubc.ca/education/toolkits-education/",
+    "discovered_by": [
+      "https://open.ubc.ca/education/get-started-education/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:8797",
+    "resolved_url": "https://open.ubc.ca/toolkits/"
+  },
+  {
+    "url": "https://open.ubc.ca/education/toolkits-education/creating-open-educational-resources/",
+    "discovered_by": [
+      "https://open.ubc.ca/teaching-in-the-open/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:9274",
+    "resolved_url": "https://open.ubc.ca/creating-open-educational-resources-oer/"
+  },
+  {
+    "url": "https://open.ubc.ca/education/toolkits-education/open-license/",
+    "discovered_by": [
+      "https://open.ubc.ca/creating-open-educational-resources-oer/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:9282",
+    "resolved_url": "https://open.ubc.ca/open-licenses/"
+  },
+  {
+    "url": "https://open.ubc.ca/education/toolkits-education/open-publishing-toolkits/",
+    "discovered_by": [
+      "https://open.ubc.ca/ubc-library-2020-open-education-impact-activity-report/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/education/toolkits-education/open-publishing-toolkits/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://open.ubc.ca/education/toolkits-education/teach-in-the-open/",
+    "discovered_by": [
+      "https://open.ubc.ca/education/get-started-education/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:9295",
+    "resolved_url": "https://open.ubc.ca/teaching-in-the-open/"
   },
   {
     "url": "https://open.ubc.ca/edxmoocs/",
@@ -1631,10 +1749,32 @@
       "https://open.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2021-08-26T16:32:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:9211",
+    "resolved_url": "https://guides.library.ubc.ca/datastatistics"
+  },
+  {
+    "url": "https://open.ubc.ca/find/finding-open-education-resources/",
+    "discovered_by": [
+      "https://open.ubc.ca/teaching-in-the-open/"
+    ],
+    "source_modified_at": null,
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://guides.library.ubc.ca/datastatistics",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://guides.library.ubc.ca/open_education/repositories; browser escalation failed with Rendered HTTP 404: https://guides.library.ubc.ca/open_education/repositories",
     "article_id": null,
     "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/find/open-licensing-for-students/",
+    "discovered_by": [
+      "https://open.ubc.ca/learning-in-the-open/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:9282",
+    "resolved_url": "https://open.ubc.ca/open-licenses/"
   },
   {
     "url": "https://open.ubc.ca/finding-funder-and-journal-open-access-publication-and-compliance-policies/",
@@ -1644,7 +1784,7 @@
     ],
     "source_modified_at": "2021-09-02T16:13:53Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://v2.sherpa.ac.uk/",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://v2.sherpa.ac.uk/; browser escalation failed with Not a public UBC content endpoint: http://v2.sherpa.ac.uk/",
     "article_id": null,
     "http_status": null
   },
@@ -1676,6 +1816,7 @@
     "url": "https://open.ubc.ca/funding/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-15T00:03:48Z",
@@ -1733,6 +1874,28 @@
     "resolved_url": "https://open.ubc.ca/groupbuilder/"
   },
   {
+    "url": "https://open.ubc.ca/guides/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-ubc-snapshots-textbook-displacements-by-open-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/guides/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://open.ubc.ca/guides/accessibility-toolkit/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-dialogues-how-to-make-open-content-accessible/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:9175",
+    "resolved_url": "https://open.ubc.ca/oer-accessibility-toolkit/"
+  },
+  {
     "url": "https://open.ubc.ca/h5p-supporting-knowledge-assessment-through-an-open-tool/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -1755,6 +1918,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:9926",
     "resolved_url": "https://open.ubc.ca/h5p-symposium/"
+  },
+  {
+    "url": "https://open.ubc.ca/h5p-symposium/_wp_link_placeholder",
+    "discovered_by": [
+      "https://open.ubc.ca/h5p-symposium/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/h5p-symposium/_wp_link_placeholder",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://open.ubc.ca/hist-396-north-american-environmental-history/",
@@ -2043,6 +2217,17 @@
     "resolved_url": "https://open.ubc.ca/law424-commercial-law/"
   },
   {
+    "url": "https://open.ubc.ca/learn/why/",
+    "discovered_by": [
+      "https://open.ubc.ca/learning-in-the-open/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:9278",
+    "resolved_url": "https://open.ubc.ca/learning-in-the-open/"
+  },
+  {
     "url": "https://open.ubc.ca/learning-in-the-open/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -2286,6 +2471,7 @@
     "url": "https://open.ubc.ca/oer-award/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-26T17:43:05Z",
@@ -2305,6 +2491,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:5550",
     "resolved_url": "https://open.ubc.ca/oer-champions/"
+  },
+  {
+    "url": "https://open.ubc.ca/oer-champions/CTLT/",
+    "discovered_by": [
+      "https://open.ubc.ca/oer-champions/oer-champions-2021/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:7964",
+    "resolved_url": "https://champions.open.ubc.ca/"
   },
   {
     "url": "https://open.ubc.ca/oer-champions/applied-science/",
@@ -2621,6 +2818,83 @@
     "resolved_url": "https://open.ubc.ca/oer-fund-fall-consultations-and-clinics/"
   },
   {
+    "url": "https://open.ubc.ca/oer-fund/",
+    "discovered_by": [
+      "https://open.ubc.ca/2019-oer-faculty-panel-roundup/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:133",
+    "resolved_url": "https://oerfund.sites.olt.ubc.ca/"
+  },
+  {
+    "url": "https://open.ubc.ca/oer-fund/funded-projects/",
+    "discovered_by": [
+      "https://open.ubc.ca/2020-open-ubc-snapshot/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:2605",
+    "resolved_url": "https://oerfund.open.ubc.ca/funded-projects/"
+  },
+  {
+    "url": "https://open.ubc.ca/oer-fund/funded-projects/2020-Cripton/",
+    "discovered_by": [
+      "https://open.ubc.ca/oer-funded-real-world-problems-for-biomechanics-students/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/oer-fund/funded-projects/2020-Cripton/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://open.ubc.ca/oer-fund/funded-projects/2020-jhangiani/",
+    "discovered_by": [
+      "https://open.ubc.ca/oer-funded-diverse-voices-and-beyond-the-classroom-projects/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/oer-fund/funded-projects/2020-jhangiani/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://open.ubc.ca/oer-fund/funded-projects/2020-rieger/",
+    "discovered_by": [
+      "https://open.ubc.ca/oer-funded-complex-concepts-simple-english/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/oer-fund/funded-projects/2020-rieger/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://open.ubc.ca/oer-fund/oer-implementation-grant/",
+    "discovered_by": [
+      "https://open.ubc.ca/2026-oer-affordability-grant-recipients/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:4137",
+    "resolved_url": "https://oerfund.sites.olt.ubc.ca/oer-affordability-grants/"
+  },
+  {
+    "url": "https://open.ubc.ca/oer-fund/oer-rapid-innovation-grant/",
+    "discovered_by": [
+      "https://open.ubc.ca/2026-oer-affordability-grant-recipients/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:2598",
+    "resolved_url": "https://oerfund.open.ubc.ca/oer-rapid-innovation-grants/"
+  },
+  {
     "url": "https://open.ubc.ca/oer-funded-bringing-culture-and-community-to-online-language-learning/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -2717,6 +2991,17 @@
     "resolved_url": "https://open.ubc.ca/oer-in-focus-open-textbooks-and-curriculum-development/"
   },
   {
+    "url": "https://open.ubc.ca/oer-in-focus-open-textbooks-and-curriculum-development/In%202022,%20UBC%E2%80%99s%20Introduction%20to%20Environmental%20Microbiology%20was%20transformed%20into%20Foundations%20in%20Microbiology.%20Part%20of%20this%20course%20transformation%20included%20the%20addition%20of%20case%20studies%20derived%20from%20primary%20literature.%20In%20order%20to%20complement%20this%20new%20course%20structure,%20the%20course%20team,%20led%20by%20Evelyn%20Sun,%20built%20an%20OER%20in%20the%20form%20of%20an%20electronic%20textbook%20that%20includes%20the%20case%20studies%20in%20order%20to%20facilitate%20a%20flipped%20classroom%20experience.",
+    "discovered_by": [
+      "https://open.ubc.ca/oer-in-focus-open-textbooks-and-curriculum-development/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/oer-in-focus-open-textbooks-and-curriculum-development/In%202022,%20UBC%E2%80%99s%20Introduction%20to%20Environmental%20Microbiology%20was%20transformed%20into%20Foundations%20in%20Microbiology.%20Part%20of%20this%20course%20transformation%20included%20the%20addition%20of%20case%20studies%20derived%20from%20primary%20literature.%20In%20order%20to%20complement%20this%20new%20course%20structure,%20the%20course%20team,%20led%20by%20Evelyn%20Sun,%20built%20an%20OER%20in%20the%20form%20of%20an%20electronic%20textbook%20that%20includes%20the%20case%20studies%20in%20order%20to%20facilitate%20a%20flipped%20classroom%20experience",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://open.ubc.ca/oer-in-stem-opportunities-challenges/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -2787,6 +3072,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:8480",
     "resolved_url": "https://open.ubc.ca/online-teaching-program/"
+  },
+  {
+    "url": "https://open.ubc.ca/open-101/",
+    "discovered_by": [
+      "https://open.ubc.ca/learning-in-the-open/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:4288",
+    "resolved_url": "https://open.ubc.ca/education/get-started-education/"
   },
   {
     "url": "https://open.ubc.ca/open-access-allard-research-portal-celebrates-one-million-downloads/",
@@ -3305,6 +3601,61 @@
     "resolved_url": "https://open.ubc.ca/open-publishing-guide/"
   },
   {
+    "url": "https://open.ubc.ca/open-publishing-guide/accessibility-diversity-and-inclusion/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/develop-textbook-outline/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/identify-existing-resources/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/impact-data/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/peer-review/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://open.ubc.ca/open-publishing-guide/phase-1/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
@@ -3533,6 +3884,83 @@
     "resolved_url": "https://open.ubc.ca/open-publishing-guide/phase-6/revisions/"
   },
   {
+    "url": "https://open.ubc.ca/open-publishing-guide/project-plan/",
+    "discovered_by": [
+      "https://open.ubc.ca/creating-resources-with-pressbooks/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/publishing-tools/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/release-plan/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/revisions/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/student-engagement-plan/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/style-sheets/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://open.ubc.ca/open-publishing-guide/textbook-design-rules/",
+    "discovered_by": [
+      "https://open.ubc.ca/open-publishing-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://open.ubc.ca/open-scholarship-in-practice-2019/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -3612,7 +4040,7 @@
     ],
     "source_modified_at": "2021-08-26T16:33:41Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: https://opensciencemooc.eu/",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://opensciencemooc.eu/; browser escalation failed with Not a public UBC content endpoint: https://opensciencemooc.eu/",
     "article_id": null,
     "http_status": null
   },
@@ -3636,7 +4064,7 @@
     ],
     "source_modified_at": "2021-09-02T16:15:34Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/; browser escalation failed with Not a public UBC content endpoint: https://pressbooks.bccampus.ca/openubcpub/",
     "article_id": null,
     "http_status": null
   },
@@ -3725,6 +4153,17 @@
     "resolved_url": "https://open.ubc.ca/open-ubc-snapshots-textbook-displacements-by-open-resources/"
   },
   {
+    "url": "https://open.ubc.ca/open-ubc-snapshots-textbook-displacements-by-open-resources/httpL//tlef.ubc.ca",
+    "discovered_by": [
+      "https://open.ubc.ca/open-ubc-snapshots-textbook-displacements-by-open-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/open-ubc-snapshots-textbook-displacements-by-open-resources/httpL/tlef.ubc.ca",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://open.ubc.ca/open-ubc-week/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -3777,6 +4216,7 @@
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/posts",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -3797,6 +4237,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:7796",
     "resolved_url": "https://open.ubc.ca/osip2020/"
+  },
+  {
+    "url": "https://open.ubc.ca/past-oer-champions-2",
+    "discovered_by": [
+      "https://open.ubc.ca/oer-champions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:7964",
+    "resolved_url": "https://champions.open.ubc.ca/"
   },
   {
     "url": "https://open.ubc.ca/past-oer-champions/",
@@ -3934,6 +4385,7 @@
     "url": "https://open.ubc.ca/projects/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-11-19T21:15:06Z",
@@ -4030,6 +4482,7 @@
     "url": "https://open.ubc.ca/register-for-these-open-access-week-events/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-08T19:36:13Z",
@@ -4077,6 +4530,7 @@
     "url": "https://open.ubc.ca/research/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-17T22:38:05Z",
@@ -4084,6 +4538,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:4188",
     "resolved_url": "https://open.ubc.ca/research/"
+  },
+  {
+    "url": "https://open.ubc.ca/research/authors-guide-to-self-archiving-publication-versions-and-permissions/",
+    "discovered_by": [
+      "https://open.ubc.ca/access-test/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:4752",
+    "resolved_url": "https://open.ubc.ca/access/authors-guide-to-self-archiving-publication-versions-and-permissions/"
   },
   {
     "url": "https://open.ubc.ca/research/examples-research/",
@@ -4108,6 +4573,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:4275",
     "resolved_url": "https://open.ubc.ca/research/get-started-research/"
+  },
+  {
+    "url": "https://open.ubc.ca/research/toolkits-research/",
+    "discovered_by": [
+      "https://open.ubc.ca/research/get-started-research/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:8797",
+    "resolved_url": "https://open.ubc.ca/toolkits/"
   },
   {
     "url": "https://open.ubc.ca/resources-2/",
@@ -4237,7 +4713,7 @@
     ],
     "source_modified_at": "2021-09-02T16:20:05Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.mrc-cbu.cam.ac.uk/openscience/resources/",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://www.mrc-cbu.cam.ac.uk/openscience/resources/; browser escalation failed with Not a public UBC content endpoint: https://www.mrc-cbu.cam.ac.uk/openscience/resources/",
     "article_id": null,
     "http_status": null
   },
@@ -4384,6 +4860,50 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:3141",
     "resolved_url": "https://open.ubc.ca/tara-robertson/"
+  },
+  {
+    "url": "https://open.ubc.ca/teach/",
+    "discovered_by": [
+      "https://open.ubc.ca/2019-open-ubc-snapshot/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:4192",
+    "resolved_url": "https://open.ubc.ca/education/"
+  },
+  {
+    "url": "https://open.ubc.ca/teach/oer-accessibility-toolkit/",
+    "discovered_by": [
+      "https://open.ubc.ca/creating-open-educational-resources-oer/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:9175",
+    "resolved_url": "https://open.ubc.ca/oer-accessibility-toolkit/"
+  },
+  {
+    "url": "https://open.ubc.ca/teach/teaching-with-blogs/",
+    "discovered_by": [
+      "https://open.ubc.ca/support/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/education/toolkits-education/open-learning-teaching-and-tools/teaching-with-blogs/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://open.ubc.ca/teach/teaching-with-wiki/",
+    "discovered_by": [
+      "https://open.ubc.ca/support/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://open.ubc.ca/education/toolkits-education/open-learning-teaching-and-tools/teach-with-ubc-wiki/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://open.ubc.ca/teaching-in-the-open/",
@@ -4569,6 +5089,7 @@
     "url": "https://open.ubc.ca/toolkits/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-10-13T18:30:23Z",
@@ -4770,6 +5291,72 @@
     "resolved_url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/"
   },
   {
+    "url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/ikblc-banner-exterior/",
+    "discovered_by": [
+      "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/spectacles/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:7264",
+    "resolved_url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/ikblc-banner-exterior/"
+  },
+  {
+    "url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/la-ficelle/",
+    "discovered_by": [
+      "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:7238",
+    "resolved_url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/la-ficelle/"
+  },
+  {
+    "url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/mmm/",
+    "discovered_by": [
+      "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:7239",
+    "resolved_url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/mmm/"
+  },
+  {
+    "url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/oe-consults-graph/",
+    "discovered_by": [
+      "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/oe-event-participants/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:7232",
+    "resolved_url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/oe-consults-graph/"
+  },
+  {
+    "url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/oe-event-participants/",
+    "discovered_by": [
+      "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/la-ficelle/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:7236",
+    "resolved_url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/oe-event-participants/"
+  },
+  {
+    "url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/spectacles/",
+    "discovered_by": [
+      "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:open.ubc.ca:7240",
+    "resolved_url": "https://open.ubc.ca/ubc-library-open-education-impact-activity-report/spectacles/"
+  },
+  {
     "url": "https://open.ubc.ca/ubc-library-research-project-explores-indigenous-perspectives-in-open-education-resource-development/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -4967,7 +5554,7 @@
     ],
     "source_modified_at": "2021-09-02T16:14:30Z",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: https://unpaywall.org/",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://unpaywall.org/; browser escalation failed with Not a public UBC content endpoint: https://unpaywall.org/",
     "article_id": null,
     "http_status": null
   },
@@ -4999,6 +5586,7 @@
     "url": "https://open.ubc.ca/updates/",
     "discovered_by": [
       "https://open.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://open.ubc.ca/",
       "https://open.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-11-23T21:23:00Z",
@@ -5006,6 +5594,17 @@
     "reason": null,
     "article_id": "prose:open.ubc.ca:9577",
     "resolved_url": "https://open.ubc.ca/updates/"
+  },
+  {
+    "url": "https://open.ubc.ca/updates/share-your-story/",
+    "discovered_by": [
+      "https://open.ubc.ca/updates-3/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:open.ubc.ca:3194",
+    "resolved_url": "https://open.ubc.ca/updates-3/share-your-story/"
   },
   {
     "url": "https://open.ubc.ca/use-of-open-resources-continues-to-increase/",

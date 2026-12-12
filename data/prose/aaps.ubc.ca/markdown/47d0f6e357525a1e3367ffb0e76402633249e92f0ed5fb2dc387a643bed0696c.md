@@ -1,0 +1,71 @@
+Dear AAPS members,
+
+On behalf of the AAPS Board of Directors, I am pleased to invite you to the **AAPS Annual General Meeting, taking place online on** **Friday, October 30, 2026 from 12:00 pm to 1:30 pm**\.
+
+We hope that you will join us\.
+
+As you know, AAPS aims to continue improving its general meeting processes\. Similar to the AAPS Spring General Meeting in April, AAPS will be working with Data on the Spot \(DOTS\) who will be supporting us in managing the voting and Q&amp;A processes\.
+
+AAPS will be using the DOTS platform to present and manage the AGM\. To attend the online meeting, please complete the registration form by clicking on the link or button below\. After registering, you will receive an email from DOTS with your login credentials\.
+
+[https://fs10\.formsite\.com/f6zI98/velvmwvff1/index](https://fs10.formsite.com/f6zI98/velvmwvff1/index)
+
+[https://fs10\.formsite\.com/f6zI98/velvmwvff1/index](https://fs10.formsite.com/f6zI98/velvmwvff1/index)[Green box that states "Register for the AAPS AGM" with a link to the registration form](https://aaps.ubc.ca/member/news/image/png;base64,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)
+
+Once receive your confirmation email from [notifications@dotconnect\.live](mailto:notifications@dotconnect.live), we invite you to log in, participate in the test vote, and check out the site to familiarize yourself with the platform\. You should receive your confirmation email from DOTS about 24\-48 after registering\.
+
+Please note that **registration will close on October 29, 2025, at 2:00 PM \(PST\)**, so please ensure to register in advance\. By registering early, it will allow us to better support you in case you encounter any issues accessing the platform\.
+
+If you have accessibility requirements or questions, please email us well in advance at [aaps\.communications@ubc\.ca](mailto:aaps.communications@ubc.ca?subject=AGM%20Accessibility%20Requirements%20/%20Questions)\.
+
+**Agenda for the AAPS 2026 Annual General Meeting and Meeting Documents**
+
+1.  Welcome \+ Call to Order
+2.  Acceptance of the Agenda
+3.  Approval of the [Minutes of April 30, 2026 Spring General Meeting](https://aaps.ubc.ca/sites/default/files/literature/2026_AAPS_SGM_Minutes.pdf)
+4.  Financial Report
+    -   Approval of the [Audited Financial Statements](https://aaps.ubc.ca/sites/default/files/literature/2026_AAPS%20_FS_20260630.pdf)
+5.  2026 AAPS Education Awards
+6.  AAPS Strategic Plan
+7.  Collective Bargaining Implementation
+8.  Advocacy Updates
+9.  2026/2027 AAPS Board of Directors Election Results
+10.  Upcoming Events
+11.  Adjournment
+12.  General Q&amp;A Session \(not recorded\)
+
+**Motions**
+
+-   Be it resolved to accept the agenda for the 2026 AAPS Annual General Meeting as presented\.
+-   Be it resolved to approve the minutes of the 2026 AAPS Spring General Meeting as distributed\.
+-   Be it resolved to accept the 2025/2026 AAPS Audited Financial Statements as distributed\.
+
+**Right to Attend**
+
+A friendly reminder that, as a condition of your employment, it is your right to attend the full Annual General Meeting\. If you are told that you cannot attend, please make sure to contact us at [aaps\.office@ubc\.ca](mailto:aaps.office@ubc.ca)\.
+
+**Advance Questions**
+
+You are invited to [submit your questions in advance for the general Q&amp;A](https://aaps.ubc.ca/aaps-2026-annual-general-meeting-questions) on the AAPS website\. This will allow us to organize similar questions and provide a thorough response\. Please note that the general Q&amp;A will not be recorded\.
+
+**Recording**
+
+If you are unable to attend, you can [register on our website](https://aaps.ubc.ca/aaps-annual-general-meeting-2026-recording-request) to receive a link to the recording of the formal part of the meeting:
+
+**Vote for the AAPS Board of Directors**
+
+Please be reminded that voting is still open for the 2026/2027 AAPS Board of Directors\. Make sure to take the time to vote before polls close on **Tuesday, October 27, 2026 at 11:59 p\.m\.**
+
+With your vote, you can help ensure the AAPS Board represents a wide range of backgrounds, experiences and perspectives\. Each vote can have a significant impact on the direction of your professional association\.
+
+You can view the voting instructions and candidate statements on the [AAPS website](https://aaps.ubc.ca/who/about-aaps/2026-board-candidate-statements)\.
+
+**2025/2026 Annual Report**
+
+AAPS is pleased to share with you the 2025/2026 Annual Report\. Please visit the [AAPS website](https://aaps.ubc.ca/member/annual-report) to view the report\. Print copies will be available in late October\. If you would like a copy, please request one by emailing us at [aaps\.communications@ubc\.ca](mailto:aaps.communications@ubc.ca)\.
+
+Sincerely,
+
+Lauren \(Ilaanaay\) Casey
+
+President

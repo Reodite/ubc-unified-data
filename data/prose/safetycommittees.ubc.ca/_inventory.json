@@ -2443,9 +2443,50 @@
     "article_id": null
   },
   {
+    "url": "https://safetycommittees.sites.olt.ubc.ca/files/2026/12/2026-12-04-IR20260302909A-WSBC-Requires-Prelim-Full-Investigation-Report-2205-Lower-Mall-Marine-Drive-Res-4.pdf",
+    "discovered_by": [
+      "https://safetycommittees.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-08T16:42:47Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://safetycommittees.sites.olt.ubc.ca/files/2026/12/2026-12-04-IR20260302909A-WSBC-Requires-Prelim-Full-Investigation-Report-2205-Lower-Mall-Marine-Drive-Res-4.pdf#new_tab",
+    "discovered_by": [
+      "https://safetycommittees.ubc.ca/wp-sitemap-posts-post-1.xml"
+    ],
+    "source_modified_at": "2026-12-08T09:42:47-07:00",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://safetycommittees.sites.olt.ubc.ca/files/2026/12/2026-12-04-IR202620302908A-WSBC-Requires-Prelim-Full-Investigation-Report-2036-Main-Mall-Chemistry-Bdg.pdf",
+    "discovered_by": [
+      "https://safetycommittees.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-09T17:20:41Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://safetycommittees.sites.olt.ubc.ca/files/2026/12/2026-12-04-IR202620302908A-WSBC-Requires-Prelim-Full-Investigation-Report-2036-Main-Mall-Chemistry-Bdg.pdf#new_tab",
+    "discovered_by": [
+      "https://safetycommittees.ubc.ca/wp-sitemap-posts-post-1.xml"
+    ],
+    "source_modified_at": "2026-12-09T10:20:41-07:00",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
     "url": "https://safetycommittees.ubc.ca/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -2611,6 +2652,7 @@
     "url": "https://safetycommittees.ubc.ca/about/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-01T18:14:57Z",
@@ -2643,6 +2685,7 @@
     "url": "https://safetycommittees.ubc.ca/johsc/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-06-13T20:47:19Z",
@@ -2655,6 +2698,7 @@
     "url": "https://safetycommittees.ubc.ca/johsc/calendar/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-09-21T22:24:04Z",
@@ -2662,6 +2706,17 @@
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:2371",
     "resolved_url": "https://safetycommittees.ubc.ca/johsc/calendar/"
+  },
+  {
+    "url": "https://safetycommittees.ubc.ca/johsc/find-your-johsc/",
+    "discovered_by": [
+      "https://safetycommittees.ubc.ca/2020/11/25/srs-news-provincial-health-order-nov-19-2020/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:safetycommittees.ubc.ca:1390",
+    "resolved_url": "https://safetycommittees.ubc.ca/johsc/"
   },
   {
     "url": "https://safetycommittees.ubc.ca/johsc/find-your-johsc/calendar/",
@@ -2676,9 +2731,21 @@
     "resolved_url": "https://safetycommittees.ubc.ca/johsc/calendar/"
   },
   {
+    "url": "https://safetycommittees.ubc.ca/johsc/find-your-johsc/joint-occupational-health-safety-committees/vp-finance-operations-portfolio/building-services-bops/",
+    "discovered_by": [
+      "https://safetycommittees.ubc.ca/johsc/joint-occupational-health-safety-committees/vp-finance-operations-portfolio/facilities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:safetycommittees.ubc.ca:190",
+    "resolved_url": "https://safetycommittees.ubc.ca/johsc/joint-occupational-health-safety-committees/vp-finance-operations-portfolio/building-services-bops/"
+  },
+  {
     "url": "https://safetycommittees.ubc.ca/johsc/johsc-toolkits/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-16T19:36:07Z",
@@ -2691,6 +2758,7 @@
     "url": "https://safetycommittees.ubc.ca/johsc/joint-occupational-health-safety-committees/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-09-21T23:26:48Z",
@@ -2729,7 +2797,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-20T17:30:06Z",
+    "source_modified_at": "2026-12-09T17:51:11Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:257",
@@ -2789,7 +2857,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-24T17:18:47Z",
+    "source_modified_at": "2026-12-10T19:24:57Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:267",
@@ -2825,7 +2893,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-10-05T17:27:12Z",
+    "source_modified_at": "2026-12-08T17:12:20Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:275",
@@ -2837,7 +2905,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-27T18:04:59Z",
+    "source_modified_at": "2026-12-09T16:50:38Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:277",
@@ -2873,7 +2941,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-06T18:21:59Z",
+    "source_modified_at": "2026-12-08T16:47:39Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:8555",
@@ -2897,7 +2965,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-24T17:22:18Z",
+    "source_modified_at": "2026-12-09T16:59:50Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:9542",
@@ -2909,7 +2977,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-12-03T14:50:10Z",
+    "source_modified_at": "2026-12-09T16:58:45Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:9886",
@@ -2921,7 +2989,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-27T18:55:58Z",
+    "source_modified_at": "2026-12-08T16:49:17Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:8546",
@@ -2945,7 +3013,7 @@
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-12-01T15:07:32Z",
+    "source_modified_at": "2026-12-09T16:52:37Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:safetycommittees.ubc.ca:9528",
@@ -3111,6 +3179,7 @@
     "url": "https://safetycommittees.ubc.ca/johsc/report-safety-concerns-or-recommendations-to-the-johsc/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-16T15:28:44Z",
@@ -3123,6 +3192,7 @@
     "url": "https://safetycommittees.ubc.ca/local-safety-teams-lsts-2/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-19T22:00:08Z",
@@ -3135,6 +3205,7 @@
     "url": "https://safetycommittees.ubc.ca/local-safety-teams-lsts-2/local-safety-teams-lsts/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-16T19:56:11Z",
@@ -3180,9 +3251,21 @@
     "resolved_url": "https://safetycommittees.ubc.ca/med-van/"
   },
   {
+    "url": "https://safetycommittees.ubc.ca/news-bulletins-and-reports/",
+    "discovered_by": [
+      "https://safetycommittees.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://safetycommittees.ubc.ca/news-bulletins-and-reports/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://safetycommittees.ubc.ca/news-bulletins-and-reports/worksafebc-inspection-reports-2/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2018-06-04T18:40:39Z",
@@ -3192,9 +3275,21 @@
     "resolved_url": "https://safetycommittees.ubc.ca/news-bulletins-and-reports/worksafebc-inspection-reports-2/"
   },
   {
+    "url": "https://safetycommittees.ubc.ca/resources/roles-responsibilities/",
+    "discovered_by": [
+      "https://safetycommittees.ubc.ca/johsc/johsc-toolkits/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:safetycommittees.ubc.ca:802",
+    "resolved_url": "https://safetycommittees.ubc.ca/roles-responsibilities/"
+  },
+  {
     "url": "https://safetycommittees.ubc.ca/roles-responsibilities/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-09-06T22:04:18Z",
@@ -3207,6 +3302,7 @@
     "url": "https://safetycommittees.ubc.ca/safety-day-2026-key-highlights/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-29T18:55:47Z",
@@ -3231,6 +3327,7 @@
     "url": "https://safetycommittees.ubc.ca/training-calendar/",
     "discovered_by": [
       "https://safetycommittees.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://safetycommittees.ubc.ca/",
       "https://safetycommittees.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-30T18:59:46Z",

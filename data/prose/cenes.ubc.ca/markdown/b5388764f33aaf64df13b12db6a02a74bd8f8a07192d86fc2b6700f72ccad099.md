@@ -1,0 +1,3 @@
+On April 11, 2018, [Dr\. Kyle Frackman](https://cenes-arts.sites.olt.ubc.ca/people/kyle-frackman/) was one of six faculty who presented on tools in Canvas, the new UBC teaching and learning platform\. The Arts ISIT workshop was one in the series of Happy Hours, “6 More Tools in 60 Minutes\.”
+
+[https://isitworkshops\.arts\.ubc\.ca/events/event/canvas\-happy\-hour\-6\-more\-tools\-in\-60\-minutes/](https://isitworkshops.arts.ubc.ca/events/event/canvas-happy-hour-6-more-tools-in-60-minutes/)

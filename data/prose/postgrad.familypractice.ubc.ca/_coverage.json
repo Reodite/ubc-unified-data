@@ -1,17 +1,19 @@
 {
   "source": "postgrad.familypractice.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 225,
+  "inventory_urls": 241,
   "articles": 206,
   "dispositions": {
     "collected": 206,
     "excluded": 4,
-    "unavailable": 0,
+    "unavailable": 6,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 15
+    "duplicate": 9,
+    "no_prose": 16,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://postgrad.familypractice.ubc.ca/post-sitemap.xml",
     "Inventory: https://postgrad.familypractice.ubc.ca/page-sitemap.xml",
     "Inventory: https://postgrad.familypractice.ubc.ca/author-sitemap.xml",
+    "Inventory: https://postgrad.familypractice.ubc.ca/",
     "https://postgrad.familypractice.ubc.ca/wp-json/wp/v2/posts: 13 advertised records, 13 identified, 0 unexposed placeholders.",
     "https://postgrad.familypractice.ubc.ca/wp-json/wp/v2/pages: 211 advertised records, 211 identified, 0 unexposed placeholders.",
     "Inventory: https://postgrad.familypractice.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

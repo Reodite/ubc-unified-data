@@ -3,6 +3,7 @@
     "url": "https://privacymatters.ubc.ca/",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-11-30T16:17:21-07:00",
@@ -87,6 +88,7 @@
     "url": "https://privacymatters.ubc.ca/about",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-14T11:03:18-07:00",
@@ -119,6 +121,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/b3n3f17_l1f3_1n5ur4nc3_upd473"
   },
   {
+    "url": "https://privacymatters.ubc.ca/backup-my-data",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/csp-ahou-backup"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:96ba7712-c6f0-4fc4-b1f2-ca38d6e8b4a3",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/backup-my-data"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/become-member-ubc-cybersecurity-confidential-communications-website",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml"
@@ -142,9 +155,32 @@
     "resolved_url": "https://privacymatters.ubc.ca/c0R0n4_V1rU5UPd47e"
   },
   {
+    "url": "https://privacymatters.ubc.ca/champions",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/diving-deeper-into-phishing"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:4d7284a1-223d-44d7-8982-83271cb8ae8f",
+    "resolved_url": "https://privacymatters.ubc.ca/resources/champions"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/cio.ubc.ca/information-security-standards/M2",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/csp-it-rep-account-permissions-management"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://privacymatters.ubc.ca/cio.ubc.ca/information-security-standards/M2",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://privacymatters.ubc.ca/compliance-support",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-02T16:33:09-07:00",
@@ -181,6 +217,7 @@
     "url": "https://privacymatters.ubc.ca/contact",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-06T16:30:15-07:00",
@@ -188,6 +225,105 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:7c0af35e-8150-4962-ae7e-841d08a0ee7f",
     "resolved_url": "https://privacymatters.ubc.ca/contact"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/contact",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/resources/champions"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:c39346bc6b249c46aa4698b7",
+    "resolved_url": "https://privacymatters.ubc.ca/content/contact"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/encrypt-my-devices",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/anywhere-office-staying-secure-while-working-remotely-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:7ca605689326680810b8b878",
+    "resolved_url": "https://privacymatters.ubc.ca/content/encrypt-my-devices"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/personal-information",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/compliance-support"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:1eb8970044fa6305ff634796",
+    "resolved_url": "https://privacymatters.ubc.ca/content/personal-information"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/phishing-emails",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:3592f3e33b8aa0a4f2d8ae4b",
+    "resolved_url": "https://privacymatters.ubc.ca/content/phishing-emails"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/protect-my-passwords",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:70e889bf-ec29-4a1f-a3c6-3b0bad04ea62",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/protect-my-passwords"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/resources",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want/workday-notifications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:c9d0557b1684d8f3491937c6",
+    "resolved_url": "https://privacymatters.ubc.ca/content/resources"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/share-files-securely",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:0bd85cd6b9c9dab61f84f7d2",
+    "resolved_url": "https://privacymatters.ubc.ca/content/share-files-securely"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/training",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/1NC0m1N9_N071C3"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:2048f377741231c8cb457725",
+    "resolved_url": "https://privacymatters.ubc.ca/content/training"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/content/work-remotely",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:ecfab90bbfd29ed4ff3be2f7",
+    "resolved_url": "https://privacymatters.ubc.ca/content/work-remotely"
   },
   {
     "url": "https://privacymatters.ubc.ca/csp-ahou-backup",
@@ -202,6 +338,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-backup"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-ahou-cyber-incident",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:65e640d0890384f84a680c02",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-cyber-incident"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-ahou-development-and-modification-software-applications",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -212,6 +359,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:fc922865-06bd-464a-b663-f418d97ce484",
     "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-development-and-modification-software-applications"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-ahou-dns",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:538055177bd595a87aa50831",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-dns"
   },
   {
     "url": "https://privacymatters.ubc.ca/csp-ahou-iam",
@@ -250,6 +408,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-information-systems-inventory"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-ahou-inventory-management",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:b002edca3687cc7328f286fc",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-inventory-management"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-ahou-log-management",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -262,6 +431,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-log-management"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-ahou-monitoring",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:eed9165396b5b26cc1815528",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-monitoring"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-ahou-payment-card-information-protection",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -272,6 +452,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:8713deba-564a-4614-9565-29b8bea02fcf",
     "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-payment-card-information-protection"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-ahou-pci-dss",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:0c58c34dcbd938c40a344237",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-pci-dss"
   },
   {
     "url": "https://privacymatters.ubc.ca/csp-ahou-pia-saca",
@@ -310,6 +501,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-ahou-training"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-isora",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/compliance-support"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:74fb25c7-77c5-4238-84ea-b028ecfdb6ef",
+    "resolved_url": "https://privacymatters.ubc.ca/secure/csp-isora"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-account-permissions-management",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -334,6 +536,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-backup"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-cryptographic",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:38eb58597e5be78de39fe55a",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-cryptographic"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-cryptographic-controls",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -344,6 +557,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:0d6156eb-2759-43ae-94b3-c9e29f0978c0",
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-cryptographic-controls"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-dev-mod-software-apps",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:7a85aed961d55f5fb8e5dfba",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-dev-mod-software-apps"
   },
   {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-development-and-modification-software-applications",
@@ -368,6 +592,28 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:76dae188-848d-4dc1-ade0-a6c3266b5c32",
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-device-encryption"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-encryption",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:8dcbd671a999694cff67623b",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-encryption"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-endpoint-detection",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:32b7bce27ecaf786516e5075",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-endpoint-detection"
   },
   {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-endpoint-detection-response",
@@ -406,6 +652,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-incident-preparedness"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-information-systems-inventory",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://privacymatters.ubc.ca/csp-it-rep-information-systems-inventory; browser escalation failed with Rendered HTTP 403: https://privacymatters.ubc.ca/csp-it-rep-information-systems-inventory",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-internet-facing-systems-and-services",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -416,6 +673,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:4be3e9ab-4876-4874-93a7-0fd8427681e8",
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-internet-facing-systems-and-services"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-internet-systems-services",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:5405bde10f1e7c066af43b69",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-internet-systems-services"
   },
   {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-log-management",
@@ -430,6 +698,28 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-log-management"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-logging-and-monitoring",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:dda900fe3637450fb24e463f",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-logging-and-monitoring"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-outsourcing-and-service-provider",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:1b1a3204409ffb211e399910",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-outsourcing-and-service-provider"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-outsourcing-and-service-provider-management",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -440,6 +730,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:96768fea-39d6-49dc-a305-a8689170fdbe",
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-outsourcing-and-service-provider-management"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-patch-and-vulnerability",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:b59921bc41a88eac52efcfef",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-patch-and-vulnerability"
   },
   {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-patch-vulnerability-management",
@@ -466,6 +767,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-payment-card-information-protection"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-pci",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:928ebcaa969c6ab5efe3c5b4",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-pci"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-physical-security",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -490,6 +802,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-scope-assessment"
   },
   {
+    "url": "https://privacymatters.ubc.ca/csp-it-rep-training",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:556befe8b0176f583f4d79a1",
+    "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-training"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/csp-it-rep-training-and-awareness",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -500,6 +823,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:90466546-f41c-4b7d-b826-c3d7d6d72ec6",
     "resolved_url": "https://privacymatters.ubc.ca/csp-it-rep-training-and-awareness"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/csp-self-assessment",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/essential-controls"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://privacymatters.ubc.ca/csp-self-assessment; browser escalation failed with Rendered HTTP 403: https://privacymatters.ubc.ca/csp-self-assessment",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://privacymatters.ubc.ca/d0n7_b3_ph15h_f00d",
@@ -517,6 +851,7 @@
     "url": "https://privacymatters.ubc.ca/data-privacy-week",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-02-04T16:01:18-08:00",
@@ -524,6 +859,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:ff8987ed-fea5-4231-9035-4b437b62cc28",
     "resolved_url": "https://privacymatters.ubc.ca/data-privacy-week"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/encrypt-my-devices/",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/encrypt-my-devices/veracrypt"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:f87f8046-ba07-4ae6-9678-3a6e9832ffea",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/encrypt-my-devices"
   },
   {
     "url": "https://privacymatters.ubc.ca/encrypt-my-devices/bitlocker",
@@ -1167,6 +1513,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/fi5hy_funt1m3s"
   },
   {
+    "url": "https://privacymatters.ubc.ca/fundamentals-training",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/training"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:6c3ed9bbe951d44278e01f3e",
+    "resolved_url": "https://privacymatters.ubc.ca/fundamentals-training"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/further-reading-policies-guidelines-downloads",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -1189,6 +1546,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:9a96c418-6d80-4a70-88ef-6dd036ce8c94",
     "resolved_url": "https://privacymatters.ubc.ca/g0n3_ph15h1ng"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/gift-card-scams",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/defend-against-social-engineering"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:12ff246e-0ed1-4259-8413-a2b0daa5081e",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/gift-card-scams-ubc"
   },
   {
     "url": "https://privacymatters.ubc.ca/gift-card-scams-everyone",
@@ -1229,6 +1597,7 @@
     "url": "https://privacymatters.ubc.ca/i-want",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-30T06:20:30-07:00",
@@ -1241,6 +1610,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/backup-my-data",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-05T15:49:32-07:00",
@@ -1253,6 +1623,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/encrypt-my-devices",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-18T11:30:02-07:00",
@@ -1265,6 +1636,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/fraudulent-job-postings-and-scams-ubc",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-24T09:45:55-07:00",
@@ -1277,6 +1649,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/gift-card-scams-ubc",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-09-19T14:13:53-07:00",
@@ -1289,6 +1662,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/hidden-dangers-unknown-usb-drives",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-06-17T12:18:46-07:00",
@@ -1301,6 +1675,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/identity-theft",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-06T15:47:07-07:00",
@@ -1313,6 +1688,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/international-travel-electronics",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-12-03T09:17:40-07:00",
@@ -1325,6 +1701,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/learn-about-mfa",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-09-19T06:28:52-07:00",
@@ -1337,6 +1714,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/manage-records-appropriately",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-20T09:27:01-07:00",
@@ -1349,6 +1727,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/pam",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-29T14:10:48-07:00",
@@ -1361,6 +1740,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/password-manager",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-02-03T09:49:26-08:00",
@@ -1373,6 +1753,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/personal-information",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-07T14:43:04-07:00",
@@ -1385,6 +1766,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/phishing-emails",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-08T14:00:40-07:00",
@@ -1397,6 +1779,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/protect-my-devices",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-01-07T11:35:41-08:00",
@@ -1409,6 +1792,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/protect-my-passwords",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-31T15:27:12-07:00",
@@ -1421,6 +1805,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/safe-deepseek-ubc",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-03-21T13:16:50-07:00",
@@ -1433,6 +1818,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/secure/self-phishing",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-05-22T11:59:38-07:00",
@@ -1445,6 +1831,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/share-files-securely",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-31T15:15:34-07:00",
@@ -1457,6 +1844,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/social-media",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-14T10:29:25-07:00",
@@ -1469,6 +1857,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/spam",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-10-11T07:06:35-07:00",
@@ -1481,6 +1870,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/spear-phishing",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-05T15:41:26-07:00",
@@ -1493,6 +1883,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/understand-the-foi-process",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-31T15:59:05-07:00",
@@ -1505,6 +1896,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/use-qr-codes-securely",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-03-04T09:46:18-08:00",
@@ -1517,6 +1909,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/use-tiktok-ubc",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-06T16:08:50-07:00",
@@ -1529,6 +1922,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/video-collaboration",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-21T09:11:18-07:00",
@@ -1541,6 +1935,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/what-doxxing",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-10T12:14:35-07:00",
@@ -1553,6 +1948,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/work-remotely",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-31T15:28:39-07:00",
@@ -1565,6 +1961,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/workday-notifications",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-09-19T06:30:50-07:00",
@@ -1577,6 +1974,7 @@
     "url": "https://privacymatters.ubc.ca/i-want/yourdata",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-31T16:09:46-07:00",
@@ -1584,6 +1982,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:fecb7892-6fcc-4c03-b155-feb617d6b6ae",
     "resolved_url": "https://privacymatters.ubc.ca/i-want/yourdata"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/identity-theft",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want/identity-theft"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:ce1f9f0f47bd61a38a6a5746",
+    "resolved_url": "https://privacymatters.ubc.ca/identity-theft"
   },
   {
     "url": "https://privacymatters.ubc.ca/j00_H4V3_dIs48l3d_Y0uR_3M4iL2",
@@ -1610,6 +2019,28 @@
     "resolved_url": "https://privacymatters.ubc.ca/j00r_m41l_80X_12_fulL"
   },
   {
+    "url": "https://privacymatters.ubc.ca/learn-about-mfa",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/defend-against-social-engineering"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:c47fb574-3d36-43a7-9f75-a9620467a46b",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/learn-about-mfa"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/manage-records-appropriately",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:cf09e3e6-7ccf-443c-84c6-3b4c9b55d903",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/manage-records-appropriately"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/mfa-myvpn",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml"
@@ -1631,6 +2062,28 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:c86671e2-3e4a-418e-9594-c3c9aa948cf4",
     "resolved_url": "https://privacymatters.ubc.ca/microlearning-hub"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/minimum-security-controls",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/beyond-screen-home-alone-your-data"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:218ca11d-7235-49a9-a7b7-a1eeada07291",
+    "resolved_url": "https://privacymatters.ubc.ca/resources/minimum-security-controls"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/monthly-phishing-workshops",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/monthly-phishing-workshop-strengthen-your-cyber-defenses"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:efe33dfb-6d9a-43c7-9517-f5d2f89aa62a",
+    "resolved_url": "https://privacymatters.ubc.ca/roadshow"
   },
   {
     "url": "https://privacymatters.ubc.ca/n3w_p455w0rd_n33d3d",
@@ -1659,6 +2112,7 @@
     "url": "https://privacymatters.ubc.ca/news",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-12-09T06:20:34-08:00",
@@ -1747,7 +2201,8 @@
   {
     "url": "https://privacymatters.ubc.ca/news/being-cyber-savvy-relative-tips-helping-others",
     "discovered_by": [
-      "https://privacymatters.ubc.ca/sitemap.xml"
+      "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/"
     ],
     "source_modified_at": "2026-11-25T10:50:32-07:00",
     "status": "collected",
@@ -1875,6 +2330,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:ddb7b33750160ff6d5e3d60b",
     "resolved_url": "https://privacymatters.ubc.ca/news/beyond-technology-human-element-cybersecurity-ubc"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news/blocking-email-links-why-we-use-hxxp-emails",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/diving-deeper-into-phishing"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://privacymatters.ubc.ca/news/blocking-email-links-why-we-use-hxxp-emails; browser escalation failed with Rendered HTTP 403: https://privacymatters.ubc.ca/news/blocking-email-links-why-we-use-hxxp-emails",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://privacymatters.ubc.ca/news/bluetooth-safe-enough-practical-look",
@@ -2033,7 +2499,8 @@
   {
     "url": "https://privacymatters.ubc.ca/news/data-privacy-and-cybersecurity-habits-start-next-year",
     "discovered_by": [
-      "https://privacymatters.ubc.ca/sitemap.xml"
+      "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/"
     ],
     "source_modified_at": "2026-11-25T12:43:14-07:00",
     "status": "collected",
@@ -2286,7 +2753,8 @@
   {
     "url": "https://privacymatters.ubc.ca/news/fraud-disguise-how-scams-blend-holiday-buzz",
     "discovered_by": [
-      "https://privacymatters.ubc.ca/sitemap.xml"
+      "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/"
     ],
     "source_modified_at": "2026-11-30T10:58:21-07:00",
     "status": "collected",
@@ -2570,6 +3038,39 @@
     "resolved_url": "https://privacymatters.ubc.ca/news/july-07-2024/after-crowdstrike-it-outage-lessons-learned-restoring-confidence-external"
   },
   {
+    "url": "https://privacymatters.ubc.ca/news/june-06-2024/beyond-strong-passwords",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/defending-against-holiday-shopping-scams"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:8ea0f2ea105ee4b7b6d6278e",
+    "resolved_url": "https://privacymatters.ubc.ca/news/beyond-strong-passwords"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news/june-06-2024/power-your-passwords",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/protecting-pi-in-office"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:d46fad02318e4d8729c3192e",
+    "resolved_url": "https://privacymatters.ubc.ca/news/power-your-passwords"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news/june-06-2024/urgent-alert-active-job-scams-targeting-ubc-students-and-researchers",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/welcome-new-academic-year-students"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:a79b24d4037af93480765968",
+    "resolved_url": "https://privacymatters.ubc.ca/news/urgent-alert-active-job-scams"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/news/larry-carson-appointed-chief-information-security-officer",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml"
@@ -2601,6 +3102,39 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:e71182e4eb0ed37b8c336455",
     "resolved_url": "https://privacymatters.ubc.ca/news/lockdown-your-laptop"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news/may-05-2024/anywhere-office-staying-secure-while-working-remotely-ubc",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/staying-secure-while-working-remotely-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:4d7cef41a4fa1fd9ae7bece6",
+    "resolved_url": "https://privacymatters.ubc.ca/news/anywhere-office-staying-secure-while-working-remotely-ubc"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news/may-05-2024/identifying-reporting-suspicious-emails",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/defending-against-holiday-shopping-scams"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:03cf2bbf5a324e77c827f461",
+    "resolved_url": "https://privacymatters.ubc.ca/news/identifying-reporting-suspicious-emails"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news/may-05-2024/improve-password-security-behavior",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/defending-against-holiday-shopping-scams"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:67fb15c444fe4346fe68e7f4",
+    "resolved_url": "https://privacymatters.ubc.ca/news/improve-password-security-behavior"
   },
   {
     "url": "https://privacymatters.ubc.ca/news/monthly-phishing-workshop-strengthen-your-cyber-defenses",
@@ -3077,7 +3611,8 @@
   {
     "url": "https://privacymatters.ubc.ca/news/recognizing-predatory-conferences-and-journals",
     "discovered_by": [
-      "https://privacymatters.ubc.ca/sitemap.xml"
+      "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T11:14:49-07:00",
     "status": "collected",
@@ -3473,7 +4008,8 @@
   {
     "url": "https://privacymatters.ubc.ca/news/toad-attacks",
     "discovered_by": [
-      "https://privacymatters.ubc.ca/sitemap.xml"
+      "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/"
     ],
     "source_modified_at": "2026-09-11T11:53:19-07:00",
     "status": "collected",
@@ -3594,7 +4130,8 @@
   {
     "url": "https://privacymatters.ubc.ca/news/updated-guidance-url-formatting-email-communications",
     "discovered_by": [
-      "https://privacymatters.ubc.ca/sitemap.xml"
+      "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/"
     ],
     "source_modified_at": "2026-10-29T13:15:15-07:00",
     "status": "collected",
@@ -3704,7 +4241,8 @@
   {
     "url": "https://privacymatters.ubc.ca/news/what-we-learned-2026-and-how-stay-ahead",
     "discovered_by": [
-      "https://privacymatters.ubc.ca/sitemap.xml"
+      "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/"
     ],
     "source_modified_at": "2026-11-25T12:52:04-07:00",
     "status": "collected",
@@ -3790,6 +4328,314 @@
     "resolved_url": "https://privacymatters.ubc.ca/news/your-laptops-quiet-vulnerabilities"
   },
   {
+    "url": "https://privacymatters.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=10",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=11",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=12",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=13",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=14",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=15",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=16",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=17",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=18",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=19",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=20",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=5",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=6",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=7",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=8",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/news?page=9",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:eb74d9cd-c951-494a-ba9d-9e61a9a7630f",
+    "resolved_url": "https://privacymatters.ubc.ca/news"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/119",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:9d490cc1-654f-4d23-9a8c-3adc46442b91",
+    "resolved_url": "https://privacymatters.ubc.ca/report-incident"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/171",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:96ba7712-c6f0-4fc4-b1f2-ca38d6e8b4a3",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/backup-my-data"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/177",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:73769234-3209-4627-b814-d7113d42386f",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/spear-phishing"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/325",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:c2bf4c54-288b-464f-ae6b-2dc11266bb7a",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/understand-the-foi-process"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/326",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:cf09e3e6-7ccf-443c-84c6-3b4c9b55d903",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/manage-records-appropriately"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/349",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/resources/minimum-security-controls"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://privacymatters.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/351",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/resources/minimum-security-controls"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://privacymatters.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://privacymatters.ubc.ca/node/380",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -3800,6 +4646,83 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:de0cc003-f415-403f-83fc-93bb332f6851",
     "resolved_url": "https://privacymatters.ubc.ca/node/380"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/394",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/defending-against-holiday-shopping-scams"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:99a7aa9d87c2fe6f8af3ce59",
+    "resolved_url": "https://privacymatters.ubc.ca/news/online-shopping-security-checklist"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/450",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:82e9e8f3-b0fc-43e2-8166-3a7817415b01",
+    "resolved_url": "https://privacymatters.ubc.ca/compliance-support"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/47",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:70e889bf-ec29-4a1f-a3c6-3b0bad04ea62",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/protect-my-passwords"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/495",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/defending-against-holiday-shopping-scams"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:6ddb65b8dc244ec4ff3fe785",
+    "resolved_url": "https://privacymatters.ubc.ca/news/four-ways-spot-cyber-scam-black-friday-cyber-monday"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/602",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/staying-secure-while-working-remotely-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:150d143f51da3205953bb89d",
+    "resolved_url": "https://privacymatters.ubc.ca/news/coffee-shop-caper-staying-secure-when-working-go"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/603",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/staying-secure-while-working-remotely-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:283ed2bf6a9538bf308cb268",
+    "resolved_url": "https://privacymatters.ubc.ca/news/beyond-screen-home-alone-your-data"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/61",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:99ec52e016fdd513080219bc",
+    "resolved_url": "https://privacymatters.ubc.ca/training"
   },
   {
     "url": "https://privacymatters.ubc.ca/node/611",
@@ -3813,9 +4736,109 @@
     "resolved_url": "https://privacymatters.ubc.ca/node/611"
   },
   {
+    "url": "https://privacymatters.ubc.ca/node/624",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:0689ad6b3eebf0ec5e191710",
+    "resolved_url": "https://privacymatters.ubc.ca/pia-stra"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/81",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:f87f8046-ba07-4ae6-9678-3a6e9832ffea",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/encrypt-my-devices"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/820",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want/use-tiktok-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:7066f9f848f28ffbd94b2313",
+    "resolved_url": "https://privacymatters.ubc.ca/news/ransomware-attempt-microsoft-teams"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/83",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:dad53917-ba84-44eb-8403-7be117aa8a52",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/personal-information"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/85",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:97e7d28e-bc06-4b3d-a77d-d80a6cfb332e",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/phishing-emails"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/97",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:398c3a68-e9f6-49d3-a5fc-05cd3934de5c",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/work-remotely"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/node/99",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:a6ba926a-38db-4468-b102-dd09f7b964d9",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/share-files-securely"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/password-manager",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/how-strong-your-password"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:20a33e4e-40ab-4b55-b0ca-52973eda34eb",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/password-manager"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/personal-information",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/pia-stra/frequently-asked-PIA-questions"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:dad53917-ba84-44eb-8403-7be117aa8a52",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/personal-information"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/phishbowl",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-30T13:23:17-07:00",
@@ -3823,6 +4846,61 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:e05ab1dd-fc1b-424f-8d1d-79704e421921",
     "resolved_url": "https://privacymatters.ubc.ca/phishbowl"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/phishbowl/node/1035",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/phishbowl"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:7088ada74e3b5a3501c8816c",
+    "resolved_url": "https://privacymatters.ubc.ca/phishbowl/node/1035"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/phishing-emails",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/1NC0m1N9_N071C3"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:97e7d28e-bc06-4b3d-a77d-d80a6cfb332e",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/phishing-emails"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/pia",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/further-reading-policies-guidelines-downloads"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:0689ad6b3eebf0ec5e191710",
+    "resolved_url": "https://privacymatters.ubc.ca/pia-stra"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/pia-guidelines-tools",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/enhancing-ubc-security-iss-u1-pia-process"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:ed4b863f-7fbd-4aa8-b3df-291c78b27d0d",
+    "resolved_url": "https://privacymatters.ubc.ca/pia-stra/pia-guidelines-tools"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/pia-process-overview",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/resources/bill22"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:4650c73e-cc5b-43c4-98d2-0e50720612e9",
+    "resolved_url": "https://privacymatters.ubc.ca/pia-stra/pia-process-overview"
   },
   {
     "url": "https://privacymatters.ubc.ca/pia-reports-a-z",
@@ -3840,18 +4918,20 @@
     "url": "https://privacymatters.ubc.ca/pia-stra",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-02-19T12:42:04-08:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:privacymatters.ubc.ca:fd31b08f-35b5-4544-b195-c797965a5aed",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:0689ad6b3eebf0ec5e191710",
     "resolved_url": "https://privacymatters.ubc.ca/pia-stra"
   },
   {
     "url": "https://privacymatters.ubc.ca/pia-stra/frequently-asked-PIA-questions",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-19T13:33:27-07:00",
@@ -3864,6 +4944,7 @@
     "url": "https://privacymatters.ubc.ca/pia-stra/pia-guidelines-tools",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-18T13:16:23-07:00",
@@ -3876,6 +4957,7 @@
     "url": "https://privacymatters.ubc.ca/pia-stra/pia-process-overview",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-02T14:41:27-07:00",
@@ -3885,9 +4967,21 @@
     "resolved_url": "https://privacymatters.ubc.ca/pia-stra/pia-process-overview"
   },
   {
+    "url": "https://privacymatters.ubc.ca/pia-stra/pia-reports",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/pia-stra/frequently-asked-PIA-questions"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://privacymatters.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://privacymatters.ubc.ca/pia-stra/security-threat-risk-assessments",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-06T16:04:48-07:00",
@@ -3895,6 +4989,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:6c3b6d7b-16dc-4eeb-af5b-1ea06f106310",
     "resolved_url": "https://privacymatters.ubc.ca/pia-stra/security-threat-risk-assessments"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/pmod",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/information-security-standards-2026-review-sessions"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:468e20579c6fa251b18ed694",
+    "resolved_url": "https://privacymatters.ubc.ca/pmod"
   },
   {
     "url": "https://privacymatters.ubc.ca/pretexting",
@@ -3919,6 +5024,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/preventing-fraudulent-changes-direct-deposit-information-ubc-staff"
   },
   {
+    "url": "https://privacymatters.ubc.ca/privacy-impact-assessment",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/csp-ahou-pia-saca"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:0689ad6b3eebf0ec5e191710",
+    "resolved_url": "https://privacymatters.ubc.ca/pia-stra"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/protecting-pi-in-office",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml"
@@ -3933,6 +5049,7 @@
     "url": "https://privacymatters.ubc.ca/purchase-risk-threshold-purt",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-25T09:31:35-07:00",
@@ -3977,6 +5094,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/r3570r3_y0ur_3m41l5"
   },
   {
+    "url": "https://privacymatters.ubc.ca/records-management",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:cf09e3e6-7ccf-443c-84c6-3b4c9b55d903",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/manage-records-appropriately"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/reply-chain",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml"
@@ -3991,6 +5119,7 @@
     "url": "https://privacymatters.ubc.ca/report-incident",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-22T13:59:07-07:00",
@@ -4003,6 +5132,7 @@
     "url": "https://privacymatters.ubc.ca/resources",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-31T16:05:39-07:00",
@@ -4015,6 +5145,7 @@
     "url": "https://privacymatters.ubc.ca/resources/bill22",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-06T16:47:36-07:00",
@@ -4027,6 +5158,7 @@
     "url": "https://privacymatters.ubc.ca/resources/champions",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-09T14:08:53-07:00",
@@ -4039,6 +5171,7 @@
     "url": "https://privacymatters.ubc.ca/resources/cyberbullying",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-09-19T06:41:12-07:00",
@@ -4051,6 +5184,7 @@
     "url": "https://privacymatters.ubc.ca/resources/minimum-security-controls",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-08-08T13:39:46-07:00",
@@ -4063,6 +5197,7 @@
     "url": "https://privacymatters.ubc.ca/resources/pmod",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-29T13:49:24-07:00",
@@ -4075,6 +5210,7 @@
     "url": "https://privacymatters.ubc.ca/resources/privacy-management-program",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-05T16:07:22-07:00",
@@ -4087,6 +5223,7 @@
     "url": "https://privacymatters.ubc.ca/resources/tips-for-communicators",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-29T13:59:09-07:00",
@@ -4099,6 +5236,7 @@
     "url": "https://privacymatters.ubc.ca/resources/tips-students",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-06T15:49:09-07:00",
@@ -4111,6 +5249,7 @@
     "url": "https://privacymatters.ubc.ca/resources/wherever-you-work",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-05T16:12:48-07:00",
@@ -4123,6 +5262,7 @@
     "url": "https://privacymatters.ubc.ca/roadshow",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-23T08:51:46-07:00",
@@ -4143,6 +5283,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/safeguarding-sensitive-information"
   },
   {
+    "url": "https://privacymatters.ubc.ca/secure/csp-ahou",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/secure/csp-isora"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://privacymatters.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://privacymatters.ubc.ca/secure/csp-isora",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -4155,9 +5306,32 @@
     "resolved_url": "https://privacymatters.ubc.ca/secure/csp-isora"
   },
   {
+    "url": "https://privacymatters.ubc.ca/secure/csp-it-rep-review-controls",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/secure/csp-research-it-environment"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://privacymatters.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/secure/csp-itrep",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/csp-it-rep-log-management"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://privacymatters.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://privacymatters.ubc.ca/secure/csp-research-it-environment",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-24T13:27:04-07:00",
@@ -4167,9 +5341,65 @@
     "resolved_url": "https://privacymatters.ubc.ca/secure/csp-research-it-environment"
   },
   {
+    "url": "https://privacymatters.ubc.ca/secure/csp-self-assessment",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/csp-ahou-backup"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://privacymatters.ubc.ca/secure/csp-self-assessment",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/secure/enhancedcwl",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/how-stay-social-media-secure-signs-compromise"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://privacymatters.ubc.ca/secure/enhancedcwl; browser escalation failed with Rendered HTTP 403: https://privacymatters.ubc.ca/secure/enhancedcwl",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/secure/mincc-self-managed",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/defend-against-social-engineering"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://privacymatters.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/secure/pia-stra/pia-reports",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://privacymatters.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/secure/self-phishing",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/1NC0m1N9_N071C3"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:45201c50-50eb-449d-9538-f5da0da1e39f",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/secure/self-phishing"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/security-bulletins",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-06-07T14:04:07-07:00",
@@ -4179,9 +5409,98 @@
     "resolved_url": "https://privacymatters.ubc.ca/security-bulletins"
   },
   {
+    "url": "https://privacymatters.ubc.ca/security-bulletins?page=0",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/security-bulletins"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:1a58d30f-7b89-478d-8418-12a14bc6ca65",
+    "resolved_url": "https://privacymatters.ubc.ca/security-bulletins"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/security-bulletins?page=1",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/security-bulletins"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:1a58d30f-7b89-478d-8418-12a14bc6ca65",
+    "resolved_url": "https://privacymatters.ubc.ca/security-bulletins"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/security-bulletins?page=2",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/security-bulletins"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:1a58d30f-7b89-478d-8418-12a14bc6ca65",
+    "resolved_url": "https://privacymatters.ubc.ca/security-bulletins"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/security-threat-risk-assessments",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/ubc-unveils-privacy-and-information-security-risk-assessment-service"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:6c3b6d7b-16dc-4eeb-af5b-1ea06f106310",
+    "resolved_url": "https://privacymatters.ubc.ca/pia-stra/security-threat-risk-assessments"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/smishing",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/evolving-social-engineering"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:21713dd7b60be65f74eb85e9",
+    "resolved_url": "https://privacymatters.ubc.ca/news/beware-of-smishing"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/social-media-secure",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want/identity-theft"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:3d976c79f32c80f329d0e34e",
+    "resolved_url": "https://privacymatters.ubc.ca/social-media-secure"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/spear-phishing",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/1NC0m1N9_N071C3"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:73769234-3209-4627-b814-d7113d42386f",
+    "resolved_url": "https://privacymatters.ubc.ca/i-want/spear-phishing"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/students",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want/safe-deepseek-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:fa295cb2d772006c3094d487",
+    "resolved_url": "https://privacymatters.ubc.ca/students"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/symposium",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-29T06:25:43-07:00",
@@ -4251,15 +5570,49 @@
     "resolved_url": "https://privacymatters.ubc.ca/test-page-1"
   },
   {
+    "url": "https://privacymatters.ubc.ca/tiktok",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/use-tiktok-ubc-recommendations-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:d409ee92d9739eaa4665c839",
+    "resolved_url": "https://privacymatters.ubc.ca/tiktok"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/tips-for-communicators",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want/use-tiktok-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:bdd55e6e-b01b-42b7-a941-a1e73b20226b",
+    "resolved_url": "https://privacymatters.ubc.ca/resources/tips-for-communicators"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/tips-students",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:5b288daa-87ff-4d0a-82d9-e848ac553137",
+    "resolved_url": "https://privacymatters.ubc.ca/resources/tips-students"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/training",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
+      "https://privacymatters.ubc.ca/",
       "https://privacymatters.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-21T14:58:34-07:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:privacymatters.ubc.ca:d2cdf02f-6d4f-405d-93dc-f7eb7db08286",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:99ec52e016fdd513080219bc",
     "resolved_url": "https://privacymatters.ubc.ca/training"
   },
   {
@@ -4273,6 +5626,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:9e3119bf-7404-4ff5-ae2f-f365be589902",
     "resolved_url": "https://privacymatters.ubc.ca/travel-key-considerations"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/travel-with-electronics",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/news/privacy-security-holiday"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://privacymatters.ubc.ca/travel-with-electronics",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://privacymatters.ubc.ca/update-and-check",
@@ -4322,6 +5686,17 @@
     "resolved_url": "https://privacymatters.ubc.ca/veR1fY_y0Ur_4cc0UN7"
   },
   {
+    "url": "https://privacymatters.ubc.ca/vmp",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/csp-it-rep-patch-vulnerability-management"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:53d15e7e87deeb6df23eb7f3",
+    "resolved_url": "https://it.ubc.ca/services/cybersecurity-services/vulnerability-management-solution-vms"
+  },
+  {
     "url": "https://privacymatters.ubc.ca/w0rkd4y_c0n74c7_ch4n63",
     "discovered_by": [
       "https://privacymatters.ubc.ca/sitemap.xml",
@@ -4365,6 +5740,28 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:19b48c97cc8b63ed475c5493",
     "resolved_url": "https://privacymatters.ubc.ca/what-qualifies-pi"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/wherever-you-work",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want/safe-deepseek-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:privacymatters.ubc.ca:f8a4c0cb-f11b-4fd2-b1d1-13eca42e4a02",
+    "resolved_url": "https://privacymatters.ubc.ca/resources/wherever-you-work"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/workday-notifications",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/i-want/workday-notifications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:fd0cd662dde135074e98ff95",
+    "resolved_url": "https://privacymatters.ubc.ca/workday-notifications"
   },
   {
     "url": "https://privacymatters.ubc.ca/y0u2_4cc0un7_15_c4nc3113d",
@@ -4449,6 +5846,17 @@
     "reason": null,
     "article_id": "prose:privacymatters.ubc.ca:9d75b165-ff5f-4273-b0f8-e2de34d7d69c",
     "resolved_url": "https://privacymatters.ubc.ca/y0ur_n3w_w0rkd4y_4cc0un7"
+  },
+  {
+    "url": "https://privacymatters.ubc.ca/yourdata",
+    "discovered_by": [
+      "https://privacymatters.ubc.ca/how-ubc-handles-pi"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:privacymatters.ubc.ca:71e89bec2a1eef67120ac2d0",
+    "resolved_url": "https://privacymatters.ubc.ca/yourdata"
   },
   {
     "url": "https://privacymatters.ubc.ca/z00m_1nv173_f0r_y0u",

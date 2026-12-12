@@ -2,16 +2,18 @@
   "source": "pme.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 161,
+  "inventory_urls": 167,
   "articles": 134,
   "dispositions": {
     "collected": 134,
     "excluded": 18,
-    "unavailable": 7,
+    "unavailable": 10,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 2
+    "duplicate": 3,
+    "no_prose": 2,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -22,6 +24,7 @@
     "Inventory: https://pme.ubc.ca/wp-sitemap-posts-page-1.xml",
     "Inventory: https://pme.ubc.ca/wp-sitemap-posts-homepage-slider-1.xml",
     "Inventory: https://pme.ubc.ca/wp-sitemap-posts-social-media-links-1.xml",
+    "Inventory: https://pme.ubc.ca/",
     "https://pme.ubc.ca/wp-json/wp/v2/posts: 24 advertised records, 24 identified, 0 unexposed placeholders.",
     "https://pme.ubc.ca/wp-json/wp/v2/pages: 102 advertised records, 102 identified, 0 unexposed placeholders.",
     "https://pme.ubc.ca/wp-json/wp/v2/view: 3 advertised records, 3 identified, 0 unexposed placeholders.",

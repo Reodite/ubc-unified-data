@@ -1,0 +1,3 @@
+The Dr\. J\. A\. Campbell Young Investigator Award of $5,000 for any kind of research into Celiac Disease and / or Gluten Sensitivity is available to students and those who have recently completed degrees\.
+
+For the next three years, CCA is particularly interested in research that is geared towards investigating vulnerable populations or under\-investigated communities related to celiac disease such as individuals who are impoverished, food at risk, newcomers, racialized and/or indigenous communities; however, applications are not limited to this subject area\.

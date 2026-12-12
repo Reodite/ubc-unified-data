@@ -1,0 +1,1 @@
+For information on honorary degrees, please visit the [Graduation website page](https://graduation.ubc.ca/honorary-degrees/)\.

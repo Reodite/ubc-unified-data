@@ -1,0 +1,5 @@
+[Embedded content: Libsyn Player](https://html5-player.libsyn.com/embed/episode/id/33002222/height/90/theme/custom/thumbnail/no/direction/backward/render-playlist/no/custom-color/1b544e/)
+
+This episode features Dr\. Ed Connors, an Indigenous Psychologist of Mohawk ancestry from Kahnawake Mohawk Territory\. In this episode, Ed speaks about his Two\-Eyed Seeing education and training journey\. Two\-Eyed Seeing integrates both Indigenous and Western ways of knowing\.
+
+Manitowabi, D\. \(Host\)\. \(2023, Aug 30\)\. Learning our teachings for our own survival \[Audio podcast episode\]\. In *Indigenous medicine stories*\. AMS Healthcare\. [https://directory\.libsyn\.com/episode/index/show/54e42acb\-d284\-4f27\-8edc\-4bb7be923761/id/27887799](https://directory.libsyn.com/episode/index/show/54e42acb-d284-4f27-8edc-4bb7be923761/id/27887799)\.

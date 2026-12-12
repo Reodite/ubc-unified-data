@@ -2,6 +2,7 @@
   "source": "www.bioimaging.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 411,
   "articles": 277,
@@ -11,16 +12,17 @@
     "unavailable": 2,
     "failed": 0,
     "duplicate": 1,
-    "no_prose": 118
+    "no_prose": 118,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "Non-article author/taxonomy sitemap excluded: https://www.bioimaging.ubc.ca/wp-sitemap-taxonomies-category-1.xml",
     "Non-article author/taxonomy sitemap excluded: https://www.bioimaging.ubc.ca/wp-sitemap-users-1.xml",
     "Inventory: https://www.bioimaging.ubc.ca/sitemap.xml",
     "Inventory: https://www.bioimaging.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.bioimaging.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://www.bioimaging.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://www.bioimaging.ubc.ca/",
     "https://www.bioimaging.ubc.ca/wp-json/wp/v2/posts: 157 advertised records, 157 identified, 0 unexposed placeholders.",
     "https://www.bioimaging.ubc.ca/wp-json/wp/v2/pages: 133 advertised records, 133 identified, 0 unexposed placeholders.",
     "https://www.bioimaging.ubc.ca/wp-json/wp/v2/ubcvrpress: 0 advertised records, 0 identified, 0 unexposed placeholders.",

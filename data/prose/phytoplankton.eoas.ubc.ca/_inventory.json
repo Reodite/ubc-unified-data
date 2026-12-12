@@ -1,0 +1,952 @@
+[
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/index.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/index.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/about.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/; browser escalation failed with Rendered HTTP 403: https://phytoplankton.eoas.ubc.ca/research/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/; browser escalation failed with Rendered HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/about.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/about.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/dinoflagellates.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/dinoflagellates.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/freshwater_benthic_diatoms.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/freshwater_benthic_diatoms.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/large_single_diatoms.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/large_single_diatoms.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/others.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/others.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/small_single_diatoms.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/small_single_diatoms.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/zooplankton_detritus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/chain_forming_diatoms.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/at_a_glance/zooplankton_detritus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/ciliates/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/ciliates/myrionecta/m_rubra.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/ciliates/; browser escalation failed with Rendered HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/ciliates/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/ciliates/myrionecta/m_rubra.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/ciliates/myrionecta/m_rubra.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/contact.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/contact.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/actinoptychus/a_senarius.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/; browser escalation failed with Rendered HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/actinoptychus/a_senarius.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/actinoptychus/a_senarius.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/asteromphalus/a_heptactis.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/asteromphalus/a_heptactis.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/cerataulina/c_pelagica.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/cerataulina/c_pelagica.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_convolutus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_convolutus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_debilis.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_debilis.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_decipiens_lorenzianus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_decipiens_lorenzianus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_didymus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_didymus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_radicans.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_radicans.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_similis.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_similis.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_socialis.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/c_socialis.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/chaetoceros_genus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/chaetoceros/chaetoceros_genus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/corethron/c_criophilum.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/corethron/c_criophilum.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/coscinodiscus/c_centralis.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/coscinodiscus/c_centralis.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/coscinodiscus/c_granii.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/coscinodiscus/c_granii.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/dactyliosolen/d_fragilissimus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/dactyliosolen/d_fragilissimus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/detonula/d_pumila.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/detonula/d_pumila.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/ditylum/d_brightwellii.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/ditylum/d_brightwellii.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/eucampia/e_zodiacus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/eucampia/e_zodiacus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/guinardia/g_delicatula.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/guinardia/g_delicatula.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/guinardia/g_striata.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/guinardia/g_striata.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/lauderia/l_annulata.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/lauderia/l_annulata.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/leptocylindrus/l_danicus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/leptocylindrus/l_danicus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/leptocylindrus/l_minimus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/leptocylindrus/l_minimus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/melosira/m_moniliformis.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/melosira/m_moniliformis.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/odontella/o_aurita.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/odontella/o_aurita.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/odontella/o_longicruris.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/odontella/o_longicruris.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/rhizosolenia/r_setigera.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/rhizosolenia/r_setigera.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/skeletonema/s_costatum.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/skeletonema/s_costatum.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/stephanopyxis/s_turris.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/stephanopyxis/s_turris.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/t_anguste_lineata.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/t_anguste_lineata.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/t_nordenskioeldii_aestivalis_pacifica.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/t_nordenskioeldii_aestivalis_pacifica.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/t_punctigera.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/t_punctigera.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/t_rotula.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/t_rotula.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/thalassiosira_genus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/thalassiosira/thalassiosira_genus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/asterionellopsis/a_glacialis.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/; browser escalation failed with Rendered HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/asterionellopsis/a_glacialis.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/asterionellopsis/a_glacialis.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/bacillaria/b_paxillifera.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/bacillaria/b_paxillifera.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/cylindrotheca/c_closterium.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/cylindrotheca/c_closterium.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/navicula/navicula_spp.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/navicula/navicula_spp.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/pseudonitzschia/p_delicatissima.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/pseudonitzschia/p_delicatissima.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/pseudonitzschia/p_pungens_australis.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/pseudonitzschia/p_pungens_australis.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/pseudonitzschia/pseudonitzschia_genus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/pseudonitzschia/pseudonitzschia_genus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/thalassionema/t_nitzschioides.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/thalassionema/t_nitzschioides.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dichotomous_key/guide.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dichotomous_key/guide.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dichotomous_key/key.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dichotomous_key/guide.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dichotomous_key/key.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/alexandrium/a_catenella.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/; browser escalation failed with Rendered HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/alexandrium/a_catenella.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/alexandrium/a_catenella.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/alexandrium/a_tamarense.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/alexandrium/a_tamarense.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/amphidinium/a_carterae.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/amphidinium/a_carterae.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/ceratium/c_furca.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/ceratium/c_furca.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/ceratium/c_fusus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/ceratium/c_fusus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/d_acuminata.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/d_acuminata.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/d_acuta.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/d_acuta.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/d_fortii.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/d_fortii.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/d_parva.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/d_parva.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/dinophysis_genus.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/dinophysis/dinophysis_genus.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/diplopsalis/d_lenticula.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/diplopsalis/d_lenticula.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/heterocapsa/h_triquetra.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/heterocapsa/h_triquetra.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/noctiluca/n_scintillans.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/noctiluca/n_scintillans.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/oxyphysis/o_oxytoxoides.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/oxyphysis/o_oxytoxoides.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/polykrikos/p_schwartzii.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/polykrikos/p_schwartzii.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/prorocentrum/p_gracile.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/prorocentrum/p_gracile.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/prorocentrum/p_micans.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/prorocentrum/p_micans.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/prorocentrum/p_minimum.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/prorocentrum/p_minimum.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/protoceratium/p_reticulatum.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/protoceratium/p_reticulatum.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/protoperidinium/p_claudicans.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/protoperidinium/p_claudicans.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/protoperidinium/p_oceanicum.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/protoperidinium/p_oceanicum.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/protoperidinium/p_steinii.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/protoperidinium/p_steinii.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/scrippsiella/s_trochoidea.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/scrippsiella/s_trochoidea.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/ebria/e_tripartita.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/; browser escalation failed with Rendered HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/ebria/e_tripartita.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/ebria/e_tripartita.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/heterosigma/h_akashiwo.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/heterosigma/h_akashiwo.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/glossary/glossary.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/glossary/glossary.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/seasonal/fallwinter.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/seasonal/springsummer.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/seasonal/fallwinter.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/seasonal/springsummer.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/seasonal/springsummer.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/dictyocha/d_fibula.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/; browser escalation failed with Rendered HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/dictyocha/d_fibula.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/dictyocha/d_fibula.html",
+    "article_id": null
+  },
+  {
+    "url": "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/dictyocha/d_speculum.html",
+    "discovered_by": [
+      "https://phytoplankton.eoas.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/dictyocha/d_speculum.html",
+    "article_id": null
+  }
+]

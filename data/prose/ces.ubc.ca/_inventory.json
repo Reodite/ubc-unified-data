@@ -43,6 +43,7 @@
     "url": "https://ces.ubc.ca/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -65,6 +66,50 @@
     "resolved_url": "https://ces.ubc.ca/2026-2/worldmaking-projects-and-the-infrastructural-nexus-an-interdisciplinary-exploration-by-mathias-albert-heidi-tworek-tobias-werron-eds/"
   },
   {
+    "url": "https://ces.ubc.ca/?p=15706",
+    "discovered_by": [
+      "https://ces.ubc.ca/news/past-ces-student-fellow-publishes/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:15706",
+    "resolved_url": "https://ces.ubc.ca/news/project-interview-ryan-sun/"
+  },
+  {
+    "url": "https://ces.ubc.ca/?p=16645",
+    "discovered_by": [
+      "https://ces.ubc.ca/research/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:16645",
+    "resolved_url": "https://ces.ubc.ca/research/podcast/"
+  },
+  {
+    "url": "https://ces.ubc.ca/?p=16684",
+    "discovered_by": [
+      "https://ces.ubc.ca/opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:16684",
+    "resolved_url": "https://ces.ubc.ca/opportunities/apply-as-a-visiting-scholar/"
+  },
+  {
+    "url": "https://ces.ubc.ca/?p=16686",
+    "discovered_by": [
+      "https://ces.ubc.ca/opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:16686",
+    "resolved_url": "https://ces.ubc.ca/opportunities/become-an-affiliate-member/"
+  },
+  {
     "url": "https://ces.ubc.ca/about-us/governance/",
     "discovered_by": [
       "https://ces.ubc.ca/redirect_rule-sitemap.xml"
@@ -79,6 +124,7 @@
     "url": "https://ces.ubc.ca/about/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-08T19:12:33Z",
@@ -88,14 +134,26 @@
     "resolved_url": "https://ces.ubc.ca/about/"
   },
   {
+    "url": "https://ces.ubc.ca/about/contact",
+    "discovered_by": [
+      "https://ces.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ces.ubc.ca:14049",
+    "resolved_url": "https://ces.ubc.ca/about/contact-us/"
+  },
+  {
     "url": "https://ces.ubc.ca/about/contact-us/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-02T23:17:34Z",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ces.ubc.ca:14049",
     "resolved_url": "https://ces.ubc.ca/about/contact-us/"
   },
@@ -103,6 +161,7 @@
     "url": "https://ces.ubc.ca/about/donate/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-02T23:16:54Z",
@@ -170,6 +229,17 @@
     "source_modified_at": "2019-04-03T20:39:05+00:00",
     "status": "unavailable",
     "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/about/awards/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ces.ubc.ca/babak-amini/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news/research-spotlight-amini-and-kemple/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/babak-amini/",
     "article_id": null,
     "http_status": 404
   },
@@ -376,6 +446,7 @@
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
       "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-02T23:19:26Z",
@@ -389,6 +460,7 @@
     "discovered_by": [
       "https://ces.ubc.ca/post-sitemap.xml",
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/posts",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -402,6 +474,7 @@
     "url": "https://ces.ubc.ca/news-events/newsletter/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T19:33:51Z",
@@ -414,6 +487,7 @@
     "url": "https://ces.ubc.ca/news-events/tobin-distinguished-lecture-series/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-04T00:04:23Z",
@@ -450,6 +524,7 @@
     "url": "https://ces.ubc.ca/news/apply-for-the-w2026-student-research-fellowship-copy/",
     "discovered_by": [
       "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-11-24T22:04:06Z",
@@ -589,6 +664,17 @@
     "reason": null,
     "article_id": "prose:ces.ubc.ca:16501",
     "resolved_url": "https://ces.ubc.ca/news/meet-the-w2025-ces-student-research-fellows/"
+  },
+  {
+    "url": "https://ces.ubc.ca/news/mimi-khuc-mini-residency-2024-unwellness-and-care-in-the-university/",
+    "discovered_by": [
+      "https://ces.ubc.ca/research/past-projects/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:15200",
+    "resolved_url": "https://ces.ubc.ca/news/mimi-khuc-mini-residency-2024/"
   },
   {
     "url": "https://ces.ubc.ca/news/mimi-khuc-mini-residency-2024/",
@@ -774,6 +860,7 @@
     "url": "https://ces.ubc.ca/news/research-spotlight-disaster-governance-infrastructural-development-and-migration-between-nepal-and-europe/",
     "discovered_by": [
       "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-10-01T16:48:32Z",
@@ -834,6 +921,7 @@
     "url": "https://ces.ubc.ca/news/research-spotlight-visual-storytelling-in-the-indigenous-north/",
     "discovered_by": [
       "https://ces.ubc.ca/news-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-05-22T17:04:58Z",
@@ -891,6 +979,17 @@
     "resolved_url": "https://ces.ubc.ca/news/ukraine-in-focus-dr-nataliia-ivchyk-the-bridge-over-the-chasm-of-oblivion/"
   },
   {
+    "url": "https://ces.ubc.ca/news/undergraduate-research-fellowship/",
+    "discovered_by": [
+      "https://ces.ubc.ca/research/projects/student-fellow-projects/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ces.ubc.ca:15550",
+    "resolved_url": "https://ces.ubc.ca/news/student-research-fellowship/"
+  },
+  {
     "url": "https://ces.ubc.ca/news/visiting-scholar-research-feature-dr-renata-faizova/",
     "discovered_by": [
       "https://ces.ubc.ca/news-sitemap.xml",
@@ -930,6 +1029,7 @@
     "url": "https://ces.ubc.ca/opportunities/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-07T22:18:27Z",
@@ -942,6 +1042,7 @@
     "url": "https://ces.ubc.ca/opportunities/apply-as-a-visiting-scholar/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-07T22:15:20Z",
@@ -954,6 +1055,7 @@
     "url": "https://ces.ubc.ca/opportunities/become-an-affiliate-member/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-07T22:14:42Z",
@@ -966,6 +1068,7 @@
     "url": "https://ces.ubc.ca/opportunities/study-in-europe/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-07T22:15:54Z",
@@ -973,6 +1076,17 @@
     "reason": null,
     "article_id": "prose:ces.ubc.ca:16128",
     "resolved_url": "https://ces.ubc.ca/opportunities/study-in-europe/"
+  },
+  {
+    "url": "https://ces.ubc.ca/opportunities/study-in-europe/The%20UBC%20Sciences%20Po%20Dual%20Degree%20is%20a%20partnership%20between%20the%20University%20of%20British%20Columbia%20and%20Sciences%20Po%20(l%E2%80%99Institut%20d%E2%80%99%C3%A9tudes%20politiques%20de%20Paris)%20that%20gives%20students%20the%20opportunity%20to%20earn%20two%20Bachelor%20of%20Arts%20degrees%20in%20four%20years,%20while%20studying%20in%20Canada%20and%20France.",
+    "discovered_by": [
+      "https://ces.ubc.ca/opportunities/study-in-europe/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/opportunities/study-in-europe/The%20UBC%20Sciences%20Po%20Dual%20Degree%20is%20a%20partnership%20between%20the%20University%20of%20British%20Columbia%20and%20Sciences%20Po%20(l%E2%80%99Institut%20d%E2%80%99%C3%A9tudes%20politiques%20de%20Paris)%20that%20gives%20students%20the%20opportunity%20to%20earn%20two%20Bachelor%20of%20Arts%20degrees%20in%20four%20years,%20while%20studying%20in%20Canada%20and%20France",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ces.ubc.ca/people/",
@@ -1332,6 +1446,7 @@
     "url": "https://ces.ubc.ca/research/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-01T21:21:34Z",
@@ -1366,6 +1481,7 @@
     "url": "https://ces.ubc.ca/research/past-projects/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-02T23:27:11Z",
@@ -1390,6 +1506,7 @@
     "url": "https://ces.ubc.ca/research/podcast/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-01T21:20:40Z",
@@ -1402,6 +1519,7 @@
     "url": "https://ces.ubc.ca/research/projects/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-14T17:57:14Z",
@@ -1426,6 +1544,7 @@
     "url": "https://ces.ubc.ca/research/projects/jean-monnet-center-for-excellence-in-critical-infrastructure-studies/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-02T19:21:08Z",
@@ -1450,6 +1569,7 @@
     "url": "https://ces.ubc.ca/research/publications/",
     "discovered_by": [
       "https://ces.ubc.ca/page-sitemap.xml",
+      "https://ces.ubc.ca/",
       "https://ces.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-10T22:22:04Z",
@@ -1481,6 +1601,17 @@
     "resolved_url": "https://ces.ubc.ca/news-events/tobin-distinguished-lecture-series/"
   },
   {
+    "url": "https://ces.ubc.ca/share-your-news-with-the-ces-community/",
+    "discovered_by": [
+      "https://ces.ubc.ca/opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/share-your-news-with-the-ces-community/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ces.ubc.ca/staff-group/ces-staff/",
     "discovered_by": [
       "https://ces.ubc.ca/staff-group-sitemap.xml"
@@ -1490,6 +1621,28 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ces.ubc.ca/staff-group/ces-staff/"
+  },
+  {
+    "url": "https://ces.ubc.ca/study-in-europe/",
+    "discovered_by": [
+      "https://ces.ubc.ca/opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/study-in-europe/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ces.ubc.ca/susanna-cassisa/",
+    "discovered_by": [
+      "https://ces.ubc.ca/news/project-interview-susanna-cassisa/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ces.ubc.ca/susanna-cassisa/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ces.ubc.ca/test-page-unposted/",

@@ -1,22 +1,25 @@
 {
   "source": "www.ors.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 164,
-  "articles": 52,
+  "inventory_urls": 204,
+  "articles": 118,
   "dispositions": {
-    "collected": 52,
-    "excluded": 112,
-    "unavailable": 0,
+    "collected": 118,
+    "excluded": 28,
+    "unavailable": 13,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 45,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://www.ors.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://ors.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.ors.ubc.ca/sitemap.xml",
+    "Inventory: https://ors.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://ors.ubc.ca/wp-json/wp/v2/types",
     "https://www.ors.ubc.ca/jsonapi/node/ubc_page: 50 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://www.ors.ubc.ca/jsonapi/node/ubc_landing_page: 2 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

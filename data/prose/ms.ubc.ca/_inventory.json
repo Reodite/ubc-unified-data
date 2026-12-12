@@ -1,0 +1,257 @@
+[
+  {
+    "url": "https://ms.ubc.ca/",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:ae4fa35874e2c2a3b8da554b",
+    "resolved_url": "https://www.ms.ubc.ca/"
+  },
+  {
+    "url": "https://ms.ubc.ca/604-822-7362",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.ms.ubc.ca/604-822-7362",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ms.ubc.ca/604.827.4997",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/donations"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.ms.ubc.ca/604.827.4997",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ms.ubc.ca/604.875.5193",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/donations"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.ms.ubc.ca/604.875.5193",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ms.ubc.ca/778-834-1082",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/donations"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://www.ms.ubc.ca/778-834-1082",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ms.ubc.ca/appointments",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2022-12-08",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:d9ff67dffe76648d10df8f04",
+    "resolved_url": "https://www.ms.ubc.ca/appointments"
+  },
+  {
+    "url": "https://ms.ubc.ca/cart",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://www.ms.ubc.ca/cart"
+  },
+  {
+    "url": "https://ms.ubc.ca/clinic",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:35b8ba667132252cd1ef5498",
+    "resolved_url": "https://www.ms.ubc.ca/history"
+  },
+  {
+    "url": "https://ms.ubc.ca/clinical-trials",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2026-04-28",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:57006e3fc1d5b1e162fa3908",
+    "resolved_url": "https://www.ms.ubc.ca/clinical-trials"
+  },
+  {
+    "url": "https://ms.ubc.ca/clinical-trials-1",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2023-06-14",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:59a977ca9ef73bc6aba3aa74",
+    "resolved_url": "https://www.ms.ubc.ca/clinical-trials-1"
+  },
+  {
+    "url": "https://ms.ubc.ca/contact",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2022-02-28",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:d1d2e3b093886de8392bb140",
+    "resolved_url": "https://www.ms.ubc.ca/contact"
+  },
+  {
+    "url": "https://ms.ubc.ca/donations",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2022-12-08",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:66544adfac89be6bec280576",
+    "resolved_url": "https://www.ms.ubc.ca/donations"
+  },
+  {
+    "url": "https://ms.ubc.ca/history",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2022-02-28",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ms.ubc.ca:35b8ba667132252cd1ef5498",
+    "resolved_url": "https://www.ms.ubc.ca/history"
+  },
+  {
+    "url": "https://ms.ubc.ca/home",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2022-02-28",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ms.ubc.ca:ae4fa35874e2c2a3b8da554b",
+    "resolved_url": "https://www.ms.ubc.ca/"
+  },
+  {
+    "url": "https://ms.ubc.ca/nmo",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2022-12-08",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:827f9bfd113239a8236e6168",
+    "resolved_url": "https://www.ms.ubc.ca/nmo"
+  },
+  {
+    "url": "https://ms.ubc.ca/our-team",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2024-11-14",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:2d98fba24edd624506a39812",
+    "resolved_url": "https://www.ms.ubc.ca/our-team"
+  },
+  {
+    "url": "https://ms.ubc.ca/patient-resources",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2024-02-03",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:0eb316d59fabcadaadc7714d",
+    "resolved_url": "https://www.ms.ubc.ca/patient-resources"
+  },
+  {
+    "url": "https://ms.ubc.ca/research",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2021-10-20",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:a389732cdc271b7f0669fcd7",
+    "resolved_url": "https://www.ms.ubc.ca/research"
+  },
+  {
+    "url": "https://ms.ubc.ca/research-1",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ms.ubc.ca:a389732cdc271b7f0669fcd7",
+    "resolved_url": "https://www.ms.ubc.ca/research"
+  },
+  {
+    "url": "https://ms.ubc.ca/resources",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ms.ubc.ca:570f602d580bb61a0dc595e7",
+    "resolved_url": "https://www.ms.ubc.ca/training"
+  },
+  {
+    "url": "https://ms.ubc.ca/training",
+    "discovered_by": [
+      "https://www.ms.ubc.ca/sitemap.xml",
+      "https://ms.ubc.ca/sitemap.xml",
+      "https://www.ms.ubc.ca/"
+    ],
+    "source_modified_at": "2022-02-28",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ms.ubc.ca:570f602d580bb61a0dc595e7",
+    "resolved_url": "https://www.ms.ubc.ca/training"
+  }
+]

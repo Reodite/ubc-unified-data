@@ -1,22 +1,25 @@
 {
   "source": "biodiversity.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1203,
+  "inventory_urls": 1241,
   "articles": 154,
   "dispositions": {
     "collected": 154,
-    "excluded": 1045,
-    "unavailable": 0,
+    "excluded": 1053,
+    "unavailable": 3,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 3
+    "duplicate": 27,
+    "no_prose": 4,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://biodiversity.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://biodiversity.ubc.ca/wp-sitemap.xml",
     "Inventory: https://biodiversity.ubc.ca/sitemap.xml",
+    "Inventory: https://biodiversity.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://biodiversity.ubc.ca/wp-json/wp/v2/types",
     "https://biodiversity.ubc.ca/jsonapi/node/ubc_page: 39 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://biodiversity.ubc.ca/jsonapi/node/ubc_landing_page: 9 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
@@ -27,6 +30,8 @@
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
     "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
     "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "complete_with_failures": "The declared inventory was exhausted and some URLs failed conversion; each failed URL carries its reason in the inventory.",
+    "bounded": "The per-source page and time budget ended before the declared inventory was exhausted; deferred URLs stay listed with their reason for a later run.",
     "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
   }
 }

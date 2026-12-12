@@ -2,12 +2,602 @@
   {
     "url": "https://magnet.ubc.ca/",
     "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
+    ],
+    "source_modified_at": "2017-05-09T17:05:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:154",
+    "resolved_url": "https://magnet.ubc.ca/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/2013/03/04/hello-world-slider-2/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2013-03-04T19:31:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:137",
+    "resolved_url": "https://magnet.ubc.ca/2013/03/04/hello-world-slider-2/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/2013/03/04/hello-world-slider/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2013-03-04T19:28:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:131",
+    "resolved_url": "https://magnet.ubc.ca/2013/03/04/hello-world-slider/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/collaboration-chad/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-10T18:06:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:1253",
+    "resolved_url": "https://magnet.ubc.ca/collaboration-chad/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/collaboration-mde/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-10T17:59:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:1250",
+    "resolved_url": "https://magnet.ubc.ca/collaboration-mde/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-05T16:59:27Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/annual-general-meetings/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-05T16:56:46Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/annual-general-meetings/agm-2009/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T18:45:52Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/annual-general-meetings/agm-2010/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T18:39:53Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/annual-general-meetings/agm-2011/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T18:42:07Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/annual-general-meetings/agm-2012/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T16:59:50Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/annual-general-meetings/agm-2013/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-13T16:29:16Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-10T17:13:50Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/annually-factsage/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T16:32:38Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/apr-2009/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T15:56:22Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/apr-2010/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T16:05:19Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/april-2013/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-10T17:25:46Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/aug-2011/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-17T18:37:49Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/july-2011/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T16:07:46Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/nov-2008/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T16:20:00Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/nov-2011/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-11T17:25:13Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/nov-2012/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-17T18:40:44Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/oct-2009/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-19T16:39:02Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/events/workshops/oct-2010/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-18T18:06:36Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-05-09T16:20:49Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-agm-2009/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T18:53:06Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-agm-2010/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T18:29:12Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-agm-2011/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T18:16:44Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-agm-2012/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T18:17:07Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-agm-2013/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-09T18:19:17Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-workshop-apr-2009/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-19T18:46:39Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-workshop-nov-2008/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T16:24:50Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-workshop-nov-2009/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-19T19:02:48Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-workshop-nov-2011/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-11T18:18:17Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-workshop-nov-2012/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-10T19:12:20Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-workshop-oct-2009/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-19T16:58:28Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/internal-workshop-oct-2010/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-19T16:06:29Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/international-visitors/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-25T17:59:51Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/logostemplates/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T17:20:07Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/progress-reporting/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-25T17:40:04Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/snei/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-25T17:51:56Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/student-exchange/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-25T17:57:25Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/theme-meetings/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-26T16:34:28Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/workshop-internal-apr-2010/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T16:04:12Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/internal/workshop-internal-july-2011/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-20T16:05:48Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://magnet.ubc.ca/network/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-04T16:48:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:160",
+    "resolved_url": "https://magnet.ubc.ca/network/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/network/contact/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-10T18:48:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:287",
+    "resolved_url": "https://magnet.ubc.ca/network/contact/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/network/governance-2/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-04T16:27:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:213",
+    "resolved_url": "https://magnet.ubc.ca/network/governance-2/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/network/partners-2/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-20T17:53:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:216",
+    "resolved_url": "https://magnet.ubc.ca/network/partners-2/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/news-2/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-20T18:03:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:936",
+    "resolved_url": "https://magnet.ubc.ca/news-2/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/research/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-04T17:00:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:264",
+    "resolved_url": "https://magnet.ubc.ca/research/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/research/investigators/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-10T18:50:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:256",
+    "resolved_url": "https://magnet.ubc.ca/research/investigators/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/research/investigators/=%22http://mtrl.ubc.ca/faculty/matthias-militzer/%22",
+    "discovered_by": [
+      "https://magnet.ubc.ca/research/investigators/"
     ],
     "source_modified_at": null,
     "status": "unavailable",
-    "reason": "ProseFetchError: Disallowed by robots.txt: https://magnet.ubc.ca/",
+    "reason": "ProseFetchError: HTTP 404: https://magnet.ubc.ca/research/investigators/=%22http:/mtrl.ubc.ca/faculty/matthias-militzer/",
     "article_id": null,
-    "http_status": null
+    "http_status": 404
+  },
+  {
+    "url": "https://magnet.ubc.ca/research/mg-materials/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-05-09T16:25:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:857",
+    "resolved_url": "https://magnet.ubc.ca/research/mg-materials/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/research/publications/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-10T18:53:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:1026",
+    "resolved_url": "https://magnet.ubc.ca/research/publications/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/research/research-projects/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-06-10T18:52:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:360",
+    "resolved_url": "https://magnet.ubc.ca/research/research-projects/"
+  },
+  {
+    "url": "https://magnet.ubc.ca/research/research-themes/",
+    "discovered_by": [
+      "https://magnet.ubc.ca/",
+      "https://magnet.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-07-11T15:49:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:magnet.ubc.ca:233",
+    "resolved_url": "https://magnet.ubc.ca/research/research-themes/"
   }
 ]

@@ -1,0 +1,245 @@
+[
+  {
+    "url": "https://geoeng.ubc.ca/",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:15d7804c48898509522a842a",
+    "resolved_url": "https://geoeng.ubc.ca/home"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/about",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:8b88bf8e7bd348a0ca869ed1",
+    "resolved_url": "https://geoeng.ubc.ca/about"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/about/board-of-study",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:30d20eae6064a544b9df74ce",
+    "resolved_url": "https://geoeng.ubc.ca/about/board-of-study"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/about/contact-us",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:2b790d7644b5d4e499d8aa87",
+    "resolved_url": "https://geoeng.ubc.ca/about/contact-us"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/graduate",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/graduates/gcage"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:geoeng.ubc.ca:6199122b2136f449e7431a0a",
+    "resolved_url": "https://geoeng.ubc.ca/graduates"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/graduates",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:6199122b2136f449e7431a0a",
+    "resolved_url": "https://geoeng.ubc.ca/graduates"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/graduates/gcage",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:2ccd141623072143d807f48d",
+    "resolved_url": "https://geoeng.ubc.ca/graduates/gcage"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/graduates/programs",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:9ee8bba2f77cbafe9796d6ee",
+    "resolved_url": "https://geoeng.ubc.ca/graduates/programs"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/home",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:geoeng.ubc.ca:15d7804c48898509522a842a",
+    "resolved_url": "https://geoeng.ubc.ca/home"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/research",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:2d83faa0500d65ab6ea2c37a",
+    "resolved_url": "https://geoeng.ubc.ca/research"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/research/groups",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:d7ca41aa7591dc81a52cdea8",
+    "resolved_url": "https://geoeng.ubc.ca/research/groups"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/research/resources",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:6b74b68f929b37a8404e03dc",
+    "resolved_url": "https://geoeng.ubc.ca/research/resources"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergrads-landing",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/about"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://geoeng.ubc.ca/undergrads-landing",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergrads/about-the-program",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/undergraduates/field-schools"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://geoeng.ubc.ca/undergrads/about-the-program",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergraduates",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:08a2e0e4a9008ec1583cb643",
+    "resolved_url": "https://geoeng.ubc.ca/undergraduates"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergraduates/careers",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:685e66dd793e045b9de29d83",
+    "resolved_url": "https://geoeng.ubc.ca/undergraduates/careers"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergraduates/field-schools",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:bcaa8f4b965f737f6565ec63",
+    "resolved_url": "https://geoeng.ubc.ca/undergraduates/field-schools"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergraduates/how-to-apply",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:badbd73df7f6ef79fdd91d0f",
+    "resolved_url": "https://geoeng.ubc.ca/undergraduates/how-to-apply"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergraduates/student-achievements",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:b5c1b13e7c14decc6c4d152c",
+    "resolved_url": "https://geoeng.ubc.ca/undergraduates/student-achievements"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergraduates/student-guide",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://geoeng.ubc.ca/sites/default/files/2026-06/GEOE-Undergraduate-Student-Guide-2026-2027.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergraduates/student-space-and-georox",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:c42472918b12512229ef753d",
+    "resolved_url": "https://geoeng.ubc.ca/undergraduates/student-space-and-georox"
+  },
+  {
+    "url": "https://geoeng.ubc.ca/undergraduates/why-geoe",
+    "discovered_by": [
+      "https://geoeng.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:geoeng.ubc.ca:ebe7978d35e5daa0ec86c5c8",
+    "resolved_url": "https://geoeng.ubc.ca/undergraduates/why-geoe"
+  }
+]

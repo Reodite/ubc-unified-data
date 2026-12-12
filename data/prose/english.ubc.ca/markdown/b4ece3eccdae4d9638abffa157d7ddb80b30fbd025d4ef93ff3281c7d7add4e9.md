@@ -1,0 +1,7 @@
+### *Asian Artificiality: Race, Matter, Circuits*
+
+“We’re so postracial we’re silicon\.” — Cathy Park Hong, *Minor Feelings: An Asian American Reckoning*
+
+The above statement conjures popular images of Asians and Asianness as simulacra \(AI, cyborgs, dolls, robots, or clones\) and links contemporary anxieties about artificiality in the information age to a history of Yellow Peril\. Hong’s lament, while equating silicon or the silicon age with postraciality, also racializes silicon as Asian, suggesting that the materiality of computational and digital processes is racial\. This seminar approaches Asianness’s apparent artificiality or virtualness as an occasion to rethink racial materiality within and against genealogies of colonial modernity, militarism, and information capitalism\. Considering “Asian artificiality” as a question of race, matter, and circuits, we will engage theory and cultural productions that historicize Asianness’s seemingly mediatic nature within the ongoing violence of settler colonial racial capitalism\. Texts may include novels such as Hari Kunzru’s *Transmission* and R\.F\. Kuang’s *Yellowface*; poetry by Larissa Lai, Franny Choi, and Divya Victor; films including Jennifer Phang’s *Advantageous* and Kogonada’s film *After Yang*; and other media\.
+
+This is a tentative seminar description; the course syllabus will be posted in Term 1\.

@@ -1,22 +1,25 @@
 {
   "source": "nanofab.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 95,
+  "inventory_urls": 107,
   "articles": 87,
   "dispositions": {
     "collected": 87,
     "excluded": 8,
-    "unavailable": 0,
+    "unavailable": 2,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 10,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://nanofab.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://nanofab.ubc.ca/wp-sitemap.xml",
     "Inventory: https://nanofab.ubc.ca/sitemap.xml",
+    "Inventory: https://nanofab.ubc.ca/",
     "Optional discovery endpoint unavailable: https://nanofab.ubc.ca/wp-json/wp/v2/spectra-popup: ProseFetchError: HTTP 401: https://nanofab.ubc.ca/wp-json/wp/v2/spectra-popup?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt [https://nanofab.ubc.ca/wp-json/wp/v2/spectra-popup?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt]",
     "Optional discovery endpoint unavailable: https://nanofab.ubc.ca/wp-json/wp/v2/astra-advanced-hook: ProseFetchError: HTTP 401: https://nanofab.ubc.ca/wp-json/wp/v2/astra-advanced-hook?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt [https://nanofab.ubc.ca/wp-json/wp/v2/astra-advanced-hook?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt]",
     "https://nanofab.ubc.ca/wp-json/wp/v2/posts: 7 advertised records, 7 identified, 0 unexposed placeholders.",

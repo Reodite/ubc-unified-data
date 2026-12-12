@@ -3,6 +3,7 @@
     "url": "https://animalcare.ubc.ca/",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2024-07-09T12:15:12-07:00",
@@ -27,6 +28,7 @@
     "url": "https://animalcare.ubc.ca/about-acup/animal-care-and-use-program-guide",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-22T20:50:13+00:00",
@@ -39,6 +41,7 @@
     "url": "https://animalcare.ubc.ca/about-acup/animal-care-services",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-07-06T09:05:21+00:00",
@@ -110,7 +113,8 @@
   {
     "url": "https://animalcare.ubc.ca/about-acup/contact-us",
     "discovered_by": [
-      "https://animalcare.ubc.ca/sitemap.xml"
+      "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/"
     ],
     "source_modified_at": "2023-05-25T15:41:10-07:00",
     "status": "collected",
@@ -158,6 +162,7 @@
     "url": "https://animalcare.ubc.ca/animal-care-and-use-program",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-05-08T22:10:09+00:00",
@@ -167,9 +172,21 @@
     "resolved_url": "https://animalcare.ubc.ca/animal-care-and-use-program"
   },
   {
+    "url": "https://animalcare.ubc.ca/animal-care-and-use-program/quick-start",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:animalcare.ubc.ca:703dddb95b00ebcf1ffd7915",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-and-use-program/quick-start"
+  },
+  {
     "url": "https://animalcare.ubc.ca/animal-care-committee",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-20T18:33:16+00:00",
@@ -194,6 +211,7 @@
     "url": "https://animalcare.ubc.ca/animal-care-committee/biosafety-and-radiation-safety",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-09-18T19:11:53+00:00",
@@ -203,9 +221,21 @@
     "resolved_url": "https://animalcare.ubc.ca/animal-care-committee/biosafety-and-radiation-safety"
   },
   {
+    "url": "https://animalcare.ubc.ca/animal-care-committee/process/submission-deadlines",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/851"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/animal-care-committee/process/submission-deadlines",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://animalcare.ubc.ca/animal-care-committee/protocol-review-process",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-22T20:49:04+00:00",
@@ -242,6 +272,7 @@
     "url": "https://animalcare.ubc.ca/animal-care-committee/resources",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-09-25T20:03:49+00:00",
@@ -254,6 +285,7 @@
     "url": "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-05-08T23:22:12+00:00",
@@ -403,7 +435,8 @@
   {
     "url": "https://animalcare.ubc.ca/announcement/animal-care-services-holiday-order-and-delivery-schedule-2026-2027",
     "discovered_by": [
-      "https://animalcare.ubc.ca/sitemap.xml"
+      "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/"
     ],
     "source_modified_at": "2026-11-02T14:21:40-07:00",
     "status": "collected",
@@ -412,9 +445,21 @@
     "resolved_url": "https://animalcare.ubc.ca/announcement/animal-care-services-holiday-order-and-delivery-schedule-2026-2027"
   },
   {
+    "url": "https://animalcare.ubc.ca/announcement/animal-care-services-will-migrate-canvas-july-1",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10065"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/announcement/animal-care-services-will-migrate-canvas-july-1",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://animalcare.ubc.ca/announcement/animal-shipment-schedule-week-november-9",
     "discovered_by": [
-      "https://animalcare.ubc.ca/sitemap.xml"
+      "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/"
     ],
     "source_modified_at": "2026-10-20T10:18:19-07:00",
     "status": "collected",
@@ -425,7 +470,8 @@
   {
     "url": "https://animalcare.ubc.ca/announcement/canvas-restored-acup-training-courses",
     "discovered_by": [
-      "https://animalcare.ubc.ca/sitemap.xml"
+      "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/"
     ],
     "source_modified_at": "2026-05-19T15:28:51-07:00",
     "status": "collected",
@@ -502,7 +548,8 @@
   {
     "url": "https://animalcare.ubc.ca/announcement/training-course-registration-temporarily-down-july-24-2026",
     "discovered_by": [
-      "https://animalcare.ubc.ca/sitemap.xml"
+      "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/"
     ],
     "source_modified_at": "2026-07-14T16:49:34-07:00",
     "status": "collected",
@@ -524,7 +571,8 @@
   {
     "url": "https://animalcare.ubc.ca/announcement/updated-orders-deliveries-transfers-web-pages",
     "discovered_by": [
-      "https://animalcare.ubc.ca/sitemap.xml"
+      "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/"
     ],
     "source_modified_at": "2026-10-08T11:51:37-07:00",
     "status": "collected",
@@ -547,6 +595,7 @@
     "url": "https://animalcare.ubc.ca/announcements",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-06-12T18:57:08+00:00",
@@ -554,6 +603,17 @@
     "reason": null,
     "article_id": "prose:animalcare.ubc.ca:1014ea1e-6e03-47ad-9bc5-8987fcfeebf6",
     "resolved_url": "https://animalcare.ubc.ca/announcements"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/bird-users",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/ccac-online-ethics-august-1"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:a97fe892-0ae3-4e20-811c-6819a1d0d430",
+    "resolved_url": "https://animalcare.ubc.ca/training/ccac-online-ethics/bird-users"
   },
   {
     "url": "https://animalcare.ubc.ca/birds-training-steps",
@@ -607,6 +667,7 @@
     "url": "https://animalcare.ubc.ca/conducting-your-research",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-15T18:28:18+00:00",
@@ -619,6 +680,7 @@
     "url": "https://animalcare.ubc.ca/conducting-your-research/acs-diagnostic-research-histology-laboratory",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-07-15T18:41:57+00:00",
@@ -631,6 +693,7 @@
     "url": "https://animalcare.ubc.ca/conducting-your-research/controlled-drugs-application",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-03T21:23:21+00:00",
@@ -703,6 +766,7 @@
     "url": "https://animalcare.ubc.ca/conducting-your-research/imaging-genomics-resources",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-01-17T20:09:58+00:00",
@@ -715,6 +779,7 @@
     "url": "https://animalcare.ubc.ca/conducting-your-research/managing-your-study-animals-mosaic",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-02T21:59:36+00:00",
@@ -727,6 +792,7 @@
     "url": "https://animalcare.ubc.ca/conducting-your-research/orders-deliveries-transfers",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-05T20:23:23+00:00",
@@ -808,9 +874,21 @@
     "resolved_url": "https://animalcare.ubc.ca/conducting-your-research/orders-deliveries-transfers/supplies-pharmaceutical-orders"
   },
   {
+    "url": "https://animalcare.ubc.ca/conducting-your-research/post-approval-monitoring",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/841"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/conducting-your-research/post-approval-monitoring",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://animalcare.ubc.ca/conducting-your-research/post-approval-monitoring-pam",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2021-05-27T17:23:42+00:00",
@@ -823,6 +901,7 @@
     "url": "https://animalcare.ubc.ca/conducting-your-research/rodent-anesthesia-and-analgesia",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2016-02-04T17:55:49+00:00",
@@ -847,6 +926,7 @@
     "url": "https://animalcare.ubc.ca/conducting-your-research/vet-services",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-05-09T00:02:03+00:00",
@@ -892,6 +972,17 @@
     "resolved_url": "https://animalcare.ubc.ca/facilities-systems-access"
   },
   {
+    "url": "https://animalcare.ubc.ca/farm-animal-users",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/ccac-online-ethics-august-1"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:77d57a87-566f-4de2-bbf4-7f6487906fe1",
+    "resolved_url": "https://animalcare.ubc.ca/training/ccac-online-ethics/farm-animal-users"
+  },
+  {
     "url": "https://animalcare.ubc.ca/fish-training-steps",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
@@ -902,6 +993,17 @@
     "reason": null,
     "article_id": "prose:animalcare.ubc.ca:656f6019-43df-4b97-bd88-e3dc187dac21",
     "resolved_url": "https://animalcare.ubc.ca/fish-training-steps"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/fish-users",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/ccac-online-ethics-august-1"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:d32aaf47-a8c6-4add-8fe7-471e1c56e2aa",
+    "resolved_url": "https://animalcare.ubc.ca/training/ccac-online-ethics/fish-users"
   },
   {
     "url": "https://animalcare.ubc.ca/histopathology-service-request-form",
@@ -915,6 +1017,17 @@
     "resolved_url": "https://animalcare.ubc.ca/histopathology-service-request-form"
   },
   {
+    "url": "https://animalcare.ubc.ca/laboratory-rodent-users",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/ccac-online-ethics-august-1"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:06bd1dff-04e2-4690-8400-85b488e697a6",
+    "resolved_url": "https://animalcare.ubc.ca/training/ccac-online-ethics/laboratory-rodent-users"
+  },
+  {
     "url": "https://animalcare.ubc.ca/laboratory-rodents-training-steps",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
@@ -925,6 +1038,325 @@
     "reason": null,
     "article_id": "prose:animalcare.ubc.ca:4f88b9ea-56c2-44d4-a455-0a5efe0c0ed4",
     "resolved_url": "https://animalcare.ubc.ca/laboratory-rodents-training-steps"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/132",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10082"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/132",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/133",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10082"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/133",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/134",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10082"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/134",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/135",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10082"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/135",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/136",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/conducting-your-research/orders-deliveries-transfers/export-animals-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/136",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/137",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10082"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/137",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/150",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/ccac-online-ethics-july-1"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/150",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/194",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/training/animal-care-training-faqs"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/194",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/385",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/conducting-your-research/orders-deliveries-transfers/export-animals-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/media/385",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/accpolicy027husbandryandenvironmentalenrichment20251117pdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/acc-policies"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/accpolicy027husbandryandenvironmentalenrichment20251117pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/acupfacilitiestransporttransferrequestformpdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/conducting-your-research/orders-deliveries-transfers/animal-orders-commercial-vendors"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/acupfacilitiestransporttransferrequestformpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/breeding-numbers-template-2025xlsx",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/acc-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/breeding-numbers-template-2025xlsx",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/inseas-fish-forms-package-flowchart-pdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/resources"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/inseas-fish-forms-package-flowchart-pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/iwrr-outlinepdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-user-training/acs-online-lab-rodent-courses/ubc-vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/iwrr-outlinepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/og-outlinepdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-user-training/acs-online-lab-rodent-courses/ubc-vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/og-outlinepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/ra-outlinepdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-user-training/acs-online-lab-rodent-courses/ubc-vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/ra-outlinepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/rscip-outlinepdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-user-training/acs-online-lab-rodent-courses/ubc-vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/rscip-outlinepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/rsx-outlinepdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-user-training/acs-online-lab-rodent-courses/ubc-vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/rsx-outlinepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/training-rubric-20222pdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-user-training/acs-online-lab-rodent-courses/ubc-vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/training-rubric-20222pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/document/tvi-outlinepdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-user-training/acs-online-lab-rodent-courses/ubc-vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/document/tvi-outlinepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/acsinternalsalesdeliveryauthorizationformpdf",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/conducting-your-research/orders-deliveries-transfers"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/acsinternalsalesdeliveryauthorizationformpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/soptech01cco2euthanasia2026",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/standard-operating-procedures"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/soptech01cco2euthanasia2026",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/soptech01cco2flowratecalculator",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/standard-operating-procedures"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/soptech01cco2flowratecalculator",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/soptech16localanesthesiaforadultmiceandratsbupivacaine2026",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/standard-operating-procedures"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/soptech16localanesthesiaforadultmiceandratsbupivacaine2026",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/soptech17aopioidadultmicebuprenorphine2026",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/standard-operating-procedures"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/soptech17aopioidadultmicebuprenorphine2026",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/soptech17bopioidadultratsbuprenorphine2026",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/standard-operating-procedures"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/soptech17bopioidadultratsbuprenorphine2026",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/soptech19ansaidadultmicemeloxicam2026",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/standard-operating-procedures"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/soptech19ansaidadultmicemeloxicam2026",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/soptech19bnsaidadultratsmeloxicam2026",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/standard-operating-procedures"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/soptech19bnsaidadultratsmeloxicam2026",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://animalcare.ubc.ca/media/file/surgical-class-and-analgesia-2026-guideline",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/acc-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalcare.ubc.ca/media/file/surgical-class-and-analgesia-2026-guideline",
+    "article_id": null,
+    "http_status": 200
   },
   {
     "url": "https://animalcare.ubc.ca/node/10055",
@@ -1597,6 +2029,50 @@
     "article_id": null
   },
   {
+    "url": "https://animalcare.ubc.ca/node/10150",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:5abc67ff6f60bc648b0d7683",
+    "resolved_url": "https://animalcare.ubc.ca/about-acup/contact-us"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/10201",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/3rs-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:eb8aef80-879b-46ba-ad45-e3b303d078b9",
+    "resolved_url": "https://animalcare.ubc.ca/replacement"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/10202",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/3rs-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:c7e5efd3-fa95-4e83-b8dd-5a796dc88cb2",
+    "resolved_url": "https://animalcare.ubc.ca/reduction"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/10203",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/3rs-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:6cc5e217-589e-4eb6-8f67-055a22a4c957",
+    "resolved_url": "https://animalcare.ubc.ca/refinement"
+  },
+  {
     "url": "https://animalcare.ubc.ca/node/395",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
@@ -1607,6 +2083,314 @@
     "reason": null,
     "article_id": "prose:animalcare.ubc.ca:cc7b0559-3446-407a-b951-9bf77229a055",
     "resolved_url": "https://animalcare.ubc.ca/node/395"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/641",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/quick-links"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:e581223a-eff0-4e7c-9513-72f1ee0576c1",
+    "resolved_url": "https://animalcare.ubc.ca/about-acup/animal-care-and-use-program-guide"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/647",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-use-veterinary-care"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://animalcare.ubc.ca/node/647; browser escalation failed with Rendered HTTP 403: https://animalcare.ubc.ca/node/647",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/651",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/planning-your-research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:69b1f242-18d2-45b1-94be-5d2cadc22f91",
+    "resolved_url": "https://animalcare.ubc.ca/planning-your-research/meet-university-veterinarian"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/653",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/about-acup/animal-care-and-use-program-guide"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:030f8ba4-0946-437a-b18f-712b9ab642ff",
+    "resolved_url": "https://animalcare.ubc.ca/planning-your-research/choose-your-facility-and-meet-your-facility-manager"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/655",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/protocol-review-process"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:9516af75-c71d-4b9e-9e29-5e3da91f87f1",
+    "resolved_url": "https://animalcare.ubc.ca/planning-your-research/rise-access-protocol-management-system"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/657",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/about-acup/animal-care-and-use-program-guide"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:77c861f7-ff7d-4aa1-ba36-a19832b1115e",
+    "resolved_url": "https://animalcare.ubc.ca/planning-your-research/meet-your-clinical-vet"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/661",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/protocol-review-process"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:7322b32a-1ae0-466f-86ba-71d3b8666101",
+    "resolved_url": "https://animalcare.ubc.ca/planning-your-research/drafting-your-protocol"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/663",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/protocol-review-process"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:d56b99cf-ad7d-4450-8c25-2b879747fcaf",
+    "resolved_url": "https://animalcare.ubc.ca/planning-your-research/planning-your-research/pre-review"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/667",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-and-use-program"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:9b47cb59-fa75-4c02-9229-ef6728c9e683",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-committee"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/673",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:cd8f9a97-72fb-431a-b192-ae925de5825f",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-committee/protocol-review-process"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/675",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/planning-your-research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:6ddfa14c-00ec-4b37-a3d7-8cd346074f12",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-committee/biosafety-and-radiation-safety"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/679",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/851"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:46ddb710-57ec-469c-87aa-4fc051b47682",
+    "resolved_url": "https://animalcare.ubc.ca/training"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/683",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/ccac-online-ethics-july-1"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:23d2e8b4-8034-4937-ad38-d678be2e4e0d",
+    "resolved_url": "https://animalcare.ubc.ca/training/acs-online-lab-rodent-courses"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/687",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/announcement/notice-researchers-controlled-substances-no-longer-available-mcgill-university"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:1b3a6b70-cae7-4008-81c5-d16afcfab9a0",
+    "resolved_url": "https://animalcare.ubc.ca/conducting-your-research/controlled-drugs-application"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/689",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10076"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:5b55e8cc-f60a-436b-b451-c8645a414848",
+    "resolved_url": "https://animalcare.ubc.ca/conducting-your-research/orders-deliveries-transfers"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/695",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10087"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:105f8d1f-f23d-43e1-89a6-7388c0adc9c7",
+    "resolved_url": "https://animalcare.ubc.ca/conducting-your-research/acs-diagnostic-research-histology-laboratory"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/709",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/protocol-review-process"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:205482c3-03cc-424c-ba69-57e1402aa05d",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-committee/protocol-review-process/submission-deadlines"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/711",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/conducting-your-research/acs-diagnostic-research-histology-laboratory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:a77038c9-1084-410f-b82e-c16d36744867",
+    "resolved_url": "https://animalcare.ubc.ca/conducting-your-research/diagnostic-research-histology-laboratory/laboratory-sample-submission"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/717",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/ccac-online-ethics-july-1"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/node/717",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/729",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/quick-links"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:3eb8cbff-382c-4654-be63-c9f260241223",
+    "resolved_url": "https://animalcare.ubc.ca/conducting-your-research/rodent-anesthesia-and-analgesia"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/741",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/planning-your-research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:2585e2b7-f1be-4fa4-8b78-069a3eebb108",
+    "resolved_url": "https://animalcare.ubc.ca/planning-your-research/human-health-and-safety-animal-users"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/743",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/planning-your-research/human-health-and-safety-animal-users"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:c0d5bfba-04c7-4c28-a44b-6526393dbe43",
+    "resolved_url": "https://animalcare.ubc.ca/conducting-your-research/human-health-and-safety-animal-users/allergy-prevention-maintenance"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/745",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-and-use-program"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:9ee13b7f-86b3-4058-b411-2de543c4278f",
+    "resolved_url": "https://animalcare.ubc.ca/about-acup/animal-care-services"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/791",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:d7fb99e5-33f7-42ef-92b4-e908265c9971",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/standard-operating-procedures"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/792",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:b3982930-a74d-444f-8bd4-78e5f04217d8",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/acc-guidelines"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/793",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:6cf41d43-07b4-43fd-b993-475ecfa4514e",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/acc-policies"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/794",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:e55215cb-9220-405b-9ff4-4d66d4f98127",
+    "resolved_url": "https://animalcare.ubc.ca/animal-care-committee/sops-policies-and-guidelines/university-research-policies"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/813",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/training/animal-care-training-faqs"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:d1d8739c-33fa-420f-8d22-def5862eac96",
+    "resolved_url": "https://animalcare.ubc.ca/training/animal-care-training-faqs/expectations-training-courses"
   },
   {
     "url": "https://animalcare.ubc.ca/node/841",
@@ -1621,6 +2405,17 @@
     "resolved_url": "https://animalcare.ubc.ca/node/841"
   },
   {
+    "url": "https://animalcare.ubc.ca/node/842",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/conducting-your-research/acs-diagnostic-research-histology-laboratory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:d6f8e4d2-dbc4-478f-b851-f4407419517d",
+    "resolved_url": "https://animalcare.ubc.ca/conducting-your-research/diagnostic-research-histology-laboratory/meet-our-lab-team"
+  },
+  {
     "url": "https://animalcare.ubc.ca/node/851",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
@@ -1633,6 +2428,17 @@
     "resolved_url": "https://animalcare.ubc.ca/node/851"
   },
   {
+    "url": "https://animalcare.ubc.ca/node/855",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/node/10148"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/node/855",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://animalcare.ubc.ca/node/862",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml"
@@ -1642,6 +2448,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://animalcare.ubc.ca/node/862"
+  },
+  {
+    "url": "https://animalcare.ubc.ca/node/864",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/conducting-your-research/diagnostic-research-histology-laboratory/digital-image-sharing-omero"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://animalcare.ubc.ca/omero-request-form"
   },
   {
     "url": "https://animalcare.ubc.ca/node/9999",
@@ -1677,6 +2494,17 @@
     "resolved_url": "https://animalcare.ubc.ca/omero-request-form"
   },
   {
+    "url": "https://animalcare.ubc.ca/other-animal-users",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/ccac-online-ethics-august-1"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:bb8c930a-4a1b-48d7-8dcb-3b29e2226846",
+    "resolved_url": "https://animalcare.ubc.ca/training/ccac-online-ethics/other-animal-users"
+  },
+  {
     "url": "https://animalcare.ubc.ca/personnel-training",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
@@ -1692,6 +2520,7 @@
     "url": "https://animalcare.ubc.ca/planning-your-research",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-22T20:50:46+00:00",
@@ -1704,6 +2533,7 @@
     "url": "https://animalcare.ubc.ca/planning-your-research/choose-your-facility-and-meet-your-facility-manager",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2016-01-30T00:12:15+00:00",
@@ -1716,6 +2546,7 @@
     "url": "https://animalcare.ubc.ca/planning-your-research/drafting-your-protocol",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-22T20:48:28+00:00",
@@ -1728,6 +2559,7 @@
     "url": "https://animalcare.ubc.ca/planning-your-research/human-health-and-safety-animal-users",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-03T22:48:07+00:00",
@@ -1740,6 +2572,7 @@
     "url": "https://animalcare.ubc.ca/planning-your-research/meet-university-veterinarian",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-01-09T18:49:02+00:00",
@@ -1752,6 +2585,7 @@
     "url": "https://animalcare.ubc.ca/planning-your-research/meet-your-clinical-vet",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-22T20:52:56+00:00",
@@ -1764,6 +2598,7 @@
     "url": "https://animalcare.ubc.ca/planning-your-research/planning-your-research/pre-review",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-07T22:30:41+00:00",
@@ -1776,6 +2611,7 @@
     "url": "https://animalcare.ubc.ca/planning-your-research/rise-access-protocol-management-system",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2020-01-14T19:37:26+00:00",
@@ -1788,6 +2624,7 @@
     "url": "https://animalcare.ubc.ca/preclinical-services",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-04-23T17:01:53+00:00",
@@ -1812,6 +2649,7 @@
     "url": "https://animalcare.ubc.ca/quick-links",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-06-22T20:05:30+00:00",
@@ -1931,6 +2769,7 @@
     "url": "https://animalcare.ubc.ca/training",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-03T22:12:02+00:00",
@@ -1943,6 +2782,7 @@
     "url": "https://animalcare.ubc.ca/training/acs-online-lab-rodent-courses",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-01-28T23:51:57+00:00",
@@ -1975,9 +2815,21 @@
     "article_id": null
   },
   {
+    "url": "https://animalcare.ubc.ca/training/acs-online-lab-rodent-courses/ubc-vancouver",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/training/acs-online-lab-rodent-courses"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalcare.ubc.ca:915453f9-f47a-4be4-aca9-2260c49a6284",
+    "resolved_url": "https://animalcare.ubc.ca/animal-user-training/acs-online-lab-rodent-courses/ubc-vancouver"
+  },
+  {
     "url": "https://animalcare.ubc.ca/training/additional-training-requests",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-05-28T16:10:50+00:00",
@@ -1990,6 +2842,7 @@
     "url": "https://animalcare.ubc.ca/training/animal-care-training-faqs",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-18T19:07:58+00:00",
@@ -2059,9 +2912,21 @@
     "resolved_url": "https://animalcare.ubc.ca/training/bccrc"
   },
   {
+    "url": "https://animalcare.ubc.ca/training/ccac-ethics-online",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/amphibians-and-reptiles-training-steps"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/training/ccac-ethics-online",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://animalcare.ubc.ca/training/ccac-ethics-online/ccac-ethics-online-faqs",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-02T22:04:39+00:00",
@@ -2074,6 +2939,7 @@
     "url": "https://animalcare.ubc.ca/training/ccac-online-ethics",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2020-06-16T17:16:43+00:00",
@@ -2146,6 +3012,7 @@
     "url": "https://animalcare.ubc.ca/training/explore-our-training-space",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-02T22:05:45+00:00",
@@ -2158,6 +3025,7 @@
     "url": "https://animalcare.ubc.ca/training/refined-handling-rodents",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-06T23:20:27+00:00",
@@ -2167,9 +3035,43 @@
     "resolved_url": "https://animalcare.ubc.ca/training/refined-handling-rodents"
   },
   {
+    "url": "https://animalcare.ubc.ca/training/training/enroll-hands-laboratory",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/laboratory-rodents-training-steps"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/training/training/enroll-hands-laboratory",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://animalcare.ubc.ca/training/training/enroll-online-animal-training-courses",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/amphibians-and-reptiles-training-steps"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/training/training/enroll-online-animal-training-courses",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://animalcare.ubc.ca/training/training/view-certificate-completion",
+    "discovered_by": [
+      "https://animalcare.ubc.ca/laboratory-rodents-training-steps"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalcare.ubc.ca/training/training/view-certificate-completion",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://animalcare.ubc.ca/training/trainingfeedback",
     "discovered_by": [
-      "https://animalcare.ubc.ca/sitemap.xml"
+      "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/"
     ],
     "source_modified_at": "2024-08-02T15:05:29-07:00",
     "status": "no_prose",
@@ -2181,6 +3083,7 @@
     "url": "https://animalcare.ubc.ca/ubc-acup-sharepoint-user-guide",
     "discovered_by": [
       "https://animalcare.ubc.ca/sitemap.xml",
+      "https://animalcare.ubc.ca/",
       "https://animalcare.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-05-09T18:52:56+00:00",

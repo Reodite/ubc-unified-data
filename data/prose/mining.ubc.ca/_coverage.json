@@ -2,6 +2,7 @@
   "source": "mining.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 115,
   "articles": 89,
@@ -11,11 +12,14 @@
     "unavailable": 1,
     "failed": 0,
     "duplicate": 6,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
+    "Sitemap endpoint unavailable: https://mining.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://mining.ubc.ca/wp-sitemap.xml",
     "Inventory: https://mining.ubc.ca/sitemap.xml",
+    "Inventory: https://mining.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://mining.ubc.ca/wp-json/wp/v2/types",
     "https://mining.ubc.ca/jsonapi/node/ubc_page: 23 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://mining.ubc.ca/jsonapi/node/ubc_landing_page: 33 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

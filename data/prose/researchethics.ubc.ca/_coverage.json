@@ -1,25 +1,31 @@
 {
   "source": "researchethics.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 141,
-  "articles": 135,
+  "inventory_urls": 206,
+  "articles": 136,
   "dispositions": {
-    "collected": 135,
-    "excluded": 2,
-    "unavailable": 0,
+    "collected": 136,
+    "excluded": 28,
+    "unavailable": 3,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 3
+    "duplicate": 35,
+    "no_prose": 4,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://researchethics.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://researchethics.ubc.ca/wp-sitemap.xml",
     "Inventory: https://researchethics.ubc.ca/sitemap.xml",
+    "Inventory: https://researchethics.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://researchethics.ubc.ca/wp-json/wp/v2/types",
-    "Optional discovery endpoint unavailable: https://researchethics.ubc.ca/jsonapi/node/ubc_page: ProseFetchError: Disallowed by robots.txt: https://researchethics.ubc.ca/jsonapi/node/ubc_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus [https://researchethics.ubc.ca/jsonapi/node/ubc_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus]",
-    "Optional discovery endpoint unavailable: https://researchethics.ubc.ca/jsonapi/node/ubc_landing_page: ProseFetchError: Disallowed by robots.txt: https://researchethics.ubc.ca/jsonapi/node/ubc_landing_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_landing_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus [https://researchethics.ubc.ca/jsonapi/node/ubc_landing_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_landing_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus]"
+    "https://researchethics.ubc.ca/jsonapi/node/ubc_page: 66 accessible records across 2 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
+    "https://researchethics.ubc.ca/jsonapi/node/ubc_landing_page: 2 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
+    "Inventory: https://researchethics.ubc.ca/jsonapi/node/ubc_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
+    "Inventory: https://researchethics.ubc.ca/jsonapi/node/ubc_page?page%5Boffset%5D=50&page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
+    "Inventory: https://researchethics.ubc.ca/jsonapi/node/ubc_landing_page?page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_landing_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

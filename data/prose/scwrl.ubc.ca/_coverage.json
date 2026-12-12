@@ -2,6 +2,7 @@
   "source": "scwrl.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 215,
   "articles": 127,
@@ -11,15 +12,16 @@
     "unavailable": 3,
     "failed": 0,
     "duplicate": 56,
-    "no_prose": 22
+    "no_prose": 22,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "Non-article author/taxonomy sitemap excluded: https://scwrl.ubc.ca/wp-sitemap-taxonomies-category-1.xml",
     "Inventory: https://scwrl.ubc.ca/sitemap.xml",
     "Inventory: https://scwrl.ubc.ca/wp-sitemap.xml",
     "Inventory: https://scwrl.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://scwrl.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://scwrl.ubc.ca/",
     "https://scwrl.ubc.ca/wp-json/wp/v2/posts: 22 advertised records, 22 identified, 0 unexposed placeholders.",
     "https://scwrl.ubc.ca/wp-json/wp/v2/pages: 135 advertised records, 135 identified, 0 unexposed placeholders.",
     "Inventory: https://scwrl.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

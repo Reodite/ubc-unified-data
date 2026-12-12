@@ -1,0 +1,5 @@
+**February 9, 2009:** A [report recently released by the WorldFish Center](http://www.worldfishcenter.org/wfcms/HQ/article.aspx?ID=223) suggests that Africa’s fisheries may have a difficult time coping with climate change\.  [A news story presented by E &amp; E Publishing](http://www.eenews.net/climatewire/2009/02/06/1/) quotes Dr\. Rashid Sumaila of the Fisheries Economics Research Unit saying:
+
+> “Recently, there has been a big spike of interest in climate change and fisheries among NGOs, governments and other organizations,” said Sumaila, who has worked on fisheries projects in Europe, Asia and Africa\. “The fishing community was quite slow getting to this stage, but now, my God\.”
+
+View an archived [PDF version of the news story here](http://feru.org/wordpress/wp-content/uploads/adaption-africa-climate-change-2009feb02.pdf)\.

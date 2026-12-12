@@ -28,7 +28,7 @@ View more Psychology alumni stories
 
 *arrow\_right\_alt*
 
-[Source link](https://www.psych.ubc.ca/news/?type=alumni)
+[Source link](https://psych.ubc.ca/news/?type=alumni)
 
 View more Arts alumni profiles
 
@@ -50,7 +50,7 @@ Do you have a UBC Psychology alumni story, initiative, or research that you’d 
 
 [Source link](https://psych.ubc.ca/newsletter-content-submission-form/)
 
-[Content goes here](https://psych.ubc.ca/wp-content/uploads/sites/2/2025/02/Kaja-Bakken-300x300px.png)
+Content goes here
 
 ### A psychology degree teaches you how to think critically about the world around you and to understand why and how people think and behave the way they do\. These skills are essential for any career, and more importantly, help you navigate the world with understanding and compassion for others\.
 
@@ -100,7 +100,7 @@ Discover what benefits are available to you after graduation\.
 
 Tell us what you’re up to
 
-*launch*
+*arrow\_right\_alt*
 
 [Source link](https://psych.ubc.ca/newsletter-content-submission-form/)
 
@@ -117,3 +117,5 @@ Contact Reshaad Ali, Alumni Engagement Manager, Faculty of Arts\.
 **Contact**
 
 [Source link](mailto:reshaad.ali@ubc.ca)
+
+On this page

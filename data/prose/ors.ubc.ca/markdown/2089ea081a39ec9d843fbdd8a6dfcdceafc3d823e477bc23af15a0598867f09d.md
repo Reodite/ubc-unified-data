@@ -1,0 +1,1 @@
+The Reach program supports researchers to disseminate research evidence by co\-developing events, activities and tools with those who can directly benefit from it\. This helps researchers reach audiences who can use the knowledge to ultimately improve health and care for British Columbians and their communities\.

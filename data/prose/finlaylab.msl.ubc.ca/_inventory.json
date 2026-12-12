@@ -1,0 +1,508 @@
+[
+  {
+    "url": "https://en.wikipedia.org/wiki/Brett_Finlay",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-04-26T20:53:57Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2025-09-11T00:16:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:172",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/about/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T21:08:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:177",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/about/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/about/achievements-and-awards/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T00:14:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:208",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/about/achievements-and-awards/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/about/affiliated-institutions/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/about/achievements-and-awards/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://finlaylab.msl.ubc.ca/about/affiliated-institutions/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/about/research-contributions/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T21:07:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:324",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/about/research-contributions/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/contact/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T22:34:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:205",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/contact/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-09-10T23:49:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:191",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/alumni/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-09-11T00:09:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:284",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/alumni/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/antonio-serapio-palacios/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/current-personnel/postdoctoral-scientists/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:finlaylab.msl.ubc.ca:244",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/postdoctoral-scientists/antonio-serapio-palacios/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-09-11T00:12:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:279",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/andrew-santos/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:24:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:238",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/andrew-santos/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/avril-metcalfe-roach/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:14:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:574",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/avril-metcalfe-roach/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/isabel-tarrant/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-06-14T16:39:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:705",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/isabel-tarrant/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/jorge-pena/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:23:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:251",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/jorge-pena/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/katherine-donald/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:21:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:651",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/katherine-donald/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/makpalmahebali-tabusi/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-06-14T16:35:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:663",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/makpalmahebali-tabusi/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/mihai-cirstea/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:15:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:259",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/mihai-cirstea/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/nina-radisavljevic/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:23:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:371",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/nina-radisavljevic/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/paula-littlejohn/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:22:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:263",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/paula-littlejohn/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/sarah-woodward/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:27:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:267",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/sarah-woodward/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/sebastian-hunter-moreno/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-08T13:55:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:692",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/sebastian-hunter-moreno/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/zakhar-krekhno/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:16:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:477",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/graduate-students/zakhar-krekhno/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/lab-administrators-staff/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-09-11T00:01:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:281",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/lab-administrators-staff/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/lab-administrators-staff/tahereh-bozorgmehr/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-11-09T16:57:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:388",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/lab-administrators-staff/tahereh-bozorgmehr/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/lab-administrators-staff/wanyin-deng/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-12-02T03:16:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:271",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/lab-administrators-staff/wanyin-deng/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/postdoctoral-scientists/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-09-11T00:11:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:277",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/postdoctoral-scientists/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/postdoctoral-scientists/antonio-serapio-palacios/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-12-02T03:25:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:244",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/postdoctoral-scientists/antonio-serapio-palacios/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/current-personnel/wanyin-deng/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/current-personnel/lab-administrators-staff/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:finlaylab.msl.ubc.ca:271",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/current-personnel/lab-administrators-staff/wanyin-deng/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/news/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T22:31:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:194",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/news/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/news/magazines/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T22:30:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:290",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/news/magazines/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/news/newspapers/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T22:31:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:292",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/news/newspapers/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/news/other-publications/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T22:31:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:294",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/news/other-publications/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/recent-graduates/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-11-25T20:43:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:493",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/recent-graduates/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/recent-graduates/katelyn-knuff/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-11-06T18:06:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:253",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/recent-graduates/katelyn-knuff/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T21:08:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:182",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/research-projects/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/asthma/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-01-26T18:05:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:299",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/research-projects/asthma/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/e-coli/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://finlaylab.msl.ubc.ca/research-projects/e-coli/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/innate-immunity/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T21:09:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:301",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/research-projects/innate-immunity/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/malnutrition/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-03-27T17:53:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:303",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/research-projects/malnutrition/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/microbiota/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-22T21:09:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:305",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/research-projects/microbiota/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/parkinsons/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-01-26T17:49:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:434",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/research-projects/parkinsons/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/pathogenesis/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/",
+      "https://finlaylab.msl.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-01-26T18:40:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:finlaylab.msl.ubc.ca:447",
+    "resolved_url": "https://finlaylab.msl.ubc.ca/research-projects/pathogenesis/"
+  },
+  {
+    "url": "https://finlaylab.msl.ubc.ca/research-projects/salmonella/",
+    "discovered_by": [
+      "https://finlaylab.msl.ubc.ca/news/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://finlaylab.msl.ubc.ca/research-projects/salmonella/",
+    "article_id": null,
+    "http_status": 404
+  }
+]

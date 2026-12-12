@@ -3,6 +3,7 @@
     "url": "https://vision.ubc.ca/",
     "discovered_by": [
       "https://vision.ubc.ca/sitemap.xml",
+      "https://vision.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-11-24T10:56:41-07:00",
@@ -14,6 +15,7 @@
   {
     "url": "https://vision.ubc.ca/about-us",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-24T17:51:39+00:00",
@@ -25,6 +27,7 @@
   {
     "url": "https://vision.ubc.ca/about-us/contact-us",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-20T23:52:06+00:00",
@@ -68,6 +71,7 @@
   {
     "url": "https://vision.ubc.ca/general-resources",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-03T09:48:45+00:00",
@@ -79,6 +83,7 @@
   {
     "url": "https://vision.ubc.ca/get-involved",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-07-18T23:11:07+00:00",
@@ -86,6 +91,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://vision.ubc.ca/get-involved"
+  },
+  {
+    "url": "https://vision.ubc.ca/get-involved-cluster",
+    "discovered_by": [
+      "https://vision.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:12330492ae48b65586a6ea39",
+    "resolved_url": "https://vision.ubc.ca/get-involved-cluster"
   },
   {
     "url": "https://vision.ubc.ca/get-involved/mentorship-program-supporting-students-disabilities",
@@ -134,6 +150,7 @@
   {
     "url": "https://vision.ubc.ca/news-events",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-21T07:08:35+00:00",
@@ -145,6 +162,7 @@
   {
     "url": "https://vision.ubc.ca/news-events/newsletter-archive",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-25T21:29:02+00:00",
@@ -152,6 +170,171 @@
     "reason": null,
     "article_id": "prose:vision.ubc.ca:8fe81366-f306-4ac7-988d-7cbb877f75c6",
     "resolved_url": "https://vision.ubc.ca/news-events/newsletter-archive"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=0",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=1",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=10",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=11",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=12",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=13",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=14",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=2",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=3",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=4",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=5",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=6",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=7",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=8",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
+  },
+  {
+    "url": "https://vision.ubc.ca/news-events?page=9",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://vision.ubc.ca/news-events"
   },
   {
     "url": "https://vision.ubc.ca/news/blog",
@@ -165,8 +348,1054 @@
     "resolved_url": "https://vision.ubc.ca/news/blog"
   },
   {
+    "url": "https://vision.ubc.ca/news/blog/conversation-arno-pan-bcit-summer-student-assistant",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/blog"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:6fc998d03c2747ff84104646",
+    "resolved_url": "https://vision.ubc.ca/news/blog/conversation-arno-pan-bcit-summer-student-assistant"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/blog/exposure-eye-van-eye-opening-view-delivering-care-underserved-communities",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/blog"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:0b868bf491ed1c474048373d",
+    "resolved_url": "https://vision.ubc.ca/news/blog/exposure-eye-van-eye-opening-view-delivering-care-underserved-communities"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/blog/seeing-change-partnering-indigenous-patients-reimagine-eye-care-vancouver-downtown",
+    "discovered_by": [
+      "https://vision.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:48d03a66d194c8ec8bedd1c5",
+    "resolved_url": "https://vision.ubc.ca/news/blog/seeing-change-partnering-indigenous-patients-reimagine-eye-care-vancouver-downtown"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/blog/trainee-spotlight-dr-alis-xu",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/blog"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:27cf3e243d4dabc66a940235",
+    "resolved_url": "https://vision.ubc.ca/news/blog/trainee-spotlight-dr-alis-xu"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/blog/travelling-eye-care-vlrc-eye-van-finding-peace-patience-and-gratitude-remote-ontario",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/blog"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:aca19002805c0c4696ddc63a",
+    "resolved_url": "https://vision.ubc.ca/news/blog/travelling-eye-care-vlrc-eye-van-finding-peace-patience-and-gratitude-remote-ontario"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/blog/website-launch",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/blog"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:20067085e9fdd749a05cefb4",
+    "resolved_url": "https://vision.ubc.ca/news/blog/website-launch"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/blog?page=0",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/blog"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:9e662f29-6444-4e1a-bb75-93975549c36a",
+    "resolved_url": "https://vision.ubc.ca/news/blog"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/blog?page=1",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/blog"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:9e662f29-6444-4e1a-bb75-93975549c36a",
+    "resolved_url": "https://vision.ubc.ca/news/blog"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/deciphering-adolescent-alcohol-consumption-comprehensive-review-longitudinal-studies",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:91f2ce9d13839822ef212ea4",
+    "resolved_url": "https://vision.ubc.ca/news/deciphering-adolescent-alcohol-consumption-comprehensive-review-longitudinal-studies"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/202627-travel-award-application-now-open",
+    "discovered_by": [
+      "https://vision.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:3b0584090b82359ef534b571",
+    "resolved_url": "https://vision.ubc.ca/news/news/202627-travel-award-application-now-open"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/advancing-biotechnological-potential-study-unveils-molecular-characterization-pal-genes",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:ad58cb36fa1b4a393775750a",
+    "resolved_url": "https://vision.ubc.ca/news/news/advancing-biotechnological-potential-study-unveils-molecular-characterization-pal-genes"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/behind-lab-doors-eye-care-centre",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:09402287dcb5f2dd109aaf01",
+    "resolved_url": "https://vision.ubc.ca/news/news/behind-lab-doors-eye-care-centre"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/call-working-group-members-vision-cluster-strategic-plan",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:7d5f4e0b573f4bc2eda826ff",
+    "resolved_url": "https://vision.ubc.ca/news/news/call-working-group-members-vision-cluster-strategic-plan"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/case-report-retinal-artery-macroaneurysm-associated-bacillary-layer-detachment-resolving",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:7af18e9ade0e04e12b9407c2",
+    "resolved_url": "https://vision.ubc.ca/news/news/case-report-retinal-artery-macroaneurysm-associated-bacillary-layer-detachment-resolving"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/catching-ball-roles-vision-and-sound-predictive-actions",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:f26baa09d898c15ea1490edc",
+    "resolved_url": "https://vision.ubc.ca/news/news/catching-ball-roles-vision-and-sound-predictive-actions"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/celebrating-international-womens-day",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:cb045ce291fa14a6333209dc",
+    "resolved_url": "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/concordance-between-virtual-physician-advice-and-subsequent-caller-health-service-use",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:0651aadc165411939c4585fe",
+    "resolved_url": "https://vision.ubc.ca/news/news/concordance-between-virtual-physician-advice-and-subsequent-caller-health-service-use"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congrats-dr-iovieno-and-dr-yeungs-new-paper-outcomes-xen-stent-patients-glaucoma-and",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:501922e39ed10b76a483bcc7",
+    "resolved_url": "https://vision.ubc.ca/news/news/congrats-dr-iovieno-and-dr-yeungs-new-paper-outcomes-xen-stent-patients-glaucoma-and"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congrats-dr-joanne-matsubara-and-dr-sonia-yeung-winning-vchri-2023-innovation-and",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:0d3897e20bc91bae83c31935",
+    "resolved_url": "https://vision.ubc.ca/news/news/congrats-dr-joanne-matsubara-and-dr-sonia-yeung-winning-vchri-2023-innovation-and"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congrats-dr-johan-fosters-new-paper-direct-milling-efficient-facile-and-green-method",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:1aeb29609e26c038eb216245",
+    "resolved_url": "https://vision.ubc.ca/news/news/congrats-dr-johan-fosters-new-paper-direct-milling-efficient-facile-and-green-method"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congrats-dr-johan-fosters-new-paper-unraveling-lignin-degradation-fibre-cement",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:17b7aa8e257edf79950034ad",
+    "resolved_url": "https://vision.ubc.ca/news/news/congrats-dr-johan-fosters-new-paper-unraveling-lignin-degradation-fibre-cement"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congrats-dr-leonard-fosters-new-publication-fertility-costs-cryptic-viral-infections",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:6bceac9afd76af8665516f7d",
+    "resolved_url": "https://vision.ubc.ca/news/news/congrats-dr-leonard-fosters-new-publication-fertility-costs-cryptic-viral-infections"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congrats-dr-simpsons-new-publication-ontarget-silico-design-minipromoters-targeted",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:389fc7a09f545324f54bd470",
+    "resolved_url": "https://vision.ubc.ca/news/news/congrats-dr-simpsons-new-publication-ontarget-silico-design-minipromoters-targeted"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congrats-drs-da-ma-sieun-lee-and-myeong-jin-ju-their-new-publication-segmentation-guided",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:390f6221d517d4ee35354436",
+    "resolved_url": "https://vision.ubc.ca/news/news/congrats-drs-da-ma-sieun-lee-and-myeong-jin-ju-their-new-publication-segmentation-guided"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congrats-manjosh-uppal-winning-best-presentation-award-graduate-students-department",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:99f1e504369ed16ea8d50575",
+    "resolved_url": "https://vision.ubc.ca/news/news/congrats-manjosh-uppal-winning-best-presentation-award-graduate-students-department"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/congratulations-dr-matsubara-and-dr-moritz-securing-2023-vchri-equipment-fund",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:cc76c87fdcd0650fe9a49282",
+    "resolved_url": "https://vision.ubc.ca/news/news/congratulations-dr-matsubara-and-dr-moritz-securing-2023-vchri-equipment-fund"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/deep-learning-enables-sex-classification-retinal-images-small-data-sets",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:c1845484505c655062d1a56a",
+    "resolved_url": "https://vision.ubc.ca/news/news/deep-learning-enables-sex-classification-retinal-images-small-data-sets"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/distinct-patterns-pharmacotherapy-bipolar-disorder-insights-global-bipolar-cohort-survey",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:2ea8f158242b18bc6de39b1b",
+    "resolved_url": "https://vision.ubc.ca/news/news/distinct-patterns-pharmacotherapy-bipolar-disorder-insights-global-bipolar-cohort-survey"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/donor-tissue-harvesting-corneal-transplant-declined-globally-during-covid-19-pandemic",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:3e9262ac0c78fc13cbe7e8e5",
+    "resolved_url": "https://vision.ubc.ca/news/news/donor-tissue-harvesting-corneal-transplant-declined-globally-during-covid-19-pandemic"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-appel-cresswell-developed-new-rating-instrument-pain-adult-onset-idiopathic-dystonia",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:05fbaadf3e3eaee4a968d13a",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-appel-cresswell-developed-new-rating-instrument-pain-adult-onset-idiopathic-dystonia"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-blair-leavitts-new-paper-advances-huntington-disease-research",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:495ac1448f298f64ea4d2f5d",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-blair-leavitts-new-paper-advances-huntington-disease-research"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-cheryl-gregory-evans-new-publication-advances-amyotrophic-lateral-sclerosis-als",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:f6716f2b16c72b410f00a137",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-cheryl-gregory-evans-new-publication-advances-amyotrophic-lateral-sclerosis-als"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-da-mas-new-research-advances-treatment-pancreatic-adenocarcinoma",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:67cd95afdc08d60b00348c6b",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-da-mas-new-research-advances-treatment-pancreatic-adenocarcinoma"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-hee-yeon-ims-new-study-highlights-importance-attention-visuomotor-adaptation",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:c56b8ddfbca7d99d7223cf65",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-hee-yeon-ims-new-study-highlights-importance-attention-visuomotor-adaptation"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-iovieno-and-dr-yeung-publish-new-paper-visual-outcomes-cataract-surgery-patients",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:c968186be65d99eee1f0c67c",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-iovieno-and-dr-yeung-publish-new-paper-visual-outcomes-cataract-surgery-patients"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-joanne-matsubara-vision-research-clusters-cluster-lead-unveils-new-findings-retinal",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:c8a4f66e8e30684df28cacf7",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-joanne-matsubara-vision-research-clusters-cluster-lead-unveils-new-findings-retinal"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-kendall-hos-research-shows-virtual-physician-calls-safely-reduce-person-visits",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:cf07ea72ea2a3795696194e8",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-kendall-hos-research-shows-virtual-physician-calls-safely-reduce-person-visits"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-keramatians-new-paper-draws-insight-new-pharmacologic-approaches-treatment-bipolar",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:9e1b9819f4d7309565b859ae",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-keramatians-new-paper-draws-insight-new-pharmacologic-approaches-treatment-bipolar"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-matsubaras-new-review-paper-sheds-light-potential-role-extracellular-granzyme-b-wet",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:522bff86b221b84946c144d1",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-matsubaras-new-review-paper-sheds-light-potential-role-extracellular-granzyme-b-wet"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-printha-wijesinghe-receives-postdoctoral-research-fellowship-alzheimer-society",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:af277b35f4c039033131c063",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-printha-wijesinghe-receives-postdoctoral-research-fellowship-alzheimer-society"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-ruanne-lai-invited-guest-speak-arvos-science-communication-training-fellowship-seminar",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:372f5d40a9359528638703e5",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-ruanne-lai-invited-guest-speak-arvos-science-communication-training-fellowship-seminar"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-simpson-and-dr-leavitts-new-collaborative-paper-lays-foundation-translation-crispr",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:c13573ff77fe098983779be2",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-simpson-and-dr-leavitts-new-collaborative-paper-lays-foundation-translation-crispr"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-sonia-yeung-receives-faculty-medicine-distinguished-achievement-award",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:2861a97f87cdf56d2420e47f",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-sonia-yeung-receives-faculty-medicine-distinguished-achievement-award"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dr-yusi-miao-receives-michael-smith-health-research-bc-2022-research-trainee-award",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:b01f26c9e3994d97da8bb9a9",
+    "resolved_url": "https://vision.ubc.ca/news/news/dr-yusi-miao-receives-michael-smith-health-research-bc-2022-research-trainee-award"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/drs-hee-yeon-im-deborah-giaschi-and-miriam-spering-wins-2022-dmcbh-kickstart-grants",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:756431d562bd9d13b7e852f3",
+    "resolved_url": "https://vision.ubc.ca/news/news/drs-hee-yeon-im-deborah-giaschi-and-miriam-spering-wins-2022-dmcbh-kickstart-grants"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/dual-inhibitors-insights-cancer-targeted-therapy-small-molecules",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:0a64887fdf1f738e5c718bb2",
+    "resolved_url": "https://vision.ubc.ca/news/news/dual-inhibitors-insights-cancer-targeted-therapy-small-molecules"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/free-vision-screening-and-hands-science-yaqan-nukiy-school-medical-students",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:bbeeca43fc6e5ce1b468fc0a",
+    "resolved_url": "https://vision.ubc.ca/news/news/free-vision-screening-and-hands-science-yaqan-nukiy-school-medical-students"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/harnessing-ai-accelerate-scientific-discovery-proof-concept-study-search-novel-retinal",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:b7b71410cb546c3336ad6dc8",
+    "resolved_url": "https://vision.ubc.ca/news/news/harnessing-ai-accelerate-scientific-discovery-proof-concept-study-search-novel-retinal"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/introducing-datacurator-revolutionizing-large-dataset-management-portable-and",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:8ecd9334beb2846673306bef",
+    "resolved_url": "https://vision.ubc.ca/news/news/introducing-datacurator-revolutionizing-large-dataset-management-portable-and"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/invitation-abstract-submission-world-ophthalmology-congress-2024-february-23rd",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:db2d42ec5b2c970181bb29e9",
+    "resolved_url": "https://vision.ubc.ca/news/news/invitation-abstract-submission-world-ophthalmology-congress-2024-february-23rd"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/largest-review-molecular-genetic-testing-inherited-retinal-dystrophies-canada",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:b6a21aa1f9acd92e387adeaf",
+    "resolved_url": "https://vision.ubc.ca/news/news/largest-review-molecular-genetic-testing-inherited-retinal-dystrophies-canada"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/launch-vision-cluster-strategic-planning-process",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:7273e431d1cd85160f05b13b",
+    "resolved_url": "https://vision.ubc.ca/news/news/launch-vision-cluster-strategic-planning-process"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/masks-crowds-how-face-coverings-influence-way-we-interpret-emotions",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:39adf4a92fb9da801d0518db",
+    "resolved_url": "https://vision.ubc.ca/news/news/masks-crowds-how-face-coverings-influence-way-we-interpret-emotions"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/national-indigenous-peoples-day-learn-how-dr-kendall-ho-improving-health-equity-and",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:281f962001e0dda798bf8658",
+    "resolved_url": "https://vision.ubc.ca/news/news/national-indigenous-peoples-day-learn-how-dr-kendall-ho-improving-health-equity-and"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/navigating-skies-how-birds-neural-pathways-convert-optic-flow-flight-control",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:57a345acb3331531bdd49c5d",
+    "resolved_url": "https://vision.ubc.ca/news/news/navigating-skies-how-birds-neural-pathways-convert-optic-flow-flight-control"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-chair-appointed-ubc-department-ophthalmology-and-visual-sciences",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:a52185f69270723005d2d36a",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-chair-appointed-ubc-department-ophthalmology-and-visual-sciences"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-collaborative-project-receives-sshrc-funding-advancing-social-emotional-intelligence",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:44f36e5af771e15db327fea0",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-collaborative-project-receives-sshrc-funding-advancing-social-emotional-intelligence"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-invention-plant-based-aqueous-water-repellent-sprays-coating-textiles",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:1273ebdfe594442632a39578",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-invention-plant-based-aqueous-water-repellent-sprays-coating-textiles"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-link-huntingtons-disease-genetic-topographys-crucial-role-development-and",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:18f6421e3347b05dc1b89f03",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-link-huntingtons-disease-genetic-topographys-crucial-role-development-and"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-mechanisms-identified-rig-i-antiviral-signaling-pathway-through-protease-cleavge-14-3",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:5a8ae21b5ceedd791e54d6db",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-mechanisms-identified-rig-i-antiviral-signaling-pathway-through-protease-cleavge-14-3"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-paper-dr-matsubaras-research-group-finds-granzyme-bs-contribution-wet-amd",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:5616aaec5794c8ce1a047d72",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-paper-dr-matsubaras-research-group-finds-granzyme-bs-contribution-wet-amd"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-paper-dr-miriam-spering-sheds-light-tracking-and-perceiving-diverse-motion-signals",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:0ca51b7e04a908f23d247e5b",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-paper-dr-miriam-spering-sheds-light-tracking-and-perceiving-diverse-motion-signals"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-paper-dr-simpsons-lab-explains-importance-retinoschisin-expressed-retinal-bipolar",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:f7946e5dbff3595133878cd4",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-paper-dr-simpsons-lab-explains-importance-retinoschisin-expressed-retinal-bipolar"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-paper-dr-simpsons-lab-shows-impact-other-researchers-developing-raav-based-gene",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:f02f9e0a5af5d45df6251d65",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-paper-dr-simpsons-lab-shows-impact-other-researchers-developing-raav-based-gene"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-publication-dr-matsubaras-lab-reveals-muller-cells-degenerate-alzheimers-diseased",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/blog/trainee-spotlight-dr-alis-xu"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:b12de713a90af62350b84352",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-publication-dr-matsubaras-lab-reveals-muller-cells-degenerate-alzheimers-diseased"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-publication-dr-matsubaras-lab-shows-micrornas-tear-fluids-can-predict-underlying",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:3aefd0a7622355ad5aaf7720",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-publication-dr-matsubaras-lab-shows-micrornas-tear-fluids-can-predict-underlying"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-research-shows-ergothioneine-improves-amyloid-beta-clearance-neuroretina-mouse-model",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:d1cb79d4a82548979f302547",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-research-shows-ergothioneine-improves-amyloid-beta-clearance-neuroretina-mouse-model"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-research-truncated-tdp-43-proteoforms-identified-key-diagnostic-marker-frontotemporal",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:a1e24f895b2f5c1f8711bdd3",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-research-truncated-tdp-43-proteoforms-identified-key-diagnostic-marker-frontotemporal"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-review-reveals-insights-purinergic-signalling-p2x-receptors-and-unregulated-atp",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:875ae1497b680b63e3b73e07",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-review-reveals-insights-purinergic-signalling-p2x-receptors-and-unregulated-atp"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-study-reveals-progranulin-fmrp-target-influencing-macroorchidism-fragile-x-syndrome",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:f0fe6e827686575571a4adca",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-study-reveals-progranulin-fmrp-target-influencing-macroorchidism-fragile-x-syndrome"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-study-sheds-light-face-processing-people-autism",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:1dbf0efc2ba58216b009f178",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-study-sheds-light-face-processing-people-autism"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-technique-enables-spatially-directed-pyrolysis-through-thermally-morphing-surface",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:a21562e35f373f3b16147d06",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-technique-enables-spatially-directed-pyrolysis-through-thermally-morphing-surface"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-understanding-mechanisms-proliferative-vitreoretinopathy",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:bd9fc6dad6081865e0c83c86",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-understanding-mechanisms-proliferative-vitreoretinopathy"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/new-understanding-proliferative-vitreoretinopathy-mechanism-has-potential-novel",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:8d0588634a3355f57b737b41",
+    "resolved_url": "https://vision.ubc.ca/news/news/new-understanding-proliferative-vitreoretinopathy-mechanism-has-potential-novel"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/research-discoveries-april-2025",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/research-discoveries-month"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:2af9d6662bc748a570d811fa",
+    "resolved_url": "https://vision.ubc.ca/news/news/research-discoveries-april-2025"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/research-discoveries-february-2024",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/research-discoveries-month"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:78e11c8b1db8c8f8fda7a181",
+    "resolved_url": "https://vision.ubc.ca/news/news/research-discoveries-february-2024"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/research-discoveries-february-2025",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/research-discoveries-month"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:647bf50cd8360bccb02038f3",
+    "resolved_url": "https://vision.ubc.ca/news/news/research-discoveries-february-2025"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/research-discoveries-january-2024",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/research-discoveries-month"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:4f05b83da0e4538d8fbafa19",
+    "resolved_url": "https://vision.ubc.ca/news/news/research-discoveries-january-2024"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/research-discoveries-march-2024",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/research-discoveries-month"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:2f0de988275d5ca1b0365820",
+    "resolved_url": "https://vision.ubc.ca/news/news/research-discoveries-march-2024"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/research-discoveries-march-2025",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/research-discoveries-month"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:4576a33d625f74ea4e2b22b6",
+    "resolved_url": "https://vision.ubc.ca/news/news/research-discoveries-march-2025"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/shared-vision-better-health",
+    "discovered_by": [
+      "https://vision.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:a3fba237550cb12e02960b17",
+    "resolved_url": "https://vision.ubc.ca/news/news/shared-vision-better-health"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/study-finds-gender-disparities-ophthalmology-leadership-canada",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:8d786553856d9800d0bd2925",
+    "resolved_url": "https://vision.ubc.ca/news/news/study-finds-gender-disparities-ophthalmology-leadership-canada"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/targeting-undruggable-proteins-future-medicine",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:7acda21a93a256a1e7aa4cab",
+    "resolved_url": "https://vision.ubc.ca/news/news/targeting-undruggable-proteins-future-medicine"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/ubc-interdisciplinary-research-team-awarded-cihr-grant-use-artificial-intelligence",
+    "discovered_by": [
+      "https://vision.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:b1604f9b1a5b14b9884edb3e",
+    "resolved_url": "https://vision.ubc.ca/news/news/ubc-interdisciplinary-research-team-awarded-cihr-grant-use-artificial-intelligence"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/unraveling-complexities-youth-co-occurring-substance-use-and-severe-psychiatric-disorders",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:24057899cd85acc93f8ad243",
+    "resolved_url": "https://vision.ubc.ca/news/news/unraveling-complexities-youth-co-occurring-substance-use-and-severe-psychiatric-disorders"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/unveiling-protein-protein-interactions-through-label-free-quantitation-co-fractionation",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:e79795de19e18bb0b9c28798",
+    "resolved_url": "https://vision.ubc.ca/news/news/unveiling-protein-protein-interactions-through-label-free-quantitation-co-fractionation"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/using-direct-milling-achieve-high-performance-nanocomposites",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:e01e1a89096c8a82a5d917a5",
+    "resolved_url": "https://vision.ubc.ca/news/news/using-direct-milling-achieve-high-performance-nanocomposites"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/vision-cluster-collaboration-receives-2025-vchri-innovation-and-translational-research",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:84a6586246302a8a07a378a4",
+    "resolved_url": "https://vision.ubc.ca/news/news/vision-cluster-collaboration-receives-2025-vchri-innovation-and-translational-research"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/vision-cluster-faculty-member-dr-ivan-robert-nabi-receives-cihr-project-grant",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:e6b0b2dfac1c95050db03ea4",
+    "resolved_url": "https://vision.ubc.ca/news/news/vision-cluster-faculty-member-dr-ivan-robert-nabi-receives-cihr-project-grant"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/vision-cluster-faculty-members-dr-ivan-robert-nabi-and-dr-leonard-foster-receive-nserc",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:5c5ac90686525dda16508fc9",
+    "resolved_url": "https://vision.ubc.ca/news/news/vision-cluster-faculty-members-dr-ivan-robert-nabi-and-dr-leonard-foster-receive-nserc"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/vision-cluster-research-collaboration-receives-cihr-spring-2025-project-grant-advance-age",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:35a55d6b28a3a504e7255c4a",
+    "resolved_url": "https://vision.ubc.ca/news/news/vision-cluster-research-collaboration-receives-cihr-spring-2025-project-grant-advance-age"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/vision-cluster-research-teams-awarded-23-million-cihr-fall-2024-project-funding",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:257619d96bae166648801bcc",
+    "resolved_url": "https://vision.ubc.ca/news/news/vision-cluster-research-teams-awarded-23-million-cihr-fall-2024-project-funding"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/vision-cluster-strengthens-ties-communities-through-partnerships",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:b42d1c98e12453141cc19a0d",
+    "resolved_url": "https://vision.ubc.ca/news/news/vision-cluster-strengthens-ties-communities-through-partnerships"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/vision-research-cluster-lead-dr-joanne-matsubara-receives-new-frontiers-research-fund",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:847974656e2e0b87e491d0d0",
+    "resolved_url": "https://vision.ubc.ca/news/news/vision-research-cluster-lead-dr-joanne-matsubara-receives-new-frontiers-research-fund"
+  },
+  {
+    "url": "https://vision.ubc.ca/news/news/welcome-vision-molecules-behaviour-society-research-excellence-clusters-new-site",
+    "discovered_by": [
+      "https://vision.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vision.ubc.ca:a7cf5d6d19dfb2873b329005",
+    "resolved_url": "https://vision.ubc.ca/news/news/welcome-vision-molecules-behaviour-society-research-excellence-clusters-new-site"
+  },
+  {
     "url": "https://vision.ubc.ca/news/research-discoveries-month",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-07-22T21:11:59+00:00",
@@ -185,6 +1414,358 @@
     "reason": null,
     "article_id": "prose:vision.ubc.ca:b14dfa23-bbdb-40f2-a46b-03ea03fc3186",
     "resolved_url": "https://vision.ubc.ca/news/ubc-press"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/103",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/miranda-tsuyuki"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/105",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/sieun-lee"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/13",
+    "discovered_by": [
+      "https://vision.ubc.ca/testing-cards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vision.ubc.ca/node/13",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vision.ubc.ca/node/187",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/cheryl-gregory-evans"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/189",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/anastasia-stolzenberg"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/190",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/colette-chiu"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/209",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/alis-xu"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/213",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/yudan-chen"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/214",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/brittany-carr"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/222",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/zahra-kheradmandsaadi"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/223",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/eleanor-to"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/231",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/yvonne-xie"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/235",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/jacqueline-quandt"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/236",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://vision.ubc.ca/node/236; browser escalation failed with Rendered HTTP 403: https://vision.ubc.ca/node/236",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://vision.ubc.ca/node/241",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/olivia-perryman"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/253",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/phoenix-yin"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/285",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/mahraz-parvand"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/36",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/ruanne-lai"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/44",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/joanne-matsubara"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/47",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/deborah-giaschi"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/48",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/ipek-oruc"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/49",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/sonia-yeung"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/56",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/claire-sheldon"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/61",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://vision.ubc.ca/node/61; browser escalation failed with Rendered HTTP 403: https://vision.ubc.ca/node/61",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://vision.ubc.ca/node/63",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/akosua-kesewah-asare"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/64",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/mahsa-siadati"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/65",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/siqi-lee"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/66",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/sena-youn"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/72",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/yoojin-choi"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/78",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/julie-zhu"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/79",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/wania-khan"
+  },
+  {
+    "url": "https://vision.ubc.ca/node/85",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/celebrating-international-womens-day"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://vision.ubc.ca/people/printha-wijesinghe"
   },
   {
     "url": "https://vision.ubc.ca/people",
@@ -210,6 +1791,7 @@
   {
     "url": "https://vision.ubc.ca/research-themes",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-31T07:47:29+00:00",
@@ -230,8 +1812,20 @@
     "resolved_url": "https://vision.ubc.ca/research/photo-contest-test-page"
   },
   {
+    "url": "https://vision.ubc.ca/research/publications",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
     "url": "https://vision.ubc.ca/research/publications-all-themes",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-23T23:37:02+00:00",
@@ -241,6 +1835,248 @@
     "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
   },
   {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=0",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=1",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=10",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=11",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=12",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=13",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=14",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=15",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=16",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=17",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=18",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=19",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=2",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=20",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=3",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=4",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=5",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=6",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=7",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=8",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/publications-all-themes?page=9",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/publications-all-themes"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:098cb9cf-2348-44ab-af9b-7ad2f22934a9",
+    "resolved_url": "https://vision.ubc.ca/research/publications-all-themes"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/accessibility-vision-care-and-multisensory-experience-society",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/case-report-retinal-artery-macroaneurysm-associated-bacillary-layer-detachment-resolving"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://vision.ubc.ca/research/research-themes/accessibility-vision-care-and-multisensory-experience-society; browser escalation failed with Rendered HTTP 403: https://vision.ubc.ca/research/research-themes/accessibility-vision-care-and-multisensory-experience-society",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision",
     "discovered_by": [
       "https://vision.ubc.ca/jsonapi/node/ubc_page"
@@ -248,6 +2084,127 @@
     "source_modified_at": "2026-08-23T23:48:17+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=0",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=1",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=2",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=3",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=4",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=5",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=6",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=7",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=8",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision?page=9",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/molecular-cellular-and-eye",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/dual-inhibitors-insights-cancer-targeted-therapy-small-molecules"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:vision.ubc.ca:e8811325-06d7-4586-9627-d06b35b6d242",
     "resolved_url": "https://vision.ubc.ca/research/research-themes/basic-mechanisms-vision"
   },
@@ -263,6 +2220,50 @@
     "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
   },
   {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain?page=0",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:06bc316f-0fec-45e2-93e5-34f0551fcc16",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain?page=1",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:06bc316f-0fec-45e2-93e5-34f0551fcc16",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain?page=2",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:06bc316f-0fec-45e2-93e5-34f0551fcc16",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain?page=3",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:06bc316f-0fec-45e2-93e5-34f0551fcc16",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+  },
+  {
     "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision",
     "discovered_by": [
       "https://vision.ubc.ca/jsonapi/node/ubc_page"
@@ -274,6 +2275,105 @@
     "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
   },
   {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision?page=0",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:a9c80df2-805c-416d-8324-ffcf2d19da61",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision?page=1",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:a9c80df2-805c-416d-8324-ffcf2d19da61",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision?page=2",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:a9c80df2-805c-416d-8324-ffcf2d19da61",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision?page=3",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:a9c80df2-805c-416d-8324-ffcf2d19da61",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision?page=4",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:a9c80df2-805c-416d-8324-ffcf2d19da61",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision?page=5",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:a9c80df2-805c-416d-8324-ffcf2d19da61",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision?page=6",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:a9c80df2-805c-416d-8324-ffcf2d19da61",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision?page=7",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:a9c80df2-805c-416d-8324-ffcf2d19da61",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodevelopmental-aspects-vision"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/ophthalmic-imaging-eye-and-brain-disease",
+    "discovered_by": [
+      "https://vision.ubc.ca/news/news/largest-review-molecular-genetic-testing-inherited-retinal-dystrophies-canada"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:06bc316f-0fec-45e2-93e5-34f0551fcc16",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/neurodegenerative-events-eye-and-brain"
+  },
+  {
     "url": "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care",
     "discovered_by": [
       "https://vision.ubc.ca/jsonapi/node/ubc_page"
@@ -281,6 +2381,39 @@
     "source_modified_at": "2026-09-02T01:39:37+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:vision.ubc.ca:e8b82406-2915-4e42-84ae-33c9e6eb2b60",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care?page=0",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8b82406-2915-4e42-84ae-33c9e6eb2b60",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care?page=1",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:vision.ubc.ca:e8b82406-2915-4e42-84ae-33c9e6eb2b60",
+    "resolved_url": "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care"
+  },
+  {
+    "url": "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care?page=2",
+    "discovered_by": [
+      "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:vision.ubc.ca:e8b82406-2915-4e42-84ae-33c9e6eb2b60",
     "resolved_url": "https://vision.ubc.ca/research/research-themes/vision-restorative-therapies-and-community-grounded-care"
   },
@@ -298,6 +2431,7 @@
   {
     "url": "https://vision.ubc.ca/resources/student-resources",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-17T20:00:15+00:00",
@@ -309,6 +2443,7 @@
   {
     "url": "https://vision.ubc.ca/strategic-plan",
     "discovered_by": [
+      "https://vision.ubc.ca/",
       "https://vision.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-24T17:39:13+00:00",

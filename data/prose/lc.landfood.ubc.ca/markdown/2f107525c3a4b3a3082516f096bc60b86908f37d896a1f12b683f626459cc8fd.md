@@ -1,0 +1,1 @@
+Have you checked in with your TAs lately? Like instructors, the role of the TA has changed significantly with the adoption of online learning technologies due to the pandemic\. Read more about the impacts to teaching assistants [here](https://ubc.us3.list-manage.com/track/click?u=820ba5406ce97ad5bc671f983&amp;id=b095ec0804&amp;e=90f1f3c985)\.

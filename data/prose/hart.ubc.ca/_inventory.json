@@ -3,6 +3,7 @@
     "url": "https://hart.ubc.ca/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -434,6 +435,7 @@
     "url": "https://hart.ubc.ca/about/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-15T21:28:40Z",
@@ -446,6 +448,7 @@
     "url": "https://hart.ubc.ca/bc-hnr-calculator/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-24T17:46:29Z",
@@ -455,9 +458,43 @@
     "resolved_url": "https://hart.ubc.ca/bc-hnr-calculator/"
   },
   {
+    "url": "https://hart.ubc.ca/bcplm-case-study/",
+    "discovered_by": [
+      "https://hart.ubc.ca/our-publications/bcplm-case-study-report/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2026/09/BCPLM-Case-Study.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/bcplm-literature-review/",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/land-use-and-governance-in-british-columbia/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2026/08/BCPLM-Literature-Review.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/bcplm-methodology/",
+    "discovered_by": [
+      "https://hart.ubc.ca/faqs/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://hart.ubc.ca/bcplm-methodology/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://hart.ubc.ca/bcplm/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-30T20:17:07Z",
@@ -494,6 +531,7 @@
     "url": "https://hart.ubc.ca/blog/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-26T23:38:54Z",
@@ -587,6 +625,49 @@
     "resolved_url": "https://hart.ubc.ca/blog/can-bold-federal-housing-promises-stick-the-landing-a-closer-look-at-the-liberal-partys-housing-plan-and-the-road-ahead/"
   },
   {
+    "url": "https://hart.ubc.ca/blog/category/blog/",
+    "discovered_by": [
+      "https://hart.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://hart.ubc.ca/blog/category/blog/"
+  },
+  {
+    "url": "https://hart.ubc.ca/blog/category/policy/",
+    "discovered_by": [
+      "https://hart.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://hart.ubc.ca/blog/category/policy/"
+  },
+  {
+    "url": "https://hart.ubc.ca/blog/category/press/",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://hart.ubc.ca/blog/category/press/",
+    "article_id": null
+  },
+  {
+    "url": "https://hart.ubc.ca/blog/category/research/",
+    "discovered_by": [
+      "https://hart.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://hart.ubc.ca/blog/category/research/"
+  },
+  {
     "url": "https://hart.ubc.ca/blog/chra-leadership-award/",
     "discovered_by": [
       "https://hart.ubc.ca/post-sitemap.xml",
@@ -626,6 +707,7 @@
     "url": "https://hart.ubc.ca/blog/expanding-housing-on-public-land/",
     "discovered_by": [
       "https://hart.ubc.ca/post-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-02-24T17:51:32Z",
@@ -779,6 +861,29 @@
     "resolved_url": "https://hart.ubc.ca/blog/impact-report-2024-25/"
   },
   {
+    "url": "https://hart.ubc.ca/blog/impact-report-2025-2026/",
+    "discovered_by": [
+      "https://hart.ubc.ca/post-sitemap.xml",
+      "https://hart.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-10T19:25:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:hart.ubc.ca:14136",
+    "resolved_url": "https://hart.ubc.ca/blog/impact-report-2025-2026/"
+  },
+  {
+    "url": "https://hart.ubc.ca/blog/just-how-much-housing-can-be-built-on-public-land/",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/expanding-housing-on-public-land/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:hart.ubc.ca:12260",
+    "resolved_url": "https://hart.ubc.ca/blog/more-housing-here-report/"
+  },
+  {
     "url": "https://hart.ubc.ca/blog/land-assessment-maps-why-theyre-coming-down/",
     "discovered_by": [
       "https://hart.ubc.ca/post-sitemap.xml",
@@ -794,6 +899,7 @@
     "url": "https://hart.ubc.ca/blog/land-use-and-governance-in-british-columbia/",
     "discovered_by": [
       "https://hart.ubc.ca/post-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-03-04T15:57:34Z",
@@ -902,6 +1008,7 @@
     "url": "https://hart.ubc.ca/blog/who-is-the-city-for/",
     "discovered_by": [
       "https://hart.ubc.ca/post-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-02-23T19:47:44Z",
@@ -926,6 +1033,7 @@
     "url": "https://hart.ubc.ca/contact/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-15T17:04:47Z",
@@ -938,6 +1046,7 @@
     "url": "https://hart.ubc.ca/elearning/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-24T17:23:14Z",
@@ -973,6 +1082,7 @@
     "url": "https://hart.ubc.ca/faqs/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-19T17:52:15Z",
@@ -982,9 +1092,21 @@
     "resolved_url": "https://hart.ubc.ca/faqs/"
   },
   {
+    "url": "https://hart.ubc.ca/federal-hna-template-methodology/",
+    "discovered_by": [
+      "https://hart.ubc.ca/federal-hna-template/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2025/05/Federal-HNA-Template-Methodology.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://hart.ubc.ca/federal-hna-template/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-24T17:46:14Z",
@@ -992,6 +1114,17 @@
     "reason": null,
     "article_id": "prose:hart.ubc.ca:12334",
     "resolved_url": "https://hart.ubc.ca/federal-hna-template/"
+  },
+  {
+    "url": "https://hart.ubc.ca/final-evaluation/",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/hart-final-evaluation/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/09/Final-Evaluation.pdf",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://hart.ubc.ca/funding/",
@@ -1004,6 +1137,17 @@
     "reason": null,
     "article_id": "prose:hart.ubc.ca:11821",
     "resolved_url": "https://hart.ubc.ca/funding/"
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-acquisition-report/",
+    "discovered_by": [
+      "https://hart.ubc.ca/hart-for-the-public/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/06/HART-Acquisition-Report.pdf",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://hart.ubc.ca/hart-for-government/",
@@ -1045,6 +1189,7 @@
     "url": "https://hart.ubc.ca/hart-is-for-everyone/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-15T22:30:40Z",
@@ -1054,9 +1199,197 @@
     "resolved_url": "https://hart.ubc.ca/hart-is-for-everyone/"
   },
   {
+    "url": "https://hart.ubc.ca/hart-report-calgary-metro-region-ab/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Calgary-Metro-Region-AB.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-carmacks-yt/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Carmacks-YT.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-dawson-city-yt/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Dawson-City-YT.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-grand-falls-windsor-nl/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Grand-Falls-Windsor-NL.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-grande-prairie-ab/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Grande-Prairie-AB.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-guelph-on/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Guelph-ON.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-harvey-nb/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Harvey-NB.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-mount-pearl-nl/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Mount-Pearl-NL.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-new-glasgow-ns/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-New-Glasgow-NS.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-pictou-nb/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Pictou-NB.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-prince-edward-lennox-and-addington-on/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Prince-Edward-Lennox-and-Addington-ON.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-regina-sk/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Regina-SK.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-sylvan-lake-ab/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Sylvan-Lake-AB.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-tecumseh-on/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Tecumseh-ON.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-west-pei/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-West-PEI.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-westville-ns/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Westville-NS.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/hart-report-winnipeg-mb/",
+    "discovered_by": [
+      "https://hart.ubc.ca/references-and-other-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/11/HART-Report-Winnipeg-MB.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://hart.ubc.ca/hart-tools/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-30T18:30:33Z",
@@ -1066,9 +1399,21 @@
     "resolved_url": "https://hart.ubc.ca/hart-tools/"
   },
   {
+    "url": "https://hart.ubc.ca/hna-methodology/",
+    "discovered_by": [
+      "https://hart.ubc.ca/2016-hna/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/03/HNA-Methodology.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://hart.ubc.ca/housing-glossary/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-17T22:44:34Z",
@@ -1081,6 +1426,7 @@
     "url": "https://hart.ubc.ca/housing-needs-assessment-tool/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-24T17:47:07Z",
@@ -1102,9 +1448,54 @@
     "resolved_url": "https://hart.ubc.ca/housing-starts-tool/"
   },
   {
+    "url": "https://hart.ubc.ca/how-to-guides-pages/",
+    "discovered_by": [
+      "https://hart.ubc.ca/property-acquisitions-tool/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/06/How-to-Guides-pages.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/impact-report-24-25/",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/impact-report-2024-25/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2025/10/Impact-Report-24-25.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/impact-report-25-26/",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/impact-report-2025-2026/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2026/12/Impact-Report-25-26.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/la-methodology/",
+    "discovered_by": [
+      "https://hart.ubc.ca/faqs/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/02/LA-Methodology.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://hart.ubc.ca/land-assessment-tool/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-26T21:49:17Z",
@@ -1114,9 +1505,32 @@
     "resolved_url": "https://hart.ubc.ca/land-assessment-tool/"
   },
   {
+    "url": "https://hart.ubc.ca/mid-way-evaluation/",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/hart-final-evaluation/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2023/03/Mid-Way-Evaluation.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/more-housing-here/",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/expanding-housing-on-public-land/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2024/12/More-Housing-Here.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://hart.ubc.ca/newsletter/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-04-07T20:46:40Z",
@@ -1435,6 +1849,17 @@
     "reason": null,
     "article_id": "prose:hart.ubc.ca:13180",
     "resolved_url": "https://hart.ubc.ca/our-publications/land-use-and-governance-in-bc/"
+  },
+  {
+    "url": "https://hart.ubc.ca/our-publications/land-use-and-governance-in-bc/disposition%20processes%20may%20be%20lengthy;%20there%20are%20competing%20federal%20priorities%20and%20uses.",
+    "discovered_by": [
+      "https://hart.ubc.ca/our-publications/land-use-and-governance-in-bc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://hart.ubc.ca/our-publications/land-use-and-governance-in-bc/disposition%20processes%20may%20be%20lengthy;%20there%20are%20competing%20federal%20priorities%20and%20uses",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://hart.ubc.ca/our-resources/abbotsford/",
@@ -1836,18 +2261,31 @@
     "url": "https://hart.ubc.ca/policy-implications/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-07-15T21:16:52Z",
+    "source_modified_at": "2026-12-10T19:01:20Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:hart.ubc.ca:11668",
     "resolved_url": "https://hart.ubc.ca/policy-implications/"
   },
   {
+    "url": "https://hart.ubc.ca/pre-register-for-elearning/",
+    "discovered_by": [
+      "https://hart.ubc.ca/faqs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:hart.ubc.ca:12084",
+    "resolved_url": "https://hart.ubc.ca/elearning/"
+  },
+  {
     "url": "https://hart.ubc.ca/privacy-policy/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-03-27T23:18:17Z",
@@ -1860,6 +2298,7 @@
     "url": "https://hart.ubc.ca/property-acquisitions-tool/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-24T17:47:48Z",
@@ -1869,9 +2308,50 @@
     "resolved_url": "https://hart.ubc.ca/property-acquisitions-tool/"
   },
   {
+    "url": "https://hart.ubc.ca/publication-category/bcplm/",
+    "discovered_by": [
+      "https://hart.ubc.ca/our-publications/bcplm-case-study-report/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://hart.ubc.ca/publication-category/bcplm/",
+    "article_id": null
+  },
+  {
+    "url": "https://hart.ubc.ca/publication-category/land/",
+    "discovered_by": [
+      "https://hart.ubc.ca/our-publications/bcplm-case-study-report/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://hart.ubc.ca/publication-category/land/",
+    "article_id": null
+  },
+  {
+    "url": "https://hart.ubc.ca/publication-category/policy/",
+    "discovered_by": [
+      "https://hart.ubc.ca/our-publications/land-use-and-governance-in-bc/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://hart.ubc.ca/publication-category/policy/",
+    "article_id": null
+  },
+  {
+    "url": "https://hart.ubc.ca/publication-category/research/",
+    "discovered_by": [
+      "https://hart.ubc.ca/our-publications/bcplm-case-study-report/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://hart.ubc.ca/publication-category/research/",
+    "article_id": null
+  },
+  {
     "url": "https://hart.ubc.ca/publications/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-15T16:40:25Z",
@@ -1884,6 +2364,7 @@
     "url": "https://hart.ubc.ca/references-and-other-resources/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-05T19:18:47Z",
@@ -1896,6 +2377,7 @@
     "url": "https://hart.ubc.ca/support-hart/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-24T17:48:02Z",
@@ -1908,6 +2390,7 @@
     "url": "https://hart.ubc.ca/terms-and-conditions/",
     "discovered_by": [
       "https://hart.ubc.ca/page-sitemap.xml",
+      "https://hart.ubc.ca/",
       "https://hart.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-03-27T23:17:46Z",
@@ -1937,5 +2420,27 @@
     "reason": null,
     "article_id": "prose:hart.ubc.ca:3604",
     "resolved_url": "https://hart.ubc.ca/thank-you/"
+  },
+  {
+    "url": "https://hart.ubc.ca/understanding-2021-core-housing-need-data/",
+    "discovered_by": [
+      "https://hart.ubc.ca/housing-needs-assessment-tool/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2023/07/Understanding-2021-Core-Housing-Need-Data.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://hart.ubc.ca/wp-content/uploads/2025/04/Workshops-to-Expand-the-Supply-of-Housing-on-Public-Land-Solutions-Report.pdf.",
+    "discovered_by": [
+      "https://hart.ubc.ca/blog/who-is-the-city-for/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://hart.ubc.ca/wp-content/uploads/2025/04/Workshops-to-Expand-the-Supply-of-Housing-on-Public-Land-Solutions-Report.pdf",
+    "article_id": null,
+    "http_status": null
   }
 ]

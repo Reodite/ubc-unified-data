@@ -1,0 +1,1 @@
+Dr\. Gary Poole, CHES senior scholar, was honored with a Lifetime Achievement Award from the International Society for the Scholarship of Teaching and Learning\.

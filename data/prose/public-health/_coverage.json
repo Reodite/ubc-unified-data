@@ -2,16 +2,18 @@
   "source": "public-health",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 948,
-  "articles": 193,
+  "inventory_urls": 924,
+  "articles": 194,
   "dispositions": {
-    "collected": 193,
-    "excluded": 739,
+    "collected": 194,
+    "excluded": 713,
     "unavailable": 10,
     "failed": 0,
-    "duplicate": 6,
-    "no_prose": 0
+    "duplicate": 7,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,11 +21,10 @@
     "Inventory: https://spph.ubc.ca/wp-sitemap.xml",
     "Inventory: https://spph.ubc.ca/post-sitemap.xml",
     "Inventory: https://spph.ubc.ca/page-sitemap.xml",
-    "Inventory: https://spph.ubc.ca/category-sitemap.xml",
-    "Inventory: https://spph.ubc.ca/post_tag-sitemap.xml",
     "Inventory: https://spph.ubc.ca/author-sitemap.xml",
+    "Inventory: https://spph.ubc.ca/",
     "https://spph.ubc.ca/wp-json/wp/v2/posts: 391 advertised records, 391 identified, 0 unexposed placeholders.",
-    "https://spph.ubc.ca/wp-json/wp/v2/pages: 516 advertised records, 516 identified, 0 unexposed placeholders.",
+    "https://spph.ubc.ca/wp-json/wp/v2/pages: 517 advertised records, 517 identified, 0 unexposed placeholders.",
     "Inventory: https://spph.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://spph.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://spph.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=3&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
@@ -40,6 +41,8 @@
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
     "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
     "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "complete_with_failures": "The declared inventory was exhausted and some URLs failed conversion; each failed URL carries its reason in the inventory.",
+    "bounded": "The per-source page and time budget ended before the declared inventory was exhausted; deferred URLs stay listed with their reason for a later run.",
     "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
   }
 }

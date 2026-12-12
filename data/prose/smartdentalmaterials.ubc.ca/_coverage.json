@@ -1,22 +1,25 @@
 {
   "source": "smartdentalmaterials.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 539,
+  "inventory_urls": 544,
   "articles": 519,
   "dispositions": {
     "collected": 519,
     "excluded": 18,
-    "unavailable": 0,
+    "unavailable": 1,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 1
+    "duplicate": 5,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://smartdentalmaterials.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://smartdentalmaterials.ubc.ca/wp-sitemap.xml",
     "Inventory: https://smartdentalmaterials.ubc.ca/sitemap.xml",
+    "Inventory: https://smartdentalmaterials.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://smartdentalmaterials.ubc.ca/wp-json/wp/v2/types",
     "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_page: 7 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_landing_page: 7 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
@@ -27,6 +30,9 @@
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
     "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
     "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "complete_with_failures": "The declared inventory was exhausted and some URLs failed conversion; each failed URL carries its reason in the inventory.",
+    "bounded": "The per-source page and time budget ended before the declared inventory was exhausted; deferred URLs stay listed with their reason for a later run.",
+    "retained": "Inventory rows kept from the earlier run for URLs this run did not fetch; each carries that note in its discovery provenance.",
     "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
   }
 }

@@ -3,6 +3,7 @@
     "url": "https://sepsis.ubc.ca/",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2025-03-31T15:39:48-07:00",
@@ -37,6 +38,7 @@
     "url": "https://sepsis.ubc.ca/about-us",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-03-31T22:37:56+00:00",
@@ -73,6 +75,7 @@
     "url": "https://sepsis.ubc.ca/contact-us",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-03-31T22:32:46+00:00",
@@ -503,6 +506,17 @@
     "article_id": null
   },
   {
+    "url": "https://sepsis.ubc.ca/home",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news/announcement/jan-16-2020-new-research-shows-sepsis-be-biggest-global-killer"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sepsis.ubc.ca/home",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://sepsis.ubc.ca/join-cluster",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml"
@@ -517,6 +531,7 @@
     "url": "https://sepsis.ubc.ca/members",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2022-01-17T21:13:36+00:00",
@@ -644,6 +659,17 @@
     "status": "excluded",
     "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sepsis.ubc.ca/members/guy-dumont",
     "article_id": null
+  },
+  {
+    "url": "https://sepsis.ubc.ca/members/jedi-subcommittee",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/members/sahar-zandi-nia"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://sepsis.ubc.ca/members/jedi-subcommittee; browser escalation failed with Rendered HTTP 403: https://sepsis.ubc.ca/members/jedi-subcommittee",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://sepsis.ubc.ca/members/jim-russell",
@@ -800,7 +826,7 @@
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-03-31T15:56:09-07:00",
+    "source_modified_at": "2026-12-09T13:10:16-07:00",
     "status": "excluded",
     "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sepsis.ubc.ca/members/oakley-ramprashad",
     "article_id": null
@@ -809,6 +835,7 @@
     "url": "https://sepsis.ubc.ca/members/partnerships",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-01-06T18:51:31+00:00",
@@ -831,6 +858,7 @@
     "url": "https://sepsis.ubc.ca/members/patient-advisory-council",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-10-18T22:51:54+00:00",
@@ -883,6 +911,7 @@
     "url": "https://sepsis.ubc.ca/members/steering-committee",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2022-01-17T21:13:36+00:00",
@@ -966,6 +995,7 @@
     "url": "https://sepsis.ubc.ca/news",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2022-01-17T21:13:36+00:00",
@@ -1270,6 +1300,17 @@
     "reason": null,
     "article_id": "prose:sepsis.ubc.ca:d67bff176aee9736b67db19f",
     "resolved_url": "https://sepsis.ubc.ca/news/announcement/sep-9-2019-susan-k-sepsis-story"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/news/announcement/sep-9-2019-susan-korstads-sepsis-story",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/members/susan-korstad"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sepsis.ubc.ca/news/announcement/sep-9-2019-susan-korstads-sepsis-story",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://sepsis.ubc.ca/news/announcement/world-sepsis-day-2019",
@@ -1735,6 +1776,17 @@
     "resolved_url": "https://sepsis.ubc.ca/news/patient-story/aug-10-2021-miryanas-sepsis-story-experiencing-sepsis-while-living-grid"
   },
   {
+    "url": "https://sepsis.ubc.ca/news/patient-story/feb-10-2021-shannons-sepsis-story-sepsis-hat-trick",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news/jun-28-2022-building-awareness-sepsis-and-post-sepsis-syndrome-through-patient-led-podcast"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:d55117a75fa1fc0399661a44",
+    "resolved_url": "https://sepsis.ubc.ca/news/february-02-2021/shannons-sepsis-story-sepsis-hat-trick"
+  },
+  {
     "url": "https://sepsis.ubc.ca/news/patient-story/may-5-2021-fionas-sepsis-story-onset-sepsis-life-after-sepsis",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml"
@@ -1812,6 +1864,72 @@
     "resolved_url": "https://sepsis.ubc.ca/news/submit-story"
   },
   {
+    "url": "https://sepsis.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:c8cce346-6b9c-4b74-aafa-78a237fa1f8c",
+    "resolved_url": "https://sepsis.ubc.ca/news"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:c8cce346-6b9c-4b74-aafa-78a237fa1f8c",
+    "resolved_url": "https://sepsis.ubc.ca/news"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:c8cce346-6b9c-4b74-aafa-78a237fa1f8c",
+    "resolved_url": "https://sepsis.ubc.ca/news"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:c8cce346-6b9c-4b74-aafa-78a237fa1f8c",
+    "resolved_url": "https://sepsis.ubc.ca/news"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:c8cce346-6b9c-4b74-aafa-78a237fa1f8c",
+    "resolved_url": "https://sepsis.ubc.ca/news"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/news?page=5",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:c8cce346-6b9c-4b74-aafa-78a237fa1f8c",
+    "resolved_url": "https://sepsis.ubc.ca/news"
+  },
+  {
     "url": "https://sepsis.ubc.ca/newsevents/events",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
@@ -1823,9 +1941,32 @@
     "article_id": null
   },
   {
+    "url": "https://sepsis.ubc.ca/node/25",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/about-us"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:d4dc1d6e-5adf-4c25-a8ec-07c4e6edafcf",
+    "resolved_url": "https://sepsis.ubc.ca/research"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/node/493",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news/newsletters"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:cd5faf6b-5b3d-4bf4-b342-af06c481d57a",
+    "resolved_url": "https://sepsis.ubc.ca/contact-us"
+  },
+  {
     "url": "https://sepsis.ubc.ca/patient-voices",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2021-10-05T00:06:47+00:00",
@@ -1838,6 +1979,7 @@
     "url": "https://sepsis.ubc.ca/patient-voices/patient-stories",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2021-10-04T23:47:45+00:00",
@@ -1847,9 +1989,43 @@
     "resolved_url": "https://sepsis.ubc.ca/patient-voices/patient-stories"
   },
   {
+    "url": "https://sepsis.ubc.ca/patient-voices/patient-stories?page=0",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/patient-voices/patient-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:e94170a5-f8c1-43ec-8e6e-3b5cb0363fb1",
+    "resolved_url": "https://sepsis.ubc.ca/patient-voices/patient-stories"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/patient-voices/patient-stories?page=1",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/patient-voices/patient-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:e94170a5-f8c1-43ec-8e6e-3b5cb0363fb1",
+    "resolved_url": "https://sepsis.ubc.ca/patient-voices/patient-stories"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/patient-voices/patient-stories?page=2",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/patient-voices/patient-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:e94170a5-f8c1-43ec-8e6e-3b5cb0363fb1",
+    "resolved_url": "https://sepsis.ubc.ca/patient-voices/patient-stories"
+  },
+  {
     "url": "https://sepsis.ubc.ca/podcast",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-07T20:06:11+00:00",
@@ -1870,9 +2046,21 @@
     "resolved_url": "https://sepsis.ubc.ca/project-inventory"
   },
   {
+    "url": "https://sepsis.ubc.ca/publication/smart-discharges",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/news/sep-1-2020-congratulations-clare-komugisha-recipient-sepsis-alliances-international-pediatric"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:9f60b1c8c9a662ff8cfd0fff",
+    "resolved_url": "https://sepsis.ubc.ca/research/current-research-projects/smart-discharges"
+  },
+  {
     "url": "https://sepsis.ubc.ca/research",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-01-25T18:45:20+00:00",
@@ -1885,6 +2073,7 @@
     "url": "https://sepsis.ubc.ca/research/current-research-projects",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-11-04T18:08:41+00:00",
@@ -2290,9 +2479,65 @@
     "resolved_url": "https://sepsis.ubc.ca/research/current-research-projects/womanpower-immunogenicity-combined-pertussis-containing-vaccine"
   },
   {
+    "url": "https://sepsis.ubc.ca/research/current-research-projects?page=0",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/research/current-research-projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:185820bc-4627-4538-bd11-345997fab3fb",
+    "resolved_url": "https://sepsis.ubc.ca/research/current-research-projects"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/research/current-research-projects?page=1",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/research/current-research-projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:185820bc-4627-4538-bd11-345997fab3fb",
+    "resolved_url": "https://sepsis.ubc.ca/research/current-research-projects"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/research/current-research-projects?page=2",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/research/current-research-projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:185820bc-4627-4538-bd11-345997fab3fb",
+    "resolved_url": "https://sepsis.ubc.ca/research/current-research-projects"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/research/current-research-projects?page=3",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/research/current-research-projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:185820bc-4627-4538-bd11-345997fab3fb",
+    "resolved_url": "https://sepsis.ubc.ca/research/current-research-projects"
+  },
+  {
+    "url": "https://sepsis.ubc.ca/research/current-research-projects?page=4",
+    "discovered_by": [
+      "https://sepsis.ubc.ca/research/current-research-projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sepsis.ubc.ca:185820bc-4627-4538-bd11-345997fab3fb",
+    "resolved_url": "https://sepsis.ubc.ca/research/current-research-projects"
+  },
+  {
     "url": "https://sepsis.ubc.ca/research/submit-project",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2020-07-10T21:06:56+00:00",
@@ -2305,6 +2550,7 @@
     "url": "https://sepsis.ubc.ca/resources",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-24T22:13:44+00:00",
@@ -2317,6 +2563,7 @@
     "url": "https://sepsis.ubc.ca/resources/funding-opportunities",
     "discovered_by": [
       "https://sepsis.ubc.ca/sitemap.xml",
+      "https://sepsis.ubc.ca/",
       "https://sepsis.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-11-04T17:10:45+00:00",

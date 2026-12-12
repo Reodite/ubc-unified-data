@@ -1,22 +1,25 @@
 {
   "source": "vision.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 33,
-  "articles": 30,
+  "inventory_urls": 226,
+  "articles": 124,
   "dispositions": {
-    "collected": 30,
-    "excluded": 2,
-    "unavailable": 0,
+    "collected": 124,
+    "excluded": 31,
+    "unavailable": 4,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 1
+    "duplicate": 66,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://vision.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://vision.ubc.ca/wp-sitemap.xml",
     "Inventory: https://vision.ubc.ca/sitemap.xml",
+    "Inventory: https://vision.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://vision.ubc.ca/wp-json/wp/v2/types",
     "https://vision.ubc.ca/jsonapi/node/ubc_page: 16 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://vision.ubc.ca/jsonapi/node/ubc_landing_page: 16 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

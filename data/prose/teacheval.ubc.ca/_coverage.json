@@ -1,25 +1,31 @@
 {
   "source": "teacheval.ubc.ca",
-  "status": "complete_with_unavailable",
+  "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1,
-  "articles": 0,
+  "inventory_urls": 33,
+  "articles": 26,
   "dispositions": {
-    "collected": 0,
-    "excluded": 0,
-    "unavailable": 1,
+    "collected": 26,
+    "excluded": 1,
+    "unavailable": 0,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 3,
+    "no_prose": 3,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "Sitemap endpoint unavailable: https://teacheval.ubc.ca/sitemap.xml: ProseFetchError: Disallowed by robots.txt: https://teacheval.ubc.ca/sitemap.xml",
-    "Sitemap endpoint unavailable: https://teacheval.ubc.ca/wp-sitemap.xml: ProseFetchError: Disallowed by robots.txt: https://teacheval.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://teacheval.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://teacheval.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://teacheval.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://teacheval.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
-    "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://teacheval.ubc.ca/wp-json/wp/v2/types",
-    "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://teacheval.ubc.ca/jsonapi"
+    "Inventory: https://teacheval.ubc.ca/",
+    "https://teacheval.ubc.ca/wp-json/wp/v2/posts: 4 advertised records, 4 identified, 0 unexposed placeholders.",
+    "https://teacheval.ubc.ca/wp-json/wp/v2/pages: 23 advertised records, 23 identified, 0 unexposed placeholders.",
+    "Inventory: https://teacheval.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://teacheval.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Optional discovery endpoint unavailable: HTTP 404: https://teacheval.ubc.ca/jsonapi"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

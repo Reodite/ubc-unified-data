@@ -2,6 +2,7 @@
   "source": "mint.forestry.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 56,
   "articles": 31,
@@ -11,13 +12,15 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 6
+    "no_prose": 6,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Inventory: https://mint.forestry.ubc.ca/sitemap.xml",
     "Inventory: https://mint.forestry.ubc.ca/wp-sitemap.xml",
     "Inventory: https://mint.forestry.ubc.ca/page-sitemap.xml",
+    "Inventory: https://mint.forestry.ubc.ca/",
     "https://mint.forestry.ubc.ca/wp-json/wp/v2/posts: 7 advertised records, 7 identified, 0 unexposed placeholders.",
     "https://mint.forestry.ubc.ca/wp-json/wp/v2/pages: 48 advertised records, 48 identified, 0 unexposed placeholders.",
     "Inventory: https://mint.forestry.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

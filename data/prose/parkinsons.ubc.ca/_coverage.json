@@ -1,22 +1,26 @@
 {
   "source": "parkinsons.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 44,
-  "articles": 43,
+  "inventory_urls": 51,
+  "articles": 48,
   "dispositions": {
-    "collected": 43,
+    "collected": 48,
     "excluded": 0,
-    "unavailable": 0,
+    "unavailable": 1,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 0
+    "duplicate": 2,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://parkinsons.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://www.parkinsons.ubc.ca/wp-sitemap.xml",
+    "Inventory: https://www.parkinsons.ubc.ca/sitemap.xml",
     "Inventory: https://parkinsons.ubc.ca/sitemap.xml",
+    "Inventory: https://www.parkinsons.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://www.parkinsons.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: HTTP 404: https://www.parkinsons.ubc.ca/jsonapi"
   ],

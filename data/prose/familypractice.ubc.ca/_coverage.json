@@ -1,17 +1,19 @@
 {
   "source": "familypractice.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 336,
-  "articles": 277,
+  "inventory_urls": 342,
+  "articles": 279,
   "dispositions": {
-    "collected": 277,
+    "collected": 279,
     "excluded": 59,
-    "unavailable": 0,
+    "unavailable": 1,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 3,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,8 +22,9 @@
     "Inventory: https://familypractice.ubc.ca/post-sitemap.xml",
     "Inventory: https://familypractice.ubc.ca/page-sitemap.xml",
     "Inventory: https://familypractice.ubc.ca/author-sitemap.xml",
-    "https://familypractice.ubc.ca/wp-json/wp/v2/posts: 237 advertised records, 237 identified, 0 unexposed placeholders.",
-    "https://familypractice.ubc.ca/wp-json/wp/v2/pages: 95 advertised records, 95 identified, 0 unexposed placeholders.",
+    "Inventory: https://familypractice.ubc.ca/",
+    "https://familypractice.ubc.ca/wp-json/wp/v2/posts: 238 advertised records, 238 identified, 0 unexposed placeholders.",
+    "https://familypractice.ubc.ca/wp-json/wp/v2/pages: 96 advertised records, 96 identified, 0 unexposed placeholders.",
     "Inventory: https://familypractice.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://familypractice.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=2&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
     "Inventory: https://familypractice.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=3&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

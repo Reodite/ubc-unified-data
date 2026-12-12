@@ -2,6 +2,7 @@
   "source": "givingday.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
   "inventory_urls": 1,
   "articles": 0,
@@ -11,7 +12,8 @@
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 1
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,7 +21,8 @@
     "Sitemap endpoint unavailable: https://givingday.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://givingday.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
     "Optional discovery endpoint unavailable: HTTP 404: https://givingday.ubc.ca/wp-json/wp/v2/types",
-    "Optional discovery endpoint unavailable: HTTP 404: https://givingday.ubc.ca/jsonapi"
+    "Optional discovery endpoint unavailable: HTTP 404: https://givingday.ubc.ca/jsonapi",
+    "Host tier keeps this source out of the combined crawl: The campaign page covers Okanagan funds and publishes no article prose, so nothing is collected for the Vancouver corpus."
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

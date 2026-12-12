@@ -1,0 +1,3 @@
+[Ocean\-Wise\-Seafood\-Symposium\-April\-27\-2015\-331\-640x486](https://coru.sites.olt.ubc.ca/files/2015/09/Ocean-Wise-Seafood-Symposium-April-27-2015-331-640x486-360x273.jpg)Wilf Swartz, CORU Research Associate, discusses public awareness and transparency down the supply chain in this policy forum post on the Nereus Program website\.
+
+[Read more\.](http://www.nereusprogram.org/from-ocean-to-consumer-wilf-swartz-on-public-awareness-and-transparency-down-the-supply-chain/)

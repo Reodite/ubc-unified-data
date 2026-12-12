@@ -3,6 +3,7 @@
     "url": "https://mp.ubc.ca/",
     "discovered_by": [
       "https://mp.ubc.ca/page-sitemap.xml",
+      "https://mp.ubc.ca/",
       "https://mp.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -144,6 +145,7 @@
     "url": "https://mp.ubc.ca/contact-us/",
     "discovered_by": [
       "https://mp.ubc.ca/page-sitemap.xml",
+      "https://mp.ubc.ca/",
       "https://mp.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-08T17:54:13Z",
@@ -251,6 +253,7 @@
     "url": "https://mp.ubc.ca/media/",
     "discovered_by": [
       "https://mp.ubc.ca/page-sitemap.xml",
+      "https://mp.ubc.ca/",
       "https://mp.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-04T19:16:23Z",
@@ -263,6 +266,7 @@
     "url": "https://mp.ubc.ca/news/",
     "discovered_by": [
       "https://mp.ubc.ca/page-sitemap.xml",
+      "https://mp.ubc.ca/",
       "https://mp.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-04T18:54:19Z",
@@ -270,6 +274,39 @@
     "reason": null,
     "article_id": "prose:mp.ubc.ca:3032",
     "resolved_url": "https://mp.ubc.ca/news/"
+  },
+  {
+    "url": "https://mp.ubc.ca/news/transcript-microplastics-podcast-episode-1",
+    "discovered_by": [
+      "https://mp.ubc.ca/media/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://mp.ubc.ca/news/transcript-microplastics-podcast-episode-1",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://mp.ubc.ca/news/transcript-microplastics-podcast-episode-2",
+    "discovered_by": [
+      "https://mp.ubc.ca/media/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://mp.ubc.ca/news/transcript-microplastics-podcast-episode-2",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://mp.ubc.ca/news/transcript-microplastics-podcast-episode-3",
+    "discovered_by": [
+      "https://mp.ubc.ca/media/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://mp.ubc.ca/news/transcript-microplastics-podcast-episode-3",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://mp.ubc.ca/pakpour-bergstrom-and-grant-received-nfrf-exploration-for-microplastics-inhalation-study/",
@@ -310,6 +347,7 @@
     "url": "https://mp.ubc.ca/research/",
     "discovered_by": [
       "https://mp.ubc.ca/page-sitemap.xml",
+      "https://mp.ubc.ca/",
       "https://mp.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-02T22:14:54Z",
@@ -322,6 +360,7 @@
     "url": "https://mp.ubc.ca/research/publications/",
     "discovered_by": [
       "https://mp.ubc.ca/page-sitemap.xml",
+      "https://mp.ubc.ca/",
       "https://mp.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-02T22:09:34Z",
@@ -370,6 +409,7 @@
     "url": "https://mp.ubc.ca/ubc-microplastics-cluster-members-connect-researchers-seattle-aquarium/",
     "discovered_by": [
       "https://mp.ubc.ca/post-sitemap.xml",
+      "https://mp.ubc.ca/",
       "https://mp.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2025-12-01T21:46:24Z",

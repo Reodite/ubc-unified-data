@@ -1,0 +1,1 @@
+Teschke K, Koehoorn M, Shen H, Dennis J\. **Bicycling injury hospitalization rates in Canadian jurisdictions: Analyses examining associations with helmet legislation and mode share\.** *BMJ Open*\. 2015 Nov 2; 5\(11\):e008052\. doi: 10\.1136/bmjopen\-2015\-008052\. PMID: 26525719\.

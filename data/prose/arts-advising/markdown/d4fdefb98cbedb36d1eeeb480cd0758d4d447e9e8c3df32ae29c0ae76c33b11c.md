@@ -82,46 +82,50 @@ Get the most out of your UBC experience by seeking out support in developing and
 
 ## Student News
 
-### Introduction to UBC Arts Undergraduate Journals
+### A year in stories across the Faculty of Arts
 
-September 8, 2026
+December 9, 2026
 
-[Source link](https://www.arts.ubc.ca/news/intro-undergraduate-journals/)
+[Source link](https://www.arts.ubc.ca/news/a-year-in-stories-across-the-faculty-of-arts/)
 
-### Arts Local Vibes: Your Guide to Campus Life
+### Student success guide: Navigate exam season like a pro
 
-September 1, 2026
+December 1, 2026
 
-[Source link](https://www.arts.ubc.ca/news/arts-local-vibes-guide-to-campus/)
+[Source link](https://www.arts.ubc.ca/news/student-success-guide-navigate-exam-season-like-a-pro/)
 
-### Need an elective? Try one of these hidden gems 💎
+### Need an elective? Try one of these hidden gems in WT2 💎
 
-August 26, 2026
+November 26, 2026
 
-[Source link](https://www.arts.ubc.ca/news/hidden-gems-winter-term-1-2026/)
+[Source link](https://www.arts.ubc.ca/news/hidden-gems-winter-term-2-2026/)
 
 [View All News](https://www.arts.ubc.ca/news/?type=students)
 
 ## Upcoming Events
 
-### Six\-Week StART BINGO\!
+### Weekly drop\-in career advising for Arts students
 
-September 8, 2026 \- October 16, 2026
+January 6, 2027
 
-[Source link](https://www.arts.ubc.ca/news/six-week-start/)
+1:00 pm
 
-### UBC Library Crawl 2026
+[Source link](https://www.arts.ubc.ca/events/event/weekly-drop-in-career-advising-for-arts-students/)
 
-September 8, 2026 \- September 30, 2026
+### Study SmART: Arts Study Hall
 
-[Source link](https://www.library.ubc.ca/)
+January 11, 2027
 
-### Virtual Group Advising
+3:00 pm
 
-September 11, 2026
+[Source link](https://www.arts.ubc.ca/events/event/study-smart-arts-study-hall/)
 
-2:00 pm
+### Weekly drop\-in career advising for Arts students
 
-[Source link](https://www.arts.ubc.ca/events/event/virtual-group-advising-sep-2026/)
+January 13, 2027
+
+1:00 pm
+
+[Source link](https://www.arts.ubc.ca/events/event/weekly-drop-in-career-advising-for-arts-students/)
 
 [View All News](https://www.arts.ubc.ca/events/event?type=students)

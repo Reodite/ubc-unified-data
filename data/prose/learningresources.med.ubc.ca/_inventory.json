@@ -1,0 +1,35 @@
+[
+  {
+    "url": "https://learningresources.med.ubc.ca/",
+    "discovered_by": [
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:learningresources.med.ubc.ca:ff56b08e5f56ca1a79d9c553",
+    "resolved_url": "https://learningresources.med.ubc.ca/"
+  },
+  {
+    "url": "https://learningresources.med.ubc.ca/protected",
+    "discovered_by": [
+      "https://learningresources.med.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 401: https://learningresources.med.ubc.ca/protected",
+    "article_id": null,
+    "http_status": 401
+  },
+  {
+    "url": "https://learningresources.med.ubc.ca/public",
+    "discovered_by": [
+      "https://learningresources.med.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://learningresources.med.ubc.ca/public/; browser escalation failed with Rendered HTTP 403: https://learningresources.med.ubc.ca/public/",
+    "article_id": null,
+    "http_status": 403
+  }
+]

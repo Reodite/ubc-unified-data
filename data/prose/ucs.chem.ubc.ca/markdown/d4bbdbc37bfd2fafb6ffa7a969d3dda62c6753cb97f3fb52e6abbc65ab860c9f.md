@@ -1,0 +1,1 @@
+After including UCS’s pledge of matching every $5 collected at our last 2\-Bucks\-a\-Beaker event with a $2 contribution, a total of $80 was donated to Red Cross relief efforts in the Philippines\. This $80 amount will be matched dollar\-for\-dollar by the Canadian government\. A sincere thanks to everyone for your generosity\!

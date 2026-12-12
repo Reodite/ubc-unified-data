@@ -2,16 +2,18 @@
   "source": "pwhs.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 581,
+  "inventory_urls": 690,
   "articles": 230,
   "dispositions": {
     "collected": 230,
     "excluded": 291,
-    "unavailable": 2,
+    "unavailable": 3,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 57
+    "duplicate": 2,
+    "no_prose": 164,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -20,6 +22,7 @@
     "Inventory: https://pwhs.ubc.ca/wp-sitemap.xml",
     "Inventory: https://pwhs.ubc.ca/wp-sitemap-posts-post-1.xml",
     "Inventory: https://pwhs.ubc.ca/wp-sitemap-posts-page-1.xml",
+    "Inventory: https://pwhs.ubc.ca/",
     "https://pwhs.ubc.ca/wp-json/wp/v2/posts: 417 advertised records, 415 identified, 2 unexposed placeholders.",
     "https://pwhs.ubc.ca/wp-json/wp/v2/pages: 50 advertised records, 50 identified, 0 unexposed placeholders.",
     "Inventory: https://pwhs.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
@@ -34,6 +37,7 @@
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",
     "unavailable": "Advertised URL is unavailable after bounded retries, or blocked by access/robots restrictions; the inventory records the reason.",
     "no_prose": "No explanatory body remained in the retrieved representation; interactive-only material is not reconstructed.",
+    "bounded": "The per-source page and time budget ended before the declared inventory was exhausted; deferred URLs stay listed with their reason for a later run.",
     "mirror": "Coverage refers to the existing mirrored article inventory, with its original timestamps; missing bodies may be fetched from their public pages."
   }
 }

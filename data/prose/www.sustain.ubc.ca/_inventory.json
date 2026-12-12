@@ -1,23 +1,1957 @@
 [
   {
-    "url": "https://sustain.ubc.ca/",
-    "discovered_by": [
-      "https://www.sustain.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": null,
-    "status": "excluded",
-    "reason": "Different source host; not traversed from this inventory.",
-    "article_id": null
-  },
-  {
     "url": "https://www.sustain.ubc.ca/",
     "discovered_by": [
       "Declared public source root"
     ],
     "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: fetch failed: Error: connect ECONNREFUSED 69.31.167.196:443; browser escalation failed with fetch failed: Error: connect ECONNREFUSED 69.31.167.196:443",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
     "status": "collected",
     "reason": null,
-    "article_id": "prose:www.sustain.ubc.ca:5771",
-    "resolved_url": "https://sustain.ubc.ca/"
+    "article_id": "prose:www.sustain.ubc.ca:4",
+    "resolved_url": "https://sustain.ubc.ca/about"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/contact-us",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40524",
+    "resolved_url": "https://sustain.ubc.ca/about/contact-us"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/employment",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40523",
+    "resolved_url": "https://sustain.ubc.ca/about/employment"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2018-19-annual-sustainability-report/Sustainability-Scholars-Program",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44103",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2018-19-annual-sustainability-report/Sustainability-Scholars-Program"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/campus-engagement",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44131",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/campus-engagement"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/green-buildings",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44134",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/green-buildings"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/housing-and-amenities",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44118",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/housing-and-amenities"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/research",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44132",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/research"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/seeds-sustainability-program",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44115",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/seeds-sustainability-program"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/student-engagement",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44129",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/student-engagement"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/student-leadership",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44130",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/student-leadership"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/transportation",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44114",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/transportation"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/waste-and-materials",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44133",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/waste-and-materials"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/water",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44128",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/water"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/wellbeing",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44120",
+    "resolved_url": "https://sustain.ubc.ca/about/plans-policies-and-reports/2019-20-annual-sustainability-report/wellbeing"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/ubc-sustainability-identity",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48887",
+    "resolved_url": "https://sustain.ubc.ca/about/ubc-sustainability-identity"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/who-we-are",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48675",
+    "resolved_url": "https://sustain.ubc.ca/about/who-we-are"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/who-we-are-0",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.sustain.ubc.ca:48675",
+    "resolved_url": "https://sustain.ubc.ca/about/who-we-are"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/about/who-we-are/sustainability-hub-advisory-committee",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49716",
+    "resolved_url": "https://sustain.ubc.ca/about/who-we-are/sustainability-hub-advisory-committee"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/apply-join-ubc-delegation",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48774",
+    "resolved_url": "https://sustain.ubc.ca/apply-join-ubc-delegation"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:5",
+    "resolved_url": "https://sustain.ubc.ca/campus"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/climate-action/community-energy-and-emissions-plan",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40407",
+    "resolved_url": "https://sustain.ubc.ca/campus/climate-action/community-energy-and-emissions-plan"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/climate-action/ghg-inventory",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40406",
+    "resolved_url": "https://sustain.ubc.ca/campus/climate-action/ghg-inventory"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/energy-management",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40468",
+    "resolved_url": "https://sustain.ubc.ca/campus/energy-management"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/energy-management/bioenergy-research-and-demonstration-facility",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40408",
+    "resolved_url": "https://sustain.ubc.ca/campus/energy-management/bioenergy-research-and-demonstration-facility"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/energy-management/energy-conservation-projects",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40410",
+    "resolved_url": "https://sustain.ubc.ca/campus/energy-management/energy-conservation-projects"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/food",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40472",
+    "resolved_url": "https://sustain.ubc.ca/campus/food"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/food/campus-gardens",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40424",
+    "resolved_url": "https://sustain.ubc.ca/campus/food/campus-gardens"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/food/food-campus",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40422",
+    "resolved_url": "https://sustain.ubc.ca/campus/food/food-campus"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/food/ubc-farm",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40423",
+    "resolved_url": "https://sustain.ubc.ca/campus/food/ubc-farm"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/green-buildings",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40471",
+    "resolved_url": "https://sustain.ubc.ca/campus/green-buildings"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/green-buildings/green-building-action-plan",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40417",
+    "resolved_url": "https://sustain.ubc.ca/campus/green-buildings/green-building-action-plan"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/green-buildings/leed-ubc",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40418",
+    "resolved_url": "https://sustain.ubc.ca/campus/green-buildings/leed-ubc"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/green-buildings/reap-ubc",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40419",
+    "resolved_url": "https://sustain.ubc.ca/campus/green-buildings/reap-ubc"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/purchasing/fair-trade",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40428",
+    "resolved_url": "https://sustain.ubc.ca/campus/purchasing/fair-trade"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/purchasing/green-cleaning",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40430",
+    "resolved_url": "https://sustain.ubc.ca/campus/purchasing/green-cleaning"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/purchasing/paper",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40427",
+    "resolved_url": "https://sustain.ubc.ca/campus/purchasing/paper"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/recycling-waste",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40469",
+    "resolved_url": "https://sustain.ubc.ca/campus/recycling-waste"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/recycling-waste/moscar",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40314",
+    "resolved_url": "https://sustain.ubc.ca/campus/recycling-waste/moscar"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/recycling-waste/waste-reduction",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40414",
+    "resolved_url": "https://sustain.ubc.ca/campus/recycling-waste/waste-reduction"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/recycling-waste/zero-waste-action-plan",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40411",
+    "resolved_url": "https://sustain.ubc.ca/campus/recycling-waste/zero-waste-action-plan"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/recycling-waste/zero-waste-food-ware-strategy",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40412",
+    "resolved_url": "https://sustain.ubc.ca/campus/recycling-waste/zero-waste-food-ware-strategy"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/transportation/transit",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40432",
+    "resolved_url": "https://sustain.ubc.ca/campus/transportation/transit"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/water",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40470",
+    "resolved_url": "https://sustain.ubc.ca/campus/water"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/water/rainwater-management-plan",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40416",
+    "resolved_url": "https://sustain.ubc.ca/campus/water/rainwater-management-plan"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/campus/water/water-action-plan",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40415",
+    "resolved_url": "https://sustain.ubc.ca/campus/water/water-action-plan"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/climate-friendly-food-labels",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49344",
+    "resolved_url": "https://sustain.ubc.ca/climate-friendly-food-labels"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/community",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:360",
+    "resolved_url": "https://sustain.ubc.ca/community"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/community/council",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40496",
+    "resolved_url": "https://sustain.ubc.ca/community/council"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/community/student-groups",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40486",
+    "resolved_url": "https://sustain.ubc.ca/community/student-groups"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/community/student-sustainability-council/how-it-works",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44692",
+    "resolved_url": "https://sustain.ubc.ca/community/student-sustainability-council/how-it-works"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/community/student-sustainability-council/meet-council",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40497",
+    "resolved_url": "https://sustain.ubc.ca/community/student-sustainability-council/meet-council"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/community/university-networks",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40517",
+    "resolved_url": "https://sustain.ubc.ca/community/university-networks"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/cop31",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:50824",
+    "resolved_url": "https://sustain.ubc.ca/cop31"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/dashboard/overview",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48140",
+    "resolved_url": "https://sustain.ubc.ca/dashboard/overview"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/dashboard/waste",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48909",
+    "resolved_url": "https://sustain.ubc.ca/dashboard/waste"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:1749",
+    "resolved_url": "https://sustain.ubc.ca/education"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/climate-and-wellbeing-education-grants/current-projects",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48773",
+    "resolved_url": "https://sustain.ubc.ca/education/climate-and-wellbeing-education-grants/current-projects"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/climate-and-wellbeing-education-grants/how-it-works",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48769",
+    "resolved_url": "https://sustain.ubc.ca/education/climate-and-wellbeing-education-grants/how-it-works"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/climate-and-wellbeing-education-grants/past-projects",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49647",
+    "resolved_url": "https://sustain.ubc.ca/education/climate-and-wellbeing-education-grants/past-projects"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/climate-and-wellbeing-education-grants/testimonials",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48894",
+    "resolved_url": "https://sustain.ubc.ca/education/climate-and-wellbeing-education-grants/testimonials"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/climate-change-and-wellbeing-education-program",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44889",
+    "resolved_url": "https://sustain.ubc.ca/education/climate-change-and-wellbeing-education-program"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/courses",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40275",
+    "resolved_url": "https://sustain.ubc.ca/education/courses"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/courses/climate-courses",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:50273",
+    "resolved_url": "https://sustain.ubc.ca/education/courses/climate-courses"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/degrees-and-certificate-programs",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40503",
+    "resolved_url": "https://sustain.ubc.ca/education/degrees-and-certificate-programs"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/degrees-and-certificate-programs/certificate-programs",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40439",
+    "resolved_url": "https://sustain.ubc.ca/education/degrees-and-certificate-programs/certificate-programs"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/degrees-and-certificate-programs/graduate-programs",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40437",
+    "resolved_url": "https://sustain.ubc.ca/education/degrees-and-certificate-programs/graduate-programs"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/degrees-and-certificate-programs/undergraduate-programs",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40436",
+    "resolved_url": "https://sustain.ubc.ca/education/degrees-and-certificate-programs/undergraduate-programs"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/education/sustainability-teaching-resource-library",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49773",
+    "resolved_url": "https://sustain.ubc.ca/education/sustainability-teaching-resource-library"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/events-0",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:47065",
+    "resolved_url": "https://sustain.ubc.ca/events-0"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/get-involved/sustainability-funding-opportunities/sustainability-revolving-fund",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40488",
+    "resolved_url": "https://sustain.ubc.ca/get-involved/sustainability-funding-opportunities/sustainability-revolving-fund"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/green-labs",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44885",
+    "resolved_url": "https://sustain.ubc.ca/green-labs"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/news",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:6381",
+    "resolved_url": "https://sustain.ubc.ca/news"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/news-events/sustainability-stories",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.sustain.ubc.ca:6381",
+    "resolved_url": "https://sustain.ubc.ca/news"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49775",
+    "resolved_url": "https://sustain.ubc.ca/programs"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/catalyst",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49086",
+    "resolved_url": "https://sustain.ubc.ca/programs/catalyst"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/catalyst-program/about",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49090",
+    "resolved_url": "https://sustain.ubc.ca/programs/catalyst-program/about"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/catalyst-program/catalyst-clubs",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:50959",
+    "resolved_url": "https://sustain.ubc.ca/programs/catalyst-program/catalyst-clubs"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/catalyst-program/how-enroll",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49087",
+    "resolved_url": "https://sustain.ubc.ca/programs/catalyst-program/how-enroll"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/climate-teaching-connector",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44615",
+    "resolved_url": "https://sustain.ubc.ca/programs/climate-teaching-connector"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/climate-teaching-connector/climate-presenters",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44617",
+    "resolved_url": "https://sustain.ubc.ca/programs/climate-teaching-connector/climate-presenters"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/climate-teaching-connector/find-presenter",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44616",
+    "resolved_url": "https://sustain.ubc.ca/programs/climate-teaching-connector/find-presenter"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/climate-teaching-connector/program-overview",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:52391",
+    "resolved_url": "https://sustain.ubc.ca/programs/climate-teaching-connector/program-overview"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/2023-international-freezer-challenge",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49618",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/2023-international-freezer-challenge"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/become-champion",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44703",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/become-champion"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/chill-challenge",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40483",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/chill-challenge"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/free-outlet-timers",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48937",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/free-outlet-timers"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/green-lab-certification",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49371",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/green-lab-certification"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/green-labs-fund",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44706",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/green-labs-fund"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/green-your-lab",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44886",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/green-your-lab"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/international-freezer-challenge",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48919",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/international-freezer-challenge"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/lab-sustainability-course",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49346",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/lab-sustainability-course"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/news-featured-projects",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49971",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/news-featured-projects"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/pharmaceutical-sciences-chill-challenge",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49312",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/pharmaceutical-sciences-chill-challenge"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/shut-sash",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40480",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/shut-sash"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/green-labs-program/ult-freezer-rebate-program",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44707",
+    "resolved_url": "https://sustain.ubc.ca/programs/green-labs-program/ult-freezer-rebate-program"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/inspire",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:53094",
+    "resolved_url": "https://sustain.ubc.ca/programs/inspire"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/inspire/apply",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:53097",
+    "resolved_url": "https://sustain.ubc.ca/programs/inspire/apply"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/inspire/faculty",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:53098",
+    "resolved_url": "https://sustain.ubc.ca/programs/inspire/faculty"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/inspire/how-it-works",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:53096",
+    "resolved_url": "https://sustain.ubc.ca/programs/inspire/how-it-works"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40399",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/how-program-works",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48889",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/how-program-works"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/interdisciplinary-research-collaborations",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48963",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/interdisciplinary-research-collaborations"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/interdisciplinary-research-collaborations/circular-economy",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:50014",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/interdisciplinary-research-collaborations/circular-economy"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/interdisciplinary-research-collaborations/ubc-food-system",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:52406",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/interdisciplinary-research-collaborations/ubc-food-system"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/knowledge-exchange",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48920",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/knowledge-exchange"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/meet-seeds-team",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48916",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/meet-seeds-team"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/program-overview",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48724",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/program-overview"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/program-overview/awards-recognition",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48925",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/program-overview/awards-recognition"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/program-overview/seeds-history",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48914",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/program-overview/seeds-history"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/research-priorities",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48954",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/research-priorities"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/seeds-sustainability-library",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49455",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/seeds-sustainability-library"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/seeds-sustainability-program/sustainability-research-and-data-portal",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48923",
+    "resolved_url": "https://sustain.ubc.ca/programs/seeds-sustainability-program/sustainability-research-and-data-portal"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-ambassadors-program",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40490",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-ambassadors-program"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-ambassadors-program/alumni",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:50809",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-ambassadors-program/alumni"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-ambassadors-program/apply",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40491",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-ambassadors-program/apply"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-ambassadors-program/cohort-briefs-reports",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40492",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-ambassadors-program/cohort-briefs-reports"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-ambassadors-program/current-ambassadors",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40493",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-ambassadors-program/current-ambassadors"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-ambassadors-program/projects",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40494",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-ambassadors-program/projects"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-ambassadors-program/projects/youth-climate-ambassador-project",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:52376",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-ambassadors-program/projects/youth-climate-ambassador-project"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-ambassadors-program/sustainability-consulting",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40495",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-ambassadors-program/sustainability-consulting"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-exchange",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:52962",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-exchange"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-exchange/connect-faculty",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:52964",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-exchange/connect-faculty"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-exchange/how-it-works",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:52963",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-exchange/how-it-works"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-fellows-program",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40454",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-fellows-program"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-fellows-program/alumni",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40457",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-fellows-program/alumni"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-fellows-program/current-fellows",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40456",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-fellows-program/current-fellows"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-fellows-program/featured-projects",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40575",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-fellows-program/featured-projects"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-fellows-program/how-it-works",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48778",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-fellows-program/how-it-works"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-fellows-program/meet-james-connolly",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49890",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-fellows-program/meet-james-connolly"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-education-fellows-program/program-outcomes",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40455",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-education-fellows-program/program-outcomes"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-scholars-program/about",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44142",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-scholars-program/about"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-scholars-program/apply",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40440",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-scholars-program/apply"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-scholars-program/fraser-estuary-research-collaborative",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49314",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-scholars-program/fraser-estuary-research-collaborative"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-scholars-program/how-it-works",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44140",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-scholars-program/how-it-works"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-scholars-program/meet-scholars",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40442",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-scholars-program/meet-scholars"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-scholars-program/partner-us",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40441",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-scholars-program/partner-us"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/sustainability-scholars-program/project-library",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44698",
+    "resolved_url": "https://sustain.ubc.ca/programs/sustainability-scholars-program/project-library"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/programs/ubc-cop-delegation/apply-submit-ubcs-proposal-official-side-event-cop31",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:52464",
+    "resolved_url": "https://sustain.ubc.ca/programs/ubc-cop-delegation/apply-submit-ubcs-proposal-official-side-event-cop31"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/research",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:24",
+    "resolved_url": "https://sustain.ubc.ca/research"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/research/campus-living-lab",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49774",
+    "resolved_url": "https://sustain.ubc.ca/research/campus-living-lab"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/research/centres-institutes-groups",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:6383",
+    "resolved_url": "https://sustain.ubc.ca/research/centres-institutes-groups"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/research/find-researcher",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:6369",
+    "resolved_url": "https://sustain.ubc.ca/research/find-researcher"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/resources",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:49777",
+    "resolved_url": "https://sustain.ubc.ca/resources"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/resources/campus-guides/sort-it-out",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40475",
+    "resolved_url": "https://sustain.ubc.ca/resources/campus-guides/sort-it-out"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/resources/mindful-consumption-guide",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48720",
+    "resolved_url": "https://sustain.ubc.ca/resources/mindful-consumption-guide"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/resources/plans-policies-and-reports",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40514",
+    "resolved_url": "https://sustain.ubc.ca/resources/plans-policies-and-reports"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/resources/plans-policies-and-reports/2024-25-annual-sustainability-report",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:44098",
+    "resolved_url": "https://sustain.ubc.ca/resources/plans-policies-and-reports/2024-25-annual-sustainability-report"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/resources/resource-library",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40584",
+    "resolved_url": "https://sustain.ubc.ca/resources/resource-library"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/resources/sustainability-funding-opportunities",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40487",
+    "resolved_url": "https://sustain.ubc.ca/resources/sustainability-funding-opportunities"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/resources/sustainability-funding-opportunities/workplace-sustainability-fund",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40489",
+    "resolved_url": "https://sustain.ubc.ca/resources/sustainability-funding-opportunities/workplace-sustainability-fund"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/smart-purchasing",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40473",
+    "resolved_url": "https://sustain.ubc.ca/smart-purchasing"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/stories/campus-living-lab-cll-fund-competition-eight-recipients-share-500k-funding",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:52547",
+    "resolved_url": "https://sustain.ubc.ca/stories/campus-living-lab-cll-fund-competition-eight-recipients-share-500k-funding"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/stories/how-ubcs-sustainability-hub-helping-reduce-embodied-carbon-construction-industry",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:50830",
+    "resolved_url": "https://sustain.ubc.ca/stories/how-ubcs-sustainability-hub-helping-reduce-embodied-carbon-construction-industry"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/stories/meet-2026-climate-change-and-wellbeing-education-grant-recipients",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:53089",
+    "resolved_url": "https://sustain.ubc.ca/stories/meet-2026-climate-change-and-wellbeing-education-grant-recipients"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/stories/ubc-developed-%E2%80%98wood-foam%E2%80%99-enters-production-indigenous-led-pilot-plant-opens-vancouver",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:53110",
+    "resolved_url": "https://sustain.ubc.ca/stories/ubc-developed-%E2%80%98wood-foam%E2%80%99-enters-production-indigenous-led-pilot-plant-opens-vancouver"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/stories/ubc-researchers-awarded-1m-wall-fellowships-advance-human-and-ecosystem-health",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:53139",
+    "resolved_url": "https://sustain.ubc.ca/stories/ubc-researchers-awarded-1m-wall-fellowships-advance-human-and-ecosystem-health"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/teaching-applied-learning/degrees-and-certificate-programs/research-based-graduate-programs",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40438",
+    "resolved_url": "https://sustain.ubc.ca/teaching-applied-learning/degrees-and-certificate-programs/research-based-graduate-programs"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/teaching-applied-learning/interdisciplinary-education-grants/apply",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40453",
+    "resolved_url": "https://sustain.ubc.ca/teaching-applied-learning/interdisciplinary-education-grants/apply"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/teaching-applied-learning/seeds-sustainability-program/campus-biodiversity-initiative-research",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48956",
+    "resolved_url": "https://sustain.ubc.ca/teaching-applied-learning/seeds-sustainability-program/campus-biodiversity-initiative-research"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/teaching-applied-learning/seeds-sustainability-program/climate-crisis-urban-biodiversity-ccub",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:48957",
+    "resolved_url": "https://sustain.ubc.ca/teaching-applied-learning/seeds-sustainability-program/climate-crisis-urban-biodiversity-ccub"
+  },
+  {
+    "url": "https://www.sustain.ubc.ca/teaching-applied-learning/ubc-sustainability-scholars-program",
+    "discovered_by": [
+      "https://sustain.ubc.ca/",
+      "Retained from the earlier inventory"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.sustain.ubc.ca:40392",
+    "resolved_url": "https://sustain.ubc.ca/teaching-applied-learning/ubc-sustainability-scholars-program"
   }
 ]

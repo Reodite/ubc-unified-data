@@ -1,17 +1,19 @@
 {
   "source": "senate.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 134,
+  "inventory_urls": 139,
   "articles": 88,
   "dispositions": {
     "collected": 88,
-    "excluded": 46,
-    "unavailable": 0,
+    "excluded": 47,
+    "unavailable": 3,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 1,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,6 +21,7 @@
     "Inventory: https://senate.ubc.ca/wp-sitemap.xml",
     "Inventory: https://senate.ubc.ca/post-sitemap.xml",
     "Inventory: https://senate.ubc.ca/page-sitemap.xml",
+    "Inventory: https://senate.ubc.ca/",
     "https://senate.ubc.ca/wp-json/wp/v2/posts: 2 advertised records, 2 identified, 0 unexposed placeholders.",
     "https://senate.ubc.ca/wp-json/wp/v2/pages: 132 advertised records, 132 identified, 0 unexposed placeholders.",
     "Inventory: https://senate.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

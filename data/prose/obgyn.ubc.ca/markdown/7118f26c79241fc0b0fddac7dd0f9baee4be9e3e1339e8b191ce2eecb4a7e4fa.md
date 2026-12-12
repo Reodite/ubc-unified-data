@@ -1,0 +1,1 @@
+[Portrait photo of Sumathi McGregor](https://obgyn.ubc.ca/files/2022/12/blank-profile-351.png)

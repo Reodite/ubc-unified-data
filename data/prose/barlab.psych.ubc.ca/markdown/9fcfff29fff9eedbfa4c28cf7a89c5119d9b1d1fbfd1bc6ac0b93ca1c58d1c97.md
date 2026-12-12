@@ -1,0 +1,1 @@
+Alex is starting a Post\-Doctoral Fellowship in Mood and Anxiety Disorders at BC Children’s Hospital &amp; will also be working as an associate at Cornerstone Child and Family Psychology Clinic https://cornerstonepsychology\.ca/

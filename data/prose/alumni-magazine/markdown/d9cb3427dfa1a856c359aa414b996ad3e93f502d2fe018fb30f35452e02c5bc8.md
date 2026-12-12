@@ -1,0 +1,5 @@
+Class Acts
+
+Grad of 1993, I am a Taiwanese Canadian writer of award\-winning short stories and personal essays\. In 2026, my first book, *The Astronaut Children of Dunbar Street: A Memoir*, was published by Douglas &amp; McIntyre\. An intimate portrayal of the little\-talked\-about topic of "astronaut families" where parents work overseas while their children grow up in Canada, my memoir is catalyzing new conversations intergenerationally and interculturally\. More than half a year on the BC Bestsellers List \([https://www\.readlocalbc\.ca/bc\-bestseller\-list/](https://www.readlocalbc.ca/bc-bestseller-list/)\), I hope for my book to connect with a wide readership\. I'm open to school, library, and book club visits, so contact me if you're interested in having me pop by in person or online\. [www\.wileyweichiunho\.com](http://www.wileyweichiunho.com/), IG @howiley\.
+
+[Wiley Ho's memoir, The Astronaut Children of Dunbar Street\.](https://magazine.alumni.ubc.ca/sites/default/files/inline-images/OTTAWA.png)

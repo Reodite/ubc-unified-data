@@ -1,21 +1,24 @@
 {
   "source": "applied-science-coop",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 102,
+  "inventory_urls": 110,
   "articles": 100,
   "dispositions": {
     "collected": 100,
     "excluded": 2,
-    "unavailable": 0,
+    "unavailable": 4,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 0
+    "duplicate": 4,
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Inventory: https://coop.apsc.ubc.ca/sitemap.xml",
+    "Inventory: https://coop.apsc.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://coop.apsc.ubc.ca/wp-json/wp/v2/types",
     "https://coop.apsc.ubc.ca/jsonapi/node/ubc_page: 25 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://coop.apsc.ubc.ca/jsonapi/node/ubc_landing_page: 22 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

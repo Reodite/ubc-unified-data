@@ -2,16 +2,18 @@
   "source": "svpro.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 41,
+  "inventory_urls": 34,
   "articles": 33,
   "dispositions": {
     "collected": 33,
-    "excluded": 8,
+    "excluded": 1,
     "unavailable": 0,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 0,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -19,10 +21,7 @@
     "Inventory: https://svpro.ubc.ca/wp-sitemap.xml",
     "Inventory: https://svpro.ubc.ca/post-sitemap.xml",
     "Inventory: https://svpro.ubc.ca/page-sitemap.xml",
-    "Inventory: https://svpro.ubc.ca/event-sitemap.xml",
-    "Inventory: https://svpro.ubc.ca/category-sitemap.xml",
-    "Inventory: https://svpro.ubc.ca/event-venue-sitemap.xml",
-    "Inventory: https://svpro.ubc.ca/event-category-sitemap.xml",
+    "Inventory: https://svpro.ubc.ca/",
     "https://svpro.ubc.ca/wp-json/wp/v2/posts: 6 advertised records, 6 identified, 0 unexposed placeholders.",
     "https://svpro.ubc.ca/wp-json/wp/v2/pages: 28 advertised records, 28 identified, 0 unexposed placeholders.",
     "Inventory: https://svpro.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",

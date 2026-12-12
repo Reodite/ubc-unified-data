@@ -1,22 +1,25 @@
 {
   "source": "sepsis.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 224,
+  "inventory_urls": 245,
   "articles": 139,
   "dispositions": {
     "collected": 139,
     "excluded": 83,
-    "unavailable": 0,
+    "unavailable": 3,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 1
+    "duplicate": 19,
+    "no_prose": 1,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://sepsis.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://sepsis.ubc.ca/wp-sitemap.xml",
     "Inventory: https://sepsis.ubc.ca/sitemap.xml",
+    "Inventory: https://sepsis.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://sepsis.ubc.ca/wp-json/wp/v2/types",
     "https://sepsis.ubc.ca/jsonapi/node/ubc_page: 19 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",
     "https://sepsis.ubc.ca/jsonapi/node/ubc_landing_page: 3 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

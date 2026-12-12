@@ -1,13 +1,1324 @@
 [
   {
+    "url": "https://omeka.irshdc.ubc.ca/s/Transformative-Memory/page/welcome",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-11-09T21:49:55Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
     "url": "https://transformativememory.ubc.ca/",
     "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
+    ],
+    "source_modified_at": "2024-11-22T17:00:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:133",
+    "resolved_url": "https://transformativememory.ubc.ca/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/2020/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/2020/10/28/chronicle-of-colombian-exchange/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://transformativememory.ubc.ca/2020/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/2020/10/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/2020/10/28/chronicle-of-colombian-exchange/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://transformativememory.ubc.ca/2020/10/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/2020/10/28/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/2020/10/28/chronicle-of-colombian-exchange/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://transformativememory.ubc.ca/2020/10/28/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/2020/10/28/chronicle-of-colombian-exchange/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-09-05T23:05:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2687",
+    "resolved_url": "https://transformativememory.ubc.ca/2020/10/28/chronicle-of-colombian-exchange/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/2020/10/29/test-post/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-10-29T20:20:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2869",
+    "resolved_url": "https://transformativememory.ubc.ca/2020/10/29/test-post/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/2023/01/17/the-memory-project/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-01-17T18:27:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3956",
+    "resolved_url": "https://transformativememory.ubc.ca/2023/01/17/the-memory-project/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/3556-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/courses-offered/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:3556",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/3556-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/3565-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/courses-offered/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:3565",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/3565-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/3576-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/courses-offered/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:3576",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/3576-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/3586-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/courses-offered/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:3586",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/3586-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/4300-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-21T23:31:35Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://transformativememory.ubc.ca/4300-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/about/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-11-22T17:01:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2500",
+    "resolved_url": "https://transformativememory.ubc.ca/about/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/about/governance-structure/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-12T18:05:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4568",
+    "resolved_url": "https://transformativememory.ubc.ca/about/governance-structure/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/about/guiding-principles/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-12-13T00:53:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3934",
+    "resolved_url": "https://transformativememory.ubc.ca/about/guiding-principles/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/about/partner-institutions/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-30T21:40:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2601",
+    "resolved_url": "https://transformativememory.ubc.ca/about/partner-institutions/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/about/people/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-02T17:04:25Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/alit-ambara-ongoing-research-creation/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-02-06T06:51:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3682",
+    "resolved_url": "https://transformativememory.ubc.ca/alit-ambara-ongoing-research-creation/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/beading-memory-project/through-the-tapestry-project/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/beading-memory-project/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:5293",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/beading-memory-project/through-the-tapestry-project/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/beading-memory-project/through-the-tapestry-project/%20%E2%86%97",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/proyecto-coser-la-memoria-con-cuentas/"
     ],
     "source_modified_at": null,
     "status": "unavailable",
-    "reason": "ProseFetchError: Disallowed by robots.txt: https://transformativememory.ubc.ca/",
+    "reason": "ProseFetchError: HTTP 404: https://transformativememory.ubc.ca/beading-memory-project/through-the-tapestry-project/%20%E2%86%97",
     "article_id": null,
-    "http_status": null
+    "http_status": 404
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/chronicle-of-ugandan-exchange/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/uganda-exchange-2019/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:3114",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/uganda-exchange-2019/chronicle-of-ugandan-exchange/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/colombia-exchange-2020/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:2559",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/colombia-exchange-2020/chronicle-of-colombian-exchange/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/cronica-del-intercambio-en-colombia/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:2687",
+    "resolved_url": "https://transformativememory.ubc.ca/2020/10/28/chronicle-of-colombian-exchange/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/colombia-regional-meeting-2023/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:4993",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/colombia-regional-meeting-2023/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/courses-offered/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T23:20:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3435",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/courses-offered/3556-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T19:05:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3556",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/3556-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/courses-offered/3565-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T19:04:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3565",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/3565-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/courses-offered/3576-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T19:06:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3576",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/3576-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/courses-offered/3586-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T19:05:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3586",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/3586-2/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/courses-offered/research-stream/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T19:22:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2595",
+    "resolved_url": "https://transformativememory.ubc.ca/courses-offered/research-stream/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/cronica-del-intercambio-en-colombia/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-01-18T03:48:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2896",
+    "resolved_url": "https://transformativememory.ubc.ca/cronica-del-intercambio-en-colombia/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/declaracion-en-apoyo-al-sistema-de-justicia-transicional-en-colombia/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-11-05T22:33:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3051",
+    "resolved_url": "https://transformativememory.ubc.ca/declaracion-en-apoyo-al-sistema-de-justicia-transicional-en-colombia/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/declaration-of-support-with-the-transitional-justice-system-in-colombia/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-11-05T23:24:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3083",
+    "resolved_url": "https://transformativememory.ubc.ca/declaration-of-support-with-the-transitional-justice-system-in-colombia/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/documents/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-09-24T21:45:48Z",
+    "status": "excluded",
+    "reason": "Source API marks the record protected or not published.",
+    "article_id": null
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/emerging-research-creation-erc-call-for-proposals/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-05-10T18:16:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4763",
+    "resolved_url": "https://transformativememory.ubc.ca/emerging-research-creation-erc-call-for-proposals/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/events/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-24T00:54:12Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/events/book-launch-we-the-kindling-by-otoniya-j-okot-bitek/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-18T18:21:43Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/events/the-4th-annual-art-memory-justice-symposium-2/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T23:29:38Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/events/we-the-kindling-book-launch/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-19T19:27:13Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/exhibitions/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-16T23:38:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5224",
+    "resolved_url": "https://transformativememory.ubc.ca/exhibitions/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/faculty-members/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-01-03T19:44:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3446",
+    "resolved_url": "https://transformativememory.ubc.ca/faculty-members/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/graduate-students/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-04-17T02:55:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3461",
+    "resolved_url": "https://transformativememory.ubc.ca/graduate-students/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/news-and-other-updates/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-01-13T18:31:27Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://transformativememory.ubc.ca/news-and-other-updates/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/newsletter-archives/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-22T00:27:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5236",
+    "resolved_url": "https://transformativememory.ubc.ca/newsletter-archives/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/northern-ireland-memolab-2022/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:3990",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/memolab/northern-ireland-memolab-2022/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/ongoing-research-creation/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-02-06T06:56:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3644",
+    "resolved_url": "https://transformativememory.ubc.ca/ongoing-research-creation/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/partners-page/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-12-24T04:34:28Z",
+    "status": "excluded",
+    "reason": "Search, login or navigation interstitial rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/personas-proyectos-participantes-en-el-intercambio-colombia-2020/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-11-05T04:46:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3024",
+    "resolved_url": "https://transformativememory.ubc.ca/personas-proyectos-participantes-en-el-intercambio-colombia-2020/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/publications/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-14T18:55:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3309",
+    "resolved_url": "https://transformativememory.ubc.ca/publications/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/reflections-and-documentation-of-indonesia-exchange-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:5447",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/reflections-and-documentation-of-indonesia-exchange-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-26T21:21:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4940",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-19T20:29:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5063",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/colombia-regional-meeting-2023/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-11-22T16:47:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4993",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/colombia-regional-meeting-2023/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/emergent-research-creation-erc-gathering-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-07T19:39:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5754",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/emergent-research-creation-erc-gathering-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/emergent-research-creation-erc-gathering/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:5754",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/emergent-research-creation-erc-gathering-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/indonesia-regional-meeting-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-07T17:21:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5244",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/indonesia-regional-meeting-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/regional-meeting-in-uganda-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-10T19:03:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5004",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/regional-meeting-in-uganda-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/third-annual-gathering/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-23T16:36:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5912",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/third-annual-gathering/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/tmin-second-annual-gathering-october-17-18-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-04-01T22:08:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5368",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/tmin-second-annual-gathering-october-17-18-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-11-22T16:47:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4283",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/tmin-first-annual-gathering-word-bouquet/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-11-04T20:16:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5107",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/tmin-first-annual-gathering-word-bouquet/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/visual-recordings-of-the-tmin-first-annual-gathering/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-10T19:14:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5102",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/visual-recordings-of-the-tmin-first-annual-gathering/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-15T19:05:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2549",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-08-30T22:43:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2559",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/chronicle-of-colombian-exchange/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-01-18T04:03:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2858",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/chronicle-of-colombian-exchange/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/declaracion-en-apoyo-al-sistema-de-justicia-transicional-en-colombia",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:3051",
+    "resolved_url": "https://transformativememory.ubc.ca/declaracion-en-apoyo-al-sistema-de-justicia-transicional-en-colombia/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/people-proyects-participating-in-colombia-exchange-2020/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T23:07:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3044",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/colombia-exchange-2020/people-proyects-participating-in-colombia-exchange-2020/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-09T18:47:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5433",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/chronicle-of-indonesia-knowledge-exchange-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-18T21:20:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5453",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/chronicle-of-indonesia-knowledge-exchange-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/cronicas-del-intercambio-de-conocimientos-indonesia-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-14T18:52:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5685",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/cronicas-del-intercambio-de-conocimientos-indonesia-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/leo-mulyono-in-memoriam/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-26T21:04:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:6001",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/leo-mulyono-in-memoriam/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/reflections-and-documentation-of-indonesia-exchange-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-20T18:53:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5447",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/reflections-and-documentation-of-indonesia-exchange-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/reflections-and-documentation-of-indonesia-exchange-2025/participants-reflection-on-indonesia-exchange-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-20T18:53:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5730",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/indonesia-exchange-2025/reflections-and-documentation-of-indonesia-exchange-2025/participants-reflection-on-indonesia-exchange-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/uganda-exchange-2019/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-15T19:04:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:2554",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/uganda-exchange-2019/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/uganda-exchange-2019/chronicle-of-ugandan-exchange/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-05T23:10:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3114",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/uganda-exchange-2019/chronicle-of-ugandan-exchange/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/memolab/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-26T23:30:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5043",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/memolab/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/memolab/northern-ireland-memolab-2022/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-19T19:26:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3990",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/memolab/northern-ireland-memolab-2022/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-17T21:03:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4934",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/mapping-and-reimaging-difficult-archives-difficult-memories/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-14T18:47:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4854",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/mapping-and-reimaging-difficult-archives-difficult-memories/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/participants-reflections-toronto-memolab-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-17T21:01:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5892",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/participants-reflections-toronto-memolab-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/travelling-exhibition/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-27T23:08:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5173",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/travelling-exhibition/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-27T23:10:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5515",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/2025-indonesia-travelling-exhibit-conversing-with-domestic-memories/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-14T18:59:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5584",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/2025-indonesia-travelling-exhibit-conversing-with-domestic-memories/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/beading-memory-project/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-16T18:42:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5281",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/beading-memory-project/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/beading-memory-project/through-the-tapestry-project/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-11-13T00:58:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5293",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/beading-memory-project/through-the-tapestry-project/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/exhibicion-de-memoria-transformativa-y-butterflies-in-spirit-dancing-with-our-ancestors/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-09T19:06:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5698",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/exhibicion-de-memoria-transformativa-y-butterflies-in-spirit-dancing-with-our-ancestors/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/exhibicion-itinerante-indonesia-2025-conversando-con-las-memorias-domesticas/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-14T18:47:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5746",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/exhibicion-itinerante-indonesia-2025-conversando-con-las-memorias-domesticas/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/proyecto-coser-la-memoria-con-cuentas/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-16T18:47:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5775",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/proyecto-coser-la-memoria-con-cuentas/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/the-community-exhibit/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-07-10T17:25:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:6122",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/the-community-exhibit/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/transformative-memory-x-butterflies-in-spirit-exhibit-dancing-with-our-ancestors/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-01-30T20:46:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5426",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/research-creation-projects-and-exhibits/transformative-memory-x-butterflies-in-spirit-exhibit-dancing-with-our-ancestors/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/tmin-annual-and-regional-gathering/indonesia-regional-meeting-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:5244",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/indonesia-regional-meeting-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/tmin-annual-and-regional-gathering/tmin-second-annual-gathering-october-17-18-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:5368",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/tmin-second-annual-gathering-october-17-18-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/tmin-annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/tmin-first-annual-gathering-word-bouquet/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:5107",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/tmin-first-annual-gathering-word-bouquet/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/tmin-annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/visual-recordings-of-the-tmin-first-annual-gathering/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:5102",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/visual-recordings-of-the-tmin-first-annual-gathering/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/turbo-memolab-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-01T18:27:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:6016",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/turbo-memolab-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/turbo-memolab-2025/turbo-memolab-participants-reflections/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-01T18:32:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:6028",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/turbo-memolab-2025/turbo-memolab-participants-reflections/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-activities/turbo-memolab-2025/turbo-memolab/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-06-03T22:21:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:6051",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/turbo-memolab-2025/turbo-memolab/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/research-excellence-cluster/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-03-28T23:21:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:3760",
+    "resolved_url": "https://transformativememory.ubc.ca/research-excellence-cluster/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/sings-the-medicine/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T15:44:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5383",
+    "resolved_url": "https://transformativememory.ubc.ca/sings-the-medicine/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/smashing-times-radio-show-arts-journal-newsletter-open-to-artists-creatives-activists-and-organisations/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-25T19:59:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5989",
+    "resolved_url": "https://transformativememory.ubc.ca/smashing-times-radio-show-arts-journal-newsletter-open-to-artists-creatives-activists-and-organisations/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/statement-of-support-to-the-student-encampments-by-the-transformative-memory-international-network-tmin/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-08-12T21:10:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4771",
+    "resolved_url": "https://transformativememory.ubc.ca/statement-of-support-to-the-student-encampments-by-the-transformative-memory-international-network-tmin/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/the-4th-annual-art-memory-justice-symposium/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-02-15T23:31:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4493",
+    "resolved_url": "https://transformativememory.ubc.ca/the-4th-annual-art-memory-justice-symposium/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/tmin-initiatives/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-07-17T16:39:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5791",
+    "resolved_url": "https://transformativememory.ubc.ca/tmin-initiatives/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-emerging-research-and-creation-projects/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-25T00:33:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5966",
+    "resolved_url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-emerging-research-and-creation-projects/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-emerging-research-and-creation-projects/emerging-research-creation-projects-cycle-1-2024-2025/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-25T23:55:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5931",
+    "resolved_url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-emerging-research-and-creation-projects/emerging-research-creation-projects-cycle-1-2024-2025/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-emerging-research-and-creation-projects/emerging-research-creation-projects-cycle-1-2024-2025/emerging-research-creation-projects-cycle-2-2025-2026/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-25T00:28:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5960",
+    "resolved_url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-emerging-research-and-creation-projects/emerging-research-creation-projects-cycle-1-2024-2025/emerging-research-creation-projects-cycle-2-2025-2026/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-methods-series/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-25T01:59:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5976",
+    "resolved_url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-methods-series/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-podcast-series/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/posts",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-06-11T18:18:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:5980",
+    "resolved_url": "https://transformativememory.ubc.ca/tmin-initiatives/tmin-podcast-series/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/tmin-second-annual-gathering-october-17-18-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:5368",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/tmin-second-annual-gathering-october-17-18-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/toronto-memolab-2024/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:4934",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/memolab/toronto-memolab-2024/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/transformative-memory-exchange-in-atiak-northern-uganda/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-11-17T20:34:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:6162",
+    "resolved_url": "https://transformativememory.ubc.ca/transformative-memory-exchange-in-atiak-northern-uganda/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/transformative-memory-international-network-first-annual-gathering-2023/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:4283",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/annual-and-regional-gathering/transformative-memory-international-network-first-annual-gathering-2023/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/transformative-memory-international-network-research-themes/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/",
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-12-13T01:04:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4559",
+    "resolved_url": "https://transformativememory.ubc.ca/transformative-memory-international-network-research-themes/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/transformative-memory-newsletter/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-05-31T20:32:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:transformativememory.ubc.ca:4811",
+    "resolved_url": "https://transformativememory.ubc.ca/transformative-memory-newsletter/"
+  },
+  {
+    "url": "https://transformativememory.ubc.ca/uganda-exchange-2019/",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/research-activities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:transformativememory.ubc.ca:2554",
+    "resolved_url": "https://transformativememory.ubc.ca/research-activities/knowledge-exchanges/uganda-exchange-2019/"
+  },
+  {
+    "url": "https://www.resilientcartographies.com/?preview=true",
+    "discovered_by": [
+      "https://transformativememory.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-06T04:17:52Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
   }
 ]

@@ -1,0 +1,5 @@
+[https://allard\-law422\-001\-2020\.sites\.olt\.ubc\.ca/files/2026/12/IPLawFall26\_25\-DRAFT\-NX\.pptx](https://allard-law422-001-2020.sites.olt.ubc.ca/files/2026/12/IPLawFall26_25-DRAFT-NX.pptx)[Image](https://allard-law422-001-2020.sites.olt.ubc.ca/files/2026/12/Screenshot-2026-12-03-at-2.52.06-PM-940x529.png)
+
+[https://allard\-law422\-001\-2020\.sites\.olt\.ubc\.ca/files/2026/12/UBC\-Patent\-Law\-Nov\-2026\-class\-2\-slidedeck\-PDF\-version98214293\.1\.pdf](https://allard-law422-001-2020.sites.olt.ubc.ca/files/2026/12/UBC-Patent-Law-Nov-2026-class-2-slidedeck-PDF-version98214293.1.pdf)[Image](https://allard-law422-001-2020.sites.olt.ubc.ca/files/2026/12/Screenshot-2026-12-03-at-2.51.28-PM-940x529.png)
+
+[https://ubc\.ca\.panopto\.com/Panopto/Pages/Viewer\.aspx?id\=fbacfe2f\-8bc2\-43a0\-a565\-b4bb017862a2](https://ubc.ca.panopto.com/Panopto/Pages/Viewer.aspx?id=fbacfe2f-8bc2-43a0-a565-b4bb017862a2)[Image](https://allard-law422-001-2020.sites.olt.ubc.ca/files/2026/12/Screenshot-2026-12-03-at-10.10.35-PM-940x553.png)

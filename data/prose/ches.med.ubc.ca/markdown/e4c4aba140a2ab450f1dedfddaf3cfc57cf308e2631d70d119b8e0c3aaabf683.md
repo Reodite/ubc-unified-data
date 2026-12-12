@@ -1,0 +1,1 @@
+Eva KW\. [Medical Education and artificial intelligence: Responsible and effective practice requires human oversight](https://asmepublications.onlinelibrary.wiley.com/doi/full/10.1111/medu.15495)\. Medical Education\. 2024 Nov;58\(11\):1260\-1261\.

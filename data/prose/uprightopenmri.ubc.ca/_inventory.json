@@ -3,6 +3,7 @@
     "url": "https://uprightopenmri.ubc.ca/",
     "discovered_by": [
       "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2023-10-03T14:44:30-07:00",
@@ -14,40 +15,46 @@
   {
     "url": "https://uprightopenmri.ubc.ca/about-us",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-10-03T14:43:21-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:uprightopenmri.ubc.ca:ff0e75ead7055841f0dc7407",
+    "article_id": "prose:uprightopenmri.ubc.ca:88d6cfdd-5854-4d2f-b484-29baae5b838c",
     "resolved_url": "https://uprightopenmri.ubc.ca/about-us"
   },
   {
     "url": "https://uprightopenmri.ubc.ca/about-us/location",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-05-03T15:26:23-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:uprightopenmri.ubc.ca:72de2ded254a59c30dc2bab2",
+    "article_id": "prose:uprightopenmri.ubc.ca:2e5d669d-02c0-4ba1-9e27-dc43aab14a43",
     "resolved_url": "https://uprightopenmri.ubc.ca/about-us/location"
   },
   {
     "url": "https://uprightopenmri.ubc.ca/about-us/recent-publications",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-02-23T12:42:34-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:uprightopenmri.ubc.ca:e4cd773b040a2c7e086db09e",
+    "article_id": "prose:uprightopenmri.ubc.ca:079247e4-a575-4433-89c7-eef3fe0f4c80",
     "resolved_url": "https://uprightopenmri.ubc.ca/about-us/recent-publications"
   },
   {
     "url": "https://uprightopenmri.ubc.ca/access-denied",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2022-01-07T11:47:47-08:00",
     "status": "unavailable",
@@ -68,23 +75,37 @@
   {
     "url": "https://uprightopenmri.ubc.ca/contact-us",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-06-26T11:21:11-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:uprightopenmri.ubc.ca:724e07085b87c534d9f19886",
+    "article_id": "prose:uprightopenmri.ubc.ca:de0fdb2a-c5b4-4289-a8ca-4763a228d28e",
     "resolved_url": "https://uprightopenmri.ubc.ca/contact-us"
+  },
+  {
+    "url": "https://uprightopenmri.ubc.ca/cwl/upright-open-mri-safety-training",
+    "discovered_by": [
+      "https://uprightopenmri.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://uprightopenmri.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
   },
   {
     "url": "https://uprightopenmri.ubc.ca/home-page",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-01-06T14:37:41-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:uprightopenmri.ubc.ca:c02028880716ca3f9fee38a5",
+    "article_id": "prose:uprightopenmri.ubc.ca:d3c63913-f466-4ce7-b675-272c4cc12a3d",
     "resolved_url": "https://uprightopenmri.ubc.ca/home-page"
   },
   {
@@ -97,6 +118,39 @@
     "reason": null,
     "article_id": "prose:uprightopenmri.ubc.ca:924644b4949165170d0e38a9",
     "resolved_url": "https://uprightopenmri.ubc.ca/news/september-09-2024/toyota-partnership-leverages-ubcs-upright-open-mri-explore-seatbelt-fit"
+  },
+  {
+    "url": "https://uprightopenmri.ubc.ca/node/395",
+    "discovered_by": [
+      "https://uprightopenmri.ubc.ca/access-denied"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:uprightopenmri.ubc.ca:d3c63913-f466-4ce7-b675-272c4cc12a3d",
+    "resolved_url": "https://uprightopenmri.ubc.ca/home-page"
+  },
+  {
+    "url": "https://uprightopenmri.ubc.ca/node/771",
+    "discovered_by": [
+      "https://uprightopenmri.ubc.ca/our-services"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://uprightopenmri.ubc.ca/node/771",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://uprightopenmri.ubc.ca/node/796",
+    "discovered_by": [
+      "https://uprightopenmri.ubc.ca/our-services/rates"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://uprightopenmri.ubc.ca/node/796",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://uprightopenmri.ubc.ca/node/803",
@@ -112,45 +166,63 @@
   {
     "url": "https://uprightopenmri.ubc.ca/our-services",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-05-12T10:51:09-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:uprightopenmri.ubc.ca:2dc3d526c867f734bb89b703",
+    "article_id": "prose:uprightopenmri.ubc.ca:f8624ab3-b720-45bd-a1dd-16e0f1a2cff2",
     "resolved_url": "https://uprightopenmri.ubc.ca/our-services"
   },
   {
     "url": "https://uprightopenmri.ubc.ca/our-services/our-equipment",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-10-03T14:50:30-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:uprightopenmri.ubc.ca:0c3a1e059e954c806b1d885e",
+    "article_id": "prose:uprightopenmri.ubc.ca:b9aef967-e928-4f17-ae8d-19d92b9d6d3e",
     "resolved_url": "https://uprightopenmri.ubc.ca/our-services/our-equipment"
   },
   {
     "url": "https://uprightopenmri.ubc.ca/our-services/rates",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/",
+      "https://uprightopenmri.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-02-23T11:45:00-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:uprightopenmri.ubc.ca:ab2c6bc80cfd5d0b925e304a",
+    "article_id": "prose:uprightopenmri.ubc.ca:79ceee80-8040-4d7e-9454-2b3babde781c",
     "resolved_url": "https://uprightopenmri.ubc.ca/our-services/rates"
   },
   {
     "url": "https://uprightopenmri.ubc.ca/our-services/request-services",
     "discovered_by": [
-      "https://uprightopenmri.ubc.ca/sitemap.xml"
+      "https://uprightopenmri.ubc.ca/sitemap.xml",
+      "https://uprightopenmri.ubc.ca/"
     ],
     "source_modified_at": "2025-05-12T10:47:39-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:uprightopenmri.ubc.ca:aeda187a3b66fa0104b88663",
     "resolved_url": "https://uprightopenmri.ubc.ca/our-services/request-services"
+  },
+  {
+    "url": "https://uprightopenmri.ubc.ca/our-services/support-services-rates",
+    "discovered_by": [
+      "https://uprightopenmri.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://uprightopenmri.ubc.ca/our-services/support-services-rates; browser escalation failed with Rendered HTTP 403: https://uprightopenmri.ubc.ca/our-services/support-services-rates",
+    "article_id": null,
+    "http_status": 403
   }
 ]

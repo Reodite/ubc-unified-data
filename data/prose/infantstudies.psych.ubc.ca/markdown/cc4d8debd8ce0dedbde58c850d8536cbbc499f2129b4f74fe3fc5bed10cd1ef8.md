@@ -1,0 +1,2 @@
+-   [Previous](https://infantstudies.psych.ubc.ca/2016/10/29/publication-request-stager-werker-1998/)
+-   [Next](https://infantstudies.psych.ubc.ca/2016/10/29/publication-request-werker-lloyd-pegg-polka-1996/)

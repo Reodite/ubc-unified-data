@@ -36,8 +36,6 @@ Please also feel welcome to review this list of [Graduate student supervisor res
 
 Go Global provides admitted VIRS students with an official letter of acceptance\. This is usually sufficient for students to apply for immigration documents \(study permit, visa\)\. Including additional letters carries the risk that visa officers could misinterpret the student’s status at UBC and refuse required immigration documents\. 
 
-Occasionally, students require a letter of invitation to apply for an award or scholarship\. In such cases, we are happy to provide a template to use for this\. Contact the Go Global advisor for VIRS at [go\.global@ubc\.ca](mailto:go.global@ubc.ca)\. 
-
 [Graduate and Post\-Doctoral Studies](https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-graduate-and-postdoctoral-studies/academic-regulations/joint-doctoral-research-scholars) will issue a letter of completion for PhD students admitted under VIRS and approved for the JDRS designation\. 
 
 ##### Can I fund my VIRS student? 

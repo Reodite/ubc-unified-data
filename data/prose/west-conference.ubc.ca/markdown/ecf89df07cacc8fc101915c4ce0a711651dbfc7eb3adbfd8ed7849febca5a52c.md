@@ -1,1 +1,0 @@
-By [emily mills](https://west-conference.ubc.ca/author/emily-mills/ "Posts by emily mills") on January 27, 2019

@@ -1,0 +1,1 @@
+Wiens MO, Kumbakumba E, Larson CP, Ansermino JM, Singer J, Kissoon N, Wong H, Ndamira A, Kabakyenga J, Kiwanuka J, Zhou G\. **Post\-discharge mortality in children with acute infectious diseases: Derivation of post\-discharge mortality prediction models**\. *BMJ Open*\. 2015 Nov 25; 5\(11\):e009449\. doi: 10\.1136/bmjopen\-2015\-009449\. PMID: 26608641\.

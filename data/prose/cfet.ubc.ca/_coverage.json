@@ -2,24 +2,30 @@
   "source": "cfet.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 1,
-  "articles": 0,
+  "inventory_urls": 64,
+  "articles": 60,
   "dispositions": {
-    "collected": 0,
-    "excluded": 0,
+    "collected": 60,
+    "excluded": 1,
     "unavailable": 1,
     "failed": 0,
     "duplicate": 0,
-    "no_prose": 0
+    "no_prose": 2,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
-    "Sitemap endpoint unavailable: https://cfet.ubc.ca/sitemap.xml: ProseFetchError: Disallowed by robots.txt: https://cfet.ubc.ca/sitemap.xml",
-    "Sitemap endpoint unavailable: https://cfet.ubc.ca/wp-sitemap.xml: ProseFetchError: Disallowed by robots.txt: https://cfet.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://cfet.ubc.ca/sitemap.xml: ProseFetchError: HTTP 404: https://cfet.ubc.ca/wp-sitemap.xml",
+    "Sitemap endpoint unavailable: https://cfet.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://cfet.ubc.ca/wp-sitemap.xml",
     "No accessible sitemap found; source discovery relies on other inventories and public links.",
-    "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://cfet.ubc.ca/wp-json/wp/v2/types",
-    "Optional discovery endpoint unavailable: Disallowed by robots.txt: https://cfet.ubc.ca/jsonapi"
+    "Inventory: https://cfet.ubc.ca/",
+    "https://cfet.ubc.ca/wp-json/wp/v2/posts: 21 advertised records, 21 identified, 0 unexposed placeholders.",
+    "https://cfet.ubc.ca/wp-json/wp/v2/pages: 36 advertised records, 36 identified, 0 unexposed placeholders.",
+    "Inventory: https://cfet.ubc.ca/wp-json/wp/v2/posts?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Inventory: https://cfet.ubc.ca/wp-json/wp/v2/pages?per_page=100&page=1&order=asc&orderby=id&_fields=id%2Clink%2Ctitle%2Ccontent%2Cparent%2Cslug%2Cstatus%2Ctype%2Cmodified_gmt%2Cdate_gmt%2Ccategories%2Ctags%2Cexcerpt",
+    "Optional discovery endpoint unavailable: HTTP 404: https://cfet.ubc.ca/jsonapi"
   ],
   "definitions": {
     "complete": "Declared source inventories and discovered in-scope links are exhausted; not a claim about unlinked pages or the entire UBC web.",

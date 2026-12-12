@@ -1,0 +1,1 @@
+Shanks D, Brydges R, den Brok W, Nair P, Hatala R\. [Are two heads better than one? Comparing dyad and self‐regulated learning in simulation training](https://onlinelibrary.wiley.com/doi/full/10.1111/medu.12284)\. Medical education\. 2013 Dec;47\(12\):1215\-1222\.

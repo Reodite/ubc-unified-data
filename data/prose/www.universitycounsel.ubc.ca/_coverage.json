@@ -1,22 +1,25 @@
 {
   "source": "www.universitycounsel.ubc.ca",
-  "status": "complete",
+  "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 293,
-  "articles": 261,
+  "inventory_urls": 446,
+  "articles": 262,
   "dispositions": {
-    "collected": 261,
-    "excluded": 31,
-    "unavailable": 0,
+    "collected": 262,
+    "excluded": 39,
+    "unavailable": 6,
     "failed": 0,
-    "duplicate": 1,
-    "no_prose": 0
+    "duplicate": 41,
+    "no_prose": 98,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
     "Sitemap endpoint unavailable: https://www.universitycounsel.ubc.ca/wp-sitemap.xml: ProseFetchError: HTTP 404: https://universitycounsel.ubc.ca/wp-sitemap.xml",
     "Inventory: https://www.universitycounsel.ubc.ca/sitemap.xml",
+    "Inventory: https://universitycounsel.ubc.ca/",
     "Optional discovery endpoint unavailable: HTTP 404: https://universitycounsel.ubc.ca/wp-json/wp/v2/types",
     "Optional discovery endpoint unavailable: https://www.universitycounsel.ubc.ca/jsonapi/node/ubc_page: Error: Unsafe or cyclic JSON:API next link: https://universitycounsel.ubc.ca/jsonapi/node/ubc_page?page%5Boffset%5D=50&page%5Blimit%5D=50&filter%5Bstatus%5D=1&sort=drupal_internal__nid&fields%5Bnode--ubc_page%5D=drupal_internal__nid%2Ctitle%2Cpath%2Cchanged%2Cstatus",
     "https://www.universitycounsel.ubc.ca/jsonapi/node/ubc_landing_page: 13 accessible records across 1 terminally exhausted pages; 0 pages reported inaccessible-resource omissions; omission links were not requested.",

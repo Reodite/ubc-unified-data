@@ -2,16 +2,18 @@
   "source": "cic.ubc.ca",
   "status": "complete",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 152,
+  "inventory_urls": 160,
   "articles": 137,
   "dispositions": {
     "collected": 137,
     "excluded": 11,
     "unavailable": 0,
     "failed": 0,
-    "duplicate": 0,
-    "no_prose": 4
+    "duplicate": 2,
+    "no_prose": 10,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -21,6 +23,7 @@
     "Inventory: https://cic.ubc.ca/page-sitemap.xml",
     "Inventory: https://cic.ubc.ca/cicprojects-sitemap.xml",
     "Inventory: https://cic.ubc.ca/author-sitemap.xml",
+    "Inventory: https://cic.ubc.ca/",
     "https://cic.ubc.ca/wp-json/wp/v2/posts: 43 advertised records, 43 identified, 0 unexposed placeholders.",
     "https://cic.ubc.ca/wp-json/wp/v2/pages: 35 advertised records, 35 identified, 0 unexposed placeholders.",
     "https://cic.ubc.ca/wp-json/wp/v2/cicprojects: 71 advertised records, 71 identified, 0 unexposed placeholders.",

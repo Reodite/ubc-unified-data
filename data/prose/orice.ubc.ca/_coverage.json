@@ -2,16 +2,18 @@
   "source": "orice.ubc.ca",
   "status": "complete_with_unavailable",
   "mode": "auto",
+  "pipeline": "combined-links-v1",
   "format": "markdown",
-  "inventory_urls": 336,
+  "inventory_urls": 392,
   "articles": 229,
   "dispositions": {
     "collected": 229,
     "excluded": 63,
-    "unavailable": 12,
+    "unavailable": 34,
     "failed": 0,
-    "duplicate": 9,
-    "no_prose": 23
+    "duplicate": 33,
+    "no_prose": 33,
+    "deferred": 0
   },
   "discovery_errors": [],
   "discovery_notes": [
@@ -25,6 +27,7 @@
     "Inventory: https://orice.ubc.ca/location-sitemap.xml",
     "Inventory: https://orice.ubc.ca/staff-group-sitemap.xml",
     "Inventory: https://orice.ubc.ca/author-sitemap.xml",
+    "Inventory: https://orice.ubc.ca/",
     "https://orice.ubc.ca/wp-json/wp/v2/posts: 159 advertised records, 159 identified, 0 unexposed placeholders.",
     "https://orice.ubc.ca/wp-json/wp/v2/pages: 30 advertised records, 30 identified, 0 unexposed placeholders.",
     "https://orice.ubc.ca/wp-json/wp/v2/news: 99 advertised records, 99 identified, 0 unexposed placeholders.",

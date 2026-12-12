@@ -1,0 +1,1 @@
+## [Group Blog](https://blogs.ubc.ca/lfsgroupthree/)

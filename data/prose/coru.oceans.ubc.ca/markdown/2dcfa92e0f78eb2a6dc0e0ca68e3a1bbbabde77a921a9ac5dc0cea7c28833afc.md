@@ -1,0 +1,3 @@
+[filip\-milovac\-worldfish\-two\-fishermen\-catching\-reef\-fish\-solomon\-islands\-940x626](https://fisheries-coru.sites.olt.ubc.ca/files/2016/09/Filip-Milovac.-WorldFish-Two-fishermen-catching-reef-fish-Solomon-Islands-940x626-360x240.jpg)Closing the high seas to fishing could increase fish catches in coastal waters by 10%, compensating for expected losses due to climate change, finds a new Nippon Foundation\-Nereus Program study published in Fish and Fisheries\.
+
+[Read More](http://www.nereusprogram.org/sustainable-management-of-the-high-seas-could-recoup-fish-stock-losses-due-to-climate-change/)

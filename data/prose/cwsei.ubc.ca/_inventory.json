@@ -12,6 +12,17 @@
     "resolved_url": "https://cwsei.ubc.ca/"
   },
   {
+    "url": "https://cwsei.ubc.ca/%22http:////www.cwsei.ubc.ca//resources//TeachingPracticesInventory.htm/%22",
+    "discovered_by": [
+      "https://cwsei.ubc.ca/files/resources/tools/TeachingPracticesInventory-Qualtrics_Oct2014.qsf"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cwsei.ubc.ca/%22http:////www.cwsei.ubc.ca//resources//TeachingPracticesInventory.htm/%22",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://cwsei.ubc.ca/SEI_research/index.html",
     "discovered_by": [
       "https://cwsei.ubc.ca/sitemap.xml"
@@ -36,7 +47,8 @@
   {
     "url": "https://cwsei.ubc.ca/about/index.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -98,6 +110,57 @@
     "reason": null,
     "article_id": "prose:cwsei.ubc.ca:e7edaa9bc857206606471ffd",
     "resolved_url": "https://cwsei.ubc.ca/about/talkarchive.html"
+  },
+  {
+    "url": "https://cwsei.ubc.ca/files/courses/MATH256/formula_08.tex",
+    "discovered_by": [
+      "https://cwsei.ubc.ca/outcomes/departments/mathematics/math-256-mech-222-differential-equations.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://cwsei.ubc.ca/files/courses/MATH256/formula_08.tex",
+    "article_id": null
+  },
+  {
+    "url": "https://cwsei.ubc.ca/files/courses/PHYS315/syllabus_PHYS315_2011_UBC.rtf",
+    "discovered_by": [
+      "https://cwsei.ubc.ca/outcomes/departments/physicsastronomy/phys-315-physics-materials.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://cwsei.ubc.ca/files/courses/PHYS315/syllabus_PHYS315_2011_UBC.rtf",
+    "article_id": null
+  },
+  {
+    "url": "https://cwsei.ubc.ca/files/resources/tools/TeachingPracticesInventory-Qualtrics.qsf",
+    "discovered_by": [
+      "https://cwsei.ubc.ca/resources/tools/tpi.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://cwsei.ubc.ca/files/resources/tools/TeachingPracticesInventory-Qualtrics.qsf",
+    "article_id": null
+  },
+  {
+    "url": "https://cwsei.ubc.ca/files/resources/tools/TeachingPracticesInventory-Qualtrics_Oct2014.qsf",
+    "discovered_by": [
+      "https://cwsei.ubc.ca/resources/tools/tpi.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://cwsei.ubc.ca/files/resources/tools/TeachingPracticesInventory-Qualtrics_Oct2014.qsf",
+    "article_id": null
+  },
+  {
+    "url": "https://cwsei.ubc.ca/index.html",
+    "discovered_by": [
+      "https://cwsei.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:cwsei.ubc.ca:c6825b691e1af5ba48559597",
+    "resolved_url": "https://cwsei.ubc.ca/index.html"
   },
   {
     "url": "https://cwsei.ubc.ca/outcomes/departments/chemistry.html",
@@ -466,7 +529,8 @@
   {
     "url": "https://cwsei.ubc.ca/outcomes/index.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -477,18 +541,19 @@
   {
     "url": "https://cwsei.ubc.ca/resource-all.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:cwsei.ubc.ca:32d64a5195560b89b3d70be1",
-    "resolved_url": "https://cwsei.ubc.ca/resource-all.html"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://cwsei.ubc.ca/resources/course_materials.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -499,7 +564,8 @@
   {
     "url": "https://cwsei.ubc.ca/resources/guides.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -510,7 +576,8 @@
   {
     "url": "https://cwsei.ubc.ca/resources/index.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -532,7 +599,8 @@
   {
     "url": "https://cwsei.ubc.ca/resources/instructor/demos.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -565,7 +633,8 @@
   {
     "url": "https://cwsei.ubc.ca/resources/instructor/index.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -609,7 +678,8 @@
   {
     "url": "https://cwsei.ubc.ca/resources/instructor/prs.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -631,7 +701,8 @@
   {
     "url": "https://cwsei.ubc.ca/resources/literature.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",
@@ -664,7 +735,8 @@
   {
     "url": "https://cwsei.ubc.ca/resources/tools/index.html",
     "discovered_by": [
-      "https://cwsei.ubc.ca/sitemap.xml"
+      "https://cwsei.ubc.ca/sitemap.xml",
+      "https://cwsei.ubc.ca/"
     ],
     "source_modified_at": null,
     "status": "collected",

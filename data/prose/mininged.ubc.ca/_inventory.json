@@ -3,6 +3,7 @@
     "url": "https://mininged.ubc.ca/",
     "discovered_by": [
       "https://mininged.ubc.ca/page-sitemap.xml",
+      "https://mininged.ubc.ca/",
       "https://mininged.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -38,6 +39,7 @@
     "url": "https://mininged.ubc.ca/contact-us/",
     "discovered_by": [
       "https://mininged.ubc.ca/page-sitemap.xml",
+      "https://mininged.ubc.ca/",
       "https://mininged.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-24T18:48:03Z",
@@ -50,6 +52,7 @@
     "url": "https://mininged.ubc.ca/future-skills/",
     "discovered_by": [
       "https://mininged.ubc.ca/page-sitemap.xml",
+      "https://mininged.ubc.ca/",
       "https://mininged.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-24T18:47:54Z",
@@ -57,6 +60,17 @@
     "reason": null,
     "article_id": "prose:mininged.ubc.ca:1075",
     "resolved_url": "https://mininged.ubc.ca/future-skills/"
+  },
+  {
+    "url": "https://mininged.ubc.ca/imunify-bot-check",
+    "discovered_by": [
+      "https://mininged.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://mininged.ubc.ca/imunify-bot-check; browser escalation failed with Rendered HTTP 403: https://mininged.ubc.ca/imunify-bot-check",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://mininged.ubc.ca/privacy-policy/",
@@ -86,6 +100,7 @@
     "url": "https://mininged.ubc.ca/programs/mine-closure/",
     "discovered_by": [
       "https://mininged.ubc.ca/page-sitemap.xml",
+      "https://mininged.ubc.ca/",
       "https://mininged.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-24T19:14:21Z",
