@@ -78,7 +78,8 @@ describe.skipIf(process.platform === "win32")("prose export filesystem permissio
       for (const directory of ["prose", "prose/example", "prose/example/markdown"]) {
         expect(await mode(path.join(root, directory))).toBe(0o777 & ~mask);
       }
-      expect(files).toContain("prose/example/articles.csv");
+      expect(files).toContain("prose/example/articles.json");
+      expect(files).not.toContain("prose/example/articles.csv");
       expect(files.some((file) => file.endsWith(".md"))).toBe(true);
       for (const file of files) expect(await mode(path.join(root, file))).toBe(0o666 & ~mask);
     },

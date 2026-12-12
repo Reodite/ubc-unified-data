@@ -55,8 +55,11 @@ export interface ProseArticle extends Record<string, unknown> {
   api_url: string | null;
   upstream_id: string | number | null;
   title: string;
-  content_markdown: string;
+  /** Body text held in memory during a run; a stored row carries only `markdown_id`. */
+  content_markdown?: string;
   content_sha256: string;
+  /** File name of the standalone Markdown body under this source's `markdown/` folder. */
+  markdown_id: string;
   campus: ProseCampus;
   audience: ProseAudience;
   source_modified_at: string | null;
@@ -117,6 +120,11 @@ export function contentHash(title: string, markdown: string): string {
   return createHash("sha256").update(`${title}\n${markdown}`).digest("hex");
 }
 
+/** File name of the standalone Markdown body that holds an article's text. */
+export function markdownId(id: string): string {
+  return `${createHash("sha256").update(id).digest("hex")}.md`;
+}
+
 export function makeArticle(source: ProseSource, input: ArticleInput): ProseArticle | null {
   const sourceUrl = publicUbcUrl(secureUbcLink(input.url));
   const title = plainText(input.title);
@@ -127,8 +135,9 @@ export function makeArticle(source: ProseSource, input: ArticleInput): ProseArti
   const baseIdentity = input.upstreamId ?? createHash("sha256").update(urlKey(sourceUrl)).digest("hex").slice(0, 24);
   const listingPage = new URL(sourceUrl).searchParams.get("page");
   const identity = listingPage && listingPage !== "0" ? `${baseIdentity}-page-${listingPage}` : baseIdentity;
+  const id = `prose:${source.key}:${identity}`;
   return {
-    id: `prose:${source.key}:${identity}`,
+    id,
     category: "prose",
     subcategory: source.key,
     source_id: source.key,
@@ -138,6 +147,7 @@ export function makeArticle(source: ProseSource, input: ArticleInput): ProseArti
     title,
     content_markdown: converted.markdown,
     content_sha256: contentHash(title, converted.markdown),
+    markdown_id: markdownId(id),
     campus: source.campus,
     audience: source.audience ?? "undergraduate_and_shared",
     source_modified_at: input.sourceModifiedAt ?? null,

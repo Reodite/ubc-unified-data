@@ -373,7 +373,7 @@ export async function collectLiveSource(
         continue;
       }
       const article = makeArticle(source, input);
-      const stub = Boolean(article && paginationStub(article.content_markdown, article.source_url));
+      const stub = Boolean(article && paginationStub(article.content_markdown ?? "", article.source_url));
       follow(linkHtml, input.url, !article || stub, article?.content_markdown ?? "");
       if (!article || stub) {
         inventory.status = "no_prose";

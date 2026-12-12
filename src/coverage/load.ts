@@ -110,7 +110,7 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
   const articleRefs: ProseArticleRef[] = [];
   const articlesByKey = new Map<string, number>();
   const articleKeys = new Set<string>();
-  let graduateArticles: Array<{ source_url: string; links: Array<{ url: string }>; content_markdown?: string }> = [];
+  let graduateArticles: Array<{ source_url: string; links: Array<{ url: string }>; markdown_id?: string }> = [];
   for (const raw of tables) {
     const key = (raw as { subcategory?: unknown }).subcategory;
     if (typeof key !== "string" || !key) throw new Error(`Prose catalog table has no subcategory: ${catalogFile}`);
@@ -120,7 +120,7 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
       title?: unknown;
       campus?: unknown;
       links?: Array<{ url: string }>;
-      content_markdown?: string;
+      markdown_id?: string;
     }>(articleFile).catch((error: NodeJS.ErrnoException) => {
       if (error.code === "ENOENT") return [];
       throw error;
@@ -158,7 +158,7 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     if (key === "graduate-studies")
       graduateArticles = articles.flatMap((article) =>
         typeof article.source_url === "string"
-          ? [{ source_url: article.source_url, links: article.links ?? [], content_markdown: article.content_markdown }]
+          ? [{ source_url: article.source_url, links: article.links ?? [], markdown_id: article.markdown_id }]
           : [],
       );
   }
@@ -205,7 +205,7 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     const pathname = trimmedPath(new URL(url).pathname);
     return {
       url,
-      hasContent: Boolean(articleByUrl.get(pathname)?.content_markdown?.trim()),
+      hasContent: Boolean(articleByUrl.get(pathname)?.markdown_id),
       linked: directoryLinks.has(pathname),
     };
   });

@@ -1,11 +1,10 @@
-import { createHash } from "node:crypto";
 import { mkdir, readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { CHUNK_BYTES, planChunkedArray, readChunkedArray, splitRecordEntries } from "../core/chunked-json.ts";
 import { DATA_DIR, Output, PRETTY_LIMIT, type DatasetInfo } from "../core/output.ts";
 import { utcnow } from "../core/utils.ts";
 import { object, string } from "../documents/source.ts";
-import { urlKey, type CollectionResult, type InventoryStatus, type ProseSource } from "./model.ts";
+import { urlKey, type CollectionResult, type InventoryStatus, type ProseArticle, type ProseSource } from "./model.ts";
 import { writeSignInBlacklist } from "./signin-blacklist.ts";
 
 /** Replace a coverage file through a rename so a parallel run never reads it half-written. */
@@ -48,6 +47,19 @@ export interface ProseCategorySummary extends Record<string, unknown> {
   datasets: DatasetInfo[];
 }
 
+/** Stored row for an article: it names the Markdown body instead of repeating its bytes. */
+function articleRow(article: ProseArticle): Record<string, unknown> {
+  const { content_markdown: _body, ...row } = article;
+  return row;
+}
+
+/** Body text for an article: the in-memory text, or the file a carried-over row names. */
+async function markdownBody(root: string, key: string, article: ProseArticle): Promise<string> {
+  if (typeof article.content_markdown === "string" && article.content_markdown.trim()) return article.content_markdown;
+  if (!article.markdown_id) throw new Error(`Article has no standalone Markdown: ${article.id}`);
+  return readFile(path.join(root, "prose", key, "markdown", article.markdown_id), "utf8");
+}
+
 const REFERENCE_TABLES: Record<string, string[]> = {
   "student-housing": [
     "housing/residences.json",
@@ -86,9 +98,8 @@ export async function writeProseCategory(
       subcategory: "Source subdivision within prose; curated keys or faculty hostnames",
       audience: "Declared source audience: curated student sources or public institutional sites",
       source_url: "Official public page to cite; content remains subject to publisher terms",
-      content_markdown: "Sanitized explanatory prose, without raw HTML tokens or remote image embeddings",
-      content_sha256: "SHA-256 of title plus newline plus content_markdown",
-      markdown_path: "Standalone Markdown body, relative to the data root; identical to content_markdown",
+      content_sha256: "SHA-256 of title plus newline plus the standalone Markdown body",
+      markdown_id: "File name of the standalone Markdown body under markdown/; the body is not repeated in this row",
       source_modified_at: "Publisher/API/sitemap modification time when exposed; null otherwise",
       retrieved_at: "Original retrieval time of the input snapshot, not its conversion time",
       source_records: "References back to preserved structured/mirrored tables",
@@ -98,11 +109,11 @@ export async function writeProseCategory(
   for (const article of result.articles) {
     const links = references.get(urlKey(article.source_url)) ?? [];
     article.source_records.push(...links);
-    const filename = `${createHash("sha256").update(article.id).digest("hex")}.md`;
-    article.markdown_path = `prose/${source.key}/markdown/${filename}`;
-    await out.raw(`markdown/${filename}`, article.content_markdown, { source: article.source_url });
+    await out.raw(`markdown/${article.markdown_id}`, await markdownBody(root, source.key, article), {
+      source: article.source_url,
+    });
   }
-  await out.table("articles", result.articles, { source: `https://${source.host}/` });
+  await out.json("articles.json", result.articles.map(articleRow), { source: `https://${source.host}/` });
   await out.chunkedJson(
     planChunkedArray("_inventory.json", result.inventory, {
       indent: result.inventory.length > PRETTY_LIMIT ? null : 2,
@@ -506,7 +517,7 @@ export async function writeProseIndex(
     category: "prose",
     generated_at: at,
     how_to_read:
-      "All prose lives below prose/<subcategory>/. Read articles.json (array), articles.csv (same rows) or each row's markdown_path. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
+      "All prose lives below prose/<subcategory>/. Read articles.json (array) and the Markdown body each row's markdown_id names under markdown/. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
     tables: sources.map((source) => {
       const summary = object(subcategories[source.key]);
       return {
@@ -515,7 +526,6 @@ export async function writeProseIndex(
         status: summary.status,
         records: summary.articles ?? null,
         json: `prose/${source.key}/articles.json`,
-        csv: summary.articles ? `prose/${source.key}/articles.csv` : null,
         inventory: `prose/${source.key}/_inventory.json`,
         coverage: `prose/${source.key}/_coverage.json`,
       };

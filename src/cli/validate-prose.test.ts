@@ -2,7 +2,6 @@ import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { stringifyCsv } from "../core/serialization.ts";
 import { makeArticle, type CollectionResult, type ProseSource } from "../prose/model.ts";
 import { writeProseCategory, writeProseIndex } from "../prose/output.ts";
 import { validateProseData } from "./validate-prose.ts";
@@ -65,7 +64,6 @@ async function changeRows(root: string, mutate: (rows: Array<Record<string, unkn
   const rows = JSON.parse(await readFile(file, "utf8")) as Array<Record<string, unknown>>;
   mutate(rows);
   await writeFile(file, JSON.stringify(rows));
-  await writeFile(path.join(root, "prose/example/articles.csv"), stringifyCsv(rows));
 }
 
 describe("unified prose verification", () => {
@@ -107,19 +105,24 @@ describe("unified prose verification", () => {
   });
 
   it("rejects unsafe Markdown even when its CSV matches", async () => {
-    const { root } = await corpus();
-    await changeRows(root, (rows) => {
-      rows[0]!.content_markdown = "<script>alert(1)</script>";
-    });
+    const { root, article } = await corpus();
+    await writeFile(path.join(root, "prose/example/markdown", article.markdown_id), "<script>alert(1)</script>");
     await expect(validateProseData(root)).rejects.toThrow("raw HTML is forbidden");
   });
 
   it("rejects prose content hash tampering", async () => {
+    const { root, article } = await corpus();
+    const file = path.join(root, "prose/example/markdown", article.markdown_id);
+    await writeFile(file, `${await readFile(file, "utf8")}\n\nDifferent instructions.`);
+    await expect(validateProseData(root)).rejects.toThrow("content hash mismatch");
+  });
+
+  it("rejects a stored row that repeats the article body", async () => {
     const { root } = await corpus();
     await changeRows(root, (rows) => {
-      rows[0]!.content_markdown += "\n\nDifferent instructions.";
+      rows[0]!.content_markdown = "Duplicated body.";
     });
-    await expect(validateProseData(root)).rejects.toThrow("content hash mismatch");
+    await expect(validateProseData(root)).rejects.toThrow("Raw/parallel prose field found");
   });
 
   it("rejects link metadata that differs from the validated body", async () => {
@@ -130,22 +133,16 @@ describe("unified prose verification", () => {
     await expect(validateProseData(root)).rejects.toThrow("link metadata mismatch");
   });
 
-  it("rejects CSV drift", async () => {
-    const { root } = await corpus();
-    await writeFile(path.join(root, "prose/example/articles.csv"), "different bytes");
-    await expect(validateProseData(root)).rejects.toThrow("JSON/CSV mismatch");
-  });
-
-  it("rejects standalone Markdown drift", async () => {
+  it("rejects a missing standalone Markdown body", async () => {
     const { root, article } = await corpus();
-    await writeFile(path.join(root, String(article.markdown_path)), "Changed body");
-    await expect(validateProseData(root)).rejects.toThrow("Standalone Markdown mismatch");
+    await rm(path.join(root, "prose/example/markdown", article.markdown_id));
+    await expect(validateProseData(root)).rejects.toThrow("Missing standalone Markdown");
   });
 
   it("rejects paths outside the prose subcategory", async () => {
     const { root } = await corpus();
     await changeRows(root, (rows) => {
-      rows[0]!.markdown_path = "prose/example/markdown/../../escape.md";
+      rows[0]!.markdown_id = "../../escape.md";
     });
     await expect(validateProseData(root)).rejects.toThrow("Unsafe prose path");
   });

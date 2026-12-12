@@ -141,21 +141,22 @@ Vancouver-only coverage.
 
 ## Prose article contract
 
-Under `prose/<subcategory>/`, read `articles.json`/`.csv`, `_inventory.json`,
-`_coverage.json` and `markdown/<article-id-hash>.md`. Standalone Markdown equals
-`content_markdown` byte for byte; use the record for its plain `title` and provenance.
-Manifests and coverage use `format: "markdown"`.
+Under `prose/<subcategory>/`, read `articles.json`, `_inventory.json`,
+`_coverage.json` and `markdown/<article-id-hash>.md`. Each row's `markdown_id` names
+its body file; the body text is not repeated in the row. Use the row for its plain
+`title` and provenance. Manifests and coverage use `format: "markdown"`.
 
 Preserve these fields:
 
 - `id`: stable `prose:<subcategory>:<publisher-id-or-URL-hash>`; `category` is
   `prose`, and `subcategory` identifies the source/topic subdivision. `source_id`
   and `upstream_id` identify source namespace and publisher record.
-- `content_sha256`: SHA-256 of `title + "\n" + content_markdown`.
+- `content_sha256`: SHA-256 of `title + "\n" + the standalone Markdown body`.
 - `source_url`, optional `api_url`, `source_modified_at` and `retrieved_at`: citation,
   available publisher date and snapshot time. Conversion does not refresh mirrored
   snapshots.
-- `source_records`: `{path, id}` links; `markdown_path` is relative to `data/`.
+- `source_records`: `{path, id}` links; `markdown_id` is a file name under
+  `prose/<subcategory>/markdown/`.
 - `campus`, `audience`, `links` and `warnings`: scope, destinations and conversion
   limits. Scope and titles do not establish eligibility, prices or building identity.
 
