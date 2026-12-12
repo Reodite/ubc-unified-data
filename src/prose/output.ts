@@ -291,8 +291,8 @@ function splitManifest(
   return splitRecordEntries(header, "subcategories", entries, MANIFEST_CHUNK_BYTES, "Prose manifest", true);
 }
 
-/** Read and merge numbered prose manifest chunks, rejecting gaps, duplicates or mixed headers. */
-export async function readProseManifest(root = DATA_DIR): Promise<ProseManifest> {
+/** Read and merge numbered prose manifest chunks once, rejecting gaps, duplicates or mixed headers. */
+async function readProseManifestOnce(root: string): Promise<ProseManifest> {
   const folder = path.join(root, "prose");
   const names = (await readdir(folder)).filter((name) => MANIFEST_CHUNK_NAME.test(name)).sort();
   if (!names.length) throw new Error(`Missing prose manifest chunks under ${folder}`);
@@ -326,6 +326,31 @@ export async function readProseManifest(root = DATA_DIR): Promise<ProseManifest>
     campus_scope: header["campus_scope"],
     subcategories,
   };
+}
+
+/**
+ * Read the prose manifest, retrying a read that a parallel run rewrites under it. A run writes its
+ * chunks and then removes the ones a smaller manifest no longer uses, so a reader can list a chunk
+ * that has gone by the time it opens it, or a set that is still being written. A gap that stays is
+ * still an error.
+ */
+export async function readProseManifest(
+  root = DATA_DIR,
+  options: { attempts?: number; waitMs?: number } = {},
+): Promise<ProseManifest> {
+  const attempts = Math.max(1, options.attempts ?? 4);
+  const waitMs = options.waitMs ?? 50;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await readProseManifestOnce(root);
+    } catch (error) {
+      const raced = /ENOENT|not numbered consecutively|Unexpected prose manifest part numbers|Missing prose manifest/.test(
+        String((error as Error)?.message),
+      );
+      if (!raced || attempt >= attempts) throw error;
+      await new Promise((resolve) => setTimeout(resolve, waitMs));
+    }
+  }
 }
 
 async function writeProseManifest(manifest: ProseManifest, root: string): Promise<void> {

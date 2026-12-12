@@ -1,15 +1,17 @@
 /** Limits that keep one very large source from holding the whole crawl open. */
 export interface SourceBudget {
-  pages: number;
+  /** Page ceiling for one run, or null to fetch until the time limit or the queue ends. */
+  pages: number | null;
   milliseconds: number;
 }
 
 /**
- * A mega-site such as a dictionary or museum catalogue can declare more pages than a run can
- * reasonably fetch. The cap is a safety valve, not a scope decision: pages that were not fetched
- * stay in the inventory as deferred, and a later run continues from them.
+ * A source finishes when its queue is empty or its time limit is spent. A run counts pages only to
+ * report them: a mega-site such as a dictionary can declare far more pages than one run fetches,
+ * and cutting the run short left thousands of crawlable URLs deferred while most of the time
+ * budget was still unused. Unfetched pages stay deferred for the next run either way.
  */
-export const DEFAULT_SOURCE_BUDGET: SourceBudget = { pages: 20_000, milliseconds: 45 * 60_000 };
+export const DEFAULT_SOURCE_BUDGET: SourceBudget = { pages: null, milliseconds: 45 * 60_000 };
 
 /**
  * Reads an operational override for the per-source time limit, so a long run can settle every
@@ -40,11 +42,12 @@ export class BudgetMeter {
 
   /** True when the source reached its page or time limit and the remaining queue stays deferred. */
   get exhausted(): boolean {
-    return this.pages >= this.budget.pages || this.now() - this.startedAt >= this.budget.milliseconds;
+    if (this.budget.pages !== null && this.pages >= this.budget.pages) return true;
+    return this.now() - this.startedAt >= this.budget.milliseconds;
   }
 
   /** Limits and usage for the coverage record. */
-  report(): { pages: number; seconds: number; limit_pages: number; limit_seconds: number } {
+  report(): { pages: number; seconds: number; limit_pages: number | null; limit_seconds: number } {
     return {
       pages: this.pages,
       seconds: Math.round((this.now() - this.startedAt) / 1000),

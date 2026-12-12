@@ -251,8 +251,8 @@ export async function readChunkedRecord(
   return output;
 }
 
-/** Read an array index, merging numbered chunks when the canonical path is a pointer. */
-export async function readChunkedArray(root: string, relpath: string): Promise<unknown[]> {
+/** Read an array index once, merging numbered chunks when the canonical path is a pointer. */
+async function readChunkedArrayOnce(root: string, relpath: string): Promise<unknown[]> {
   const value = await readJson(path.join(root, relpath));
   if (Array.isArray(value)) return value;
   if (!isPointer(value)) throw new Error(`Expected a row array: ${relpath}`);
@@ -268,4 +268,27 @@ export async function readChunkedArray(root: string, relpath: string): Promise<u
   if (merged.length !== expected)
     throw new Error(`Item count mismatch for ${relpath}: ${merged.length} != ${expected}`);
   return merged;
+}
+
+/**
+ * Read an array index, merging numbered chunks when the canonical path is a pointer. A parallel run
+ * replaces the chunks first and the pointer last, so one read can see a new chunk beside the old
+ * item count; the read is repeated, and a mismatch that stays is still an error.
+ */
+export async function readChunkedArray(
+  root: string,
+  relpath: string,
+  options: { attempts?: number; waitMs?: number } = {},
+): Promise<unknown[]> {
+  const attempts = Math.max(1, options.attempts ?? 4);
+  const waitMs = options.waitMs ?? 50;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await readChunkedArrayOnce(root, relpath);
+    } catch (error) {
+      const raced = /^Item count mismatch|^Unexpected part numbers/.test(String((error as Error).message));
+      if (attempt >= attempts || !raced) throw error;
+      await new Promise((resolve) => setTimeout(resolve, waitMs));
+    }
+  }
 }

@@ -99,7 +99,7 @@ export interface CollectionResult {
   inventory: InventoryEntry[];
   discoveryErrors: string[];
   discoveryNotes: string[];
-  budget?: { pages: number; seconds: number; limit_pages: number; limit_seconds: number };
+  budget?: { pages: number; seconds: number; limit_pages: number | null; limit_seconds: number };
   /** Inventory rows kept from the earlier run for URLs this run did not fetch. */
   retained?: number;
 }

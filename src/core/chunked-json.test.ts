@@ -112,6 +112,40 @@ describe("chunked JSON indexes", () => {
     expect(await readChunkedArray(root, relpath)).toEqual(items);
   });
 
+  it("reads through a mismatch that a parallel rewrite repairs", async () => {
+    const root = await temporaryRoot();
+    const items = Array.from({ length: 6 }, (_, index) => ({ url: `https://example.ubc.ca/${index}` }));
+    const relpath = "prose/example/_inventory.json";
+    await writeChunkedFiles(root, relpath, planChunkedArray(relpath, items.slice(0, 4), { chunkBytes: 120 }));
+    const pointerPath = path.join(root, relpath);
+    const pointer = JSON.parse(await readFile(pointerPath, "utf8")) as { items: number };
+    // The new pointer lands before its chunks, as a run that writes chunks first would show it.
+    pointer.items = items.length;
+    await writeFile(pointerPath, JSON.stringify(pointer), "utf8");
+    const repair = setTimeout(() => {
+      void writeChunkedFiles(root, relpath, planChunkedArray(relpath, items, { chunkBytes: 120 }));
+    }, 30);
+    try {
+      expect(await readChunkedArray(root, relpath, { attempts: 20, waitMs: 25 })).toEqual(items);
+    } finally {
+      clearTimeout(repair);
+    }
+  });
+
+  it("still reports a mismatch that no rewrite repairs", async () => {
+    const root = await temporaryRoot();
+    const items = Array.from({ length: 6 }, (_, index) => ({ url: `https://example.ubc.ca/${index}` }));
+    const relpath = "prose/example/_inventory.json";
+    await writeChunkedFiles(root, relpath, planChunkedArray(relpath, items.slice(0, 4), { chunkBytes: 160 }));
+    const pointerPath = path.join(root, relpath);
+    const pointer = JSON.parse(await readFile(pointerPath, "utf8")) as { items: number };
+    pointer.items = items.length;
+    await writeFile(pointerPath, JSON.stringify(pointer), "utf8");
+    await expect(readChunkedArray(root, relpath, { attempts: 2, waitMs: 5 })).rejects.toThrow(
+      /Item count mismatch/,
+    );
+  });
+
   it("writes an oversized record alone when the caller allows it", () => {
     const entries: Array<[string, unknown]> = [
       ["small", { ok: true }],

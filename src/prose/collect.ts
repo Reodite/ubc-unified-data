@@ -94,6 +94,87 @@ export async function deferredEarlier(source: ProseSource, root = DATA_DIR): Pro
   return urls;
 }
 
+/**
+ * The listing a page belongs to and its page number, when its URL carries one. Catalogs number pages
+ * in the path (`/browse/A/184`, `/calendar/2024/page/3`) or in a query (`?page=3`).
+ */
+function listingPage(url: URL): { prefix: string; page: number } | null {
+  const query = url.searchParams.get("page");
+  if (query !== null && /^\d+$/.test(query)) {
+    const rest = new URLSearchParams(url.search);
+    rest.delete("page");
+    return { prefix: `${url.pathname}?${rest.toString()}`, page: Number(query) };
+  }
+  const match = /^(.*\/page)\/(\d+)\/?$/.exec(url.pathname) ?? /^(.*)\/(\d+)\/?$/.exec(url.pathname);
+  if (!match) return null;
+  const page = Number(match[2]);
+  if (!Number.isInteger(page)) return null;
+  return { prefix: match[1]!, page };
+}
+
+/** Highest page a listing declares for itself in a `Page N of M` line, or null when it states none. */
+export function declaredLastPage(text: string): number | null {
+  const match = /^page\s+\d+\s+of\s+(\d+)/im.exec(text);
+  if (!match) return null;
+  const total = Number(match[1]);
+  return Number.isInteger(total) && total > 0 ? total : null;
+}
+
+/** True when a line is one or more Markdown links and nothing else. */
+function linkLine(line: string): boolean {
+  return line.replace(/\[[^\]]*\]\([^)]*\)/g, "").trim() === "";
+}
+
+/**
+ * True when the body is only the page's own numbering and its previous/next controls. A catalog
+ * answers a page past the end of a listing with that pagination and no entries at all, and storing
+ * that as an article records a page whose only text is `Page 184 of 8`.
+ */
+export function paginationStub(markdown: string, base: string): boolean {
+  let marker = false;
+  let links = 0;
+  for (const raw of markdown.split("\n")) {
+    const line = raw.replace(/\u00a0/g, " ").trim();
+    if (!line) continue;
+    if (/^page \d+ of \d+/i.test(line)) {
+      marker = true;
+      continue;
+    }
+    if (/^([-*_])\1{2,}$/.test(line) || /^\\.?\.{2,}$/.test(line)) continue;
+    // A line of page controls still links only to pages of this listing; an entry line does not.
+    if (linkLine(line)) {
+      for (const match of line.matchAll(/\[[^\]]*\]\(([^)]*)\)/g)) {
+        links++;
+        if (!listingSibling(match[1]!, base)) return false;
+      }
+      continue;
+    }
+    return false;
+  }
+  return marker && links > 0;
+}
+
+/**
+ * True when a link is another page of the listing the base page belongs to. Catalogs answer a page
+ * past their end with an empty listing that still links to pages of the same listing, so a crawl
+ * that follows those links walks page numbers forever and never reaches an article.
+ */
+export function listingSibling(link: string, base: string): boolean {
+  let from: URL;
+  let to: URL;
+  try {
+    from = new URL(base);
+    to = new URL(link);
+  } catch {
+    return false;
+  }
+  if (from.origin !== to.origin) return false;
+  const left = listingPage(from);
+  const right = listingPage(to);
+  if (!left || !right) return false;
+  return left.prefix === right.prefix && left.page !== right.page;
+}
+
 /** Moves pages no run has collected ahead of the ones the corpus already holds, keeping their order. */
 export function uncollectedFirst<T extends { url: string }>(queue: T[], collected: ReadonlySet<string>): T[] {
   return queue.sort(
@@ -187,9 +268,20 @@ export async function collectLiveSource(
     queue.push({ url, discoveredBy: ["Deferred by an earlier run"], modified: null });
   }
   uncollectedFirst(queue, fetchedEarlier);
-  const follow = (html: string, base: string) => {
+  const follow = (html: string, base: string, deadTail = false, prose = "") => {
     if (source.followLinks === false) return;
-    for (const link of articleLinks(html, source, base, allowedHosts)) {
+    const links = articleLinks(html, source, base, allowedHosts);
+    // A listing states its last page, and a catalog still answers a page past it with pagination
+    // and no entries, so a page number above that last page is never worth a request.
+    const last = listingPage(new URL(base)) ? declaredLastPage(prose) : null;
+    for (const link of links) {
+      // A page that yields no article is a listing page, and one of its page links only queues
+      // another empty page of the same listing. Follow everything else, so nothing real is lost.
+      if (deadTail && listingSibling(link, base)) continue;
+      if (last !== null && listingSibling(link, base)) {
+        const sibling = listingPage(new URL(link));
+        if (sibling && sibling.page > last) continue;
+      }
       const url = sourceUrl(link);
       const key = urlKey(url);
       if (queued.has(key)) continue;
@@ -250,7 +342,7 @@ export async function collectLiveSource(
         try {
           input = extractArticle(response, source);
         } catch (error) {
-          follow(response.body, response.url);
+          follow(response.body, response.url, true);
           // A script shell or access wall can still serve prose when the browser renders it, but a
           // page that already renders text without a prose container has none to recover.
           const escalates =
@@ -274,7 +366,6 @@ export async function collectLiveSource(
         linkHtml = response.body;
       }
       inventory.resolved_url = input.url;
-      follow(linkHtml, input.url);
       const resolvedExclusion = source.scope(input.url, plainText(input.title), entry.recordType);
       if (resolvedExclusion) {
         inventory.status = "excluded";
@@ -282,9 +373,13 @@ export async function collectLiveSource(
         continue;
       }
       const article = makeArticle(source, input);
-      if (!article) {
+      const stub = Boolean(article && paginationStub(article.content_markdown, article.source_url));
+      follow(linkHtml, input.url, !article || stub, article?.content_markdown ?? "");
+      if (!article || stub) {
         inventory.status = "no_prose";
-        inventory.reason = "No article text remains after removing executable/interactive content.";
+        inventory.reason = stub
+          ? "Page repeats only its own page numbering and controls; the entries it lists live on other pages."
+          : "No article text remains after removing executable/interactive content.";
         continue;
       }
       const duplicate = byUrl.get(urlKey(article.source_url)) ?? byId.get(article.id);

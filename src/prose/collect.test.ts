@@ -8,6 +8,7 @@ import {
   collectLiveSource,
   deferredEarlier,
   extractionDisposition,
+  paginationStub,
   uncollectedFirst,
 } from "./collect.ts";
 import { AccessInterstitialError, NoProseError } from "./html.ts";
@@ -46,6 +47,126 @@ describe("article failure classification", () => {
     expect(extractionDisposition(new NoProseError("No recognized prose container"))).toBe("no_prose");
     expect(extractionDisposition(new AccessInterstitialError("Access interstitial"))).toBe("unavailable");
     expect(extractionDisposition(new Error("Unexpected parser failure"))).toBe("failed");
+  });
+});
+
+describe("pagination tails", () => {
+  const listing = (links: string) => new Response(`<html><body><main></main>${links}</body></html>`);
+  const browseSource: ProseSource = {
+    ...source,
+    strategy: "links",
+    sitemaps: undefined,
+    roots: ["https://example.ubc.ca/browse/A/9000"],
+    scope: () => null,
+  };
+
+  it("stops at a page whose only links are the page either side of it", async () => {
+    const requested: string[] = [];
+    const result = await collectLiveSource(
+      browseSource,
+      client((url) => {
+        requested.push(url.pathname);
+        if (url.pathname === "/browse/A/9000")
+          return listing('<a href="/browse/A/8999">previous</a><a href="/browse/A/9001">next</a>');
+        throw new Error(`Unexpected URL: ${url.href}`);
+      }),
+    );
+    expect(requested).toContain("/browse/A/9000");
+    expect(requested).not.toContain("/browse/A/9001");
+    expect(requested).not.toContain("/browse/A/8999");
+    expect(result.inventory.map((entry) => entry.url)).not.toContain("https://example.ubc.ca/browse/A/9001");
+  });
+
+  it("stops at a listing page that links to other pages of the same listing", async () => {
+    const requested: string[] = [];
+    const result = await collectLiveSource(
+      browseSource,
+      client((url) => {
+        requested.push(url.pathname);
+        if (url.pathname === "/browse/A/9000")
+          return listing(
+            '<a href="/browse/A/1">A</a><a href="/browse/A/2">B</a><a href="/browse/A/3">C</a>',
+          );
+        throw new Error(`Unexpected URL: ${url.href}`);
+      }),
+    );
+    expect(requested.filter((pathname) => pathname !== "/browse/A/9000")).toEqual([]);
+    expect(result.inventory.map((entry) => entry.url)).toEqual(["https://example.ubc.ca/browse/A/9000"]);
+  });
+
+  it("records a page that repeats only its pagination as no_prose", async () => {
+    expect(
+      paginationStub(
+        "Page 184 of 7, 686 entries total\n\n\u00a0[Previous page](https://example.ubc.ca/browse/A/183)\n\n[1](https://example.ubc.ca/browse/A/1)[2](https://example.ubc.ca/browse/A/2)\n\n[Next page](https://example.ubc.ca/browse/A/185)\n\n---\n\n---",
+        "https://example.ubc.ca/browse/A/184",
+      ),
+    ).toBe(true);
+    expect(
+      paginationStub(
+        "Page 4 of 8, 728 entries total\n\n[Previous page](https://example.ubc.ca/browse/M/3)\n\n[men in sheepskin coats](https://example.ubc.ca/dchp2/entries/men)",
+        "https://example.ubc.ca/browse/M/4",
+      ),
+    ).toBe(false);
+    expect(paginationStub("Muskrat houses were built of woven reeds.", "https://example.ubc.ca/a")).toBe(false);
+  });
+
+  it("does not store a page past the end of a listing as an article", async () => {
+    const requested: string[] = [];
+    const result = await collectLiveSource(
+      browseSource,
+      client((url) => {
+        requested.push(url.pathname);
+        if (url.pathname === "/browse/A/9000")
+          return page(
+            "Entries starting with A",
+            '<p>Page 184 of 8, 728 entries total</p><a href="/browse/A/8999">Previous page</a><a href="/browse/A/9001">Next page</a>',
+          );
+        throw new Error(`Unexpected URL: ${url.href}`);
+      }),
+    );
+    expect(requested.filter((pathname) => pathname !== "/browse/A/9000")).toEqual([]);
+    expect(result.articles).toHaveLength(0);
+    expect(result.inventory[0]!.status).toBe("no_prose");
+  });
+
+  it("does not queue a page past the last page a listing declares", async () => {
+    const requested: string[] = [];
+    const result = await collectLiveSource(
+      { ...browseSource, roots: ["https://example.ubc.ca/browse/A/4"] },
+      client((url) => {
+        requested.push(url.pathname);
+        if (url.pathname === "/browse/A/4")
+          return page(
+            "Entries starting with A",
+            '<p>Page 4 of 5, 90 entries total</p><a href="/dchp2/entries/muskrat">muskrat</a><a href="/browse/A/5">Next page</a><a href="/browse/A/6">Next page</a>',
+          );
+        if (url.pathname === "/browse/A/5")
+          return page(
+            "Entries starting with A",
+            '<p>Page 5 of 5, 90 entries total</p><a href="/browse/A/4">Previous page</a>',
+          );
+        throw new Error(`Unexpected URL: ${url.href}`);
+      }),
+    );
+    expect(requested).toContain("/browse/A/5");
+    expect(requested).not.toContain("/browse/A/6");
+    expect(result.inventory.map((entry) => entry.url)).not.toContain("https://example.ubc.ca/browse/A/6");
+  });
+
+  it("still follows a listing that links to an article", async () => {
+    const requested: string[] = [];
+    const result = await collectLiveSource(
+      browseSource,
+      client((url) => {
+        requested.push(url.pathname);
+        if (url.pathname === "/browse/A/9000")
+          return listing('<a href="/browse/A/9001">next</a><a href="/guide">Guide</a>');
+        if (url.pathname === "/guide") return page("Guide", "<p>Full explanation of the rules.</p>");
+        throw new Error(`Unexpected URL: ${url.href}`);
+      }),
+    );
+    expect(requested).toContain("/guide");
+    expect(result.articles).toHaveLength(1);
   });
 });
 

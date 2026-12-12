@@ -147,6 +147,31 @@ describe("prose manifest chunks", () => {
     ]);
   }, 15_000);
 
+  it("reads a manifest whose chunk a parallel run removed", async () => {
+    const root = await temporaryRoot();
+    const folder = path.join(root, "prose");
+    await mkdir(folder, { recursive: true });
+    const header = {
+      category: "prose",
+      generated_at: "2026-01-01T00:00:00Z",
+      format: "markdown",
+      campus_scope: "x",
+    };
+    const chunk = (part: number, subcategories: Record<string, unknown>) =>
+      JSON.stringify({ ...header, part, parts: 2, subcategories });
+    await writeFile(path.join(folder, "_manifest.001.json"), chunk(1, { a: { articles: 1 } }));
+    // The second chunk is still missing while a parallel run writes the new manifest.
+    const repair = setTimeout(() => {
+      void writeFile(path.join(folder, "_manifest.002.json"), chunk(2, { b: { articles: 2 } }));
+    }, 30);
+    try {
+      const manifest = await readProseManifest(root, { attempts: 20, waitMs: 25 });
+      expect(Object.keys(manifest.subcategories)).toEqual(["a", "b"]);
+    } finally {
+      clearTimeout(repair);
+    }
+  });
+
   it("rebuilds the index from the coverage written by completed sources", async () => {
     const root = await temporaryRoot();
     const folder = path.join(root, "prose", "example");
