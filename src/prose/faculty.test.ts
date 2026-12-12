@@ -12,7 +12,7 @@ describe("derived faculty prose sources", () => {
     for (const source of sources) {
       expect(source).toMatchObject({
         host: source.key,
-        title: `Public ${source.key} prose`,
+        title: source.key,
         campus: "vancouver",
         strategy: "auto",
         audience: "public_institutional",
