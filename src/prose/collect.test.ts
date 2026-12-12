@@ -50,6 +50,26 @@ describe("article failure classification", () => {
   });
 });
 
+describe("site names", () => {
+  const root = { ...source, strategy: "links" as const, sitemaps: undefined, roots: ["https://example.ubc.ca/"], scope: () => null };
+
+  it("reads the site name from the declared root's title", async () => {
+    const result = await collectLiveSource(
+      root,
+      client(() => page("Home Page | Department of Examples", "<p>We teach examples to students.</p>")),
+    );
+    expect(result.site_name).toBe("Department of Examples");
+  });
+
+  it("leaves the name unset when the root title names no site", async () => {
+    const result = await collectLiveSource(
+      root,
+      client(() => page("Home Page", "<p>We teach examples to students.</p>")),
+    );
+    expect(result.site_name ?? null).toBeNull();
+  });
+});
+
 describe("pagination tails", () => {
   const listing = (links: string) => new Response(`<html><body><main></main>${links}</body></html>`);
   const browseSource: ProseSource = {

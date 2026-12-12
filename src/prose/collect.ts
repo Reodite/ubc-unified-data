@@ -23,6 +23,7 @@ import {
   type InventoryEntry,
   type ProseSource,
 } from "./model.ts";
+import { siteNameFromHtml } from "./site-name.ts";
 
 /**
  * Absent optional CMS APIs are normal: robots rules, unpublished post types and broken REST
@@ -289,6 +290,8 @@ export async function collectLiveSource(
       queue.push({ url, discoveredBy: [base], modified: null });
     }
   };
+  // The declared root's own title names the whole site; every other page title names a page.
+  const roots = new Set((source.roots ?? [`https://${source.host}/`]).map((url) => urlKey(url)));
   const byUrl = new Map<string, string>();
   const byId = new Map<string, string>();
   progress(`${source.key}: ${queue.length} inventory URLs before scope filtering`);
@@ -307,6 +310,11 @@ export async function collectLiveSource(
       article_id: null,
     };
     result.inventory.push(inventory);
+    const captureSiteName = (html: string | undefined) => {
+      if (result.site_name || !html || !roots.has(urlKey(entry.url))) return;
+      const name = siteNameFromHtml(source.host, html);
+      if (name) result.site_name = name;
+    };
     const excluded = !allowedHosts.has(new URL(entry.url).hostname)
       ? "Different source host; not traversed from this inventory."
       : source.scope(entry.url, plainText(entry.title ?? ""), entry.recordType);
@@ -319,7 +327,15 @@ export async function collectLiveSource(
       let input: ArticleInput;
       let linkHtml: string;
       const entryTitle = plainText(entry.title ?? "");
-      if (entry.html !== undefined && entryTitle && entry.retrievedAt && !needsRenderedHtml(entry.html)) {
+      // A source root is fetched as a page even when discovery supplied its body, because the CMS
+      // body has no <title> and the homepage title names the site.
+      if (
+        entry.html !== undefined &&
+        entryTitle &&
+        entry.retrievedAt &&
+        !needsRenderedHtml(entry.html) &&
+        !roots.has(urlKey(entry.url))
+      ) {
         input = {
           url: entry.url,
           title: entryTitle,
@@ -330,8 +346,10 @@ export async function collectLiveSource(
           retrievedAt: entry.retrievedAt,
         };
         linkHtml = entry.html;
+        captureSiteName(entry.html);
       } else {
         let response = await client.getPage(entry.url);
+        captureSiteName(response.body);
         const redirectedScope = source.scope(response.url, plainText(entry.title ?? ""), entry.recordType);
         if (redirectedScope) {
           inventory.status = "excluded";
@@ -358,6 +376,7 @@ export async function collectLiveSource(
             continue;
           }
           input = extractArticle(rendered, source);
+          captureSiteName(rendered.body);
           response = rendered;
         }
         input.upstreamId = entry.upstreamId ?? input.upstreamId;

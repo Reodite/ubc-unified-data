@@ -98,6 +98,8 @@ export interface DiscoveryEntry {
 
 export interface CollectionResult {
   source: string;
+  /** Display name the source's homepage title gave, when the crawl read one. */
+  site_name?: string | null;
   articles: ProseArticle[];
   inventory: InventoryEntry[];
   discoveryErrors: string[];

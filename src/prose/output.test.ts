@@ -9,6 +9,7 @@ import {
   readProseManifest,
   readProseSummaries,
   recordSkippedSource,
+  writeProseCategory,
   writeProseIndex,
   type ProseCategorySummary,
 } from "./output.ts";
@@ -209,6 +210,80 @@ describe("prose manifest chunks", () => {
     await writeProseIndex([source], summaries, root);
     const manifest = await readProseManifest(root);
     expect(manifest.subcategories.example).toMatchObject({ status: "complete", articles: 3 });
+  });
+
+  it("keeps a collected site name in coverage, the manifest and the name map", async () => {
+    const root = await temporaryRoot();
+    const source = {
+      key: "example",
+      title: "Public example prose",
+      host: "example.ubc.ca",
+      campus: "vancouver" as const,
+      strategy: "sitemap" as const,
+      scope: () => null,
+    };
+    const summary = await writeProseCategory(
+      source,
+      {
+        source: source.key,
+        site_name: "Department of Examples",
+        articles: [],
+        inventory: [],
+        discoveryErrors: [],
+        discoveryNotes: [],
+      },
+      root,
+    );
+    await writeProseIndex([source], new Map([[source.key, summary]]), root);
+    const coverage = JSON.parse(
+      await readFile(path.join(root, "prose", source.key, "_coverage.json"), "utf8"),
+    ) as Record<string, unknown>;
+    expect(coverage.site_name).toBe("Department of Examples");
+    expect((await readProseManifest(root)).subcategories.example).toMatchObject({
+      title: "Department of Examples",
+    });
+    const catalog = JSON.parse(await readFile(path.join(root, "prose", "_catalog.json"), "utf8")) as {
+      tables: Array<{ subcategory: string; title: string }>;
+    };
+    expect(catalog.tables.find((table) => table.subcategory === "example")?.title).toBe("Department of Examples");
+    const names = JSON.parse(await readFile(path.join(root, "prose", "_site-names.json"), "utf8")) as {
+      hosts: Record<string, string>;
+    };
+    expect(names.hosts).toEqual({ example: "Department of Examples" });
+
+    const rebuilt = await readProseSummaries([source], root);
+    expect(rebuilt.get("example")?.site_name).toBe("Department of Examples");
+    expect(rebuilt.get("example")?.title).toBe("Department of Examples");
+  });
+
+  it("keeps the declared title when the homepage named no site", async () => {
+    const root = await temporaryRoot();
+    const source = {
+      key: "example",
+      title: "Example guidance",
+      host: "example.ubc.ca",
+      campus: "vancouver" as const,
+      strategy: "sitemap" as const,
+      scope: () => null,
+    };
+    const summary = await writeProseCategory(
+      source,
+      {
+        source: source.key,
+        site_name: null,
+        articles: [],
+        inventory: [],
+        discoveryErrors: [],
+        discoveryNotes: [],
+      },
+      root,
+    );
+    await writeProseIndex([source], new Map([[source.key, summary]]), root);
+    const names = JSON.parse(await readFile(path.join(root, "prose", "_site-names.json"), "utf8")) as {
+      hosts: Record<string, string>;
+    };
+    expect(names.hosts).toEqual({});
+    expect((await readProseManifest(root)).subcategories.example).toMatchObject({ title: "Example guidance" });
   });
 
   it("replaces a coverage file by rename and leaves no temporary file behind", async () => {

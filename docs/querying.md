@@ -146,6 +146,11 @@ Under `prose/<subcategory>/`, read `articles.json`, `_inventory.json`,
 its body file; the body text is not repeated in the row. Use the row for its plain
 `title` and provenance. Manifests and coverage use `format: "markdown"`.
 
+`_coverage.json` keeps the homepage `site_name` the crawl read for the source, and
+the manifest and catalog use it as the source title. [_site-names.json](../data/prose/_site-names.json)
+maps each source key to that name for lookup; a source without a name keeps its
+declared title.
+
 Preserve these fields:
 
 - `id`: stable `prose:<subcategory>:<publisher-id-or-URL-hash>`; `category` is

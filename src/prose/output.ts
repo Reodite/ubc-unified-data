@@ -36,6 +36,8 @@ export const PROSE_PIPELINE = "combined-links-v1";
 
 export interface ProseCategorySummary extends Record<string, unknown> {
   title: string;
+  /** Display name the homepage title gave this source; null or absent when it named none. */
+  site_name?: string | null;
   status: "complete" | "complete_with_unavailable" | "complete_with_failures" | "bounded" | "partial" | "not_collected";
   mode: string;
   folder: string;
@@ -51,24 +53,6 @@ export interface ProseCategorySummary extends Record<string, unknown> {
 function articleRow(article: ProseArticle): Record<string, unknown> {
   const { content_markdown: _body, ...row } = article;
   return row;
-}
-
-/** Display name per host, read from the homepage title; a host without one keeps its declared title. */
-async function readSiteNames(root: string): Promise<Map<string, string>> {
-  let file: Record<string, unknown>;
-  try {
-    file = object(JSON.parse(await readFile(path.join(root, "prose/_site-names.json"), "utf8")));
-  } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return new Map();
-    throw error;
-  }
-  const hosts = object(file.hosts);
-  const names = new Map<string, string>();
-  for (const [host, name] of Object.entries(hosts)) {
-    const text = string(name);
-    if (text) names.set(host, text);
-  }
-  return names;
 }
 
 /** Body text for an article: the in-memory text, or the file a carried-over row names. */
@@ -162,6 +146,7 @@ export async function writeProseCategory(
     mode: source.strategy,
     pipeline: PROSE_PIPELINE,
     format: "markdown",
+    site_name: result.site_name ?? null,
     inventory_urls: result.inventory.length,
     articles: result.articles.length,
     dispositions,
@@ -188,7 +173,8 @@ export async function writeProseCategory(
   });
   if (status !== "partial") await out.prune();
   return {
-    title: (await readSiteNames(root)).get(source.key) ?? source.title,
+    title: result.site_name ?? source.title,
+    site_name: result.site_name ?? null,
     status,
     mode: source.strategy,
     folder: `prose/${source.key}`,
@@ -414,7 +400,6 @@ export async function readProseSummaries(
   root = DATA_DIR,
 ): Promise<Map<string, ProseCategorySummary>> {
   const summaries = new Map<string, ProseCategorySummary>();
-  const names = await readSiteNames(root);
   for (const source of sources) {
     let coverage: Record<string, unknown>;
     try {
@@ -439,8 +424,10 @@ export async function readProseSummaries(
         ...coverage,
         dispositions,
       });
+    const siteName = string(coverage.site_name) || null;
     summaries.set(source.key, {
-      title: names.get(source.key) ?? source.title,
+      title: siteName ?? source.title,
+      site_name: siteName,
       status,
       mode: string(coverage.mode) || source.strategy,
       folder: `prose/${source.key}`,
@@ -510,7 +497,6 @@ export async function writeProseIndex(
   try {
     previous = (await readProseManifest(root)).subcategories;
   } catch {}
-  const names = await readSiteNames(root);
   const subcategories = Object.fromEntries(
     indexed.map((source) => {
       const prior = object(previous[source.key] ?? {});
@@ -524,9 +510,16 @@ export async function writeProseIndex(
           };
       const current = updated.get(source.key);
       const merged = current ? { ...base, ...current } : base;
-      return [source.key, { ...merged, title: names.get(source.key) ?? string(merged.title) ?? source.title }];
+      return [source.key, merged];
     }),
   );
+  // A source keeps the name its homepage title gave during collection; a run that did not reach it
+  // keeps the name already indexed, and without any the declared title stays the display title.
+  const siteName = (key: string): string | null => string(object(subcategories[key]).site_name) || null;
+  for (const [key, summary] of Object.entries(subcategories)) {
+    const row = object(summary);
+    if (updated.has(key)) row.title = siteName(key) ?? string(row.title) ?? key;
+  }
   const at = utcnow();
   await writeProseManifest(
     {
@@ -548,7 +541,7 @@ export async function writeProseIndex(
       const summary = object(subcategories[source.key]);
       return {
         subcategory: source.key,
-        title: names.get(source.key) ?? source.title,
+        title: siteName(source.key) ?? string(summary.title) ?? source.title,
         status: summary.status,
         records: summary.articles ?? null,
         json: `prose/${source.key}/articles.json`,
@@ -559,4 +552,30 @@ export async function writeProseIndex(
   });
   await writeProseFailures(indexed, root);
   await writeSignInBlacklist(indexed, root);
+  // The name map is a lookup for readers; the coverage files hold the captured names, so it can be
+  // rebuilt from them without the crawl cache that first read the titles.
+  const hosts = Object.fromEntries(
+    indexed
+      .flatMap((source) => {
+        const name = siteName(source.key);
+        return name ? [[source.key, name] as const] : [];
+      })
+      .sort(([left], [right]) => left.localeCompare(right, "en")),
+  );
+  // Names of sources this run did not touch live in `subcategories` already, so the map keeps them.
+  await writeFile(
+    path.join(root, "prose/_site-names.json"),
+    `${JSON.stringify(
+      {
+        category: "prose",
+        generated_at: at,
+        how_to_read:
+          "One display name per prose source, read from its homepage title during collection. The manifest and catalog carry it as the source title; a source without a name falls back to its declared title.",
+        hosts,
+      },
+      null,
+      2,
+    )}\n`,
+    { mode: 0o600 },
+  );
 }
