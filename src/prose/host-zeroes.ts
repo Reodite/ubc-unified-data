@@ -4,10 +4,21 @@
  * Every host either produces articles or appears here. A dropped host is no longer
  * registered; a retained host stays registered because its site is alive but cannot be
  * collected (robots, an access block, no prose surface) or its content is not Vancouver's.
- * Duplicate entries name the host whose source holds the same content.
+ * Duplicate entries name the host whose source holds the same content. An off-topic host is
+ * live and readable, but its homepage review found no UBC Vancouver course, program, research
+ * or annual-report information.
  */
 
-export type HostZeroReason = "defunct" | "duplicate" | "non-vancouver" | "non-ubc" | "restricted" | "no-content";
+import { OFF_TOPIC_HOSTS } from "./off-topic-hosts.ts";
+
+export type HostZeroReason =
+  | "defunct"
+  | "duplicate"
+  | "non-vancouver"
+  | "non-ubc"
+  | "restricted"
+  | "no-content"
+  | "off-topic";
 
 export interface HostZeroExplanation {
   reason: HostZeroReason;
@@ -141,6 +152,7 @@ const RENDERED_SHELL: Readonly<Record<string, string>> = {
 
 function build(): Record<string, HostZeroExplanation> {
   const entries: Record<string, HostZeroExplanation> = {};
+  for (const [host, detail] of Object.entries(OFF_TOPIC_HOSTS)) entries[host] = retained("off-topic", detail, host);
   for (const [host, detail] of Object.entries(RENDERED_SHELL)) entries[host] = retained("restricted", detail, host);
   for (const host of ["cshc.ubc.ca", "www.cshc.ubc.ca"])
     entries[host] = retained("no-content", "The crawl found one page without an article container.", host);
