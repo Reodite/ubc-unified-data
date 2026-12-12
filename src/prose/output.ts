@@ -53,6 +53,24 @@ function articleRow(article: ProseArticle): Record<string, unknown> {
   return row;
 }
 
+/** Display name per host, read from the homepage title; a host without one keeps its declared title. */
+async function readSiteNames(root: string): Promise<Map<string, string>> {
+  let file: Record<string, unknown>;
+  try {
+    file = object(JSON.parse(await readFile(path.join(root, "prose/_site-names.json"), "utf8")));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return new Map();
+    throw error;
+  }
+  const hosts = object(file.hosts);
+  const names = new Map<string, string>();
+  for (const [host, name] of Object.entries(hosts)) {
+    const text = string(name);
+    if (text) names.set(host, text);
+  }
+  return names;
+}
+
 /** Body text for an article: the in-memory text, or the file a carried-over row names. */
 async function markdownBody(root: string, key: string, article: ProseArticle): Promise<string> {
   if (typeof article.content_markdown === "string" && article.content_markdown.trim()) return article.content_markdown;
@@ -170,7 +188,7 @@ export async function writeProseCategory(
   });
   if (status !== "partial") await out.prune();
   return {
-    title: source.title,
+    title: (await readSiteNames(root)).get(source.key) ?? source.title,
     status,
     mode: source.strategy,
     folder: `prose/${source.key}`,
@@ -396,6 +414,7 @@ export async function readProseSummaries(
   root = DATA_DIR,
 ): Promise<Map<string, ProseCategorySummary>> {
   const summaries = new Map<string, ProseCategorySummary>();
+  const names = await readSiteNames(root);
   for (const source of sources) {
     let coverage: Record<string, unknown>;
     try {
@@ -421,7 +440,7 @@ export async function readProseSummaries(
         dispositions,
       });
     summaries.set(source.key, {
-      title: source.title,
+      title: names.get(source.key) ?? source.title,
       status,
       mode: string(coverage.mode) || source.strategy,
       folder: `prose/${source.key}`,
@@ -491,6 +510,7 @@ export async function writeProseIndex(
   try {
     previous = (await readProseManifest(root)).subcategories;
   } catch {}
+  const names = await readSiteNames(root);
   const subcategories = Object.fromEntries(
     indexed.map((source) => {
       const prior = object(previous[source.key] ?? {});
@@ -503,7 +523,8 @@ export async function writeProseIndex(
             folder: `prose/${source.key}`,
           };
       const current = updated.get(source.key);
-      return [source.key, current ? { ...base, ...current } : base];
+      const merged = current ? { ...base, ...current } : base;
+      return [source.key, { ...merged, title: names.get(source.key) ?? string(merged.title) ?? source.title }];
     }),
   );
   const at = utcnow();
@@ -527,7 +548,7 @@ export async function writeProseIndex(
       const summary = object(subcategories[source.key]);
       return {
         subcategory: source.key,
-        title: source.title,
+        title: names.get(source.key) ?? source.title,
         status: summary.status,
         records: summary.articles ?? null,
         json: `prose/${source.key}/articles.json`,
