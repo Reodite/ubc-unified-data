@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-12T19:56:11Z",
+  "generated_at": "2026-12-12T20:18:38Z",
   "how_to_read": "All prose lives below prose/<subcategory>/. Read articles.json (array) and the Markdown body each row's markdown_id names under markdown/. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
   "tables": [
     {
@@ -3224,15 +3224,6 @@
       "json": "prose/communications.vpfo.ubc.ca/articles.json",
       "inventory": "prose/communications.vpfo.ubc.ca/_inventory.json",
       "coverage": "prose/communications.vpfo.ubc.ca/_coverage.json"
-    },
-    {
-      "subcategory": "community.grad.ubc.ca",
-      "title": "Graduate Student Community",
-      "status": "complete",
-      "records": 3,
-      "json": "prose/community.grad.ubc.ca/articles.json",
-      "inventory": "prose/community.grad.ubc.ca/_inventory.json",
-      "coverage": "prose/community.grad.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "communityengagement.ubc.ca",
@@ -11029,15 +11020,6 @@
       "coverage": "prose/ultrai.med.ubc.ca/_coverage.json"
     },
     {
-      "subcategory": "unclaimedtuitioncredit.ubc.ca",
-      "title": "Unclaimed Tuition Credit",
-      "status": "complete",
-      "records": 3,
-      "json": "prose/unclaimedtuitioncredit.ubc.ca/articles.json",
-      "inventory": "prose/unclaimedtuitioncredit.ubc.ca/_inventory.json",
-      "coverage": "prose/unclaimedtuitioncredit.ubc.ca/_coverage.json"
-    },
-    {
       "subcategory": "undergrad.familypractice.ubc.ca",
       "title": "Department of Family Practice",
       "status": "complete",
@@ -11045,15 +11027,6 @@
       "json": "prose/undergrad.familypractice.ubc.ca/articles.json",
       "inventory": "prose/undergrad.familypractice.ubc.ca/_inventory.json",
       "coverage": "prose/undergrad.familypractice.ubc.ca/_coverage.json"
-    },
-    {
-      "subcategory": "undergraduatescholarships.ubc.ca",
-      "title": "undergraduatescholarships.ubc.ca",
-      "status": "complete",
-      "records": 1,
-      "json": "prose/undergraduatescholarships.ubc.ca/articles.json",
-      "inventory": "prose/undergraduatescholarships.ubc.ca/_inventory.json",
-      "coverage": "prose/undergraduatescholarships.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "upham.chbe.ubc.ca",

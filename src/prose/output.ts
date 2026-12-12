@@ -359,9 +359,10 @@ export async function readProseManifest(
     try {
       return await readProseManifestOnce(root);
     } catch (error) {
-      const raced = /ENOENT|not numbered consecutively|Unexpected prose manifest part numbers|Missing prose manifest/.test(
-        String((error as Error)?.message),
-      );
+      const raced =
+        /ENOENT|not numbered consecutively|Unexpected prose manifest part numbers|Missing prose manifest/.test(
+          String((error as Error)?.message),
+        );
       if (!raced || attempt >= attempts) throw error;
       await new Promise((resolve) => setTimeout(resolve, waitMs));
     }

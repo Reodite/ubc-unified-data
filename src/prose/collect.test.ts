@@ -51,7 +51,13 @@ describe("article failure classification", () => {
 });
 
 describe("site names", () => {
-  const root = { ...source, strategy: "links" as const, sitemaps: undefined, roots: ["https://example.ubc.ca/"], scope: () => null };
+  const root = {
+    ...source,
+    strategy: "links" as const,
+    sitemaps: undefined,
+    roots: ["https://example.ubc.ca/"],
+    scope: () => null,
+  };
 
   it("reads the site name from the declared root's title", async () => {
     const result = await collectLiveSource(
@@ -104,9 +110,7 @@ describe("pagination tails", () => {
       client((url) => {
         requested.push(url.pathname);
         if (url.pathname === "/browse/A/9000")
-          return listing(
-            '<a href="/browse/A/1">A</a><a href="/browse/A/2">B</a><a href="/browse/A/3">C</a>',
-          );
+          return listing('<a href="/browse/A/1">A</a><a href="/browse/A/2">B</a><a href="/browse/A/3">C</a>');
         throw new Error(`Unexpected URL: ${url.href}`);
       }),
     );

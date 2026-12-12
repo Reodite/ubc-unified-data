@@ -141,9 +141,7 @@ describe("chunked JSON indexes", () => {
     const pointer = JSON.parse(await readFile(pointerPath, "utf8")) as { items: number };
     pointer.items = items.length;
     await writeFile(pointerPath, JSON.stringify(pointer), "utf8");
-    await expect(readChunkedArray(root, relpath, { attempts: 2, waitMs: 5 })).rejects.toThrow(
-      /Item count mismatch/,
-    );
+    await expect(readChunkedArray(root, relpath, { attempts: 2, waitMs: 5 })).rejects.toThrow(/Item count mismatch/);
   });
 
   it("writes an oversized record alone when the caller allows it", () => {

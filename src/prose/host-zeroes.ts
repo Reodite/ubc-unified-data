@@ -12,13 +12,7 @@
 import { OFF_TOPIC_HOSTS } from "./off-topic-hosts.ts";
 
 export type HostZeroReason =
-  | "defunct"
-  | "duplicate"
-  | "non-vancouver"
-  | "non-ubc"
-  | "restricted"
-  | "no-content"
-  | "off-topic";
+  "defunct" | "duplicate" | "non-vancouver" | "non-ubc" | "restricted" | "no-content" | "off-topic";
 
 export interface HostZeroExplanation {
   reason: HostZeroReason;

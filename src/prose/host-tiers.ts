@@ -2,6 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { DATA_DIR } from "../core/output.ts";
 import { normalizeHost } from "../host-crawl/urls.ts";
+import { OFF_TOPIC_HOSTS } from "./off-topic-hosts.ts";
 
 /** How a known host is crawled: direct HTTP, rendered browser, or not at all. */
 export const HOST_TIERS = ["http", "browser", "dead"] as const;
@@ -137,11 +138,16 @@ export async function readHostTierIndex(root = DATA_DIR): Promise<HostTierIndex>
 }
 
 export async function writeHostTierIndex(index: HostTierIndex, root = DATA_DIR): Promise<HostTierIndex> {
+  const offTopic = new Set(Object.keys(OFF_TOPIC_HOSTS));
   const canonical = parseHostTierIndex({
     generated_at: index.generated_at,
-    http: [...index.http].sort(),
-    browser: [...index.browser].sort((a, b) => (a.host < b.host ? -1 : a.host > b.host ? 1 : 0)),
-    dead: [...index.dead].sort((a, b) => (a.host < b.host ? -1 : a.host > b.host ? 1 : 0)),
+    http: [...index.http].filter((host) => !offTopic.has(host)).sort(),
+    browser: [...index.browser]
+      .filter((record) => !offTopic.has(record.host))
+      .sort((a, b) => (a.host < b.host ? -1 : a.host > b.host ? 1 : 0)),
+    dead: [...index.dead]
+      .filter((record) => !offTopic.has(record.host))
+      .sort((a, b) => (a.host < b.host ? -1 : a.host > b.host ? 1 : 0)),
   });
   await writeFile(path.join(root, TIER_FILE), `${JSON.stringify(canonical, null, 2)}\n`, "utf8");
   return canonical;
@@ -149,9 +155,12 @@ export async function writeHostTierIndex(index: HostTierIndex, root = DATA_DIR):
 
 export function tierLookup(index: HostTierIndex): ReadonlyMap<string, HostTier> {
   const tiers = new Map<string, HostTier>();
-  for (const host of index.http) tiers.set(host, "http");
-  for (const record of index.browser) tiers.set(record.host, "browser");
-  for (const record of index.dead) tiers.set(record.host, "dead");
+  // Off-topic hosts are classified by the reviewed list, not by the crawl index, so a fresh
+  // index never needs to carry them and a stale entry cannot resurrect them.
+  for (const host of Object.keys(OFF_TOPIC_HOSTS)) tiers.set(host, "dead");
+  for (const host of index.http) if (!OFF_TOPIC_HOSTS[host]) tiers.set(host, "http");
+  for (const record of index.browser) if (!OFF_TOPIC_HOSTS[record.host]) tiers.set(record.host, "browser");
+  for (const record of index.dead) if (!OFF_TOPIC_HOSTS[record.host]) tiers.set(record.host, "dead");
   return tiers;
 }
 

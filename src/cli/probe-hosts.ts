@@ -27,6 +27,7 @@ import {
   type HostTierRecord,
 } from "../prose/host-tiers.ts";
 import { HOST_ZERO_EXPLANATIONS } from "../prose/host-zeroes.ts";
+import { OFF_TOPIC_HOSTS } from "../prose/off-topic-hosts.ts";
 import { narrowToHosts, prepareProseCache, readPublishedHosts } from "../prose/run.ts";
 
 const WORKERS = 4;
@@ -88,10 +89,13 @@ export async function main(): Promise<number> {
   const known = [...new Set([...sources.map((source) => source.host), ...Object.keys(HOST_ZERO_EXPLANATIONS)])]
     .filter((host) => !REJECTED_HOSTS.has(host))
     .sort();
+  const offTopic = new Set(Object.keys(OFF_TOPIC_HOSTS));
   const hosts = narrowToHosts(
     known.map((host) => ({ host })),
     process.argv.slice(2),
-  ).map((entry) => entry.host);
+  )
+    .map((entry) => entry.host)
+    .filter((host) => !offTopic.has(host));
   const chosen = new Set(hosts);
   const previous = await existingIndex();
   const settled = previous ? crawlSettledDead(previous) : new Map<string, HostTierRecord>();
@@ -174,9 +178,13 @@ export async function main(): Promise<number> {
     });
   }
 
-  const http: string[] = (previous?.http ?? []).filter((host) => !chosen.has(host));
-  const browserRecords: HostTierRecord[] = (previous?.browser ?? []).filter((record) => !chosen.has(record.host));
-  const dead: HostTierRecord[] = (previous?.dead ?? []).filter((record) => !chosen.has(record.host));
+  const http: string[] = (previous?.http ?? []).filter((host) => !chosen.has(host) && !offTopic.has(host));
+  const browserRecords: HostTierRecord[] = (previous?.browser ?? []).filter(
+    (record) => !chosen.has(record.host) && !offTopic.has(record.host),
+  );
+  const dead: HostTierRecord[] = (previous?.dead ?? []).filter(
+    (record) => !chosen.has(record.host) && !offTopic.has(record.host),
+  );
   let kept = 0;
   for (const host of hosts) {
     const crawlDead = settled.get(host);

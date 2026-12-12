@@ -4,7 +4,8 @@
  * Keep this list in step with the host tier index, which keeps these hosts out of the crawl.
  */
 export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
-  "3pg.forestry.ubc.ca": "Manual and tutorials for a third-party forest growth model, not UBC courses, programs or research.",
+  "3pg.forestry.ubc.ca":
+    "Manual and tutorials for a third-party forest growth model, not UBC courses, programs or research.",
   "aboriginal.landfood.ubc.ca": "Empty plant-use database template pages that link to e-flora; no UBC content.",
   "acal50.linguistics.ubc.ca": "Microsite for the 2019 ACAL50 linguistics conference; no lasting UBC program content.",
   "acasymposium.arts.ubc.ca": "Annual student-chapter conference microsite, not UBC courses, programs or research.",
@@ -30,20 +31,25 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "aqc25.phas.ubc.ca": "Single 2025 conference microsite; no lasting UBC program or research content.",
   "arc.ubc.ca": "Database of a historic London bookshop catalogue; not UBC information.",
   "asc.air.arts.ubc.ca": "Arts Service Centre internal Workday support portal for faculty and staff.",
-  "aseezoneiv2022.engineering.ubc.ca": "Microsite for a past 2022 engineering education conference; no UBC program or research information.",
+  "aseezoneiv2022.engineering.ubc.ca":
+    "Microsite for a past 2022 engineering education conference; no UBC program or research information.",
   "asia.air.arts.ubc.ca": "Asian Studies internal resources behind CWL login: forms and room booking.",
   "atom.moa.ubc.ca": "Archival catalogue database interface of records, not UBC prose about programs or research.",
   "auschwitz75.arts.ubc.ca": "Microsite for a 2020 commemorative event; no lasting UBC program or research reference.",
-  "auschwitzacademicguide.arts.ubc.ca": "Companion site to a published book on Auschwitz; a publication, not UBC information.",
+  "auschwitzacademicguide.arts.ubc.ca":
+    "Companion site to a published book on Auschwitz; a publication, not UBC information.",
   "backthebirds.ubc.ca": "Athletics donation campaign page with counters; no UBC information content.",
   "barn.lsi.ubc.ca": "Default UBC CMS placeholder page with only department links.",
   "bartlett.chem.ubc.ca": "Unfilled theme placeholder with editing instructions only.",
   "bcbreathoflife.arts.ubc.ca": "2017 single-event institute microsite; no lasting program or research content.",
-  "beaconjournal.arts.ubc.ca": "Undergraduate multimedia journal of student work; a publication, not UBC program information.",
+  "beaconjournal.arts.ubc.ca":
+    "Undergraduate multimedia journal of student work; a publication, not UBC program information.",
   "bhakha.arts.ubc.ca": "Symposium and workshop microsite for one 2026 event; no lasting UBC program information.",
-  "bigtrees.forestry.ubc.ca": "BC BigTree Registry nomination pages; a public tree registry, not UBC program information.",
+  "bigtrees.forestry.ubc.ca":
+    "BC BigTree Registry nomination pages; a public tree registry, not UBC program information.",
   "biobank.mbim.ubc.ca": "Placeholder page under reconstruction, no UBC information.",
-  "biomedicalinnovation.pathways.med.ubc.ca": "Pathways magazine feature issue; a publication, not UBC program information.",
+  "biomedicalinnovation.pathways.med.ubc.ca":
+    "Pathways magazine feature issue; a publication, not UBC program information.",
   "bozenakarwowska.arts.ubc.ca": "One professor's personal site listing her books and articles.",
   "brainhealth.pathways.med.ubc.ca": "Pathways magazine feature issue; a publication, not UBC program information.",
   "brainpalmseq.med.ubc.ca": "Interactive RNA-seq expression database, a data tool not prose",
@@ -75,7 +81,9 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "collection.belkin.ubc.ca": "Artwork catalogue database with search fields, not explanatory UBC prose.",
   "collections.beatymuseum.ubc.ca": "Beaty Museum specimen catalogue database.",
   "comm.air.arts.ubc.ca": "Internal Arts communications service page behind CWL login, not courses or research.",
-  "commons.allard.ubc.ca": "Allard Research Commons repository of books, theses and working papers; a publication archive.",
+  "commons.allard.ubc.ca":
+    "Allard Research Commons repository of books, theses and working papers; a publication archive.",
+  "community.grad.ubc.ca": "CWL login gate for a graduate student discussion forum.",
   "coursehelp.ubc.ca": "UBCO course chatbot software, not a UBC Vancouver information site.",
   "covid19.ubc.ca": "Replaced pandemic page that only points to current communicable disease guidance.",
   "cpdjournalclub.med.ubc.ca": "Stale 2012/2013 continuing education journal club microsite.",
@@ -84,7 +92,8 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "crowdfundraising.ubc.ca": "Donation campaign page for one student team, not UBC information.",
   "crwr.air.arts.ubc.ca": "Creative Writing internal admin forms and handbooks behind CWL login.",
   "csl.ubc.ca": "404 page that points readers to a moved UBC community learning site.",
-  "cuttingedge.isgp.ubc.ca": "Student-run peer-reviewed ISGP journal; a publication, not UBC program or research information.",
+  "cuttingedge.isgp.ubc.ca":
+    "Student-run peer-reviewed ISGP journal; a publication, not UBC program or research information.",
   "cv.obgyn.ubc.ca": "Sign-in portal with no public information.",
   "cwed.spph.ubc.ca": "Workplace exposure database project, a data resource rather than UBC prose.",
   "cws.landfood.ubc.ca": "Microsite for a past 2023 symposium.",
@@ -92,7 +101,8 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "data.library.ubc.ca": "Data repository interface for licensed datasets and files, not UBC prose.",
   "dawn7.phas.ubc.ca": "One-off 2024 conference microsite, not UBC program or research information",
   "dcd14.osot.ubc.ca": "Past international conference microsite with registration and venue pages",
-  "dchp.arts.ubc.ca": "Dictionary of Canadianisms on Historical Principles; a reference work published by UBC but not about UBC.",
+  "dchp.arts.ubc.ca":
+    "Dictionary of Canadianisms on Historical Principles; a reference work published by UBC but not about UBC.",
   "dictionaries.arts.ubc.ca": "Moved-page stub; the project now lives at rel-lex.arts.ubc.ca",
   "digitalsalon.arts.ubc.ca": "Stale 2016 event-series page with one poster download",
   "digitalu.magic.ubc.ca": "Stale 2013 app-idea contest page",
@@ -106,26 +116,34 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "ehealth.med.ubc.ca": "Moved-page stub that sends visitors to a new website",
   "elearning.globalhealth.med.ubc.ca": "Sign-in gate for a course platform, no public content",
   "engl.air.arts.ubc.ca": "English department intranet; body is a login prompt and two internal menu links.",
-  "enunciate.arts.ubc.ca": "Interactive IPA chart and speech-sound reference; a published reference work, not UBC information.",
+  "enunciate.arts.ubc.ca":
+    "Interactive IPA chart and speech-sound reference; a published reference work, not UBC information.",
   "erminej.msl.ubc.ca": "Download page for a gene-set analysis software tool, not UBC information.",
   "eslingerland.arts.ubc.ca": "Personal homepage of one professor with biography and research interests.",
   "etpj.allard.ubc.ca": "Single conference microsite for a 2026 trusts and pensions event.",
-  "faculty-staff.educ.ubc.ca": "Internal Faculty of Education staff portal of policies and newsletters, not program or research information.",
+  "faculty-staff.educ.ubc.ca":
+    "Internal Faculty of Education staff portal of policies and newsletters, not program or research information.",
   "faculty-staff.grad.ubc.ca": "Graduate Studies intranet gated by CWL; the described resources need the login.",
-  "faculty.pensions.ubc.ca": "Faculty pension plan member benefits site; not UBC course, program or research information.",
-  "facultywomensclub.ubc.ca": "Social club for faculty women and partners; not UBC course, program or research content.",
-  "fadg.irshdc.ubc.ca": "Archive of a closed Aboriginal Healing Foundation hosted at UBC; not UBC Vancouver information.",
+  "faculty.pensions.ubc.ca":
+    "Faculty pension plan member benefits site; not UBC course, program or research information.",
+  "facultywomensclub.ubc.ca":
+    "Social club for faculty women and partners; not UBC course, program or research content.",
+  "fadg.irshdc.ubc.ca":
+    "Archive of a closed Aboriginal Healing Foundation hosted at UBC; not UBC Vancouver information.",
   "fhis.ubc.ca": "Site is a maintenance notice, and its only stored page is a security block page.",
   "fib.phas.ubc.ca": "Single past student conference microsite, not UBC information",
   "fifty.linguistics.ubc.ca": "Past 2019 anniversary event page only",
   "finance.air.arts.ubc.ca": "Arts finance intranet; the page is a welcome line and a CWL login prompt.",
-  "finance.arts.ubc.ca": "Internal Faculty of Arts finance group mission page; not course, program or research information.",
-  "focusonpeople.ubc.ca": "UBC human-resources strategy framework for staff; not course, program or research information.",
+  "finance.arts.ubc.ca":
+    "Internal Faculty of Arts finance group mission page; not course, program or research information.",
+  "focusonpeople.ubc.ca":
+    "UBC human-resources strategy framework for staff; not course, program or research information.",
   "frackman.arts.ubc.ca": "One professor's personal homepage and bio",
   "frederiknoack.landfood.ubc.ca": "One professor's personal homepage: name, title and contact only.",
   "friedrichs.arts.ubc.ca": "Personal teaching and research website of one emeritus professor.",
   "fromstonetoscreen.amne.ubc.ca": "Placeholder page: site still under construction, no content.",
-  "fundingcalls.strategicplan.ubc.ca": "List of internal strategic-plan funding calls; an administration page, not UBC information.",
+  "fundingcalls.strategicplan.ubc.ca":
+    "List of internal strategic-plan funding calls; an administration page, not UBC information.",
   "futurespeakers.arts.ubc.ca": "Single speaker-series microsite; not a lasting UBC program or research record.",
   "fvicertificate.arts.ubc.ca": "Unpopulated template site with sample posts and no certificate program content.",
   "fyesymposium.ubc.ca": "Stale symposium microsite for a past teaching event.",
@@ -137,13 +155,15 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "ghrp.ubc.ca": "Empty page: no posts matched the query.",
   "give.ubc.ca": "Fundraising campaign page: donation appeals, not UBC information.",
   "giving.med.ubc.ca": "Faculty of Medicine fundraising appeal with donor totals.",
-  "globalhistoryanticolonialthought.ubc.ca": "Catalogue of books and articles on global history; a publication list, not UBC information.",
+  "globalhistoryanticolonialthought.ubc.ca":
+    "Catalogue of books and articles on global history; a publication list, not UBC information.",
   "globalip.allard.ubc.ca": "Microsite for a past 2023 conference, not ongoing UBC information",
   "gotrack.msl.ubc.ca": "Gene Ontology tracking database tool, no UBC information",
   "grsj.air.arts.ubc.ca": "Institute for Social Justice intranet; content sits behind a CWL login gate.",
   "gsc.landfood.ubc.ca": "Single annual student conference event site, not ongoing information",
   "h5p.open.ubc.ca": "Documentation for an interactive content software tool, not UBC information",
-  "habitat.scarp.ubc.ca": "Digital archive of UN Habitat conference documents; not UBC course, program or research information.",
+  "habitat.scarp.ubc.ca":
+    "Digital archive of UN Habitat conference documents; not UBC course, program or research information.",
   "headsdirectors.air.arts.ubc.ca": "Captcha wall on an internal Arts administration portal; no public UBC content.",
   "healclimatechange.ubc.ca": "Retired research cluster site; only a notice that the site is gone.",
   "healthsafety.air.arts.ubc.ca": "Captcha wall on an internal Arts administration portal; no public UBC content.",
@@ -160,14 +180,16 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "ictctvancouver2018.civil.ubc.ca": "Microsite for a 2018 road-safety workshop already held.",
   "iii.lsi.ubc.ca": "Stale 2012-2013 immunology outreach blog, no current information.",
   "ilj.allard.ubc.ca": "Inactive UBC law journal archive; published articles, not UBC information.",
-  "indigenous.researchethics.ubc.ca": "Catalogue of publication records and reading lists; a bibliography, not UBC prose.",
+  "indigenous.researchethics.ubc.ca":
+    "Catalogue of publication records and reading lists; a bibliography, not UBC prose.",
   "interprofessional.ubc.ca": "Defunct unit; homepage is only a closure notice",
   "iop.educ.ubc.ca": "Past conference microsite postponed to 2022",
   "irp.ubc.ca": "Retired program notice only; no courses, research or reports",
   "isit.air.arts.ubc.ca": "Arts ISIT knowledge base; the page is only a CWL login prompt.",
   "it.msl.ubc.ca": "Internal IT portal for lab members with one onboarding notice",
   "jbmurray.arts.ubc.ca": "One professor's personal homepage and blog",
-  "jemi.microbiology.ubc.ca": "Undergraduate research journal publishing microbiology papers; a publication, not UBC information.",
+  "jemi.microbiology.ubc.ca":
+    "Undergraduate research journal publishing microbiology papers; a publication, not UBC information.",
   "jennifer-douglas.arts.ubc.ca": "One professor's personal profile and research statement",
   "jonathanlgraves.arts.ubc.ca": "One professor's personal site about his teaching and courses",
   "jps.arts.ubc.ca": "Student-run Journal of Political Studies; not UBC course, program or research information.",
@@ -191,7 +213,8 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "mud.sala.ubc.ca": "Photo blog: homepage is a single 2013 image post with no UBC content.",
   "murc.ubc.ca": "Stale 2014 undergraduate research conference page",
   "musc.air.arts.ubc.ca": "School of Music internal student portal; content sits behind CWL login.",
-  "musicresearchcluster.ubc.ca": "Homepage carries placeholder text about a cat, not UBC program or research information.",
+  "musicresearchcluster.ubc.ca":
+    "Homepage carries placeholder text about a cat, not UBC program or research information.",
   "naisa2017.arts.ubc.ca": "Past 2017 Indigenous studies conference site",
   "nathannunn.arts.ubc.ca": "One professor's personal homepage and CV",
   "naus.lsi.ubc.ca": "One professor's profile page with contact details",
@@ -206,8 +229,10 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "nwbs.sbme.ubc.ca": "Microsite for the 2025 biomechanics symposium",
   "oceanlaw.ubc.ca": "Research cluster page that says it is under construction",
   "oer.open.ubc.ca": "Repository of open textbooks and dictionaries published by UBC; not UBC program information.",
-  "oerhealthsocialwork.arts.ubc.ca": "Publishes student open-education literature reviews; a publication collection, not UBC information.",
-  "ojs.library.ubc.ca": "Hosts third-party open-access scholarly journals; not UBC course, program or research information.",
+  "oerhealthsocialwork.arts.ubc.ca":
+    "Publishes student open-education literature reviews; a publication collection, not UBC information.",
+  "ojs.library.ubc.ca":
+    "Hosts third-party open-access scholarly journals; not UBC course, program or research information.",
   "omeka.irshdc.ubc.ca": "Digital archive of project artworks and media; not UBC program or research information.",
   "openhouse.phas.ubc.ca": "Single 2024 graduate open-house microsite for admitted students.",
   "orice.air.arts.ubc.ca": "Internal arts administration intranet with staff-only resources.",
@@ -217,7 +242,8 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "pfc.med.ubc.ca": "Microsite for one past workshop, with no UBC course, program or research overview.",
   "phh.air.arts.ubc.ca": "Public Humanities Hub internal site; login required, no public content.",
   "physics.lo.open.ubc.ca": "Placeholder page that says the site is under construction.",
-  "pnwllpress.arts.ubc.ca": "Webstore selling PNWLL Press linguistics volumes; a publication store, not UBC information.",
+  "pnwllpress.arts.ubc.ca":
+    "Webstore selling PNWLL Press linguistics volumes; a publication store, not UBC information.",
   "poli.air.arts.ubc.ca": "Political Science intranet of policies and staff forms behind login.",
   "prhc.med.ubc.ca": "Discontinued graduate certificate program that accepts no applications.",
   "proftalk.ubc.ca": "Personal podcast page with literary interviews, not UBC information.",
@@ -245,12 +271,16 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "simardlab.forestry.ubc.ca": "Single professor profile page, not a lab site with content.",
   "slaresearchcluster.fhis.ubc.ca": "Unedited WordPress placeholder site with default text.",
   "slc.ubc.ca": "Stale 2014 Student Leadership Conference page, an event microsite.",
-  "slowfashion.ubc.ca": "Slow-fashion newsletter archive; a publication, not UBC course, program or research information.",
+  "slowfashion.ubc.ca":
+    "Slow-fashion newsletter archive; a publication, not UBC course, program or research information.",
   "soci.air.arts.ubc.ca": "Sociology department intranet for forms and calendars behind login.",
   "soggy.zoology.ubc.ca": "Marine data archive service, not prose about UBC.",
-  "sowk.air.arts.ubc.ca": "Internal School of Social Work staff portal behind a CWL login, not public course or research content.",
-  "sppga.air.arts.ubc.ca": "Internal SPPGA administration portal behind a CWL login, no public program or research content.",
-  "ssaww-pacific-northwest-reading-group.arts.ubc.ca": "Stale 2017 workshop microsite for a one-time literary reading group.",
+  "sowk.air.arts.ubc.ca":
+    "Internal School of Social Work staff portal behind a CWL login, not public course or research content.",
+  "sppga.air.arts.ubc.ca":
+    "Internal SPPGA administration portal behind a CWL login, no public program or research content.",
+  "ssaww-pacific-northwest-reading-group.arts.ubc.ca":
+    "Stale 2017 workshop microsite for a one-time literary reading group.",
   "staff.pensions.ubc.ca": "Staff pension plan administration pages; not UBC course, program or research information.",
   "statspace.elearning.ubc.ca": "Repository of shared open statistics teaching resources; an OER collection.",
   "status.it.ubc.ca": "Transient IT service-status feed of maintenance incidents, with no enduring UBC information.",
@@ -272,14 +302,20 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "trailsix.geog.ubc.ca": "Homepage holds only a news-ticker placeholder; no UBC content.",
   "trek.sites.olt.ubc.ca": "Stale 2013 cycling-event blog with old posts about Bike to Work Week.",
   "ubcmj.med.ubc.ca": "UBC Medical Journal, a student-run scholarly publication; not UBC program information.",
-  "ubcujp.psych.ubc.ca": "Undergraduate Journal of Psychology, a journal of published papers; not UBC program information.",
+  "ubcujp.psych.ubc.ca":
+    "Undergraduate Journal of Psychology, a journal of published papers; not UBC program information.",
   "ucare.food.ubc.ca": "Online bakery shop selling gift boxes and cakes, not UBC information.",
-  "uccs.arts.ubc.ca": "Microsite for one undergraduate conference and its call for papers; no lasting UBC program content.",
+  "uccs.arts.ubc.ca":
+    "Microsite for one undergraduate conference and its call for papers; no lasting UBC program content.",
+  "unclaimedtuitioncredit.ubc.ca": "Public lookup form for unclaimed funds, no UBC programs or research.",
   "undergrad.radiology.med.ubc.ca": "Moved-page stub that only points to an off-site address.",
+  "undergraduatescholarships.ubc.ca":
+    "Scholarship application portal with privacy notice only, no lasting information.",
   "unhabitat50.ubc.ca": "Single 2026 symposium microsite; programme and registration only.",
   "uniforum.ubc.ca": "Homepage redirects to vpfo.ubc.ca, whose content is already collected under that host.",
   "unitedway.ubc.ca": "Charity fundraising campaign page with donate and volunteer appeals.",
-  "unpredictable-conf-2021.sites.olt.ubc.ca": "Completed 2021 digital conference microsite, no current UBC information.",
+  "unpredictable-conf-2021.sites.olt.ubc.ca":
+    "Completed 2021 digital conference microsite, no current UBC information.",
   "vancouverlab.scarp.ubc.ca": "Stale 2018 two-week workshop announcement with no current content.",
   "videogamelaw.allard.ubc.ca": "Professor's blog on video game law worldwide; a publication not about UBC.",
   "vitality.med.ubc.ca": "Unfilled Faculty of Medicine template shell from 2018 with no centre content.",
@@ -287,27 +323,32 @@ export const OFF_TOPIC_HOSTS: Readonly<Record<string, string>> = {
   "web04.hli.ubc.ca": "Event photo gallery of a lab barbecue and Halloween, no UBC information.",
   "west-conference.ubc.ca": "Stale 2017 conference page that now shows a single image.",
   "wfrt.eoas.ubc.ca": "Weather forecast product service page, which the corpus excludes.",
-  "whitlockschluter.zoology.ubc.ca": "Companion resource site for a statistics textbook, not UBC course, program or research information.",
+  "whitlockschluter.zoology.ubc.ca":
+    "Companion resource site for a statistics textbook, not UBC course, program or research information.",
   "wildandimmersive.ubc.ca": "Children's forest-school camp program in Maple Ridge, not UBC Vancouver information.",
   "wildfire-symposium.forestry.ubc.ca": "Single 2024 symposium microsite that has already taken place.",
   "woodsurfsci.forestry.ubc.ca": "Placeholder page that only says the website is being rebuilt.",
   "wosc.osot.ubc.ca": "Past 2022 conference microsite with no current UBC information.",
   "wwest.mech.ubc.ca": "Archive notice that points to another site; no content of its own.",
   "www.anxietylab.educ.ubc.ca": "Unfilled WordPress theme placeholder, no lab content.",
-  "www.careerframework.ubc.ca": "Internal IT staff career-development framework; not UBC course, program or research information.",
+  "www.careerframework.ubc.ca":
+    "Internal IT staff career-development framework; not UBC course, program or research information.",
   "www.cecilgreenpark.ubc.ca": "Wedding and event venue hire, no UBC teaching or research.",
   "www.cms.ubc.ca": "WordPress hosting service sign-in, not UBC information.",
   "www.directory.ubc.ca": "Bare staff and faculty directory lookup interface, not prose.",
-  "www.facultyassociation.ubc.ca": "Faculty association site of labour relations and member services; not UBC academic information.",
+  "www.facultyassociation.ubc.ca":
+    "Faculty association site of labour relations and member services; not UBC academic information.",
   "www.fibrelab.ubc.ca": "Password-protected portal for group members; no public information.",
-  "www.futureofpublichousing.scarp.ubc.ca": "Microsite for a 2015 public-housing dialogue; not current UBC program or research information.",
+  "www.futureofpublichousing.scarp.ubc.ca":
+    "Microsite for a 2015 public-housing dialogue; not current UBC program or research information.",
   "www.iced17.mech.ubc.ca": "2017 conference microsite for an event that ended years ago.",
   "www.interprofessional.ubc.ca": "Unit closed in 2021; the page is only a closure notice.",
   "www.johnrobinson.ires.ubc.ca": "One professor's personal career narrative page.",
   "www.magic.ubc.ca": "MAGIC centre is closed; the page only tells visitors to leave.",
   "www.maps.ubc.ca": "Interactive campus map application, not readable prose.",
   "www.nwbs.mech.ubc.ca": "2016 Northwest Biomechanics Symposium microsite.",
-  "www.pda.ubc.ca": "UBC Postdoctoral Association welcome and notice pages; not UBC course, program or research information.",
+  "www.pda.ubc.ca":
+    "UBC Postdoctoral Association welcome and notice pages; not UBC course, program or research information.",
   "www.rise.ubc.ca": "Online research administration tool, not UBC information prose",
   "www.terry.ubc.ca": "Closed 2006-2016 project; homepage is a farewell notice",
   "www.upass.ubc.ca": "Serves the same planning pages as www.transportation.ubc.ca; duplicate host.",
