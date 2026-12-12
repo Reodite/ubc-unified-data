@@ -1,0 +1,1 @@
+[Dr\. Kevin Eva publishes two articles in the Journal of the American Medical Association about assessment biases and the validity of multiple mini\-interviews \(MMIs\)\.](http://med.ubc.ca/medical-education-researcher-finds-that-graders-can-be-biased-by-those-they-just-graded/)

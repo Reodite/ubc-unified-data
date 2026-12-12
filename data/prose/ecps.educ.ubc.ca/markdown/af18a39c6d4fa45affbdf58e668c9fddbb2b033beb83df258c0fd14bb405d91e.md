@@ -1,0 +1,5 @@
+[https://ecps\-educ\.sites\.olt\.ubc\.ca/special\-education/sped\-standards\-and\-values/](https://ecps-educ.sites.olt.ubc.ca/special-education/sped-standards-and-values/)[Special Education Area Policy and Procedure for Completing Program of Graduate Studies \(PGS\) and M\.Ed\. Professional Goals](https://ecps-educ.sites.olt.ubc.ca/sped-policy-and-procedures-for-pgs-and-m-ed-goals/)
+
+[https://ecps\-educ\.sites\.olt\.ubc\.ca/policies\-and\-procedures\-for\-completing\-program\-of\-graduate\-studies\-pgs\-document\-and\-m\-ed\-professional\-goals\-special\-education\-area\-october\-2023/](https://ecps-educ.sites.olt.ubc.ca/policies-and-procedures-for-completing-program-of-graduate-studies-pgs-document-and-m-ed-professional-goals-special-education-area-october-2023/)[Special Education Area Policy and Procedure for Transferring from M\.Ed\. Program to M\.A\. Program](https://ecps.educ.ubc.ca/sped-policy-and-procedure-for-sped-students-transferring-from-m-ed-program-to-m-a-program/)
+
+[Internal M\.A\. Application Review Form \(Special Education\)](https://ecps-educ.sites.olt.ubc.ca/files/2024/10/Internal-M.A.-Application-Review-Form-Special-Education.pdf)

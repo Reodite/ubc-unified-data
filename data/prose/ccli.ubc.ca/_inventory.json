@@ -243,6 +243,7 @@
     "url": "https://ccli.ubc.ca/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -256,6 +257,7 @@
     "url": "https://ccli.ubc.ca/10-questions-every-director-and-pension-fiduciary-should-be-asking-about-climate-change/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-12-01T13:51:35Z",
@@ -263,6 +265,17 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:12726",
     "resolved_url": "https://ccli.ubc.ca/10-questions-every-director-and-pension-fiduciary-should-be-asking-about-climate-change/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/2019/09/03/lisa-demarco-senior-partner-demarco-allen-llp/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/greenhouse-gas-pollution-pricing-act-is-constitutional-now-every-jurisdiction-must-curb-ghg-emissions/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/2019/09/03/lisa-demarco-senior-partner-demarco-allen-llp/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ccli.ubc.ca/26-canadian-climate-champions-announced-ahead-of-cop26-in-uk-and-canada-live-event/",
@@ -328,6 +341,7 @@
     "url": "https://ccli.ubc.ca/about/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-06T21:10:43Z",
@@ -340,6 +354,7 @@
     "url": "https://ccli.ubc.ca/about/our-network/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-23T17:03:05Z",
@@ -352,6 +367,7 @@
     "url": "https://ccli.ubc.ca/about/our-team/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-02T20:42:31Z",
@@ -364,6 +380,7 @@
     "url": "https://ccli.ubc.ca/about/who-we-are/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-12T16:13:59Z",
@@ -457,15 +474,191 @@
     "resolved_url": "https://ccli.ubc.ca/annual-report-2025-2026/"
   },
   {
+    "url": "https://ccli.ubc.ca/annualreport2023-2024/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource/annual-report-2023-2024/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:11123",
+    "resolved_url": "https://ccli.ubc.ca/annual-report-2023-2024/"
+  },
+  {
     "url": "https://ccli.ubc.ca/area/canada/",
     "discovered_by": [
       "https://ccli.ubc.ca/area-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-02T21:06:11+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/area/canada/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/10/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/11/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/10/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/11/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/12/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/11/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/12/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/13/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/12/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/13/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/14/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/13/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/14/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/15/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/14/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/15/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/16/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/15/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/16/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/16/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/7/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/8/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/8/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/canada/page/9/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/9/"
   },
   {
     "url": "https://ccli.ubc.ca/area/international/",
@@ -479,6 +672,127 @@
     "resolved_url": "https://ccli.ubc.ca/area/international/"
   },
   {
+    "url": "https://ccli.ubc.ca/area/international/page/10/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/11/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/10/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/11/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/12/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/11/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/12/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/12/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/7/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/8/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/8/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/international/page/9/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/10/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/9/"
+  },
+  {
     "url": "https://ccli.ubc.ca/area/usa/",
     "discovered_by": [
       "https://ccli.ubc.ca/area-sitemap.xml"
@@ -488,6 +802,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/area/usa/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/area/usa/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/usa/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/usa/page/2/"
   },
   {
     "url": "https://ccli.ubc.ca/as-climate-crisis-reshapes-business-board-directors-must-rethink-legal-duties/",
@@ -576,6 +901,17 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:7778",
     "resolved_url": "https://ccli.ubc.ca/bill-c-59-and-freedom-of-expression-a-legal-deep-dive-into-the-competition-act-amendments-and-the-constitutional-challenge/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/bill-c-59-anti-greenwashing/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/bill-c-59-anti-greenwashing/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ccli.ubc.ca/biodiversity-risk-in-the-board-room-where-to-start/",
@@ -710,6 +1046,17 @@
     "resolved_url": "https://ccli.ubc.ca/climate-change-risk-regulation-and-disclosure/"
   },
   {
+    "url": "https://ccli.ubc.ca/confidential-board-presentations/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/confidential-board-presentations/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ccli.ubc.ca/conservation-finance-and-indigenous-rights-effective-co-management-of-canadas-ecosystems/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
@@ -737,6 +1084,7 @@
     "url": "https://ccli.ubc.ca/contact-us/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-09T22:15:41Z",
@@ -806,6 +1154,17 @@
     "resolved_url": "https://ccli.ubc.ca/day-one-of-the-world-leaders-summit-cop26-chaotic-unambitious-but-pockets-of-hope/"
   },
   {
+    "url": "https://ccli.ubc.ca/day-one-of-the-world-leaders-summit-cop26/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/est-ce-que-la-cop26-etait-un-succes-reflexions-sur-les-resultats-de-la-cop26-avec-juvarya-veltkamp/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:5704",
+    "resolved_url": "https://ccli.ubc.ca/day-one-of-the-world-leaders-summit-cop26-chaotic-unambitious-but-pockets-of-hope/"
+  },
+  {
     "url": "https://ccli.ubc.ca/directors-and-officers-need-to-be-climate-competent-to-tackle-new-climate-challenges/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
@@ -854,6 +1213,19 @@
     "resolved_url": "https://ccli.ubc.ca/exploring-the-upgraded-edition-of-our-climate-risk-esg-for-corporate-governance-and-decision-making-micro-certificate-program/"
   },
   {
+    "url": "https://ccli.ubc.ca/extreme-weather-changing-insurance-small-mid-sized-insurers-face-new-governance-challenge/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/post-sitemap.xml",
+      "https://ccli.ubc.ca/",
+      "https://ccli.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-04T01:31:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ccli.ubc.ca:12771",
+    "resolved_url": "https://ccli.ubc.ca/extreme-weather-changing-insurance-small-mid-sized-insurers-face-new-governance-challenge/"
+  },
+  {
     "url": "https://ccli.ubc.ca/five-reasons-why-boards-of-directors-should-manage-and-disclose-climate-risks-now/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
@@ -864,6 +1236,17 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:5930",
     "resolved_url": "https://ccli.ubc.ca/five-reasons-why-boards-of-directors-should-manage-and-disclose-climate-risks-now/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ccli.ubc.ca:9931",
+    "resolved_url": "https://ccli.ubc.ca/fr/"
   },
   {
     "url": "https://ccli.ubc.ca/fr/10-questions-administrateur-fiduciaire-caisse-retraite-changements-climatiques/",
@@ -897,6 +1280,17 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:5562",
     "resolved_url": "https://ccli.ubc.ca/fr/6-mois-avant-la-cop26-26-champions-canadiens-du-climat/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/a-propos-de-nous/nos-experts/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/obtenez-une-presentation-confidentielle/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/a-propos-de-nous/nos-experts/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ccli.ubc.ca/fr/a-propos/",
@@ -976,6 +1370,303 @@
     "resolved_url": "https://ccli.ubc.ca/fr/apercu-du-congres-de-lassociation-pour-linvestissement-responsable-air-du-canada/"
   },
   {
+    "url": "https://ccli.ubc.ca/fr/area/canada/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/10/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/11/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/10/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/11/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/12/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/11/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/12/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/13/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/12/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/13/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/14/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/13/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/14/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/15/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/14/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/15/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/15/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/7/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/8/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/8/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/canada/page/9/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/canada/page/10/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/canada/page/9/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/10/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/11/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/10/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/11/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/11/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/7/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/8/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/8/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/area/international/page/9/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/area/international/page/10/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/area/international/page/9/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/assurance-tourmente-phenomenes-meteorologiques-extremes-petits-moyens-assureurs-reinventer-gouvernance/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/post-sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-07T11:07:00+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:12771",
+    "resolved_url": "https://ccli.ubc.ca/extreme-weather-changing-insurance-small-mid-sized-insurers-face-new-governance-challenge/"
+  },
+  {
     "url": "https://ccli.ubc.ca/fr/bulletin-trimestriel-mouvements-et-blocages-en-politique-climatique-canadienne/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml"
@@ -996,6 +1687,17 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:5872",
     "resolved_url": "https://ccli.ubc.ca/fr/canadas-balancing-act-on-climate-disclosure-rules/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/ce-que-nous-faisons/presentations-conseils-administration/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/comment-remporter-des-approvisionnements-importants-avec-le-gouvernement-canadien-en-adoptant-un-comportement-vert/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/ce-que-nous-faisons/presentations-conseils-administration/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ccli.ubc.ca/fr/changements-climatiques-prendre-la-responsabilite-du-ca-au-serieux/",
@@ -1190,8 +1892,8 @@
       "https://ccli.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2026-08-12T20:57:48+00:00",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ccli.ubc.ca:9931",
     "resolved_url": "https://ccli.ubc.ca/fr/"
   },
@@ -1449,6 +2151,83 @@
     "resolved_url": "https://ccli.ubc.ca/fr/lobligation-fiduciaire-peut-elle-permettre-de-debloquer-linvestissement-dimpact/"
   },
   {
+    "url": "https://ccli.ubc.ca/fr/location/alberta/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/alberta/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/alberta/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/location/ontario/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/ontario/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/ontario/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/location/ontario/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/ontario/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/ontario/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/location/ontario/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/ontario/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/ontario/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/location/quebec/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/quebec/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/quebec/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/location/quebec/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/quebec/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/quebec/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/location/saskatchewan/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/saskatchewan/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/saskatchewan/"
+  },
+  {
     "url": "https://ccli.ubc.ca/fr/loffice-dinvestissement-du-regime-de-pensions-du-canada-poursuivi-en-justice-par-ses-beneficiaires-comme-prevu-par-ccli-la-responsabilite-des-fiduciaires-est-mise-a-lepre/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml"
@@ -1458,6 +2237,61 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:7838",
     "resolved_url": "https://ccli.ubc.ca/fr/loffice-dinvestissement-du-regime-de-pensions-du-canada-poursuivi-en-justice-par-ses-beneficiaires-comme-prevu-par-ccli-la-responsabilite-des-fiduciaires-est-mise-a-lepre/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/loi-c-59-contre-l-ecoblanchiment/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/quand-les-engagements-en-faveur-de-la-neutralite-carbone-rencontrent-la-reglementation-i4pc-porte-plainte-aupres-de-lasc-et-revele-les-lacunes-du-cadre-de-divulgation-climatique-du-canada/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/loi-c-59-contre-l-ecoblanchiment/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/micro-certificat-en-ligne/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/decouvrez-ledition-amelioree-de-notre-programme-de-micro-certificat-risque-climatique-et-esg-pour-la-gouvernance-dentreprise-et-la-prise-de-decision/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/micro-certificat-en-ligne/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/nos-evenements/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/rapport-annuel-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/nos-evenements/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/nos-experts/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/quebec-net-positif-et-linitiative-canadienne-de-droit-climatique-sassocient-pour-offrir-des-presentations-gratuites-aux-conseils-dadministration-de-pme-pour-les-outiller-fac/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/nos-experts/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/notre-pole-des-connaissances/resource_type_filter/avis-juridique/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/des-juristes-et-avocats-au-canada-en-australie-au-japon-en-nouvellez-zelande-et-au-royaume-uni-declarent-que-les-risques-lies-a-la-nature-relevent-des-obligations-des-administrateurs/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/notre-pole-des-connaissances/resource_type_filter/avis-juridique/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ccli.ubc.ca/fr/notre-reponse-a-la-mise-a-jour-des-autorites-canadiennes-en-valeurs-mobilieres-concernant-leurs-projets-dinformation-sur-le-changement-climatique-et-la-diversite/",
@@ -1691,6 +2525,17 @@
     "resolved_url": "https://ccli.ubc.ca/fr/questions-directrices-pour-aider-les-administrateurs-dans-lindustrie-de-la-construction-pour-afin-de-superviser-les-risques-lies-aux-changements-climatiques/"
   },
   {
+    "url": "https://ccli.ubc.ca/fr/qui-nous-sommes/nos-experts/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/obtenez-une-presentation-confidentielle/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/qui-nous-sommes/nos-experts/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ccli.ubc.ca/fr/rapport-annuel-2023-2024/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml"
@@ -1724,6 +2569,17 @@
     "resolved_url": "https://ccli.ubc.ca/fr/rapport-annuel-2025-2026/"
   },
   {
+    "url": "https://ccli.ubc.ca/fr/recommandations-politiques/mettre-en-vigueur-le-reglement-51-107/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/notre-reponse-a-la-mise-a-jour-des-autorites-canadiennes-en-valeurs-mobilieres-concernant-leurs-projets-dinformation-sur-le-changement-climatique-et-la-diversite/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/recommandations-politiques/mettre-en-vigueur-le-reglement-51-107/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ccli.ubc.ca/fr/relever-le-defi-les-entreprises-doivent-imperativement-comprendre-les-risques-climatiques-et-agir-en-consequence/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml"
@@ -1755,6 +2611,28 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:12613",
     "resolved_url": "https://ccli.ubc.ca/fr/reponse-budget-federal-2026/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource/briefing-for-finance-biodiversity/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:9945",
+    "resolved_url": "https://ccli.ubc.ca/fr/ressources/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource/200-million-tonnes-of-opportunity/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/quebec-net-positive-and-the-canada-climate-law-initiative-are-partnering-to-offer-free-presentations-to-smes-boards-of-directors-to-help-them-accelerate-the-transition-to-a-low-carbon-economy/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://200million.ca/; browser escalation failed with Not a public UBC content endpoint: https://winlioncanada.ca/",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://ccli.ubc.ca/fr/resource/2022-canadian-pension-climate-report-card/",
@@ -1909,6 +2787,17 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:9194",
     "resolved_url": "https://ccli.ubc.ca/resource/assessment-of-climate-related-vulnerabilities-analytical-framework-and-toolkit/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource/assurer-avenir-resilient-changements-climatiques/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource-sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-07T11:07:00+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ccli.ubc.ca:12769",
+    "resolved_url": "https://ccli.ubc.ca/resource/insuring-climate-resilient-future-effective-climate-governance-property-casualty-insurers/"
   },
   {
     "url": "https://ccli.ubc.ca/fr/resource/audit-committees-and-effective-climate-governance-a-guide-for-boards-of-directors/",
@@ -3132,6 +4021,17 @@
     "resolved_url": "https://ccli.ubc.ca/resource/new-zealand-director-duties-to-manage-nature-related-risks-and-impact-on-natural-capital-legal-opinion-2023/"
   },
   {
+    "url": "https://ccli.ubc.ca/fr/resource/new-zealand-director-duties-to-manage-nature-related-risks-and-impact-on-natural-capital-legal-opinion-2023/https://ccli.ubc.ca/fr/resource/new-zealand-director-duties-to-manage-nature-related-risks-and-impact-on-natural-capital-legal-opinion-2023/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/des-juristes-et-avocats-au-canada-en-australie-au-japon-en-nouvellez-zelande-et-au-royaume-uni-declarent-que-les-risques-lies-a-la-nature-relevent-des-obligations-des-administrateurs/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/fr/resource/new-zealand-director-duties-to-manage-nature-related-risks-and-impact-on-natural-capital-legal-opinion-2023/https:/ccli.ubc.ca/fr/resource/new-zealand-director-duties-to-manage-nature-related-risks-and-impact-on-natural-capital-legal-opinion-2023/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ccli.ubc.ca/fr/resource/obligation-fiduciaire-et-prise-et-compet-de-facteurs-esg-etat-de-la-situation-dans-la-des-placements-des-regimes-de-retraite-au-quebec/",
     "discovered_by": [
       "https://ccli.ubc.ca/resource-sitemap.xml"
@@ -4032,6 +4932,182 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:9124",
     "resolved_url": "https://ccli.ubc.ca/resource/voluntarily-applying-issb-standards-a-guide-for-preparers/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/audio/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/audio/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/audio/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/10/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/11/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/10/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/11/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/12/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/11/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/12/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/13/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/12/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/13/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/14/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/13/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/14/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/15/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/14/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/15/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/15/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/7/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/8/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/8/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/9/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/10/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/resource_type/rapport-article/page/9/"
   },
   {
     "url": "https://ccli.ubc.ca/fr/ressources/",
@@ -5544,6 +6620,39 @@
     "resolved_url": "https://ccli.ubc.ca/introducing-canada-climate-week-xchange-ccwx-a-new-initiative-dedicated-to-promoting-cross-collaboration-on-canadas-climate-related-challenges/"
   },
   {
+    "url": "https://ccli.ubc.ca/introducing-canada-climate-week-xchange-ccwx/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:7714",
+    "resolved_url": "https://ccli.ubc.ca/introducing-canada-climate-week-xchange-ccwx-a-new-initiative-dedicated-to-promoting-cross-collaboration-on-canadas-climate-related-challenges/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/king-charles-iii-coronation-medal-awarded-to-canadians-for-climate-action/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/king-charles-iii-coronation-medal-awarded-to-canadians-for-climate-action/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/knowledge-hub/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/the-power-of-climate-conscious-pensions/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/knowledge-hub/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ccli.ubc.ca/landmark-legal-opinion-finds-that-canadian-directors-risk-lawsuits-over-climate-and-nature-inaction/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
@@ -5626,6 +6735,17 @@
     "resolved_url": "https://ccli.ubc.ca/location/british-columbia/"
   },
   {
+    "url": "https://ccli.ubc.ca/location/british-columbia/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/british-columbia/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/british-columbia/page/2/"
+  },
+  {
     "url": "https://ccli.ubc.ca/location/nova-scotia/",
     "discovered_by": [
       "https://ccli.ubc.ca/location-sitemap.xml"
@@ -5648,6 +6768,28 @@
     "resolved_url": "https://ccli.ubc.ca/location/ontario/"
   },
   {
+    "url": "https://ccli.ubc.ca/location/ontario/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/ontario/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/ontario/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/location/ontario/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/ontario/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/ontario/page/3/"
+  },
+  {
     "url": "https://ccli.ubc.ca/location/quebec/",
     "discovered_by": [
       "https://ccli.ubc.ca/location-sitemap.xml"
@@ -5657,6 +6799,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/location/quebec/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/location/quebec/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/location/quebec/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/location/quebec/page/2/"
   },
   {
     "url": "https://ccli.ubc.ca/location/saskatchewan/",
@@ -5692,6 +6845,28 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:5968",
     "resolved_url": "https://ccli.ubc.ca/meet-the-instructor-of-climate-risk-esg-for-corporate-governance-and-decision-making/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/micro-certificate-program/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/fr/events/micro-certificate-program-information-session/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/micro-certificate-program/strongerbc-future-skills-grant/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/take-action/climate-risk-program/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:10736",
+    "resolved_url": "https://ccli.ubc.ca/take-action/climate-risk-program/strongerbc-future-skills-grant/"
   },
   {
     "url": "https://ccli.ubc.ca/new-analysis-released-today-of-canada-pension-plans-private-investments-in-high-carbon-assets-reveals-a-troubling-incrementalism/",
@@ -5817,6 +6992,7 @@
     "url": "https://ccli.ubc.ca/new-report-reveals-major-gaps-in-voluntary-climate-reporting-underscoring-the-need-for-mandatory-climate-related-financial-disclosure/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-25T01:59:44Z",
@@ -5853,6 +7029,7 @@
     "url": "https://ccli.ubc.ca/news-insights/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-23T17:29:42Z",
@@ -5860,6 +7037,17 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:16",
     "resolved_url": "https://ccli.ubc.ca/news-insights/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/online-micro-certificate-course-climate-governance/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/exploring-the-upgraded-edition-of-our-climate-risk-esg-for-corporate-governance-and-decision-making-micro-certificate-program/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/online-micro-certificate-course-climate-governance/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ccli.ubc.ca/opinion-climate-change-and-the-canadian-insurance-industry/",
@@ -5910,6 +7098,17 @@
     "resolved_url": "https://ccli.ubc.ca/osfi-guideline-b-15-climate-risk-management-now-in-force/"
   },
   {
+    "url": "https://ccli.ubc.ca/our-experts/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/our-experts/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ccli.ubc.ca/our-response-to-the-canadian-securities-administrators-update-regarding-their-climate-related-and-diversity-related-disclosure-projects/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
@@ -5944,6 +7143,28 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:7822",
     "resolved_url": "https://ccli.ubc.ca/our-response-to-the-federal-governments-newly-released-budget/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/policy-recommendations/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2025-2026/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resources/policy-recommendations/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/policy-recommendations/bring-ni-51-107-into-force-asap/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/our-response-to-the-canadian-securities-administrators-update-regarding-their-climate-related-and-diversity-related-disclosure-projects/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/policy-recommendations/bring-ni-51-107-into-force-asap/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ccli.ubc.ca/private-actors-seeking-public-interest-standing-to-advance-public-interest-claims-against-governments/",
@@ -6058,7 +7279,7 @@
     "discovered_by": [
       "https://ccli.ubc.ca/resource-sitemap.xml"
     ],
-    "source_modified_at": "2026-12-02T21:06:11+00:00",
+    "source_modified_at": "2026-12-04T01:41:57+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:14",
@@ -6483,6 +7704,17 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ccli.ubc.ca:8886",
     "resolved_url": "https://ccli.ubc.ca/resource/canada-integrating-sustainability-goals-across-the-investment-industry/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource/canadas-conflicted-pension-managers/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/enhancing-effective-esg-and-climate-governance-in-pension-fund-oversight/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://www.shiftaction.ca/; browser escalation failed with Not a public UBC content endpoint: https://www.shiftaction.ca/",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://ccli.ubc.ca/resource/canadian-climate-disclosures-myth-vs-fact/",
@@ -7289,6 +8521,17 @@
     "resolved_url": "https://ccli.ubc.ca/resource/guide-on-adopting-a-climate-first-approach-in-sustainability-reporting/"
   },
   {
+    "url": "https://ccli.ubc.ca/resource/guideforcanadaportauthorities/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/canadas-ports-need-stronger-climate-governance-to-safeguard-trade-infrastructure/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:12643",
+    "resolved_url": "https://ccli.ubc.ca/resource/practical-guide-climate-governance-ports/"
+  },
+  {
     "url": "https://ccli.ubc.ca/resource/haida-law-of-gina-waadluxan-gud-ad-kwaagiida-and-indigenous-rights-in-conservation-finance/",
     "discovered_by": [
       "https://ccli.ubc.ca/resource-sitemap.xml",
@@ -7321,6 +8564,17 @@
     "source_modified_at": "2026-07-28T16:26:03Z",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:ccli.ubc.ca:11166",
+    "resolved_url": "https://ccli.ubc.ca/resource/ifrs-s2-adoption-by-jurisdiction-2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource/ifrs-s2-adoption-by-jurisdiction/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/les-progres-internationaux-se-poursuivent-en-matiere-divulgation-obligatoire-et-volontaire-dinformations-sur-le-climat-par-les-entreprises/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ccli.ubc.ca:11166",
     "resolved_url": "https://ccli.ubc.ca/resource/ifrs-s2-adoption-by-jurisdiction-2/"
   },
@@ -7359,6 +8613,18 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ccli.ubc.ca:8463",
     "resolved_url": "https://ccli.ubc.ca/resource/insolvency-risk-and-climate/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource/insuring-climate-resilient-future-effective-climate-governance-property-casualty-insurers/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource-sitemap.xml",
+      "https://ccli.ubc.ca/wp-json/wp/v2/resource"
+    ],
+    "source_modified_at": "2026-12-04T01:16:09Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:12769",
+    "resolved_url": "https://ccli.ubc.ca/resource/insuring-climate-resilient-future-effective-climate-governance-property-casualty-insurers/"
   },
   {
     "url": "https://ccli.ubc.ca/resource/integrating-nature-in-climate-scenario-analysis-for-enhanced-resilience/",
@@ -8538,11 +9804,44 @@
     "discovered_by": [
       "https://ccli.ubc.ca/resource_type-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-25T01:50:44+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/resource_type/ccli-publications/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/ccli-publications/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/ccli-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/ccli-publications/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/ccli-publications/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/ccli-publications/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/ccli-publications/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/ccli-publications/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/ccli-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/ccli-publications/page/4/"
   },
   {
     "url": "https://ccli.ubc.ca/resource_type/framework-standard/",
@@ -8556,15 +9855,81 @@
     "resolved_url": "https://ccli.ubc.ca/resource_type/framework-standard/"
   },
   {
+    "url": "https://ccli.ubc.ca/resource_type/framework-standard/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/framework-standard/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/framework-standard/page/2/"
+  },
+  {
     "url": "https://ccli.ubc.ca/resource_type/guidance-tool/",
     "discovered_by": [
       "https://ccli.ubc.ca/resource_type-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-14T18:59:44+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/resource_type/guidance-tool/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/guidance-tool/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/guidance-tool/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/guidance-tool/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/guidance-tool/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/guidance-tool/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/guidance-tool/page/6/"
   },
   {
     "url": "https://ccli.ubc.ca/resource_type/legal-opinion/",
@@ -8600,6 +9965,28 @@
     "resolved_url": "https://ccli.ubc.ca/resource_type/other/"
   },
   {
+    "url": "https://ccli.ubc.ca/resource_type/other/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/other/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/other/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/other/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/other/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/other/page/3/"
+  },
+  {
     "url": "https://ccli.ubc.ca/resource_type/policy-recommendations/",
     "discovered_by": [
       "https://ccli.ubc.ca/resource_type-sitemap.xml"
@@ -8611,6 +9998,39 @@
     "resolved_url": "https://ccli.ubc.ca/resource_type/policy-recommendations/"
   },
   {
+    "url": "https://ccli.ubc.ca/resource_type/policy-recommendations/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/policy-recommendations/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/policy-recommendations/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/policy-recommendations/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/policy-recommendations/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/policy-recommendations/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/policy-recommendations/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/policy-recommendations/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/policy-recommendations/page/4/"
+  },
+  {
     "url": "https://ccli.ubc.ca/resource_type/report-paper/",
     "discovered_by": [
       "https://ccli.ubc.ca/resource_type-sitemap.xml"
@@ -8620,6 +10040,171 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/10/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/11/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/10/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/11/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/12/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/11/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/12/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/13/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/12/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/13/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/14/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/13/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/14/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/15/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/14/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/15/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/16/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/15/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/16/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/16/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/7/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/8/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/8/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/resource_type/report-paper/page/9/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource_type/report-paper/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resource_type/report-paper/page/9/"
   },
   {
     "url": "https://ccli.ubc.ca/resource_type/training-program/",
@@ -8636,6 +10221,7 @@
     "url": "https://ccli.ubc.ca/resources/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-16T17:31:29Z",
@@ -8768,6 +10354,7 @@
     "url": "https://ccli.ubc.ca/speak-to-an-expert/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-18T17:43:14Z",
@@ -8813,6 +10400,17 @@
     "resolved_url": "https://ccli.ubc.ca/summary-of-131-submissions-to-csa-on-proposed-national-instrument-51-107-disclosure-of-climate-related-matters/"
   },
   {
+    "url": "https://ccli.ubc.ca/summary-of-submissions-to-csa-51-107/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/resource/a-new-dawn-in-climate-disclosure/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:8679",
+    "resolved_url": "https://ccli.ubc.ca/resource/summary-of-submissions-to-csa-51-107/"
+  },
+  {
     "url": "https://ccli.ubc.ca/sustainability-and-climate-related-regulations-impacting-canadian-technology-companies/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
@@ -8840,6 +10438,7 @@
     "url": "https://ccli.ubc.ca/take-action/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-02T16:41:17Z",
@@ -8852,6 +10451,7 @@
     "url": "https://ccli.ubc.ca/take-action/climate-risk-program/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-16T18:20:02Z",
@@ -8876,6 +10476,7 @@
     "url": "https://ccli.ubc.ca/take-action/elevate-risk-governance/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-13T16:36:31Z",
@@ -8899,6 +10500,7 @@
     "url": "https://ccli.ubc.ca/take-action/shape-climate-policy/",
     "discovered_by": [
       "https://ccli.ubc.ca/page-sitemap.xml",
+      "https://ccli.ubc.ca/",
       "https://ccli.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-07T20:52:27Z",
@@ -9256,6 +10858,17 @@
     "resolved_url": "https://ccli.ubc.ca/team-member/ed-ma-k-c/"
   },
   {
+    "url": "https://ccli.ubc.ca/team-member/ed-ma-kc/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/forum-sur-la-finance-durable-les-capitaux-sont-prets-a-affluer-vers-les-communautes-et-les-solutions-vertes-mais-nous-avons-besoin-de-meilleures-orientations-politiques/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/team-member/ed-ma-kc/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ccli.ubc.ca/team-member/eli-angen/",
     "discovered_by": [
       "https://ccli.ubc.ca/team-member-sitemap.xml",
@@ -9482,6 +11095,17 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ccli.ubc.ca:3899",
     "resolved_url": "https://ccli.ubc.ca/team-member/julie-biron/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/team-member/juvarya-veltkamp/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/was-cop26-a-success-reflections-on-cop26-outcomes-with-juvarya-veltkamp/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:3958",
+    "resolved_url": "https://ccli.ubc.ca/fr/team-member/juvarya-veltkamp/"
   },
   {
     "url": "https://ccli.ubc.ca/team-member/karen-fellowes-k-c/",
@@ -9952,6 +11576,17 @@
     "resolved_url": "https://ccli.ubc.ca/team-member/temitope-onifade/"
   },
   {
+    "url": "https://ccli.ubc.ca/team-member/terri-lynn-williams-davidson-k-c-gid7ahl-gudsllaay-lalaxaaygans-k-c/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2025-2026/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ccli.ubc.ca:3877",
+    "resolved_url": "https://ccli.ubc.ca/team-member/terri-lynn-williams-davidson/"
+  },
+  {
     "url": "https://ccli.ubc.ca/team-member/terri-lynn-williams-davidson/",
     "discovered_by": [
       "https://ccli.ubc.ca/team-member-sitemap.xml",
@@ -9999,6 +11634,17 @@
     "resolved_url": "https://ccli.ubc.ca/team_group/advisory-committee/"
   },
   {
+    "url": "https://ccli.ubc.ca/team_group/advisory-committee/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/team_group/advisory-committee/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/team_group/advisory-committee/page/2/"
+  },
+  {
     "url": "https://ccli.ubc.ca/team_group/affiliated-research-scholar/",
     "discovered_by": [
       "https://ccli.ubc.ca/team_group-sitemap.xml"
@@ -10010,6 +11656,17 @@
     "resolved_url": "https://ccli.ubc.ca/team_group/affiliated-research-scholar/"
   },
   {
+    "url": "https://ccli.ubc.ca/team_group/affiliated-research-scholar/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/team_group/affiliated-research-scholar/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/team_group/affiliated-research-scholar/page/2/"
+  },
+  {
     "url": "https://ccli.ubc.ca/team_group/climate-governance-expert/",
     "discovered_by": [
       "https://ccli.ubc.ca/team_group-sitemap.xml"
@@ -10019,6 +11676,61 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/team_group/climate-governance-expert/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/team_group/climate-governance-expert/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/team_group/climate-governance-expert/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/team_group/climate-governance-expert/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/team_group/climate-governance-expert/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/team_group/climate-governance-expert/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/team_group/climate-governance-expert/page/6/"
   },
   {
     "url": "https://ccli.ubc.ca/team_group/principal-co-investigator/",
@@ -10150,70 +11862,389 @@
     "resolved_url": "https://ccli.ubc.ca/topic/audit-and-compliance/"
   },
   {
+    "url": "https://ccli.ubc.ca/topic/audit-and-compliance/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/audit-and-compliance/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/audit-and-compliance/page/2/"
+  },
+  {
     "url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/",
     "discovered_by": [
       "https://ccli.ubc.ca/topic-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-14T18:57:56+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/"
   },
   {
+    "url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/business-and-investment-strategy/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/business-and-investment-strategy/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/business-and-investment-strategy/page/6/"
+  },
+  {
     "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/",
     "discovered_by": [
       "https://ccli.ubc.ca/topic-sitemap.xml"
     ],
-    "source_modified_at": "2026-09-03T17:16:56+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/"
   },
   {
+    "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/7/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/8/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/8/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/9/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-risks-and-opportunities/page/9/"
+  },
+  {
     "url": "https://ccli.ubc.ca/topic/climate-science/",
     "discovered_by": [
       "https://ccli.ubc.ca/topic-sitemap.xml"
     ],
-    "source_modified_at": "2026-07-03T15:24:42+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/topic/climate-science/"
   },
   {
+    "url": "https://ccli.ubc.ca/topic/climate-science/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-science/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-science/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/climate-science/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/climate-science/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/climate-science/page/3/"
+  },
+  {
     "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/",
     "discovered_by": [
       "https://ccli.ubc.ca/topic-sitemap.xml"
     ],
-    "source_modified_at": "2026-11-14T18:59:44+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/"
   },
   {
+    "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/directors-duties-and-reporting/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/7/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/8/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/8/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/9/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/directors-duties-and-reporting/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/directors-duties-and-reporting/page/9/"
+  },
+  {
     "url": "https://ccli.ubc.ca/topic/fiduciary-obligations/",
     "discovered_by": [
       "https://ccli.ubc.ca/topic-sitemap.xml"
     ],
-    "source_modified_at": "2026-09-03T17:16:56+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/topic/fiduciary-obligations/"
   },
   {
+    "url": "https://ccli.ubc.ca/topic/fiduciary-obligations/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/fiduciary-obligations/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/fiduciary-obligations/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/fiduciary-obligations/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/fiduciary-obligations/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/fiduciary-obligations/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/fiduciary-obligations/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/fiduciary-obligations/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/fiduciary-obligations/page/4/"
+  },
+  {
     "url": "https://ccli.ubc.ca/topic/metrics-and-targets/",
     "discovered_by": [
       "https://ccli.ubc.ca/topic-sitemap.xml"
     ],
-    "source_modified_at": "2026-07-22T21:32:32+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/topic/metrics-and-targets/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/metrics-and-targets/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/metrics-and-targets/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/metrics-and-targets/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/metrics-and-targets/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/metrics-and-targets/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/metrics-and-targets/page/3/"
   },
   {
     "url": "https://ccli.ubc.ca/topic/nature-related-risks/",
@@ -10238,15 +12269,136 @@
     "resolved_url": "https://ccli.ubc.ca/topic/net-zero-pathways/"
   },
   {
+    "url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/net-zero-pathways/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/net-zero-pathways/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/net-zero-pathways/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/net-zero-pathways/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/net-zero-pathways/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/6/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/7/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/net-zero-pathways/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/net-zero-pathways/page/7/"
+  },
+  {
     "url": "https://ccli.ubc.ca/topic/sector-specific/",
     "discovered_by": [
       "https://ccli.ubc.ca/topic-sitemap.xml"
     ],
-    "source_modified_at": "2026-07-23T16:39:20+00:00",
+    "source_modified_at": "2026-12-04T01:16:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ccli.ubc.ca/topic/sector-specific/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/sector-specific/page/2/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/sector-specific/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/sector-specific/page/2/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/sector-specific/page/3/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/sector-specific/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/sector-specific/page/3/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/sector-specific/page/4/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/sector-specific/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/sector-specific/page/4/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/sector-specific/page/5/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/sector-specific/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/sector-specific/page/5/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/topic/sector-specific/page/6/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/topic/sector-specific/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/topic/sector-specific/page/6/"
   },
   {
     "url": "https://ccli.ubc.ca/totalenergies-and-the-duty-of-vigilance-an-analysis-of-the-june-25-2026-ruling/",
@@ -10321,6 +12473,39 @@
     "resolved_url": "https://ccli.ubc.ca/what-kind-of-impact-could-cop27-actually-have-on-canadians/"
   },
   {
+    "url": "https://ccli.ubc.ca/what-we-do/confidential-board-presentations/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/day-one-of-the-world-leaders-summit-cop26-chaotic-unambitious-but-pockets-of-hope/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/what-we-do/confidential-board-presentations/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/what-we-do/online-micro-certificate-course-climate-governance/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/cop29-news-the-latest-canadian-funding-and-reports/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/what-we-do/online-micro-certificate-course-climate-governance/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/what-we-do/policy-recommendations/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/fr/forum-sur-la-finance-durable-les-capitaux-sont-prets-a-affluer-vers-les-communautes-et-les-solutions-vertes-mais-nous-avons-besoin-de-meilleures-orientations-politiques/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ccli.ubc.ca/resources/policy-recommendations/"
+  },
+  {
     "url": "https://ccli.ubc.ca/when-net-zero-claims-meet-regulation-the-i4pc-complaint-to-the-asc-and-canadas-incomplete-climate-disclosure-architecture/",
     "discovered_by": [
       "https://ccli.ubc.ca/post-sitemap.xml",
@@ -10331,6 +12516,50 @@
     "reason": null,
     "article_id": "prose:ccli.ubc.ca:7826",
     "resolved_url": "https://ccli.ubc.ca/when-net-zero-claims-meet-regulation-the-i4pc-complaint-to-the-asc-and-canadas-incomplete-climate-disclosure-architecture/"
+  },
+  {
+    "url": "https://ccli.ubc.ca/who-we-are/our-advisory-committee/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/who-we-are/our-advisory-committee/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/who-we-are/our-affiliated-research-scholars/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/annual-report-2024-2025/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/who-we-are/our-affiliated-research-scholars/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/who-we-are/our-experts/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/cop29-news-the-latest-canadian-funding-and-reports/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/who-we-are/our-experts/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ccli.ubc.ca/who-we-are/our-principal-co-investigators/",
+    "discovered_by": [
+      "https://ccli.ubc.ca/meet-the-instructor-of-climate-risk-esg-for-corporate-governance-and-decision-making/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ccli.ubc.ca/who-we-are/our-principal-co-investigators/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ccli.ubc.ca/why-should-canadian-companies-disclose-climate-related-financial-information-if-not-required-of-them/",

@@ -1,0 +1,7 @@
+Posted on July 19th, 2017
+
+[Tweet](https://twitter.com/intent/tweet?text=OpenStax%20launches%20learning%20platform&amp;url=https://flexible.learning.ubc.ca/news-events/openstax-launches-learning-platform/&amp;via=UBCFlexibleLearning) [Share](https://www.facebook.com/sharer/sharer.php?u=https://flexible.learning.ubc.ca/news-events/openstax-launches-learning-platform/)
+
+OpenStax, an open textbook publisher, has launched an online learning platform\. [OpenStax Tutor Beta](http://ubc.us9.list-manage2.com/track/click?u=f4dbe910b1a4d8dda48d2ac87&amp;id=6e031b1aa7&amp;e=a340ac2f99) will be available for biology, physics, and sociology courses this fall, with plans to expand to all subject areas for which OpenStax publishes content\. Their new learning platform will break textbooks into chunks and test students with short answer and multiple\-choice questions\. It will also relay information to instructors about how students are performing\. OpenStax, which is based at Rice University, estimates that two million students have used their books, saving more than US $155 million\.
+
+[https://www\.insidehighered\.com/news/2017/07/11/openstax\-latest\-publisher\-build\-online\-learning\-platform](https://www.insidehighered.com/news/2017/07/11/openstax-latest-publisher-build-online-learning-platform)

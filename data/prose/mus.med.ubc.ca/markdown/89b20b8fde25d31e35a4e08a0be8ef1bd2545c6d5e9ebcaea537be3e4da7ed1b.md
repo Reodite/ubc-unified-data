@@ -1,0 +1,1 @@
+Dr\. Claudia Krebs receives the MUS Teaching Award for the Class of 2016 at MedBall 2014, March 29 at the Fairmont Hotel Vancouver\.

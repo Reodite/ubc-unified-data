@@ -3,6 +3,7 @@
     "url": "https://smartdentalmaterials.ubc.ca/",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2023-08-03T11:35:07-07:00",
@@ -26,6 +27,7 @@
     "url": "https://smartdentalmaterials.ubc.ca/about-us",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-08-29T19:08:18+00:00",
@@ -59,9 +61,21 @@
     "resolved_url": "https://smartdentalmaterials.ubc.ca/amdb-newsletter"
   },
   {
+    "url": "https://smartdentalmaterials.ubc.ca/announcements",
+    "discovered_by": [
+      "https://smartdentalmaterials.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://smartdentalmaterials.ubc.ca/announcements",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://smartdentalmaterials.ubc.ca/contact-us",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-06-19T18:47:09+00:00",
@@ -74,6 +88,7 @@
     "url": "https://smartdentalmaterials.ubc.ca/contact-us/join-us",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-29T19:08:15+00:00",
@@ -96,11 +111,56 @@
     "url": "https://smartdentalmaterials.ubc.ca/news-events",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-06-19T18:20:22+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:smartdentalmaterials.ubc.ca:fdaf43d2-59a0-4ca9-811a-aa8d41e02828",
+    "resolved_url": "https://smartdentalmaterials.ubc.ca/news-events"
+  },
+  {
+    "url": "https://smartdentalmaterials.ubc.ca/news-events?page=0",
+    "discovered_by": [
+      "https://smartdentalmaterials.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:smartdentalmaterials.ubc.ca:fdaf43d2-59a0-4ca9-811a-aa8d41e02828",
+    "resolved_url": "https://smartdentalmaterials.ubc.ca/news-events"
+  },
+  {
+    "url": "https://smartdentalmaterials.ubc.ca/news-events?page=1",
+    "discovered_by": [
+      "https://smartdentalmaterials.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:smartdentalmaterials.ubc.ca:fdaf43d2-59a0-4ca9-811a-aa8d41e02828",
+    "resolved_url": "https://smartdentalmaterials.ubc.ca/news-events"
+  },
+  {
+    "url": "https://smartdentalmaterials.ubc.ca/news-events?page=2",
+    "discovered_by": [
+      "https://smartdentalmaterials.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:smartdentalmaterials.ubc.ca:fdaf43d2-59a0-4ca9-811a-aa8d41e02828",
+    "resolved_url": "https://smartdentalmaterials.ubc.ca/news-events"
+  },
+  {
+    "url": "https://smartdentalmaterials.ubc.ca/news-events?page=3",
+    "discovered_by": [
+      "https://smartdentalmaterials.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:smartdentalmaterials.ubc.ca:fdaf43d2-59a0-4ca9-811a-aa8d41e02828",
     "resolved_url": "https://smartdentalmaterials.ubc.ca/news-events"
   },
@@ -664,6 +724,7 @@
     "url": "https://smartdentalmaterials.ubc.ca/publications",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-29T19:08:14+00:00",
@@ -5857,6 +5918,7 @@
     "url": "https://smartdentalmaterials.ubc.ca/research",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-08-29T19:08:18+00:00",
@@ -5881,6 +5943,7 @@
     "url": "https://smartdentalmaterials.ubc.ca/research/oral-disease",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-05-04T17:44:13+00:00",
@@ -5917,6 +5980,7 @@
     "url": "https://smartdentalmaterials.ubc.ca/research/research-pillars",
     "discovered_by": [
       "https://smartdentalmaterials.ubc.ca/sitemap.xml",
+      "https://smartdentalmaterials.ubc.ca/",
       "https://smartdentalmaterials.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-05-03T22:12:49+00:00",

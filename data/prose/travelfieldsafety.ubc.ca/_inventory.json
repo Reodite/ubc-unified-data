@@ -13,6 +13,7 @@
     "url": "https://travelfieldsafety.ubc.ca/",
     "discovered_by": [
       "https://travelfieldsafety.ubc.ca/sitemap-misc.xml",
+      "https://travelfieldsafety.ubc.ca/",
       "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -70,9 +71,21 @@
     "resolved_url": "https://travelfieldsafety.ubc.ca/consent/"
   },
   {
+    "url": "https://travelfieldsafety.ubc.ca/corm-clone/approvals/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/home/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://travelfieldsafety.ubc.ca/corm-clone/approvals/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://travelfieldsafety.ubc.ca/emergency-assistance/",
     "discovered_by": [
       "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/",
       "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-09-19T18:33:20Z",
@@ -97,6 +110,7 @@
     "url": "https://travelfieldsafety.ubc.ca/equipment/",
     "discovered_by": [
       "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/",
       "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-08-26T15:31:59Z",
@@ -109,6 +123,7 @@
     "url": "https://travelfieldsafety.ubc.ca/field-research/",
     "discovered_by": [
       "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/",
       "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-08-26T15:19:38Z",
@@ -204,6 +219,7 @@
     "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/",
     "discovered_by": [
       "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/",
       "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-11-21T19:11:46Z",
@@ -367,6 +383,17 @@
     "reason": null,
     "article_id": "prose:travelfieldsafety.ubc.ca:104",
     "resolved_url": "https://travelfieldsafety.ubc.ca/vehicle-travel/forest-road/radio/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo.html",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:travelfieldsafety.ubc.ca:78",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo/"
   },
   {
     "url": "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo/",

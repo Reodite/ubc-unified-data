@@ -1,0 +1,1 @@
+On Friday, March 13, 2015, ICICS co\-hosted a full\-day workshop entitled Information and Communications Technologies for the 2020s: 5G and Beyond\. For details, please see [workshop website](http://www.icics.ubc.ca/workshops/comm2015/)\.

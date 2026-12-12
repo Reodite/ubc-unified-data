@@ -104,16 +104,6 @@ See how your studies, experiences, and co\-op placements connect to help you des
 
 ## Related Student Projects
 
--   [Chitin NanoFiber Project Team Picture](https://engineering.ubc.ca/sites/default/files/styles/card_focal_point_sm/public/spotlight-images/2026-05/chml-1.jpg.webp?h=b3660f0d&amp;itok=8c-ocgM-)
-    
-    ### [A next\-generation tablet coating](https://engineering.ubc.ca/spotlight/student-project/next-generation-tablet-coating)
-    
-    BASc  
-    Chemical Engineering
-    
-    -   [Engineering](https://engineering.ubc.ca/topics/engineering "Engineering")
-    -   [Student Experience](https://engineering.ubc.ca/topics/student-experience "Student Experience")
-    
 -   [Hemp\-Based Aerogel Project Team Picture](https://engineering.ubc.ca/sites/default/files/styles/card_focal_point_sm/public/spotlight-images/2026-05/chml-2.jpg.webp?h=b3660f0d&amp;itok=ZL7nfjmw)
     
     ### [Hemp\-based aerogel for apparel insulation](https://engineering.ubc.ca/spotlight/student-project/hemp-based-aerogel-for-apparel-insulation)
@@ -135,6 +125,16 @@ See how your studies, experiences, and co\-op placements connect to help you des
     -   [Engineering](https://engineering.ubc.ca/topics/engineering "Engineering")
     -   [Student Experience](https://engineering.ubc.ca/topics/student-experience "Student Experience")
     -   [Women in Engineering](https://engineering.ubc.ca/topics/women-in-engineering "Women in Engineering")
+    
+-   [Chitin NanoFiber Project Team Picture](https://engineering.ubc.ca/sites/default/files/styles/card_focal_point_sm/public/spotlight-images/2026-05/chml-1.jpg.webp?h=b3660f0d&amp;itok=8c-ocgM-)
+    
+    ### [A next\-generation tablet coating](https://engineering.ubc.ca/spotlight/student-project/next-generation-tablet-coating)
+    
+    BASc  
+    Chemical Engineering
+    
+    -   [Engineering](https://engineering.ubc.ca/topics/engineering "Engineering")
+    -   [Student Experience](https://engineering.ubc.ca/topics/student-experience "Student Experience")
     
 
 [View more projects](https://engineering.ubc.ca/student-project-spotlights)

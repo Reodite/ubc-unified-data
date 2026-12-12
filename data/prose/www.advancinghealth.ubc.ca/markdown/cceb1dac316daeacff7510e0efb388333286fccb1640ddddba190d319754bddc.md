@@ -1,0 +1,1 @@
+Naye F, Légaré F, Cachinho C, Gérard T, Toupin\-April K, Sasseville M, Paquette J\-S, LeBlanc A, Gaboury I, Poitras M\-E, Li LC, Hoens AM, Poirier M\-D, Tousignant\-Laflamme Y, Décary S\.

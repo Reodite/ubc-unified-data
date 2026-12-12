@@ -1,0 +1,5 @@
+Our NEPoH affiliated predoctoral fellow and Yale PhD candidate Sappho Gilbert was recently interviewed on the U\.S\. National Institute of Environmental Health Sciences’ podcast series, “Environmental Health Chat\.” In it, she describes her community\-engaged research in the Canadian Arctic territory of Nunavut on the nutrition transition, Inuit food security and sovereignty, and climate change as well as the cultural and health impacts of these challenges\. Check out the podcast here: [https://www\.niehs\.nih\.gov/research/supported/translational/peph/podcasts/2022/nov14\_food\-security/index\.cfm](https://www.niehs.nih.gov/research/supported/translational/peph/podcasts/2022/nov14_food-security/index.cfm)
+
+[Image](https://nutritionepidemiologyforpophealth.sites.olt.ubc.ca/files/2022/11/IMG_7276-940x705.jpg)
+
+**Photo Credit: Sappho Gilbert; Caption: “Driving along a snowy path near Grise Fiord, Nunavut, Canada on a sunny winter day”**

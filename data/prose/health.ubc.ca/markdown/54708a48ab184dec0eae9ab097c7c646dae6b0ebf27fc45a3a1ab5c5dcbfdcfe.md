@@ -1,0 +1,3 @@
+Resources designed to help educators create interprofessional learning objectives based on the *Canadian National Interprofessional Competency Framework*\.  The resources are relevant whether the user has a particular learning activity in mind or wants to set learning objectives in order to guide curriculum development\. The *Interprofessional Learning Objective Framework and Development Tool* are flexible, and can be used to create learning objectives for the wide variety of learning environments and practice settings where interprofessional education takes place\.
+
+[The Interprofessional Learning Objective Framework and Tool](http://chd2.sites.olt.ubc.ca/files/2013/05/Learning-Objective-Framework-Handout.pdf)

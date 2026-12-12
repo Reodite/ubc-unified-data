@@ -3,9 +3,10 @@
     "url": "https://precisiontransplantation.ubc.ca/",
     "discovered_by": [
       "https://precisiontransplantation.ubc.ca/sitemap.xml",
+      "https://precisiontransplantation.ubc.ca/",
       "Declared public source root"
     ],
-    "source_modified_at": "2026-12-02T17:24:28-07:00",
+    "source_modified_at": "2026-12-06T17:12:57-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:precisiontransplantation.ubc.ca:ffeface2e3b48963ea1dcf45",
@@ -14,6 +15,7 @@
   {
     "url": "https://precisiontransplantation.ubc.ca/contact-us",
     "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/",
       "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2022-09-29T17:04:57+00:00",
@@ -25,9 +27,10 @@
   {
     "url": "https://precisiontransplantation.ubc.ca/immune-systems-disease-symposium-agenda",
     "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/",
       "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-12-04T23:53:51+00:00",
+    "source_modified_at": "2026-12-07T00:05:56+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:precisiontransplantation.ubc.ca:7002cd7b-6545-461b-a1c7-6a300ecc5a8f",
@@ -56,8 +59,42 @@
     "resolved_url": "https://precisiontransplantation.ubc.ca/louisa-edwards-epitope-compatibility-guide-deceased-donor-kidney-allocation-recommendations-pan"
   },
   {
+    "url": "https://precisiontransplantation.ubc.ca/media/51",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/louisa-edwards-epitope-compatibility-guide-deceased-donor-kidney-allocation-recommendations-pan"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://precisiontransplantation.ubc.ca/media/51",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/media/document/2021-ashi-quarterly-q3pdf",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/publications/analysis-eplet-targets-de-novo-donor-specific-hla-antibodies-determine-immunogenicity"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://precisiontransplantation.ubc.ca/media/document/2021-ashi-quarterly-q3pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/media/file/kidney-transplant-deliberation-booklet4june21policy-review-1pdf",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media/media"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://precisiontransplantation.ubc.ca/media/file/kidney-transplant-deliberation-booklet4june21policy-review-1pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://precisiontransplantation.ubc.ca/news-events-and-media",
     "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/",
       "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-12-03T00:04:33+00:00",
@@ -69,6 +106,7 @@
   {
     "url": "https://precisiontransplantation.ubc.ca/news-events-and-media/media",
     "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/",
       "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-12-17T01:20:39+00:00",
@@ -76,6 +114,325 @@
     "reason": null,
     "article_id": "prose:precisiontransplantation.ubc.ca:1d539113-9db3-4371-b31a-7c7b35cb68f4",
     "resolved_url": "https://precisiontransplantation.ubc.ca/news-events-and-media/media"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events-and-media?page=0",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events-and-media"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events-and-media?page=1",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events-and-media"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events-and-media?page=2",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events-and-media"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events-and-media?page=3",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events-and-media"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events-and-media?page=4",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events-and-media"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events-and-media?page=5",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events-and-media"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events-and-media?page=6",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events-and-media"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/april-04-2023/two-new-speakers-confirmed-may-18th-workshop",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:900693a08ca9f69632c6f6a4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/april-04-2023/two-new-speakers-confirmed-may-18th-workshop"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/august-08-2024/agenda-update-several-speakers-confirmed",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:247ef81b6bfac0cdc36f6af0",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/august-08-2024/agenda-update-several-speakers-confirmed"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/august-08-2024/path-tolerance-first-sponsor-pirche",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:7978d7e45bc1a5d2b1047b9b",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/august-08-2024/path-tolerance-first-sponsor-pirche"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/august-08-2024/path-tolerance-tuesday-lunch-sponsor-10xgenomics",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:d067e9c740dc00d7c96c7709",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/august-08-2024/path-tolerance-tuesday-lunch-sponsor-10xgenomics"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/august-08-2026/save-date-ptx-2026-immune-systems-disease-0",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:41a2a026c733ef5cf6464bf4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/august-08-2026/save-date-ptx-2026-immune-systems-disease-0"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/omixon-ltd-sponsoring-ptx-session-6-personalized-therapeutics",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:df1f08f9e0ff290ab19ce593",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/omixon-ltd-sponsoring-ptx-session-6-personalized-therapeutics"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/ptx-agenda-updated",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:b5d2fff7fd05b8436df482c9",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/ptx-agenda-updated"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/ptx-recordings-are-now-online",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:b04921805dbdaf67505d3264",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/ptx-recordings-are-now-online"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/ptx-session-1-precision-medicine-will-be-sponsored-one-lambda-thermo",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:7c157969e1f7cc72fa57c3b0",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/ptx-session-1-precision-medicine-will-be-sponsored-one-lambda-thermo"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/ptx-starts-monday",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:b214606b6eb6540ff7f0a425",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/ptx-starts-monday"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/registration-still-open-join-other-150-ptx-delegates",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:9bcbc94867cd6b8735127238",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/registration-still-open-join-other-150-ptx-delegates"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/registration-virtual-participation-ptx",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:9c2ccbfeeb4f073b7cad84f5",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/registration-virtual-participation-ptx"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/session-7-advanced-technologies-and-computational-biology-sponsored",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:9f540cf011d799d6efa3ec33",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/session-7-advanced-technologies-and-computational-biology-sponsored"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/thank-you-participating",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:26de99766425556e2e82cacb",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/thank-you-participating"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/tuesday-morning-coffee-break-sponsored-stemcell-technologies-inc",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:8ff82b0e284b187b3dec9da8",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/tuesday-morning-coffee-break-sponsored-stemcell-technologies-inc"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/twinstrand-biosciences-sponsoring-session-3-stem-cell-transplantation",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:a2db500731639a45c7d6d816",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2022/twinstrand-biosciences-sponsoring-session-3-stem-cell-transplantation"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2024/path-tolerance-final-agenda-downloading",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:e1e8a37fb63ece61794cd999",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2024/path-tolerance-final-agenda-downloading"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/dont-miss-ptx-session-6-transforming-clinical-trials-bc",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:72ef2933227d26385e9ed0d4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/dont-miss-ptx-session-6-transforming-clinical-trials-bc"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/ptx-session-5-speakers-giuseppe-orlando-and-tony-blau",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:ad4c2abae112467dc6f2ab81",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/ptx-session-5-speakers-giuseppe-orlando-and-tony-blau"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/ptx-speaker-introduction-karen-sherwood",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:558fca970c7fc382814f9cf4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/ptx-speaker-introduction-karen-sherwood"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/ptx-speaker-introduction-sarah-crome",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:499cbbb1a6d6e1568644f8bc",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/ptx-speaker-introduction-sarah-crome"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/session-1-speaker-introductions",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:bceac76e509b8d46c12a1523",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/december-12-2026/session-1-speaker-introductions"
   },
   {
     "url": "https://precisiontransplantation.ubc.ca/news-events/events",
@@ -86,6 +443,710 @@
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/february-02-2026/multiple-new-publications-added-our-website",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:d41e91668035f1eeb76a7fb4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/february-02-2026/multiple-new-publications-added-our-website"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/january-01-2025/path-tolerance-recordings-are-now-available",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:9f2bbdf95f8f6fbbd02c225b",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/january-01-2025/path-tolerance-recordings-are-now-available"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/july-07-2022/half-day-symposium-focus-early-career-researchers-august-18",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:d68c62cf09a5232651532dc4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/july-07-2022/half-day-symposium-focus-early-career-researchers-august-18"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/july-07-2024/path-tolerance-symposium-2-3-december-2024-vancouver",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:eaa5c0c2a15031f39ed131d5",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/july-07-2024/path-tolerance-symposium-2-3-december-2024-vancouver"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/july-07-2025/paul-keown-awarded-2025-clinical-trials-bc-leadership-advocacy-award",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:33a9a5a95111dc0770d57de8",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/july-07-2025/paul-keown-awarded-2025-clinical-trials-bc-leadership-advocacy-award"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/june-06-2023/new-publications",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:563f6d5b9488cb8a8a1e5be0",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/june-06-2023/new-publications"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/june-06-2023/rdcu.be/debs3",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events/june-06-2023/new-publications"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://precisiontransplantation.ubc.ca/news-events/june-06-2023/rdcu.be/debs3",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/june-06-2023/tinyurl.com/mphbwt92",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events/june-06-2023/new-publications"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://precisiontransplantation.ubc.ca/news-events/june-06-2023/tinyurl.com/mphbwt92",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/march-03-2023/dr-keown-and-dr-sherwood-spoke-bc-nanopore-day",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:dc4947d949dc5a60492e0027",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/march-03-2023/dr-keown-and-dr-sherwood-spoke-bc-nanopore-day"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/march-03-2023/social-sciences-precision-medicine-workshop-will-take-place-thursday-may",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:d865884aa992bc5df665d5fe",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/march-03-2023/social-sciences-precision-medicine-workshop-will-take-place-thursday-may"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/march-03-2026/international-networking-ai-precision-health",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:2b17f293cd0362ab6dda0d00",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/march-03-2026/international-networking-ai-precision-health"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2023/one-week-go",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:1382924756b2939103a0a048",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2023/one-week-go"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2024/2024-vchri-innovation-and-translational-research-award-dr-sherwood-0",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:fda0c59604a1fc76c1819447",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2024/2024-vchri-innovation-and-translational-research-award-dr-sherwood-0"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2024/human-immunology-best-research-paper-2022-award",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:4cf4fd2a985aec2925b732f5",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2024/human-immunology-best-research-paper-2022-award"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2024/precision-matching-kidney-transplants-new-potentially-game-changing",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:418064701c8efb61ed6dc777",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2024/precision-matching-kidney-transplants-new-potentially-game-changing"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2024/research-funding-epitope-matching-kidney-transplant-patients",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:53d4cf06fcc312461f2e01e7",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2024/research-funding-epitope-matching-kidney-transplant-patients"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2026/new-publications",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:db6dc671e9942ba061337a54",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/may-05-2026/new-publications"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2022/continued-education-credits-available",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:809a8b2dd15a5f452bb42e6c",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2022/continued-education-credits-available"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2022/ptx-final-agenda",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:c362b83f2d1dd90132a3eded",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2022/ptx-final-agenda"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2022/ptx-final-agenda-out-and-registration-deadline-has-been-extended",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:44b49e4a73ddcba8ca945de6",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2022/ptx-final-agenda-out-and-registration-deadline-has-been-extended"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/achi-approved-path-tolerance-symposium-offers-165-cecs",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:bbdccbadfd671a0b885d7b9e",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/achi-approved-path-tolerance-symposium-offers-165-cecs"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/caredx-sponsor-path-tolerance-symposium",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:c48f976dd7ac708564211b0d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/caredx-sponsor-path-tolerance-symposium"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-our-session-1-speakers-paul-keown-and-ruth-sapir-pichhadze",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:eda043d6dc1d82c7d51213fd",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-our-session-1-speakers-paul-keown-and-ruth-sapir-pichhadze"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-our-session-6-speakers-paul-keown-megan-levings-and-michael",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:d2de5c2a9c4a9395a8b55572",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-our-session-6-speakers-paul-keown-megan-levings-and-michael"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-our-session-7-speakers",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:bd05a06fec0b3e45a7b7a343",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-our-session-7-speakers"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-path-tolerance-opening-session-speakers-karen-sherwood-and-julia",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:af9435abfbd25b6ff25f7dc9",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-path-tolerance-opening-session-speakers-karen-sherwood-and-julia"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-path-tolerance-session-2-speakers-michael-oellerich-and-james-lan",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:de37b4a374d5f28952f7ac06",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-path-tolerance-session-2-speakers-michael-oellerich-and-james-lan"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-path-tolerance-session-3-speakers-louisa-edwards-shahzad",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:e949b727e89215909d2adc49",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-path-tolerance-session-3-speakers-louisa-edwards-shahzad"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-speakers-path-tolerance-session-5",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:e3cfd12cae9f8848ebb48bf4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/meet-speakers-path-tolerance-session-5"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/path-tolerance-session-4-speaker-tim-caulfield",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:7fca6c5b286319ffca115352",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/path-tolerance-session-4-speaker-tim-caulfield"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/path-tolerance-symposium-hotel-booking-deadline-extended-november-8",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:cd42a74831c3e1174d0cce8e",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/path-tolerance-symposium-hotel-booking-deadline-extended-november-8"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/promotion-news",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:ce72d356217f36a747132c26",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/promotion-news"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/register-virtual-participation-path-tolerance-symposium",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:4dc5767cc0a75749e773deda",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2024/register-virtual-participation-path-tolerance-symposium"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/achi-continued-education-credits-available-immune-systems-disease",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:1256bdc74e5fc1c80519bd90",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/achi-continued-education-credits-available-immune-systems-disease"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/gendx-joins-ptx-2026-industry-exhibition",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:c4131077dfe638bdd5fd3744",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/gendx-joins-ptx-2026-industry-exhibition"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/illumina-join-ptx-industry-showcase",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:991c6604591ec2a3b72b51f5",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/illumina-join-ptx-industry-showcase"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/meet-ptx-speakers-sara-belga-and-mani-larijani",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:bc031fec569a1e9ac93bee4c",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/meet-ptx-speakers-sara-belga-and-mani-larijani"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/oxford-nanopore-technologies-will-join-ptx-2026",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:44d465639c0e7315a7f17a9f",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/oxford-nanopore-technologies-will-join-ptx-2026"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/ptx-2026-welcomes-bio-techne",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:cc1ee7e8083739b84653e018",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/ptx-2026-welcomes-bio-techne"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/ptx-speaker-introduction-dr-sara-belga",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:38dc18cb97cbf9d9a4c03288",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/ptx-speaker-introduction-dr-sara-belga"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/ptx-speaker-introduction-professor-kirk-schultz",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:dfb5a3d2611d5d6a96b9655f",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/ptx-speaker-introduction-professor-kirk-schultz"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/ptx-welcomes-bio-rad-industry-showcase",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:50ccf01d7fbca7eddc5097c8",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/ptx-welcomes-bio-rad-industry-showcase"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/speaker-introductions-immune-systems-disease-david-huntsman",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:c46125f95db2d4f3feb41956",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/speaker-introductions-immune-systems-disease-david-huntsman"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/stemcell-joins-ptx-industry-showcase",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:c042998f65a7557aa7332bd8",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/stemcell-joins-ptx-industry-showcase"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/xin-tang-ubc-will-present-about-use-ai-multimodal-single-cell-biology",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:46318150cf5a4b17200dc8c4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/november-11-2026/xin-tang-ubc-will-present-about-use-ai-multimodal-single-cell-biology"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2022/ecr-travel-awards-applications-are-due-october-31-2022",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:d023f4895982d43cb14e38b0",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2022/ecr-travel-awards-applications-are-due-october-31-2022"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2022/registration-precision-tx-symposium-now-open",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:0a044556a1d8618b72e5d60d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2022/registration-precision-tx-symposium-now-open"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2024/olink-proteomics-joins-path-tolerance-exhibition",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:23f582bd2466a7db815f187c",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2024/olink-proteomics-joins-path-tolerance-exhibition"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2024/path-tolerance-symposium-exhibition-welcomes-illumina",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:efe71ca0380cb29bb7462514",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2024/path-tolerance-symposium-exhibition-welcomes-illumina"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2024/registration-path-tolerance-symposium-now-open",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:673124d68fca43f458f24d5d",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2024/registration-path-tolerance-symposium-now-open"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2024/welcome-ptx-team-werfen",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:df996c4ff5dfc1ff3aca2ef5",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2024/welcome-ptx-team-werfen"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2025/festschrift-paul-keown-october-6-2025",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:ea352bd98fefe83cdb8ac60e",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2025/festschrift-paul-keown-october-6-2025"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2025/new-article-published-american-journal-transplantation",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:fe25cff02fb537e7fb6f3cd1",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2025/new-article-published-american-journal-transplantation"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2025/new-article-published-frontiers-immunology-section-alloimmunity-and",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:ec9043fd626eb20bfbc8b0ce",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2025/new-article-published-frontiers-immunology-section-alloimmunity-and"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2025/paul-keown-received-2025-bill-and-marilyn-webber-lifetime-achievement",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:38d64cdf2ff943948daaab85",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2025/paul-keown-received-2025-bill-and-marilyn-webber-lifetime-achievement"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2026/immune-systems-disease-speaker-introductions",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:25c7a069a0ac37b25cc39f76",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2026/immune-systems-disease-speaker-introductions"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2026/registration-ptx-2026-immune-systems-disease-now-open",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:2559760b2ea1262dc2857aaa",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/october-10-2026/registration-ptx-2026-immune-systems-disease-now-open"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2022/precision-tx-symposium-december-12-13-2022",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:d63859a0174bc4d5e4c7bec6",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2022/precision-tx-symposium-december-12-13-2022"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2024/agenda-update-more-speakers-confirmed",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:b9d370da2680981cf22cac4c",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2024/agenda-update-more-speakers-confirmed"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2024/nanostring-technologies-join-path-tolerance-symposium-exhibition",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:a595c9490e92bfe76ce1830a",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2024/nanostring-technologies-join-path-tolerance-symposium-exhibition"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2024/path-tolerance-symposium-welcome-gendx-our-coffee-break-sponsor",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:8997e0cf6e7de3f98c954249",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2024/path-tolerance-symposium-welcome-gendx-our-coffee-break-sponsor"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2024/stemcell-technologies-returns-ptx-sponsor",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/news-events-and-media"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:e0838b359906bd243b4e0f9e",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2024/stemcell-technologies-returns-ptx-sponsor"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/news/precision-tx-symposium-december-12-13-2022",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/industry-and-sponsor-information-sheet-precision-tx-symposium"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:precisiontransplantation.ubc.ca:d63859a0174bc4d5e4c7bec6",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/news-events/september-09-2022/precision-tx-symposium-december-12-13-2022"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/node/13",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/testing-cards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://precisiontransplantation.ubc.ca/node/13",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://precisiontransplantation.ubc.ca/path-tolerance-agenda",
@@ -111,6 +1172,7 @@
   {
     "url": "https://precisiontransplantation.ubc.ca/precision-medicine-transplantation-research-excellence-cluster",
     "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/",
       "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2022-09-29T17:04:32+00:00",
@@ -122,6 +1184,7 @@
   {
     "url": "https://precisiontransplantation.ubc.ca/ptx-2026-immune-systems-disease",
     "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/",
       "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-23T20:24:16+00:00",
@@ -133,6 +1196,7 @@
   {
     "url": "https://precisiontransplantation.ubc.ca/publications",
     "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/",
       "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-10-09T21:51:46+00:00",
@@ -2144,8 +3208,53 @@
     "resolved_url": "https://precisiontransplantation.ubc.ca/publications/web-based-perspectives-deemed-consent-organ-donation-legislation-nova-scotia-thematic"
   },
   {
+    "url": "https://precisiontransplantation.ubc.ca/publications?page=0",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:ae450492-5650-465c-a042-0967f11186a4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/publications"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/publications?page=1",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:ae450492-5650-465c-a042-0967f11186a4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/publications"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/publications?page=2",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:ae450492-5650-465c-a042-0967f11186a4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/publications"
+  },
+  {
+    "url": "https://precisiontransplantation.ubc.ca/publications?page=3",
+    "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:precisiontransplantation.ubc.ca:ae450492-5650-465c-a042-0967f11186a4",
+    "resolved_url": "https://precisiontransplantation.ubc.ca/publications"
+  },
+  {
     "url": "https://precisiontransplantation.ubc.ca/research",
     "discovered_by": [
+      "https://precisiontransplantation.ubc.ca/",
       "https://precisiontransplantation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-09-09T20:24:08+00:00",

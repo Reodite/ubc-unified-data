@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://csdi.cms.arts.ubc.ca/initiatives/",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-07-30T06:19:16Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://csdi.cms.arts.ubc.ca/research/research-streams/platforms-media/essay-series/",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-21T02:50:00Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
     "url": "https://democracy.arts.ubc.ca/",
     "discovered_by": [
       "Declared public source root"
@@ -7,7 +27,1431 @@
     "source_modified_at": null,
     "status": "collected",
     "reason": null,
-    "article_id": "prose:democracy.arts.ubc.ca:eec87484ed6b7841911088ef",
-    "resolved_url": "https://democracy.arts.ubc.ca/"
+    "article_id": "prose:democracy.arts.ubc.ca:13932",
+    "resolved_url": "https://democracy.ubc.ca/"
+  },
+  {
+    "url": "https://democracy.arts.ubc.ca/2020/10/27/campaign-trail/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/essay-series/introduction/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://democracy.ubc.ca/2020/10/27/campaign-trail/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://democracy.arts.ubc.ca/about/",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T06:23:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16397",
+    "resolved_url": "https://democracy.arts.ubc.ca/about/"
+  },
+  {
+    "url": "https://democracy.arts.ubc.ca/events/event",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-05-07T20:26:06Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.arts.ubc.ca/news",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-05-07T20:25:58Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://democracy.ubc.ca/news/"
+  },
+  {
+    "url": "https://democracy.arts.ubc.ca/news-events",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T06:18:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16392",
+    "resolved_url": "https://democracy.arts.ubc.ca/news-events"
+  },
+  {
+    "url": "https://democracy.arts.ubc.ca/research",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T23:19:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14642",
+    "resolved_url": "https://democracy.arts.ubc.ca/research"
+  },
+  {
+    "url": "https://democracy.ubc.ca/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-07T01:20:42Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:13932",
+    "resolved_url": "https://democracy.ubc.ca/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/?p=16684",
+    "discovered_by": [
+      "https://democracy.ubc.ca/initiatives/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:16684",
+    "resolved_url": "https://democracy.ubc.ca/initiatives/support-pathways-for-faculty-staff-facing-online-harassment/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/?p=16855",
+    "discovered_by": [
+      "https://democracy.ubc.ca/research/research-streams/health/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:16855",
+    "resolved_url": "https://democracy.ubc.ca/publications/how-universities-can-better-address-online-harassment-policy-brief/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/about/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-24T20:27:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:13966",
+    "resolved_url": "https://democracy.ubc.ca/about/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/about/contact/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-28T21:48:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14049",
+    "resolved_url": "https://democracy.ubc.ca/about/contact/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/about/donate/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-12T20:09:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14047",
+    "resolved_url": "https://democracy.ubc.ca/about/donate/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/about/job-opportunities/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-12T20:10:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14045",
+    "resolved_url": "https://democracy.ubc.ca/about/job-opportunities/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/against-health-professionals/online-abuse-of-health-communicators/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T19:10:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15267",
+    "resolved_url": "https://democracy.ubc.ca/against-health-professionals/online-abuse-of-health-communicators/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/against-health-professionals/online-abuse-of-health-communicators/responding-to-online-abuse-what-we-heard-from-health-communicators/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T19:11:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15269",
+    "resolved_url": "https://democracy.ubc.ca/against-health-professionals/online-abuse-of-health-communicators/responding-to-online-abuse-what-we-heard-from-health-communicators/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/alumni/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:39+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://democracy.ubc.ca/about/alumni/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://democracy.ubc.ca/author/cguyn/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2025-03-10T22:11:54+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/author/chuangca/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2021-01-29T00:15:47+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/author/ewalla03/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2024-10-02T17:24:37+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/author/karagibbs/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2022-11-10T23:37:59+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/author/ngupta96/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2024-02-16T00:44:39+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/awards/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:05+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://democracy.ubc.ca/about/awards/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://democracy.ubc.ca/community/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:21+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://democracy.ubc.ca/undergraduate/opportunities/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://democracy.ubc.ca/covid-19/democratic-health-communications-during-covid-19-a-rapid-response/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T18:39:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15246",
+    "resolved_url": "https://democracy.ubc.ca/covid-19/democratic-health-communications-during-covid-19-a-rapid-response/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/15801/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T08:33:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15801",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/15801/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/a-coherent-domestic-and-foreign-digital-policy-for-canada/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T21:56:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15798",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/a-coherent-domestic-and-foreign-digital-policy-for-canada/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/app-store-governance-beyond-the-duopoly/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T22:01:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15817",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/app-store-governance-beyond-the-duopoly/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/beyond-personal-information-a-path-to-protect-canadians-against-digital-harms/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T08:32:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15814",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/beyond-personal-information-a-path-to-protect-canadians-against-digital-harms/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/canadas-election-laws-arent-ready-for-social-media-influencers/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T21:55:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15793",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/canadas-election-laws-arent-ready-for-social-media-influencers/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/carbon-tracking-platforms-and-the-problem-of-net-zero/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T08:31:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15832",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/carbon-tracking-platforms-and-the-problem-of-net-zero/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/chatgpts-infrastructural-ambitions-ai-commodification-and-the-commons/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T22:04:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15829",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/chatgpts-infrastructural-ambitions-ai-commodification-and-the-commons/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/competition-policy-as-a-lever-for-organic-growth-and-innovation-in-canada/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T22:02:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15820",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/competition-policy-as-a-lever-for-organic-growth-and-innovation-in-canada/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/dont-fear-the-splinternet-policy-interoperability-and-lessons-from-the-banking-sector/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T22:03:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15826",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/dont-fear-the-splinternet-policy-interoperability-and-lessons-from-the-banking-sector/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/getting-beyond-big-is-bad-rethinking-the-impact-of-platforms-on-competition-through-the-lens-of-market-distortion/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T08:31:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15823",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/getting-beyond-big-is-bad-rethinking-the-impact-of-platforms-on-competition-through-the-lens-of-market-distortion/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/governing-human-derived-data/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T22:00:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15810",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/governing-human-derived-data/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/how-online-harms-regulation-empower-speech-and-engagement/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T21:57:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15805",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/how-online-harms-regulation-empower-speech-and-engagement/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/introduction/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T08:34:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15779",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/introduction/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/platform-data-is-social-how-publicity-and-privacy-are-vital-to-data-governance/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-14T21:59:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14969",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/platform-data-is-social-how-publicity-and-privacy-are-vital-to-data-governance/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/platform-governance-in-canada-essay-series/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T07:46:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15767",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/platform-governance-in-canada-essay-series/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/re-governing-platform-mediated-work-disrupting-the-disruption-to-provide-decent-work/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T08:29:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15836",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/re-governing-platform-mediated-work-disrupting-the-disruption-to-provide-decent-work/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/the-role-of-private-online-spaces-in-platform-governance/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T08:43:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15783",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/the-role-of-private-online-spaces-in-platform-governance/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/essay-series/verified-as-canadian-content-bill-c-11-and-the-platform-infrastructure-of-the-verified-badge-system/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T08:09:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15788",
+    "resolved_url": "https://democracy.ubc.ca/essay-series/verified-as-canadian-content-bill-c-11-and-the-platform-infrastructure-of-the-verified-badge-system/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/events",
+    "discovered_by": [
+      "https://democracy.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2023-05-18T23:47:42+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/events/event",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2020-05-07T20:26:06+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/graduate-program/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:43:17+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://democracy.ubc.ca/graduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://democracy.ubc.ca/initiatives/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-28T16:37:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14031",
+    "resolved_url": "https://democracy.ubc.ca/initiatives/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/initiatives/civic-languages-2050-langues-civiques-2050/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-27T18:48:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16626",
+    "resolved_url": "https://democracy.ubc.ca/initiatives/civic-languages-2050-langues-civiques-2050/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/initiatives/covid-19-teaching/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-27T17:52:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15105",
+    "resolved_url": "https://democracy.ubc.ca/initiatives/covid-19-teaching/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/initiatives/cpcc/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-12T20:23:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15103",
+    "resolved_url": "https://democracy.ubc.ca/initiatives/cpcc/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/initiatives/institute-for-future-legislators/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-28T16:30:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16948",
+    "resolved_url": "https://democracy.ubc.ca/initiatives/institute-for-future-legislators/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/initiatives/support-pathways-for-faculty-staff-facing-online-harassment/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-12-02T18:17:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16684",
+    "resolved_url": "https://democracy.ubc.ca/initiatives/support-pathways-for-faculty-staff-facing-online-harassment/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/job-opportunities/sample-academic-job-posting-delete-before-launch/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-06-20T20:55:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14921",
+    "resolved_url": "https://democracy.ubc.ca/job-opportunities/sample-academic-job-posting-delete-before-launch/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news-events/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-04T16:53:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:13947",
+    "resolved_url": "https://democracy.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news-events/newsletter/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-12T20:13:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14035",
+    "resolved_url": "https://democracy.ubc.ca/news-events/newsletter/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.ubc.ca/"
+    ],
+    "source_modified_at": "2026-05-26T22:47:22+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://democracy.ubc.ca/news/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/climate-justice-media-technology-reflections-from-the-digital-policy-rounds-series/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T18:56:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16041",
+    "resolved_url": "https://democracy.ubc.ca/news/climate-justice-media-technology-reflections-from-the-digital-policy-rounds-series/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/do-we-still-care-about-climate-change-expert-panel/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-05-25T18:51:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16909",
+    "resolved_url": "https://democracy.ubc.ca/news/do-we-still-care-about-climate-change-expert-panel/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/exploring-the-nexus-of-journalism-disinformation-and-ai-insights-from-csdi-workshop/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T18:52:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16005",
+    "resolved_url": "https://democracy.ubc.ca/news/exploring-the-nexus-of-journalism-disinformation-and-ai-insights-from-csdi-workshop/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/global-conversations-about-digital-disruptions/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T18:54:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15956",
+    "resolved_url": "https://democracy.ubc.ca/news/global-conversations-about-digital-disruptions/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/health-communications-digital-policy-rounds/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T18:58:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16051",
+    "resolved_url": "https://democracy.ubc.ca/news/health-communications-digital-policy-rounds/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/house-of-commons-testimony-csdi-ai-and-the-procedure-and-house-affairs-committee/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-05-26T22:47:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16935",
+    "resolved_url": "https://democracy.ubc.ca/news/house-of-commons-testimony-csdi-ai-and-the-procedure-and-house-affairs-committee/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/online-safety-in-a-dangerous-world-a-conversation-with-frances-haugen/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T18:55:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16010",
+    "resolved_url": "https://democracy.ubc.ca/news/online-safety-in-a-dangerous-world-a-conversation-with-frances-haugen/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/querying-ai-symposium-asks-how-ai-shapes-research-society-and-democracy/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T07:44:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16023",
+    "resolved_url": "https://democracy.ubc.ca/news/querying-ai-symposium-asks-how-ai-shapes-research-society-and-democracy/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/stress-testing-ai-threats-to-elections-a-tabletop-exercise/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-10-29T16:36:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16798",
+    "resolved_url": "https://democracy.ubc.ca/news/stress-testing-ai-threats-to-elections-a-tabletop-exercise/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/tackling-polarization-and-radicalization-in-canada-digital-policy-rounds/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T18:57:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16034",
+    "resolved_url": "https://democracy.ubc.ca/news/tackling-polarization-and-radicalization-in-canada-digital-policy-rounds/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/technology-and-t%E2%80%A6ure-of-democracy/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news/stress-testing-ai-threats-to-elections-a-tabletop-exercise/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://democracy.ubc.ca/news/technology-and-t%E2%80%A6ure-of-democracy/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://democracy.ubc.ca/news/technology-and-the-future-of-democracy/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/news-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-05-25T18:54:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16779",
+    "resolved_url": "https://democracy.ubc.ca/news/technology-and-the-future-of-democracy/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/online-hate-and-abuse/against-political-candidates/online-incivility-abuse-in-politics-in-canada/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T18:46:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15259",
+    "resolved_url": "https://democracy.ubc.ca/online-hate-and-abuse/against-political-candidates/online-incivility-abuse-in-politics-in-canada/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/online-hate-and-abuse/against-political-candidates/online-incivility-abuse-in-politics-in-canada/damage-control-how-campaign-teams-interpret-and-respond-to-online-incivility/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T19:05:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15261",
+    "resolved_url": "https://democracy.ubc.ca/online-hate-and-abuse/against-political-candidates/online-incivility-abuse-in-politics-in-canada/damage-control-how-campaign-teams-interpret-and-respond-to-online-incivility/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/online-hate-and-abuse/against-political-candidates/online-incivility-abuse-in-politics-in-canada/trolled-on-the-campaign-trail-online-incivility-and-abuse-in-canadian-politics/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T19:06:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15263",
+    "resolved_url": "https://democracy.ubc.ca/online-hate-and-abuse/against-political-candidates/online-incivility-abuse-in-politics-in-canada/trolled-on-the-campaign-trail-online-incivility-and-abuse-in-canadian-politics/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/people/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-04-15T04:51:43Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/people/faculty/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:42:38+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://democracy.ubc.ca/platforms/platform-governance-elections/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/job-opportunities/sample-academic-job-posting-delete-before-launch/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:15279",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/platforms-media/platforms-governance/during-elections-around-the-world/platform-governance-elections/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/policy-report/democratic-health-communications-during-covid-19-a-rapid-response/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T23:59:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15749",
+    "resolved_url": "https://democracy.ubc.ca/policy-report/democratic-health-communications-during-covid-19-a-rapid-response/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/policy-report/mpox-communications-a-queer-pandemic/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-05T00:03:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15744",
+    "resolved_url": "https://democracy.ubc.ca/policy-report/mpox-communications-a-queer-pandemic/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/policy-report/responding-to-online-abuse-what-we-heard-from-health-communicators/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-05T00:50:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15751",
+    "resolved_url": "https://democracy.ubc.ca/policy-report/responding-to-online-abuse-what-we-heard-from-health-communicators/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/policy-report/the-peril-and-promise-of-ai-for-journalism/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/research/research-streams/platforms-media/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:15756",
+    "resolved_url": "https://democracy.ubc.ca/publications/the-peril-and-promise-of-ai-for-journalism/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/project/global-journalism-innovation-lab/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-24T18:48:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15994",
+    "resolved_url": "https://democracy.ubc.ca/project/global-journalism-innovation-lab/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/project/non-aligned-news-research-partnership/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-24T18:48:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15990",
+    "resolved_url": "https://democracy.ubc.ca/project/non-aligned-news-research-partnership/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/project/platform-governance-during-global-elections/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-24T19:22:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15085",
+    "resolved_url": "https://democracy.ubc.ca/project/platform-governance-during-global-elections/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/apsa-task-force-report-negotiating-agreement-in-politics/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-01T03:11:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16688",
+    "resolved_url": "https://democracy.ubc.ca/publications/apsa-task-force-report-negotiating-agreement-in-politics/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/canadian-policy-responses-to-artificial-intelligence-generated-threats-to-democratic-elections/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-05-25T22:34:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16927",
+    "resolved_url": "https://democracy.ubc.ca/publications/canadian-policy-responses-to-artificial-intelligence-generated-threats-to-democratic-elections/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/digital-threats-to-democratic-elections-how-foreign-actors-use-digital-techniques-to-undermine-democracy/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-05T00:51:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16141",
+    "resolved_url": "https://democracy.ubc.ca/publications/digital-threats-to-democratic-elections-how-foreign-actors-use-digital-techniques-to-undermine-democracy/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/electoral-reform-in-canada-reports-2016-17/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-01T03:48:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16702",
+    "resolved_url": "https://democracy.ubc.ca/publications/electoral-reform-in-canada-reports-2016-17/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/harmful-hallucinations-generative-ai-and-elections/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-04T23:56:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15986",
+    "resolved_url": "https://democracy.ubc.ca/publications/harmful-hallucinations-generative-ai-and-elections/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/how-can-the-debates-commission-contribute-to-canadian-democracy/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-01T03:21:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16697",
+    "resolved_url": "https://democracy.ubc.ca/publications/how-can-the-debates-commission-contribute-to-canadian-democracy/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/how-universities-can-better-address-online-harassment-policy-brief/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-09-02T19:51:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16855",
+    "resolved_url": "https://democracy.ubc.ca/publications/how-universities-can-better-address-online-harassment-policy-brief/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/municipal-matters-building-capacity-for-local-climate-conversations/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-05-05T17:08:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16554",
+    "resolved_url": "https://democracy.ubc.ca/publications/municipal-matters-building-capacity-for-local-climate-conversations/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/online-hate-during-the-pandemic/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-05T22:41:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16102",
+    "resolved_url": "https://democracy.ubc.ca/publications/online-hate-during-the-pandemic/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/the-peril-and-promise-of-ai-for-journalism/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-10-08T00:57:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15756",
+    "resolved_url": "https://democracy.ubc.ca/publications/the-peril-and-promise-of-ai-for-journalism/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/publications/trolled-on-the-campaign-trail-online-incivility-and-abuse-in-canadian-politics/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-05T00:02:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15850",
+    "resolved_url": "https://democracy.ubc.ca/publications/trolled-on-the-campaign-trail-online-incivility-and-abuse-in-canadian-politics/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research-resources/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:55+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:13964",
+    "resolved_url": "https://democracy.ubc.ca/research/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/post-sitemap.xml",
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-05T22:51:30Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:13964",
+    "resolved_url": "https://democracy.ubc.ca/research/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/past-projects/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-14T23:01:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15976",
+    "resolved_url": "https://democracy.ubc.ca/research/past-projects/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/past-projects/challenges-to-democracy/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-14T23:00:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16244",
+    "resolved_url": "https://democracy.ubc.ca/research/past-projects/challenges-to-democracy/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/past-projects/electoral-reform-in-canada/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-14T23:00:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16247",
+    "resolved_url": "https://democracy.ubc.ca/research/past-projects/electoral-reform-in-canada/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/past-projects/institute-for-future-legislators/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-05-28T16:24:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16241",
+    "resolved_url": "https://democracy.ubc.ca/research/past-projects/institute-for-future-legislators/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/past-projects/participedia/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-08-14T23:12:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:16658",
+    "resolved_url": "https://democracy.ubc.ca/research/past-projects/participedia/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/publications/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-04-30T22:38:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14033",
+    "resolved_url": "https://democracy.ubc.ca/research/publications/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-05T17:38:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15942",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/health/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-11-26T18:11:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14945",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/health/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/health/health-communications-during-pandemics/mpox/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-18T03:01:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15244",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/health/health-communications-during-pandemics/mpox/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/health/health-communications-during-pandemics/mpox/mpox-communications-a-queer-pandemic/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T18:40:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15248",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/health/health-communications-during-pandemics/mpox/mpox-communications-a-queer-pandemic/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/health/online-abuse-of-health-communicators/online-hate-in-pandemic/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-09T04:05:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15238",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/health/online-abuse-of-health-communicators/online-hate-in-pandemic/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/health/online-abuse-of-health-communicators/responding-to-online-abuse-what-we-heard-from-health-communicators/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-09-09T04:17:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15240",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/health/online-abuse-of-health-communicators/responding-to-online-abuse-what-we-heard-from-health-communicators/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/platforms-media/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.ubc.ca/",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-14T20:23:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15197",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/platforms-media/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/platforms-media/essay-series/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-04T23:49:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:14938",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/platforms-media/essay-series/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/platforms-media/platforms-governance/during-elections-around-the-world/platform-governance-elections/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T19:27:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15279",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/platforms-media/platforms-governance/during-elections-around-the-world/platform-governance-elections/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/platforms-media/platforms-governance/during-elections-around-the-world/platform-governance-elections/cigi-series/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T19:27:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15282",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/platforms-media/platforms-governance/during-elections-around-the-world/platform-governance-elections/cigi-series/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/research/research-streams/platforms-media/platforms-governance/in-canada/platform-governance-in-canada/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/page-sitemap.xml",
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-20T19:28:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:democracy.arts.ubc.ca:15286",
+    "resolved_url": "https://democracy.ubc.ca/research/research-streams/platforms-media/platforms-governance/in-canada/platform-governance-in-canada/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/staff-group/postdoctoral-research/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/staff-group-sitemap.xml"
+    ],
+    "source_modified_at": "2025-09-16T16:06:56+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://democracy.ubc.ca/staff-group/postdoctoral-research/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/staff-group/research-assitant/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/staff-group-sitemap.xml"
+    ],
+    "source_modified_at": "2026-05-19T18:24:12+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://democracy.ubc.ca/staff-group/research-assitant/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/uncategorized/global-journalism-innovation-lab/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/research/research-streams/platforms-media/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:15994",
+    "resolved_url": "https://democracy.ubc.ca/project/global-journalism-innovation-lab/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/uncategorized/non-aligned-news-research-partnership/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/research/research-streams/platforms-media/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:15990",
+    "resolved_url": "https://democracy.ubc.ca/project/non-aligned-news-research-partnership/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/uncategorized/platform-governance-during-global-elections/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/research/research-streams/platforms-media/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:democracy.arts.ubc.ca:15085",
+    "resolved_url": "https://democracy.ubc.ca/project/platform-governance-during-global-elections/"
+  },
+  {
+    "url": "https://democracy.ubc.ca/undergraduate-program/",
+    "discovered_by": [
+      "https://democracy.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:44:02+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://democracy.ubc.ca/undergraduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://research.ubc.ca/stories/rsc-2024-college-member-heidi-tworek",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T18:47:25Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://sppga.ubc.ca/news/protecting-elections-in-the-age-of-generative-ai/",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-05-25T18:55:32Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/news/ethical-ai-policymaking-can-rebuild-public-trust-in-journalism/",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-04T20:03:28Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/news/how-to-fight-disinformation-according-to-a-historian-of-media/",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-06-13T20:55:43Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Ow7R08ko9kA&#038;t=63s",
+    "discovered_by": [
+      "https://democracy.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-04-15T18:54:12Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
   }
 ]

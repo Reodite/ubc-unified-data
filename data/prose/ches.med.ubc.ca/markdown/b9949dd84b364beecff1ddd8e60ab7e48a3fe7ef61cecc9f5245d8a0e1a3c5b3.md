@@ -1,0 +1,1 @@
+Maurice SB\. Adventure: [A metaphor to invigorate teaching and learning in unprecedented times](https://medicine.nus.edu.sg/taps/issues/adventure-a-metaphor-to-invigorate-teaching-and-learning-in-unprecedented-times/)\. The Asia Pacific Scholar\. 2024 Jul 1;9\(3\):55\.

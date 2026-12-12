@@ -3,6 +3,7 @@
     "url": "https://cio.ubc.ca/",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-03-02T13:44:32-08:00",
@@ -159,6 +160,7 @@
     "url": "https://cio.ubc.ca/about-ocio/digital-ubc",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:50:33+00:00",
@@ -255,6 +257,7 @@
     "url": "https://cio.ubc.ca/about-ocio/equity-diversity-and-inclusion-edi",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-27T18:40:31+00:00",
@@ -303,6 +306,7 @@
     "url": "https://cio.ubc.ca/about-ocio/it-career-framework",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-11-11T00:53:22+00:00",
@@ -315,6 +319,7 @@
     "url": "https://cio.ubc.ca/about-ocio/meet-cio",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:48:58+00:00",
@@ -327,6 +332,7 @@
     "url": "https://cio.ubc.ca/about-office-chief-information-officer",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-11T17:57:09+00:00",
@@ -334,6 +340,28 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:0e1ca786-6582-4e01-a259-20511ed00126",
     "resolved_url": "https://cio.ubc.ca/about-office-chief-information-officer"
+  },
+  {
+    "url": "https://cio.ubc.ca/ai-data-standards",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/announcement/digital-humanities-social-sciences-project-submission",
+    "discovered_by": [
+      "https://cio.ubc.ca/it-governance/test-page-thumbnails"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/announcement/digital-humanities-social-sciences-project-submission",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cio.ubc.ca/archive",
@@ -348,21 +376,21 @@
     "resolved_url": "https://cio.ubc.ca/archive"
   },
   {
-    "url": "https://cio.ubc.ca/artificial-intelligence-ai-data-standards",
+    "url": "https://cio.ubc.ca/calculated-fields-data-standard",
     "discovered_by": [
-      "https://cio.ubc.ca/sitemap.xml",
-      "https://cio.ubc.ca/jsonapi/node/ubc_page"
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-custom-report-metadata"
     ],
-    "source_modified_at": "2026-12-02T22:54:19+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:cio.ubc.ca:6e49a4b8-509b-4ff3-9e4e-e89592ba6955",
-    "resolved_url": "https://cio.ubc.ca/artificial-intelligence-ai-data-standards"
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:dfade84e-27a5-4998-ac4e-49e86fd3e9dd",
+    "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-calculated-field-standard"
   },
   {
     "url": "https://cio.ubc.ca/community-engagement",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:49:53+00:00",
@@ -375,6 +403,7 @@
     "url": "https://cio.ubc.ca/community-engagement/engagement-framework",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:48:19+00:00",
@@ -387,6 +416,7 @@
     "url": "https://cio.ubc.ca/community-engagement/our-team",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-06T21:37:55+00:00",
@@ -411,6 +441,7 @@
     "url": "https://cio.ubc.ca/data-governance",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-01-08T02:18:51+00:00",
@@ -418,6 +449,28 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:9da023ee-ad17-4c9f-a25e-483a00c5028a",
     "resolved_url": "https://cio.ubc.ca/data-governance"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/data-governance-processes",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/academic-unit-data-standard"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:1392a63d-3ede-45e5-a03c-88f3bcd28e2f",
+    "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-services"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/reports/legacy-reports-decommissioning"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:4eba4359-447f-42ff-af68-7a663c788032",
+    "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-services/access-ubc-data"
   },
   {
     "url": "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data/data-access-reporting",
@@ -459,6 +512,7 @@
     "url": "https://cio.ubc.ca/data-governance/data-governance-program",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:48:19+00:00",
@@ -468,9 +522,21 @@
     "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-program"
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/data-governance-program/policies-procedures-and-guidelines/data-standards/sanctioned",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/data-governance-services",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-02T18:42:49+00:00",
@@ -490,6 +556,17 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:4eba4359-447f-42ff-af68-7a663c788032",
     "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-services/access-ubc-data"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/data-governance-services/access-ubc-data/api-list",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/data-governance-services/access-ubc-data"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
   },
   {
     "url": "https://cio.ubc.ca/data-governance/data-reporting",
@@ -516,9 +593,54 @@
     "resolved_url": "https://cio.ubc.ca/data-governance/data-reporting/reports-dashboards-0"
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/data-reporting/reports-dashboards/legacy-reporting-tools",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/reports/legacy-reports-decommissioning"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/data-reporting/standards-guidelines/report-metadata-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-custom-report-metadata"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:bebb4c76-eec0-4a72-a36c-ba2d176b2458",
+    "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/report-metadata-standard"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/data-reporting/standards-guidelines/workday-report-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/report-metadata-standard"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:c5c25552-75af-4ed6-bf84-a631f2db2739",
+    "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-custom-report-metadata"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/data-stewards",
+    "discovered_by": [
+      "https://cio.ubc.ca/edg-example-cards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/data-governance/data-stewards; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/data-governance/data-stewards",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/integration-enablement-centre",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:48:58+00:00",
@@ -561,6 +683,61 @@
     "article_id": null
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:7de453af-9b52-4fdc-b641-c8e109a27e51",
+    "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/data-governance-services"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:4eba4359-447f-42ff-af68-7a663c788032",
+    "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-services/access-ubc-data"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data/data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/report-metadata-standard"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:71453b5a-34a3-4a18-980d-3bff9037552c",
+    "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data/data-access-reporting"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data/data-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data/data-access-reporting"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:2c304488-13fc-4cb5-a2ae-d718276d38b5",
+    "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data/data-access-reporting/data-access-request"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data/data-1",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data/data-access-reporting"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:d6bad807-d0e5-4b20-9682-7774e4cd99bb",
+    "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data/data-access-reporting/request-history"
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data/faqs",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -573,9 +750,329 @@
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data/faqs"
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data/request",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data/data-access-reporting"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:4eba4359-447f-42ff-af68-7a663c788032",
+    "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-services/access-ubc-data"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/ubc-data-access/faqs",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/data-governance-services/access-ubc-data"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:f1e334f9-37a3-4b60-ad4d-bd0e181922b4",
+    "resolved_url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data/faqs"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/aboriginal-people-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/address-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/address-type-and-usage-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/campus-address-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/campus-building-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/citizenship-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/country-and-subdivisions-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/educational-institutions-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/employee-full-time-equivalent-fte",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/external-organization-name-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/fiscal-periods-and-representation",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/gender-pronouns-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/identity-verification-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/industry-classification-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/language-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/name-prefix-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/name-suffix-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/person-name-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/person-relations-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/reference-data-terms",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/academic-unit-data-standard"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:b650a1e0-95a1-4a1b-ae66-5482e248a1e4",
+    "resolved_url": "https://cio.ubc.ca/reference-data-terms"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/sex-gender-identity-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/telephone-number-type-and-contact",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/units-measurement-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/user-principal-name-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-standards/workplace-learning-completion-id",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/defining-university-glossary-terms",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/data-governance-services"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/free-form-text-data-entry",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-12-02T17:03:16+00:00",
@@ -583,6 +1080,17 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:7de453af-9b52-4fdc-b641-c8e109a27e51",
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/ai-data-standards",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
   },
   {
     "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards",
@@ -609,6 +1117,50 @@
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards-list"
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/Digital-and-Technology-Asset-Data-Standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/academic-level-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/academic-periods-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/academic-record-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/academic-unit-data-standard",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -619,6 +1171,314 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:dfe24c1b-ff51-4f07-8608-196c283fb695",
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/academic-unit-data-standard"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/admission-fee-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/admission-offer-status-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/admission-processing-area-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/allowed-characters-system",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/alum-alumnus-a-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/assessment-outcome-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/asset-classification-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/asset-record-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/award-adjudication-method-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/basis-admission-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/bc-school-district-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/buliding-complex-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/calendar-date-format-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/campus-and-other-location-groups-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/campus-floor-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/campus-room-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/canadian-residency-admission-applicants",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/contract-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/course-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/course-enrolment-status-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/course-enrolment-waitlist-method-type",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/course-section-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/credential-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/curriculum-approving-body-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/disabled-person-person-disabilitys-or",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/email-type-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/enrolment-status-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ethno-racial-identity-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
   },
   {
     "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/faqs",
@@ -633,6 +1493,17 @@
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/faqs"
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/first-generation-university-student",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/functional-organization-data-standard",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -645,6 +1516,391 @@
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/functional-organization-data-standard"
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/geographic-region-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/hazard-catalog-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/immigration-status-visas-and-permits",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/language-proficiency-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/lived-experience-government-care-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/location-type-and-hierarchy-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/military-and-police-service-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/organization-category-and-type-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/parental-guardian-or-caregiver",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/person-affiliation-type-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/person-identifiers-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/planon-asset-classification-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/program-study-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/readmission-type-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/record-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/regional-location-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/religion-and-spirituality-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/sexual-orientation-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/student-award-assessment-type-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/student-award-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/student-award-type-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/student-caregiver-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/student-cohort-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/student-hold-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/student-program-study-status-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/sub-building-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/supervisory-organization-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/system-integration-key-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/technology-asset-name-and-metadata-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/report-metadata-standard"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/transfer-credit-type-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ubc-land-first-level-parcel-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ubc-land-second-level-parcel-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ubc-property-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ubc-senate-and-other-curriculum",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ubc-senate-data-standard-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ubc-senate-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ubc-senate-data-standard-0",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -655,6 +1911,61 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:63fe211a-4b3b-4718-a447-868e2da30a7b",
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/ubc-senate-data-standard-0"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/unpaid-application-fee-reason-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/workday-location-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/workday-reference-id-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/workday-security-group-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/workday-trusted-email-domains-data",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
   },
   {
     "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines",
@@ -679,6 +1990,61 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:70fbb7b0-6094-45ad-8af6-13408671fdee",
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines/business-application-name-guideline"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines/grade-note-guideline",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines/internal-organization-name-guideline",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/functional-organization-data-standard"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines/program-area-and-program-area-type-workday",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines/workday-student-cohort-name-and-description",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines/workday-student-cohort-type-guideline",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
   },
   {
     "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards",
@@ -713,6 +2079,17 @@
     "source_modified_at": "2025-11-11T00:49:53+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:cio.ubc.ca:dfade84e-27a5-4998-ac4e-49e86fd3e9dd",
+    "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-calculated-field-standard"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-calculated-fields-report",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:cio.ubc.ca:dfade84e-27a5-4998-ac4e-49e86fd3e9dd",
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-calculated-field-standard"
   },
@@ -753,9 +2130,21 @@
     "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-discovery-board-metadata"
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-report-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:c5c25552-75af-4ed6-bf84-a631f2db2739",
+    "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-custom-report-metadata"
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/reports",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-26T21:10:51+00:00",
@@ -777,9 +2166,32 @@
     "resolved_url": "https://cio.ubc.ca/data-governance/reports/legacy-reports-decommissioning"
   },
   {
+    "url": "https://cio.ubc.ca/data-governance/reports/report-catalogue",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/reports/reports-dashboards/legacy-reporting-tools",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://cio.ubc.ca/data-governance/university-data-platform-udap",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:49:36+00:00",
@@ -792,6 +2204,7 @@
     "url": "https://cio.ubc.ca/data-governance/university-glossary",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:49:53+00:00",
@@ -799,6 +2212,50 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:4a1e0bd0-01ae-4f44-8394-36dcd59f4590",
     "resolved_url": "https://cio.ubc.ca/data-governance/university-glossary"
+  },
+  {
+    "url": "https://cio.ubc.ca/data-governance/university-glossary/glossary-search",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-procedures-and-guidelines/data-governance-processes/access-ubc-data/faqs"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/digital-humanities-social-sciences/people-projects",
+    "discovered_by": [
+      "https://cio.ubc.ca/it-governance/test-page-thumbnails"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/digital-humanities-social-sciences/people-projects",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cio.ubc.ca/digital-humanities-social-sciences/support-community",
+    "discovered_by": [
+      "https://cio.ubc.ca/it-governance/test-page-thumbnails"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/digital-humanities-social-sciences/support-community",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cio.ubc.ca/digital-ubc-focus-group",
+    "discovered_by": [
+      "https://cio.ubc.ca/about-ocio/digital-ubc/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_exhik7cen1H63ga; browser escalation failed with Not a public UBC content endpoint: https://ubc.ca1.qualtrics.com/jfe/form/SV_exhik7cen1H63ga",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://cio.ubc.ca/edg-example-cards",
@@ -816,6 +2273,7 @@
     "url": "https://cio.ubc.ca/enterprise-architecture",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-01-28T21:50:19+00:00",
@@ -823,6 +2281,116 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:854467eb-aaba-4d08-b1a5-0cb7495f172a",
     "resolved_url": "https://cio.ubc.ca/enterprise-architecture"
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee-members",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee-members; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee-members",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee-terms-reference",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee-terms-reference; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/enterprise-it-architecture-committee-terms-reference",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/iio-framework",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-1-innovate",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-1-innovate; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-1-innovate",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-2-incubate",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-2-incubate; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-2-incubate",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-3-operate",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-3-operate; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-3-operate",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-4-decommission",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-4-decommission; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-4-decommission",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-promotion-process",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-promotion-process; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/stage-promotion-process",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/enterprise-architecture/iio-framework/supporting-processes-and-standards",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/supporting-processes-and-standards; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/enterprise-architecture/iio-framework/supporting-processes-and-standards",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting",
@@ -1020,6 +2588,7 @@
     "url": "https://cio.ubc.ca/information-security",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-01-23T00:32:29+00:00",
@@ -1029,12 +2598,475 @@
     "resolved_url": "https://cio.ubc.ca/information-security"
   },
   {
+    "url": "https://cio.ubc.ca/information-security-standards-resources",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/frequently-asked-questions"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:e40de3f5-81cc-4011-98ed-d78bd3133814",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M1",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:3e40ee33-4546-4654-8ef8-650995aea925",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M1"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M10",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:121f258e-b232-48d9-9b14-271af792bb70",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M10"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M11",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:c01eecd9-fb76-4faa-8f40-f226ea361c6c",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M11"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M2",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:43defa26-47dd-4611-a270-fdf154f62b11",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M2"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M3",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:8a900d94-7f38-4e23-955a-f80497c1c48c",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M3"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M4",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:0eff690e-47e8-4c4b-a5ed-d9765376904b",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M4"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M5",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:67ab235b-11e7-418b-8588-1515b02337c3",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M5"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M6",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:ec427248-9182-4fc9-adff-cb17e1a40531",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M6"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M7",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:5335548d-f40b-481d-be8e-502fab20a0e4",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M7"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M8",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:2773a047-6e50-41c0-a007-78f227a452e5",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M8"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/M9",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:8522ce58-de7b-49b4-b3b9-c59a7770fc1f",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M9"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U1",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-custom-report-metadata"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:ba5bcd1f-a2b7-4e93-b1a5-6d8bd7f99eda",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U1"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U10",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:86b18a98-73b4-4c53-8418-f6a928ca25ba",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U10"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U11",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:bccba043-696e-406f-a7a1-c505f21f85b3",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U11"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U12",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:c6e57cc7-ed03-48fe-bf18-8f4165262916",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U12"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U2",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:2fe63176-6381-42d1-ac59-c5eaf49eee1b",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U2"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U3",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:4cd67d08-f8c8-49ee-adb4-a29eb13d1a88",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U3"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U4",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:843c57ae-80b3-49f9-9b27-a7ecdf0dce2b",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U4"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U5",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:ad9962df-e945-48e1-a56b-8df578e97e3e",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U5"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U6",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:435e569e-7d33-44be-963c-b298f4adaa5c",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U6"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U7",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:8588241b-b8c7-45f8-adb7-d91682d798d9",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U7"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U8",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:c851acc0-dfa1-4602-8d7e-eb4bbf476fbe",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U8"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/U9",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:b58cd35d-65eb-4288-8509-19eb799b6f22",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U9"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/all-standards",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:a575b0da-ef98-4834-bb16-bfd54b98dd5e",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security-standards/glossary",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/frequently-asked-questions"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:54add76b-1dce-4f06-beec-dbc7d52a3a1c",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/information-security-standards-glossary"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/U4",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/information-security/U4",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/information-security-standards-review",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:fce57757-cf7c-4649-bfbb-128c97975565",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/information-security-standards-review"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-and-standards/information-security-standards-review/feedback",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/information-security-standards-review"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/information-security/policy-and-standards/information-security-standards-review/feedback",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/authorization-privileged-account-access",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:327e1dcb-337b-4291-86b7-5d0b0cd3a595",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M3/prc-authorization-privileged-account-access"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/backups",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:d2ddbf57-6595-4986-b612-269e875902aa",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U7/gui-backups"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/electronic-evidence",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:c627fe24-a9f6-442c-9e5f-0cab2129f3f7",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U4/gui-electronic-evidence"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/encryption-exemption-criteria",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:eb055e2d-77ae-4aec-9805-7d3db0f19af5",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U5/gui-encryption-exemption-criteria"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/faxing",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:c67615a6-6f2f-43de-8329-912113651cb3",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U3/gui-faxing"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/firewalls",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:7506772b-2ea1-4417-8a82-ef1d87e4fdf4",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U7/gui-firewalls"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/frequently-asked-questions",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:df0f34b2-0cf5-461e-a369-f71a4b74fa3c",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/frequently-asked-questions"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/hardening-guides",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:dac36d0f-d2ab-4306-b5bc-35f635acdc29",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M5/gui-hardening-guides"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/information-security-standards-review",
+    "discovered_by": [
+      "https://cio.ubc.ca/home-page"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:fce57757-cf7c-4649-bfbb-128c97975565",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/information-security-standards-review"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/international-travel-mobile",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:ac5064c2-4626-4d2f-b2d8-29a2921d932b",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U5/gui-international-travel-mobile"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/key-escrow",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:b49ae779-d46a-446a-bea3-0711ba7b6dbf",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/M7/gui-key-escrow"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/password-safes",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:07be1a70-751a-429c-9eb1-6458adcbcd1b",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U2/gui-password-safes"
+  },
+  {
+    "url": "https://cio.ubc.ca/information-security/policy-standards-and-resources/securing-your-home-router",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources/all-standards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:38bdacc9-e2af-4c97-8a63-6d5200b5986f",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/U6/securing-your-home-router"
+  },
+  {
     "url": "https://cio.ubc.ca/information-security/policy-standards-resources",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-23T23:43:12+00:00",
+    "source_modified_at": "2026-12-07T22:47:23+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:e40de3f5-81cc-4011-98ed-d78bd3133814",
@@ -1046,7 +3078,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:42:53+00:00",
+    "source_modified_at": "2026-12-07T22:53:43+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:3e40ee33-4546-4654-8ef8-650995aea925",
@@ -1058,7 +3090,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:50:04+00:00",
+    "source_modified_at": "2026-12-07T22:55:13+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:121f258e-b232-48d9-9b14-271af792bb70",
@@ -1082,7 +3114,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:50:42+00:00",
+    "source_modified_at": "2026-12-07T22:55:19+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:c01eecd9-fb76-4faa-8f40-f226ea361c6c",
@@ -1106,7 +3138,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:43:46+00:00",
+    "source_modified_at": "2026-12-07T22:53:56+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:43defa26-47dd-4611-a270-fdf154f62b11",
@@ -1118,7 +3150,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:44:30+00:00",
+    "source_modified_at": "2026-12-07T22:54:11+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:8a900d94-7f38-4e23-955a-f80497c1c48c",
@@ -1142,7 +3174,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:45:14+00:00",
+    "source_modified_at": "2026-12-07T22:54:35+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:0eff690e-47e8-4c4b-a5ed-d9765376904b",
@@ -1154,7 +3186,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:46:20+00:00",
+    "source_modified_at": "2026-12-07T22:54:42+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:67ab235b-11e7-418b-8588-1515b02337c3",
@@ -1202,7 +3234,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:47:02+00:00",
+    "source_modified_at": "2026-12-07T22:54:51+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:ec427248-9182-4fc9-adff-cb17e1a40531",
@@ -1214,7 +3246,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:47:37+00:00",
+    "source_modified_at": "2026-12-07T22:54:56+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:5335548d-f40b-481d-be8e-502fab20a0e4",
@@ -1238,7 +3270,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:48:14+00:00",
+    "source_modified_at": "2026-12-07T22:55:01+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:2773a047-6e50-41c0-a007-78f227a452e5",
@@ -1250,7 +3282,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:49:14+00:00",
+    "source_modified_at": "2026-12-07T22:55:07+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:8522ce58-de7b-49b4-b3b9-c59a7770fc1f",
@@ -1262,7 +3294,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-23T23:36:14+00:00",
+    "source_modified_at": "2026-12-07T22:50:50+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:ba5bcd1f-a2b7-4e93-b1a5-6d8bd7f99eda",
@@ -1286,7 +3318,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:36:20+00:00",
+    "source_modified_at": "2026-12-07T22:52:44+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:86b18a98-73b4-4c53-8418-f6a928ca25ba",
@@ -1298,7 +3330,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:36:57+00:00",
+    "source_modified_at": "2026-12-07T22:52:57+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:bccba043-696e-406f-a7a1-c505f21f85b3",
@@ -1310,7 +3342,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:37:31+00:00",
+    "source_modified_at": "2026-12-07T22:53:02+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:c6e57cc7-ed03-48fe-bf18-8f4165262916",
@@ -1322,7 +3354,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-23T23:44:55+00:00",
+    "source_modified_at": "2026-12-07T22:51:08+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:2fe63176-6381-42d1-ac59-c5eaf49eee1b",
@@ -1346,7 +3378,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:18:28+00:00",
+    "source_modified_at": "2026-12-07T22:51:51+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:4cd67d08-f8c8-49ee-adb4-a29eb13d1a88",
@@ -1370,7 +3402,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:20:38+00:00",
+    "source_modified_at": "2026-12-07T22:51:58+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:843c57ae-80b3-49f9-9b27-a7ecdf0dce2b",
@@ -1394,7 +3426,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:23:32+00:00",
+    "source_modified_at": "2026-12-07T22:52:10+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:ad9962df-e945-48e1-a56b-8df578e97e3e",
@@ -1442,7 +3474,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:32:36+00:00",
+    "source_modified_at": "2026-12-07T22:52:17+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:435e569e-7d33-44be-963c-b298f4adaa5c",
@@ -1466,7 +3498,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:33:52+00:00",
+    "source_modified_at": "2026-12-07T22:52:24+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:8588241b-b8c7-45f8-adb7-d91682d798d9",
@@ -1502,7 +3534,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:34:25+00:00",
+    "source_modified_at": "2026-12-07T22:52:30+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:c851acc0-dfa1-4602-8d7e-eb4bbf476fbe",
@@ -1514,7 +3546,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:35:20+00:00",
+    "source_modified_at": "2026-12-07T22:52:36+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:b58cd35d-65eb-4288-8509-19eb799b6f22",
@@ -1526,7 +3558,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-23T23:42:45+00:00",
+    "source_modified_at": "2026-12-07T22:48:24+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:a575b0da-ef98-4834-bb16-bfd54b98dd5e",
@@ -1550,7 +3582,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-24T16:52:47+00:00",
+    "source_modified_at": "2026-12-07T22:57:07+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:54add76b-1dce-4f06-beec-dbc7d52a3a1c",
@@ -1562,7 +3594,7 @@
       "https://cio.ubc.ca/sitemap.xml",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-23T23:42:19+00:00",
+    "source_modified_at": "2026-12-08T16:05:55+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cio.ubc.ca:fce57757-cf7c-4649-bfbb-128c97975565",
@@ -1572,6 +3604,7 @@
     "url": "https://cio.ubc.ca/information-security/privacy-and-information-security-training",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-01-21T21:06:01+00:00",
@@ -1584,6 +3617,7 @@
     "url": "https://cio.ubc.ca/it-governance",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:48:58+00:00",
@@ -1596,6 +3630,7 @@
     "url": "https://cio.ubc.ca/it-governance/current-projects",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-26T00:21:54+00:00",
@@ -1644,6 +3679,7 @@
     "url": "https://cio.ubc.ca/it-governance/enterprise-projects/technical-stabilization-framework-sis",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:48:39+00:00",
@@ -1656,6 +3692,7 @@
     "url": "https://cio.ubc.ca/it-governance/governance-body-responsibilities",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-05T17:43:12+00:00",
@@ -1836,6 +3873,7 @@
     "url": "https://cio.ubc.ca/it-governance/it-capital-planning-process",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-05T20:07:11+00:00",
@@ -1843,6 +3881,17 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:2b628136-9c36-4b4b-a42d-b89d71ca1d94",
     "resolved_url": "https://cio.ubc.ca/it-governance/it-capital-planning-process"
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-capital-planning-process/current-projects",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-video-platform"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:953039bf-2629-4708-b8d0-bb6e50aa9de2",
+    "resolved_url": "https://cio.ubc.ca/it-governance/current-projects"
   },
   {
     "url": "https://cio.ubc.ca/it-governance/it-capital-planning-process/current-projects/construction_project_accounting_management",
@@ -1877,6 +3926,28 @@
     "source_modified_at": "2025-11-11T00:50:33+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:cio.ubc.ca:bbcf5188-ab7a-4e24-b0a2-b2351f46fd89",
+    "resolved_url": "https://cio.ubc.ca/it-governance/it-capital-planning-process/current-projects/enterpise-managed-digital-signage"
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-capital-planning-process/current-projects/enterprise-video-platform",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-architecture"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:3eafb4b0-be64-4275-900b-6138ec80d686",
+    "resolved_url": "https://cio.ubc.ca/it-governance/it-capital-planning-process/current-projects/core-crm-service"
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-capital-planning-process/current-projects/extended-learning-digital-transformation",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-architecture"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:cio.ubc.ca:bbcf5188-ab7a-4e24-b0a2-b2351f46fd89",
     "resolved_url": "https://cio.ubc.ca/it-governance/it-capital-planning-process/current-projects/enterpise-managed-digital-signage"
   },
@@ -1941,6 +4012,39 @@
     "resolved_url": "https://cio.ubc.ca/it-governance/it-capital-planning-process/current-projects/utility-management-system-replacement"
   },
   {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/digital-channels-governance-committee",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/governance-body-responsibilities/digital-channels-governance-committee; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/governance-body-responsibilities/digital-channels-governance-committee",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/digital-channels-governance-committee/digital-channels",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: The operation was aborted due to timeout; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/governance-body-responsibilities/digital-channels-governance-committee/digital",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/digital-channels-governance-committee/digital-channels-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/digital-channels-governance-committee-terms-reference; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/digital-channels-governance-committee-terms-reference",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://cio.ubc.ca/it-governance/it-governance-committees/enterprise-it-architecture-committee/submit-proposal",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -1953,6 +4057,17 @@
     "resolved_url": "https://cio.ubc.ca/it-governance/it-governance-committees/enterprise-it-architecture-committee/submit-proposal"
   },
   {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/executive-steering-committee",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/executive-steering-committee; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/executive-steering-committee",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://cio.ubc.ca/it-governance/it-governance-committees/executive-steering-committee/executive-steering-committee",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -1963,6 +4078,17 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:5c662e58-33e2-40bd-ac63-7a4d71f5be0e",
     "resolved_url": "https://cio.ubc.ca/it-governance/it-governance-committees/executive-steering-committee/executive-steering-committee"
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/executive-steering-committee/executive-steering-committee-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/executive-steering-committee/executive-steering-committee-members; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/executive-steering-committee/executive-steering-committee-members",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://cio.ubc.ca/it-governance/it-governance-committees/hrfinance-advisory-committee/hrfinance-advisory-committee",
@@ -1989,6 +4115,215 @@
     "resolved_url": "https://cio.ubc.ca/it-governance/it-governance-committees/hrfinance-advisory-committee/hrfinance-systems-terms"
   },
   {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/identity-and-access-management-governance-committee",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/identity-and-access-management-governance; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/identity-and-access-management-governance",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/identity-and-access-management-governance-committee/identit-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/identity-and-access-management-governance-committee/identity-and-access-management; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/identity-and-access-management-governance-committee/identity-and-access-management",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/identity-and-access-management-governance-committee/identity",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/identity-and-access-management-governance-committee/identity-and-access-management-0; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/identity-and-access-management-governance-committee/identity-and-access-management-0",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/information-security-governance-committee",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/information-security-governance-committee; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/information-security-governance-committee",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/information-security-governance-committee/information",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/information-security-governance-committee/information-security-governance-committee; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/information-security-governance-committee/information-security-governance-committee",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/information-security-governance-committee/information-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/information-security-governance-committee/information-security-governance-committee-0; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/information-security-governance-committee/information-security-governance-committee-0",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/integrated-reporting-steering-committee",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/integrated-reporting-steering-committee; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/integrated-reporting-steering-committee",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/integrated-reporting-steering-committee/integrated-reportin-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/integrated-reporting-steering-committee/integrated-reporting-terms-reference; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/integrated-reporting-steering-committee/integrated-reporting-terms-reference",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/integrated-reporting-steering-committee/integrated-reporting",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/integrated-reporting-steering-committee/integrated-reporting-steering-committee-members; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/integrated-reporting-steering-committee/integrated-reporting-steering-committee-members",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/learning-technology-leadership-team",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/learning-technology-leadership-team; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/learning-technology-leadership-team",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/learning-technology-leadership-team/learning-technology",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/learning-technology-leadership-team/learning-technology-advisory-council-members; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/learning-technology-leadership-team/learning-technology-advisory-council-members",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/learning-technology-leadership-team/learning-technology-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/learning-technology-leadership-team/learning-technology-leadership-terms-reference; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/learning-technology-leadership-team/learning-technology-leadership-terms-reference",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/research-it-support-advisory-group",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/research-it-support-advisory-group; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/research-it-support-advisory-group",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/research-it-support-advisory-group/research-it-support",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/research-it-support-advisory-group/research-it-support-advisory-group-terms-reference; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/research-it-support-advisory-group/research-it-support-advisory-group-terms-reference",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/research-it-support-advisory-group/research-it-support-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/research-it-support-advisory-group/research-it-support-advisory-group-members; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/research-it-support-advisory-group/research-it-support-advisory-group-members",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/student-academic-systems-initiative-sasi",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/student-academic-systems-initiative-sasi-2; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/student-academic-systems-initiative-sasi-2",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/student-academic-systems-initiative-sasi/sis-working-group",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/student-academic-systems-initiative-sasi-1; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/student-academic-systems-initiative-sasi-1",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/student-academic-systems-initiative-sasi/student-academic",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/student-academic-systems-initiative-sasi-0; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/student-academic-systems-initiative-sasi-0",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://cio.ubc.ca/it-governance/it-governance-committees/student-academic-systems-initiative-sasi/student-academic-0",
+    "discovered_by": [
+      "https://cio.ubc.ca/archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/student-academic-systems-initiative-sasi; browser escalation failed with Rendered HTTP 403: https://cio.ubc.ca/it-governance/faculty-and-departmental-governance-groups/student-academic-systems-initiative-sasi",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://cio.ubc.ca/it-governance/it-governance-committees/test-page-thumbnails/test-page-thumbnails-2",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -2004,6 +4339,7 @@
     "url": "https://cio.ubc.ca/it-governance/principles-it-governance-ubc",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-11T00:48:58+00:00",
@@ -2016,6 +4352,7 @@
     "url": "https://cio.ubc.ca/it-governance/technology-standards",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-12-01T21:52:18+00:00",
@@ -2037,6 +4374,17 @@
     "resolved_url": "https://cio.ubc.ca/it-governance/technology-standards/governance"
   },
   {
+    "url": "https://cio.ubc.ca/it-governance/technology-standards/published-standards",
+    "discovered_by": [
+      "https://cio.ubc.ca/it-governance/technology-standards"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://cio.ubc.ca/it-governance/test-page-thumbnails",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -2047,6 +4395,17 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:55cd5397-cf14-4f54-8b04-22bae8d716ba",
     "resolved_url": "https://cio.ubc.ca/it-governance/test-page-thumbnails"
+  },
+  {
+    "url": "https://cio.ubc.ca/news-events",
+    "discovered_by": [
+      "https://cio.ubc.ca/training-events"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/news-events",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cio.ubc.ca/news/april-04-2026/evolution-identity-theft-financial-fraud-data-exploitation",
@@ -4039,6 +6398,72 @@
     "resolved_url": "https://cio.ubc.ca/news/september-09-2026/introducing-ubc-internet-things-iot-wi-fi-network"
   },
   {
+    "url": "https://cio.ubc.ca/node/1043",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting/program-governance"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:21184ea8-47fd-41e0-8578-3338d445e135",
+    "resolved_url": "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting/working-committee"
+  },
+  {
+    "url": "https://cio.ubc.ca/node/1045",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting/program-governance"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:37930007-7c10-4d01-843d-5f3e3ec612ea",
+    "resolved_url": "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting/governance-committee"
+  },
+  {
+    "url": "https://cio.ubc.ca/node/1047",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:efcc0f1c-1e04-42da-8ea5-cd9431281b8b",
+    "resolved_url": "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting/program-governance"
+  },
+  {
+    "url": "https://cio.ubc.ca/node/1067",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-it-projects/releases/finance-foundation"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:152bb860-855e-40ff-8176-08103302b696",
+    "resolved_url": "https://cio.ubc.ca/enterprise-it-projects/releases/release-1-finance-foundation-faqs"
+  },
+  {
+    "url": "https://cio.ubc.ca/node/1077",
+    "discovered_by": [
+      "https://cio.ubc.ca/information-security/policy-standards-resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:54add76b-1dce-4f06-beec-dbc7d52a3a1c",
+    "resolved_url": "https://cio.ubc.ca/information-security/policy-standards-resources/information-security-standards-glossary"
+  },
+  {
+    "url": "https://cio.ubc.ca/node/3225",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/faqs"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:0b207fba-41b2-4beb-934b-1c4e27fbff29",
+    "resolved_url": "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards"
+  },
+  {
     "url": "https://cio.ubc.ca/node/3243",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
@@ -4051,6 +6476,28 @@
     "resolved_url": "https://cio.ubc.ca/node/3243"
   },
   {
+    "url": "https://cio.ubc.ca/node/3245",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/data-standards/faqs"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:4a1e0bd0-01ae-4f44-8394-36dcd59f4590",
+    "resolved_url": "https://cio.ubc.ca/data-governance/university-glossary"
+  },
+  {
+    "url": "https://cio.ubc.ca/node/3343",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-custom-report-metadata"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cio.ubc.ca:71453b5a-34a3-4a18-980d-3bff9037552c",
+    "resolved_url": "https://cio.ubc.ca/data-governance/data-governance-processes/access-ubc-data/data-access-reporting"
+  },
+  {
     "url": "https://cio.ubc.ca/node/40000",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml"
@@ -4060,6 +6507,50 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:cio.ubc.ca:eb01dc967aed75f84006ac5f",
     "resolved_url": "https://cio.ubc.ca/node/40000"
+  },
+  {
+    "url": "https://cio.ubc.ca/node/5020",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/node/5021",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://cio.ubc.ca/node/79",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/node/79",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cio.ubc.ca/node/85",
+    "discovered_by": [
+      "https://cio.ubc.ca/enterprise-it-projects/integrated-reporting"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/node/85",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cio.ubc.ca/reference-data-terms",
@@ -4085,9 +6576,32 @@
     "article_id": null
   },
   {
+    "url": "https://cio.ubc.ca/securitystandards/information-security-standard-u3",
+    "discovered_by": [
+      "https://cio.ubc.ca/news/august-08-2025/protecting-ubc-data-refresher-information-security-standards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/securitystandards/information-security-standard-u3",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cio.ubc.ca/securitystandards/information-security-standard-u4",
+    "discovered_by": [
+      "https://cio.ubc.ca/news/august-08-2025/protecting-ubc-data-refresher-information-security-standards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cio.ubc.ca/securitystandards/information-security-standard-u4",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://cio.ubc.ca/tech-labs/digital-experience-lab",
     "discovered_by": [
       "https://cio.ubc.ca/sitemap.xml",
+      "https://cio.ubc.ca/",
       "https://cio.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-19T23:07:46+00:00",
@@ -4179,5 +6693,16 @@
     "reason": null,
     "article_id": "prose:cio.ubc.ca:1e7f6c5a-8352-4fac-9160-8c5ba5563e41",
     "resolved_url": "https://cio.ubc.ca/ubc-it-plan"
+  },
+  {
+    "url": "https://cio.ubc.ca/workday-reference-id-data-standard",
+    "discovered_by": [
+      "https://cio.ubc.ca/data-governance/policies-standards-guidelines/report-standards/workday-custom-report-metadata"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://cio.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
   }
 ]

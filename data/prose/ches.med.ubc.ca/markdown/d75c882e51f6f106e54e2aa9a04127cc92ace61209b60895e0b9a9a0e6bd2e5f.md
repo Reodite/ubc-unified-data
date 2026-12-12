@@ -1,0 +1,1 @@
+Eva K\. [An open letter to all stakeholders involved in medicine and medical education in Canada](https://journalhosting.ucalgary.ca/index.php/cmej/article/download/75549/56088)\. Canadian Medical Education Journal\. 2022 Aug 27;13\(4\):1\-2\.

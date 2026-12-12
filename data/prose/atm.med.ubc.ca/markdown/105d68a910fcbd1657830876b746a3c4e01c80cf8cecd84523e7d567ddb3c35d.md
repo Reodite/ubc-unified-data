@@ -1,0 +1,1 @@
+[Image](https://atm.med.ubc.ca/files/2020/11/Dedhar-Shoukat_Pancreatic_2x1.jpg)

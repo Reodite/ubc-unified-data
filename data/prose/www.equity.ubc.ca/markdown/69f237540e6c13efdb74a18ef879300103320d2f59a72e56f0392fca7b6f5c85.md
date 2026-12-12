@@ -68,13 +68,13 @@ Explore the objectives and strategic actions for each of the domains of change b
 
 [Access *StEAR Roadmap* \[PDF\]](https://equity3.sites.olt.ubc.ca/files/2024/11/UBC_StEAR_Roadmap_01-11-2024.pdf)
 
-[Access 2025 progress update](https://equity.ubc.ca/resources/policies-reports/strategic-equity-and-anti-racism-stear-progress-report-2025/)
-
 [Catalogue of decentralized initiatives](https://equity3.sites.olt.ubc.ca/stear-framework-and-roadmap-for-change/catalogue-of-decentralized-edi-efforts-to-across-ubc/)
 
 #### Click here to view related implementation progress updates and reports
 
+-   [StEAR progress report](https://equity.ubc.ca/resources/policies-reports/strategic-equity-and-anti-racism-stear-progress-report-2026/), November 2026
 -   [StEAR Evaluation Approach](https://equity3.sites.olt.ubc.ca/files/2026/10/StEAR-Evaluation-Approach_v3_Sept28.pdf), September 2026
+-   [StEAR progress report](https://equity.ubc.ca/resources/policies-reports/strategic-equity-and-anti-racism-stear-progress-report-2025/), May 2025
 -   [StEAR Implementation: Interim Update](https://equity3.sites.olt.ubc.ca/files/2025/02/StEAR-Interim-Update-December-2024.pdf), December 2024
 -   [StEAR Inventory Supplementary Report](https://equity3.sites.olt.ubc.ca/files/2024/11/StEAR-Inventory-Report-Nov2024.pdf), October 2024
 -   [StEAR progress report](https://equity3.sites.olt.ubc.ca/files/2026/01/StEAR_Progress_Report_2024.pdf), May 2024

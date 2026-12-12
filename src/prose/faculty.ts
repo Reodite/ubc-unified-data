@@ -37,12 +37,12 @@ export function facultyProseSources(
     publicUbcUrl(home);
     sources.push({
       key: hostname,
-      title: `Public ${hostname} prose`,
+      // The site's own name replaces this in the index when its homepage title names it.
+      title: hostname,
       host: hostname,
       campus: "vancouver",
       strategy: "auto",
       audience: "public_institutional",
-      followLinks: false,
       scope: publicProseScope,
       roots: [home],
     });

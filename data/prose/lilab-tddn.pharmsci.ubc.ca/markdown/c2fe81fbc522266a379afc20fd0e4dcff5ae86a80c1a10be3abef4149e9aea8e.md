@@ -1,0 +1,3 @@
+A video by Cathy Yan explaining one of the technologies developed by the Li Lab\.
+
+[Embedded video \(view source\)](https://lilab-tddn.pharmsci.ubc.ca/2020/09/16/1623/)[Media source](https://pharm-labtddn.sites.olt.ubc.ca/files/2020/09/Cellax_animation_compressed_14MB.mp4?_=8)[https://pharm\-labtddn\.sites\.olt\.ubc\.ca/files/2020/09/Cellax\_animation\_compressed\_14MB\.mp4](https://pharm-labtddn.sites.olt.ubc.ca/files/2020/09/Cellax_animation_compressed_14MB.mp4)

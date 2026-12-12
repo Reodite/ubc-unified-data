@@ -1,0 +1,1 @@
+Xiaogang Wang, Weiliang Qiu and Ruben H\. Zamar: "An Iterative Non\-parametric Clustering Algorithm Based on Local Shrinking", August 25, 2005\.

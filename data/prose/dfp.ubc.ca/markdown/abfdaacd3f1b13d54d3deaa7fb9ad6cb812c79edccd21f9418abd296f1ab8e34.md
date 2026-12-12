@@ -1,0 +1,7 @@
+**The Designing for People Research Cluster is concluding in April 2024\. The information provided here is for archival purposes\.**
+
+View the DFP Newsletter: [December 2023](https://mailchi.mp/d408a58daaf2/dfp-newsletter-july2023-12667068?e=60757f6a57), [September 2023](https://mailchi.mp/ee881e420b8c/dfp-newsletter-july2023-12617380?e=%5BUNIQID%5D), [July 2023](https://mailchi.mp/cb2be33da475/dfp-newsletter-july2023), [July 2021](https://dfp.ubc.ca/sites/default/files/inline-files/DFP%20Newsletter%20July%202021%20-%20Issue%2007.pdf), [January 2021](https://dfp.ubc.ca/sites/default/files/inline-files/DFP%20Newsletter%20January%202021%20-%20Issue%206.pdf), [October 2020,](https://dfp.ubc.ca/sites/default/files/inline-files/DFP%20Newsletter%20October%202020%20-%20Issue%205.pdf) [December 2019](https://dfp.ubc.ca/sites/default/files/inline-files/DFP%20December%20Newsletter.pdf), [March 2019](https://dfp.ubc.ca/sites/default/files/inline-files/DFP%20Newsletter_0.pdf "March 2019"), [April 2019](https://dfp.ubc.ca/sites/default/files/inline-files/DFP%20April%20Newsletter.pdf), [July 2019](https://dfp.ubc.ca/sites/default/files/inline-files/DFP%20July%20Newsletter.pdf)
+
+[Embedded iframe \(view source\)](https://calendar.google.com/calendar/embed?src=aq2n3ci81bdqt89b20r3nfe2us%40group.calendar.google.com&amp;ctz=America%2FVancouver)
+
+Click the \+ icon on the calendar above to add the DFP calendar to your Google calendars\.

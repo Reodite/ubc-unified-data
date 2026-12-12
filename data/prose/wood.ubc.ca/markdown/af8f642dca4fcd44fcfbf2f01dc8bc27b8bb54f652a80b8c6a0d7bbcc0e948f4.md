@@ -1,0 +1,27 @@
+[Image](https://forestry-2022.sites.olt.ubc.ca/files/2026/05/GFGreport2026-cover.jpg)
+
+When the United Nations released its *[Global Forest Goals Report 2026](https://forests.desa.un.org/documents/global-forest-goals-report-2026)* this month in New York, the expertise behind it traced back to the classrooms of UBC Forestry &amp; Environmental Stewardship’s [Master of](https://forestry.ubc.ca/faculty-profile/peter-wood/) [International](https://forestry.ubc.ca/future-students/graduate/professional-masters-degrees/master-of-international-forestry/) [Forestry](https://forestry.ubc.ca/faculty-profile/peter-wood/) program\.
+
+Professor [Terry Sunderland](https://forestry.ubc.ca/faculty-profile/terry-sunderland/) and Lecturer [Peter Wood](https://forestry.ubc.ca/faculty-profile/peter-wood/), director and coordinator of the MIF program respectively, served as lead authors of the report, released at the UN Forum on Forests\. It is one of the most comprehensive assessments of global forest management ever produced, drawing on voluntary submissions from 48 nations representing more than half of the world’s forests\. The fact the report’s lead authors are also shaping the next generation of international forestry professionals at UBC FES is no coincidence — it is exactly the kind of real\-world engagement the MIF program is built around\.
+
+“The tools, the knowledge and the policy frameworks exist,” said Dr\. Sunderland\. “Innovative financing, stronger institutions and cross\-sectoral cooperation are essential to meet the goals\. National leadership and community\-driven solutions demonstrate that progress can be accelerated when ambition is matched by action\.”
+
+This is the kind of thinking MIF students encounter from day one\.
+
+The 12\-month program prepares graduates for careers at the intersection of forests, policy and global sustainable development — covering international environmental governance, diplomacy and negotiations, Indigenous rights and tenure, natural resource economics, and leadership\. It is one of the few programs specifically designed to train professionals for the complex, cross\-border challenges that reports like this one are calling on the world to solve\.
+
+The *Global Forest Goals Report 2026* takes stock of progress toward the six Global Forest Goals and 26 targets of the UN Strategic Plan for Forests 2017–2030, and the findings are a clear call to action\. Of the 26 targets, only seven have been broadly met, 17 are only partly met, and two — reversing deforestation and eradicating extreme poverty for forest\-dependent people — are completely off track\. Between 2015 and 2025, the world lost more than 40 million hectares of forest, an area roughly the size of Germany or Japan, including 16 million hectares of primary forest critical for biodiversity and the climate\.
+
+The urgency is tangible for Canadians\. Wildfires are intensifying across the country, costing taxpayers at least $1\.5 billion annually\. Climate change is extending fire seasons, lowering water tables and increasing the lightning strikes that ignite blazes\. Canada’s 370 million hectares of forests are on the front lines of these pressures, and what happens here resonates globally\.
+
+“We have never been more in need of collective action on global environmental challenges,” said Dr\. Sunderland, “yet current geopolitical tensions and the prioritization of near\-term national interests place international cooperation at risk\.”
+
+The financial imbalance the report documents is stark\. Official development assistance for forests fell by 23 per cent from 2024 to 2025, the largest annual contraction on record, while private institutions provided US$8\.9 trillion in financing to companies with the highest deforestation risk\. Environmentally harmful agricultural subsidies reached approximately US$406 billion annually, compared to just US$84 billion in total finance flows to forests\.
+
+But the report also highlights meaningful progress, including Canada’s 2024 Wildland Fire Prevention and Mitigation Strategy, which deepens partnerships with Indigenous Peoples and scales up investment in prevention and resilience\. These are precisely the kinds of integrated, community\-grounded approaches that MIF graduates are trained to develop and implement\.
+
+That real\-world relevance is built into every element of the program\. Students undertake an international field course — the 2026 cohort traveled to Costa Rica to witness conservation and forestry in practice — and complete the year with an internship or directed study placement with an international partner organization\. MIF instructors bring decades of global fieldwork, policy experience and institutional relationships directly into the learning environment\.
+
+The MIF program’s mission is to produce leaders who can navigate exactly the challenges this report describes: bridging policy and practice, working across cultures and jurisdictions, and translating ambition into action\. The fact that its faculty are authoring the UN’s most significant forest assessment of the decade is not incidental to that mission – it is evidence of it\.
+
+Read more about the [Master of International Forestry program here\.](https://forestry.ubc.ca/future-students/graduate/professional-masters-degrees/master-of-international-forestry/)

@@ -109,27 +109,64 @@ Do not disable certificate checks.
 ## Prose collection
 
 ```sh
-npm run collect:prose -- --list
-npm run collect:prose
-npm run collect:prose -- workday student-housing
-npm run collect:prose -- --skip sauder-undergraduate
-npm run collect:prose -- --mirror-only --no-fill-missing
-npm run collect:prose -- --refresh
+npm run list:prose
+npm run stealthpanda:up
+npm run scrape
+npm run stealthpanda:down
 npm run validate:prose
 npm run validate:prose -- workday learning-technology
 ```
 
-Defaults: `--workers 3` (allowed: 1–8), `--timeout 30` seconds,
-`--min-interval 500` milliseconds per origin, raised to robots crawl delay.
-Allow ten seconds for myBCom; do not run simultaneous crawlers against one host.
-Limits: 25 MB per response, ten visited URLs per redirect chain. Violations fail.
+Every known host is classified in the probed
+[`data/prose/_host-tiers.json`](../data/prose/_host-tiers.json): `http` hosts answer
+ordinary requests, `browser` hosts need rendering, and `dead` hosts record why they
+cannot be crawled. `npm run probe:hosts` re-probes every host with an ordinary request
+first and renders only hosts that answer with a bot wall, a rate limit, a timeout or a
+JavaScript-only page; hosts that still fail are recorded as dead with the reason, and
+owner-rejected hosts are excluded by policy. A host whose crawl produced no articles is
+recorded dead by that crawl, and later probes keep that reason instead of reclassifying
+the host from transport alone. `npm run scrape` reads that index and crawls the http
+and browser tiers in one pass: every page is requested over plain HTTP first, and a
+page is retried through [Stealthpanda](https://github.com/ChakornK/stealthpanda), a
+Chrome-spoofing fork of the upstream browser engine, when the request fails or the
+response carries no server-rendered text. A run with no reachable browser keeps plain
+HTTP and records the failures. Discovery (sitemaps and CMS APIs) still uses ordinary
+requests; `robots.txt` supplies a capped crawl delay and advertised sitemaps, and its
+disallow rules are not enforced. Every source seeds discovery from its declared roots
+and homepage, then follows the links on each fetched page, so a missing or partial
+sitemap does not bound the inventory. The scrape names its hosts on the command line
+(`npm run scrape -- english.ubc.ca`) or covers every live host when given none; a dead
+host is an error. `list:prose` prints every source with its tier. Start the browser with
+`npm run stealthpanda:up` (loopback `127.0.0.1:9222`); `UBC_STEALTHPANDA_ENDPOINT`
+points the scraper at another endpoint. A full pass is large: the inventories hold
+hundreds of thousands of URLs across both categories, so plan for long runs and a warm
+response cache.
+
+The pinned image's own CMD is exactly
+`serve --host 0.0.0.0 --port 9222 --log-level info`, which the compose file relies
+on instead of overriding it, and Chrome fingerprint spoofing is built in, so there
+is no `--stealth` flag. The published amd64 binary is compiled
+for x86-64-v3 (AVX2) and exits with `SIGILL` on older CPUs; check with
+`grep -m1 avx2 /proc/cpuinfo`. Confirm readiness with
+`curl -fsS http://127.0.0.1:9222/json/version` before starting a browser scrape.
+
+`scrape` runs three source workers. It uses a 30-second request timeout, a 500 ms minimum
+interval per origin, raised to the robots crawl delay, which is capped at eight
+seconds. A disallow rule is ignored. An advertised sitemap seeds discovery, but the
+usual `sitemap.xml` and `wp-sitemap.xml` roots are still tried because a robots file
+need not list every sitemap. Allow ten seconds for
+myBCom; do not run simultaneous crawlers against one host. Limits: 25 MB per
+response, ten visited URLs per redirect chain. Violations fail.
 
 Curated sources cover student and shared-service hosts from their declared
 WordPress, Drupal or sitemap inventories. Every host in
 `data/official-hosts.json` also contributes one derived source, so collecting a
 faculty host publishes its prose without another source definition. Derived
 sources use the `auto` strategy: they exhaust sitemap, WordPress and Drupal
-discovery and record absent optional CMS APIs as notes rather than failures.
+discovery and record absent optional CMS APIs as notes rather than failures. Every
+source also seeds discovery with the links on its landing pages, and the crawl keeps
+following links from each page it fetches, so a sitemap or CMS API that omits a page
+does not hide it. Set `followLinks: false` to keep a source to its declared roots.
 
 `publicProseScope` in `src/prose/scope.ts` is the only content policy: it excludes
 attachments, authentication/administration/search/taxonomy routes, individual
@@ -147,7 +184,9 @@ Retain public article prose across campuses. Exclude profiles, student records,
 auth endpoints and binaries. `data/prose/_failures.json` records discovered URLs
 that could not be scraped, grouped by host and reason. Its `blocked` flag marks
 rate limits, access interstitials, robots restrictions and timeouts; check it
-before rerunning a host. Retain source dates; apply no article-count or date
+before rerunning a host. Pages that redirect to the UBC CWL single sign-on are
+not failures: `data/prose/_signin-blacklist.json` lists them per host with the
+sign-in target, and a crawl skips each listed page without a request. Retain source dates; apply no article-count or date
 cutoff. Audience is declared per source: curated student sources publish
 `undergraduate_and_shared`, derived faculty sources publish
 `public_institutional`. Campus stays `null` unless the source declares it.
@@ -161,6 +200,13 @@ Resolve relative and unambiguous bare-host/email links. Sanitize executable mark
 event attributes, forms and unsafe URLs; validate Markdown tokens/destinations.
 Retain collapsed panels, Drupal landing sections, myBCom panes and admissions
 page-builder sections. Follow the [article contract](querying.md#prose-article-contract).
+
+Commit a sweep as one change. When the uncommitted work is collected host data and
+the tip commit is the collect commit that the data extends, amend that tip commit
+with `git commit --amend` and fold its census and zero-explanation edits into the
+same commit. Do not add a second collect commit and do not follow a collect commit
+with a separate `docs:` commit for the same sweep. Amend only a collect commit;
+when the tip carries unrelated work, make a new signed collect commit instead.
 
 ## Add a collector or host
 

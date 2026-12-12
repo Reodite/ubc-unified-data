@@ -1,0 +1,3 @@
+With the support of the UBC Rix Professorship of Rural Teacher Education and the BC Ministry of Education, since 2012 Growing Innovation has been able to hold a symposium in the springtime where project leaders can come together to share with each other about their projects\. The Rural Schools Symposium is invariably an important experience for all\. In 2017, we have been able to document and share some discussion of the significance of the occasion for educators, for communities, for education, and what can, and has been, emerging from it
+
+[Embedded content: Growing Innovation 2017 Rural Schools Symposium](https://www.youtube.com/embed/rKb-tuR2hzI?feature=oembed)

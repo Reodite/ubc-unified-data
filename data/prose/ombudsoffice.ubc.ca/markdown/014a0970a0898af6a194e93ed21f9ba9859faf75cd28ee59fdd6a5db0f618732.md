@@ -1,0 +1,2 @@
+-   [What is Fairness?](https://ombudsoffice-2016.sites.olt.ubc.ca/files/2016/02/What-is-Fairness-2.pdf)
+-   [Ombuds Office Overview](https://ombudsoffice-2016.sites.olt.ubc.ca/files/2016/02/Ombuds-Office-Overview-2.pdf)

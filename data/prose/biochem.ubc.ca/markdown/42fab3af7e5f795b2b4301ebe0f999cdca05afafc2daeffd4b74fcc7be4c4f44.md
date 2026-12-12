@@ -1,0 +1,3 @@
+**[https://med\-fom\-biochem\.sites\.olt\.ubc\.ca/files/2013/05/Molday\.Robert\.300\.jpg](https://med-fom-biochem.sites.olt.ubc.ca/files/2013/05/Molday.Robert.300.jpg)[Molday\.Robert\.300](https://med-fom-biochem.sites.olt.ubc.ca/files/2013/05/Molday.Robert.300.jpg)Distinguished Achievement Awards: Award for Overall Excellence to a Senior Faculty**
+
+The [Faculty of Medicine](https://mednet.med.ubc.ca/HR/myHRfaculty/CareerAndProfessionalDevelopment/Pages/Recognition-Opportunities.aspx) recognizes individuals whose performance during an assessment period was particularly meritorious\. This award was based on achievements made during the calendar year January 1 – December 31, 2012\. Only twelve Distinguished Achievement Awards are given out each year\.

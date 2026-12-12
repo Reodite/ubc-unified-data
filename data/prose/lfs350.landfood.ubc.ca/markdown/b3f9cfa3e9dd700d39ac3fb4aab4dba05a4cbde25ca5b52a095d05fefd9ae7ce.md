@@ -1,0 +1,3 @@
+[http://blogs\.ubc\.ca/legioncollingwood2016f/](http://blogs.ubc.ca/legioncollingwood2016f/)[Group Blog](https://lfs-350a.sites.olt.ubc.ca/files/2016/09/Screen-Shot-2016-10-15-at-4.28.47-PM-150x150.png)      [https://lfs\-350a\.sites\.olt\.ubc\.ca/files/2016/09/Group5\-Infographic\-KitsilanoLegion\.pdf](https://lfs-350a.sites.olt.ubc.ca/files/2016/09/Group5-Infographic-KitsilanoLegion.pdf)[clump](https://lfs-350a.sites.olt.ubc.ca/files/2016/09/Clump-150x150.jpg)     [http://blogs\.ubc\.ca/legioncollingwood2016f/](http://blogs.ubc.ca/legioncollingwood2016f/)
+
+This url does not meet the site security guidelines\.

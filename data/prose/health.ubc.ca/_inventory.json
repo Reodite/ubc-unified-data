@@ -3,6 +3,7 @@
     "url": "https://health.ubc.ca/",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-11-04T11:21:54-07:00",
@@ -15,6 +16,7 @@
     "url": "https://health.ubc.ca/about%20us",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-08-06T16:09:40+00:00",
@@ -39,6 +41,7 @@
     "url": "https://health.ubc.ca/about-us/ubc-health-careers",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-04T20:19:28+00:00",
@@ -63,6 +66,7 @@
     "url": "https://health.ubc.ca/ai-team-based-care-phd-collab",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-07T17:31:38+00:00",
@@ -75,6 +79,7 @@
     "url": "https://health.ubc.ca/awards-scholarships",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-02T23:17:37+00:00",
@@ -82,6 +87,39 @@
     "reason": null,
     "article_id": "prose:health.ubc.ca:8a78c541-73b8-40df-b54e-aa0f7d60baf3",
     "resolved_url": "https://health.ubc.ca/awards-scholarships"
+  },
+  {
+    "url": "https://health.ubc.ca/awards-scholarships/all-awards/2017-ubc-health-award-winners",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/dec-20-2017-announcing-2017-ubc-health-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/awards-scholarships/all-awards/ubc-health-award-recipients/2017; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/awards-scholarships/all-awards/ubc-health-award-recipients/2017",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/awards-scholarships/all-awards/2018-ubc-health-award-recipients",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/may-1-2019-celebrating-2018-ubc-health-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/awards-scholarships/all-awards/ubc-health-award-recipients/2018; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/awards-scholarships/all-awards/ubc-health-award-recipients/2018",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/awards-scholarships/all-awards/health-innovation-funding-investment-hifi-awards/recipients",
+    "discovered_by": [
+      "https://health.ubc.ca/interdisciplinary-health-research/health-innovation-funding-investment-hifi-awards/streams"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:8e61151d0e783dc359e0f8dd",
+    "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research/health-innovation-funding-investment-hifi-awards/recipients"
   },
   {
     "url": "https://health.ubc.ca/awards-scholarships/award-excellence-interprofessional-teaching-and-learning",
@@ -105,6 +143,17 @@
     "reason": null,
     "article_id": "prose:health.ubc.ca:b8451814f4ec056f055a603b",
     "resolved_url": "https://health.ubc.ca/awards-scholarships/award-excellence-interprofessional-teaching-and-learning/recipients"
+  },
+  {
+    "url": "https://health.ubc.ca/awards-scholarships/awards-health-educators-professionals-community-partners",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/sep-26-2018-2018-call-nominations-ubc-health-awards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/awards-scholarships/awards-health-educators-professionals-community-partners; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/awards-scholarships/awards-health-educators-professionals-community-partners",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://health.ubc.ca/awards-scholarships/impactbc-scholarship-health-care-research-and-development",
@@ -278,6 +327,17 @@
     "resolved_url": "https://health.ubc.ca/awards-scholarships/recipients"
   },
   {
+    "url": "https://health.ubc.ca/awards-scholarships/scholarships-ubc-students",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/sep-26-2018-2018-call-applications-ubc-health-student-scholarships"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/awards-scholarships/scholarships-ubc-students; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/awards-scholarships/scholarships-ubc-students",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://health.ubc.ca/backup-about-us",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
@@ -385,6 +445,7 @@
     "url": "https://health.ubc.ca/collaborative-health-education",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-06-13T21:54:18+00:00",
@@ -408,6 +469,7 @@
     "url": "https://health.ubc.ca/collaborative-health-education/centre-innovation-collaborative-health-education-and-team",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-15T20:55:01+00:00",
@@ -430,7 +492,8 @@
   {
     "url": "https://health.ubc.ca/collaborative-health-education/faculty-and-preceptor-development",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-09-24T11:11:45-07:00",
     "status": "collected",
@@ -439,9 +502,21 @@
     "resolved_url": "https://health.ubc.ca/collaborative-health-education/faculty-and-preceptor-development"
   },
   {
+    "url": "https://health.ubc.ca/collaborative-health-education/gateway-centre-innovation-collaborative-health-education-and-team",
+    "discovered_by": [
+      "https://health.ubc.ca/about-us/ubc-health-careers"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:7c4110d0-0233-4f2f-8120-cbfbefe73a4c",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education/centre-innovation-collaborative-health-education-and-team"
+  },
+  {
     "url": "https://health.ubc.ca/collaborative-health-education/integrated-curriculum",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-09-22T17:34:47+00:00",
@@ -486,7 +561,8 @@
   {
     "url": "https://health.ubc.ca/collaborative-health-education/interprofessional-health-education-hub",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-05-26T16:22:36-07:00",
     "status": "collected",
@@ -497,7 +573,8 @@
   {
     "url": "https://health.ubc.ca/collaborative-health-education/ipe-scholars-program",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-07-03T11:27:53-07:00",
     "status": "collected",
@@ -599,6 +676,17 @@
     "resolved_url": "https://health.ubc.ca/director-health-systems"
   },
   {
+    "url": "https://health.ubc.ca/director-health-systems-job-description",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/may-9-2024-call-applications-two-director-positions-ubc-health"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:ce78da1c98465e5ceada0910",
+    "resolved_url": "https://health.ubc.ca/director-health-systems-job-description"
+  },
+  {
     "url": "https://health.ubc.ca/director-interdisciplinary-research",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml"
@@ -606,6 +694,17 @@
     "source_modified_at": "2024-05-09T15:53:12-07:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:health.ubc.ca:6bca3a3f9c70b84c0329a371",
+    "resolved_url": "https://health.ubc.ca/director-interdisciplinary-research"
+  },
+  {
+    "url": "https://health.ubc.ca/director-interdisciplinary-research-job-description",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/may-9-2024-call-applications-two-director-positions-ubc-health"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:health.ubc.ca:6bca3a3f9c70b84c0329a371",
     "resolved_url": "https://health.ubc.ca/director-interdisciplinary-research"
   },
@@ -621,16 +720,104 @@
     "resolved_url": "https://health.ubc.ca/draft"
   },
   {
+    "url": "https://health.ubc.ca/education/resources/advancing-teamwork-healthcare",
+    "discovered_by": [
+      "https://health.ubc.ca/resource-category/guides"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:a9a6800a8dfba56a996b1c34",
+    "resolved_url": "https://health.ubc.ca/education/resources/advancing-teamwork-healthcare"
+  },
+  {
+    "url": "https://health.ubc.ca/education/resources/assessment-tools",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/resources"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:cc8dddebff22a7f0e3c7c1e5",
+    "resolved_url": "https://health.ubc.ca/education/resources/assessment-tools"
+  },
+  {
+    "url": "https://health.ubc.ca/education/resources/guidelines",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/resources"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:bf54431838d1bf4fdf3ef53e",
+    "resolved_url": "https://health.ubc.ca/education/resources/guidelines"
+  },
+  {
+    "url": "https://health.ubc.ca/education/resources/health-care-team-challenge-tools",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/resources"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:c6ff5ed00db7c0831f92e3a0",
+    "resolved_url": "https://health.ubc.ca/education/resources/health-care-team-challenge-tools"
+  },
+  {
+    "url": "https://health.ubc.ca/education/resources/interprofessional-education-collaborative-practice-frameworks",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/resources"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:2391c85921ff44cc8e180bd9",
+    "resolved_url": "https://health.ubc.ca/education/resources/interprofessional-education-collaborative-practice-frameworks"
+  },
+  {
+    "url": "https://health.ubc.ca/education/resources/interprofessional-learning-objective-framework-and-development-tool",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/resources"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:c8c07e7e52e54af12f0736a7",
+    "resolved_url": "https://health.ubc.ca/education/resources/interprofessional-learning-objective-framework-and-development-tool"
+  },
+  {
+    "url": "https://health.ubc.ca/education/resources/reports-and-publications",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/resources"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:c0467a3c886795e8d977c6c4",
+    "resolved_url": "https://health.ubc.ca/education/resources/reports-and-publications"
+  },
+  {
+    "url": "https://health.ubc.ca/education/resources/tbc-run",
+    "discovered_by": [
+      "https://health.ubc.ca/resource-category/interprofessional-education"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:4f95430f091cff6490b33ce2",
+    "resolved_url": "https://health.ubc.ca/education/resources/tbc-run"
+  },
+  {
     "url": "https://health.ubc.ca/education/resources/team-based-care-videos",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
       "https://health.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2018-10-22T20:45:28+00:00",
-    "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://chd2.sites.olt.ubc.ca/team-based-care-videos",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
-    "http_status": null
+    "resolved_url": "https://chd2.sites.olt.ubc.ca/team-based-care-videos/"
   },
   {
     "url": "https://health.ubc.ca/ehealth-game",
@@ -782,15 +969,27 @@
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-02T12:20:40-07:00",
+    "source_modified_at": "2026-12-09T10:04:12-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
   },
   {
+    "url": "https://health.ubc.ca/gateway",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/jan-30-2025-bc-government-invests-gateway-advance-team-based-primary-care-and"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://health.ubc.ca/gateway",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://health.ubc.ca/gateway-team-based-care-teaching-clinic",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-03T18:23:40+00:00",
@@ -800,9 +999,21 @@
     "resolved_url": "https://health.ubc.ca/gateway-team-based-care-teaching-clinic"
   },
   {
+    "url": "https://health.ubc.ca/health-innovation-funding-investment-hifi-awards",
+    "discovered_by": [
+      "https://health.ubc.ca/backup-interdisciplinary-health-research"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/health-innovation-funding-investment-hifi-awards; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/health-innovation-funding-investment-hifi-awards",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://health.ubc.ca/health-systems",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-12-18T00:02:08+00:00",
@@ -812,9 +1023,21 @@
     "resolved_url": "https://health.ubc.ca/health-systems"
   },
   {
+    "url": "https://health.ubc.ca/health-systems/centre-innovation-collaborative-health-education-and-tbc/gateway-team-based-care",
+    "discovered_by": [
+      "https://health.ubc.ca/about-us/ubc-health-careers"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/health-systems/centre-innovation-collaborative-health-education-and-tbc/team-based-care-teaching-clinic-at-gateway; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/health-systems/centre-innovation-collaborative-health-education-and-tbc/team-based-care-teaching-clinic-at-gateway",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://health.ubc.ca/health-systems/cross-sector-dialogue",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-12-23T14:18:14-08:00",
     "status": "collected",
@@ -846,9 +1069,21 @@
     "resolved_url": "https://health.ubc.ca/initiatives"
   },
   {
+    "url": "https://health.ubc.ca/initiatives/sample-initiative",
+    "discovered_by": [
+      "https://health.ubc.ca/initiatives"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:f5ce82882c851e9e5fd61985",
+    "resolved_url": "https://health.ubc.ca/initiatives/sample-initiative"
+  },
+  {
     "url": "https://health.ubc.ca/interdisciplinary-health-research",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-11-19T17:31:04+00:00",
@@ -879,6 +1114,17 @@
     "reason": null,
     "article_id": "prose:health.ubc.ca:813517bd61def4c476bc27a2",
     "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research/disaggregated-data"
+  },
+  {
+    "url": "https://health.ubc.ca/interdisciplinary-health-research/health-after-2020",
+    "discovered_by": [
+      "https://health.ubc.ca/backup-interdisciplinary-health-research"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/interdisciplinary-health-research/health-after-2020; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/interdisciplinary-health-research/health-after-2020",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://health.ubc.ca/interdisciplinary-health-research/health-after-2020/health-after-2020-dialogue-sessions",
@@ -927,7 +1173,8 @@
   {
     "url": "https://health.ubc.ca/interdisciplinary-health-research/implementation-science-training-initiative",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-11-03T16:18:36-07:00",
     "status": "collected",
@@ -938,7 +1185,8 @@
   {
     "url": "https://health.ubc.ca/interdisciplinary-health-research/interdisciplinary-research-collaborations",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-04-13T11:22:11-07:00",
     "status": "collected",
@@ -949,7 +1197,8 @@
   {
     "url": "https://health.ubc.ca/interdisciplinary-health-research/ministry-health-research-seed-grant-program",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-10-21T14:45:44-07:00",
     "status": "collected",
@@ -971,7 +1220,8 @@
   {
     "url": "https://health.ubc.ca/interdisciplinary-health-research/public-scholars-initiative-health-equity-stream",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-10-10T16:05:05-07:00",
     "status": "collected",
@@ -1023,6 +1273,270 @@
     "reason": null,
     "article_id": "prose:health.ubc.ca:697c0c7f-30b6-4d0b-994f-bc9d41512881",
     "resolved_url": "https://health.ubc.ca/irc-lobby-bookings"
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/2025-26-pcpe-annual-report",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/about-us/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/2025-26-pcpe-annual-report",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/bridging-research-and-action-2025-final-reportpdf",
+    "discovered_by": [
+      "https://health.ubc.ca/interdisciplinary-health-research/bridging-research-and-action/bridging-research-action-report"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/bridging-research-and-action-2025-final-reportpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/cihc-competency-frameworkpdf",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/integrated-curriculum"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/cihc-competency-frameworkpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/event-summary-and-learnings",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/event-summary-and-learnings",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/ipe-facilitator-guide-third-editionpdf",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/faculty-and-preceptor-development"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/ipe-facilitator-guide-third-editionpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/ipehubactivitysubmissionformdocx",
+    "discovered_by": [
+      "https://health.ubc.ca/sample-heading-ubc-health-text-styles"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/ipehubactivitysubmissionformdocx",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/mohseedgrantnoiformdocx",
+    "discovered_by": [
+      "https://health.ubc.ca/interdisciplinary-health-research/ministry-health-research-seed-grant-program"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/mohseedgrantnoiformdocx",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/patient-involvement-health-professional-education-bibliography-1975-2016",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/dissemination"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/patient-involvement-health-professional-education-bibliography-1975-2016",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/pcpe-annual-report-2024-25pdf",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/about-us/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/pcpe-annual-report-2024-25pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbc-ubc2025-06-12event-summarypdf-0",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbc-ubc2025-06-12event-summarypdf-0",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbc-ubc2026-03-09event-summary",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbc-ubc2026-03-09event-summary",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbcubc-network-slides2026-03-09",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbcubc-network-slides2026-03-09",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbcubc-network-year-review-2024-25pdf-0",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbcubc-network-year-review-2024-25pdf-0",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbcubc-network22-23pdf",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbcubc-network22-23pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbcubc01302025summarypdf",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbcubc01302025summarypdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbcubc02292024summaryupdatedpdf",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbcubc02292024summaryupdatedpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbcubc2025-03-06event-summarypdf",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbcubc2025-03-06event-summarypdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbcubcjoy-workevent-summary",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbcubcjoy-workevent-summary",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/tbcubcjoy-workslides",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/tbcubcjoy-workslides",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/towle-godolphin-w-hubinette-m-macdonald-s-hewitt-c-canmeds-role-health-advocate",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/projectsactivities/health-advocacy-training-health-professionals"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/towle-godolphin-w-hubinette-m-macdonald-s-hewitt-c-canmeds-role-health-advocate",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/ubchealthplaninaction2026",
+    "discovered_by": [
+      "https://health.ubc.ca/news/october-10-2026/better-health-together-ubc-healths-inaugural-strategic-plan-action"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/ubchealthplaninaction2026",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/ubchplaninactionyear4pdf-0",
+    "discovered_by": [
+      "https://health.ubc.ca/strategicplan"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/ubchplaninactionyear4pdf-0",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/media/file/vfhe-summary-1pdf",
+    "discovered_by": [
+      "https://health.ubc.ca/news/september-09-2024/voices-health-equity-2024"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://health.ubc.ca/media/file/vfhe-summary-1pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://health.ubc.ca/news-events",
+    "discovered_by": [
+      "https://health.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
   },
   {
     "url": "https://health.ubc.ca/news-events/events/apr-11-2019-patient-community-voices-trans-health-101-workshop",
@@ -2629,6 +3143,17 @@
     "resolved_url": "https://health.ubc.ca/news-events/stories/jul-29-2020-study-published-academic-medicine-outcomes-health-mentors-program"
   },
   {
+    "url": "https://health.ubc.ca/news-events/stories/jul-5-2018-dr-sandra-jarvis-selinger-appointed-acting-associate-provost-health",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/news/jul-5-2018-dr-sandra-jarvis-selinger-appointed-acting-associate-provost-health"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/news-events/stories/jul-5-2018-dr-sandra-jarvis-selinger-appointed-acting-associate-provost-health; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/news-events/stories/jul-5-2018-dr-sandra-jarvis-selinger-appointed-acting-associate-provost-health",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://health.ubc.ca/news-events/stories/jun-13-2019-integration-20-retreat",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml"
@@ -3201,6 +3726,17 @@
     "resolved_url": "https://health.ubc.ca/news-events/stories/sep-10-2024-message-ubc-health-leadership"
   },
   {
+    "url": "https://health.ubc.ca/news-events/stories/sep-11-2024-voices-health-equity",
+    "discovered_by": [
+      "https://health.ubc.ca/ai-team-based-care-phd-collab"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:45ba35417ae652fa2e2a4f83",
+    "resolved_url": "https://health.ubc.ca/news/september-09-2024/voices-health-equity-2024"
+  },
+  {
     "url": "https://health.ubc.ca/news-events/stories/sep-16-2024-competition-2024-ubc-health-awards-and-scholarships-opens-september",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml"
@@ -3600,12 +4136,277 @@
     "url": "https://health.ubc.ca/news-stories",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-05-26T16:32:43+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:health.ubc.ca:e8f96615-1fdf-413c-ab64-7e8f9a144cb8",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=0",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=1",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=10",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=11",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=12",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=13",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=14",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=15",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=16",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=17",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=18",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=19",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=2",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=20",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=21",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=22",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=23",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=3",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=4",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=5",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=6",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=7",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=8",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
+    "resolved_url": "https://health.ubc.ca/news-stories"
+  },
+  {
+    "url": "https://health.ubc.ca/news-stories?page=9",
+    "discovered_by": [
+      "https://health.ubc.ca/news-stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9b10e90536e56d9dc9136a66",
     "resolved_url": "https://health.ubc.ca/news-stories"
   },
   {
@@ -3688,13 +4489,25 @@
   {
     "url": "https://health.ubc.ca/news/may-05-2026/learning-together-inside-ubc-gateways-onboarding-process",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-08-05T11:50:26-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:health.ubc.ca:3fb36e464c6b33bac9baddd4",
     "resolved_url": "https://health.ubc.ca/news/may-05-2026/learning-together-inside-ubc-gateways-onboarding-process"
+  },
+  {
+    "url": "https://health.ubc.ca/news/may-05-2026/learning-together-leading-together-celebrating-10-years-ubc-healths-integrated",
+    "discovered_by": [
+      "https://health.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:dbc487c52361039fc60ea407",
+    "resolved_url": "https://health.ubc.ca/news/may-05-2026/celebrating-10-years-ubc-healths-integrated-curriculum"
   },
   {
     "url": "https://health.ubc.ca/news/november-11-2025/dr-bonita-sawatzky-appointed-canfield-distinguished-scholar-patient",
@@ -3721,7 +4534,8 @@
   {
     "url": "https://health.ubc.ca/news/november-11-2026/dr-elizabeth-saewyc-appointed-special-advisor-vice-president-health",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-11-16T09:50:06-07:00",
     "status": "collected",
@@ -3732,7 +4546,8 @@
   {
     "url": "https://health.ubc.ca/news/november-11-2026/placed-purpose-first-cohort-student-learners-team-based-care-teaching-clinic",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-11-27T10:06:55-07:00",
     "status": "collected",
@@ -3786,7 +4601,8 @@
   {
     "url": "https://health.ubc.ca/news/october-10-2026/better-health-together-ubc-healths-inaugural-strategic-plan-action",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-10-27T11:36:01-07:00",
     "status": "collected",
@@ -3830,7 +4646,8 @@
   {
     "url": "https://health.ubc.ca/news/september-09-2026/moving-needle-rethinking-role-exercise-healthcare",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-09-17T12:13:07-07:00",
     "status": "collected",
@@ -3841,7 +4658,8 @@
   {
     "url": "https://health.ubc.ca/newsletter",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-09-23T09:38:08-07:00",
     "status": "collected",
@@ -3861,6 +4679,710 @@
     "resolved_url": "https://health.ubc.ca/node/1"
   },
   {
+    "url": "https://health.ubc.ca/node/1593",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/apr-8-2019-meet-latest-winners-r-paul-kerston-award"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:8a78c541-73b8-40df-b54e-aa0f7d60baf3",
+    "resolved_url": "https://health.ubc.ca/awards-scholarships"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1595",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/2020awardsubmissions"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/1595; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/1595",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/1599",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/2020awardsubmissions"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/1599; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/1599",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/1611",
+    "discovered_by": [
+      "https://health.ubc.ca/strategicplan/strategic-objectives"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:812fe742-c0a6-4aa2-8561-363950f3fd8f",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1613",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/iplearningonline"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:b556a74b-b6d6-4bc0-aea5-b09b1b1e92c1",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education/integrated-curriculum"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1665",
+    "discovered_by": [
+      "https://health.ubc.ca/strategicplan/strategic-objectives"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:edb12568-da51-4029-bd3a-8ef33b509e9a",
+    "resolved_url": "https://health.ubc.ca/health-systems"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1669",
+    "discovered_by": [
+      "https://health.ubc.ca/what-ubc-health/contact-us"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:3892d1a4d06fd9191883f6e1",
+    "resolved_url": "https://health.ubc.ca/what-ubc-health/team"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1675",
+    "discovered_by": [
+      "https://health.ubc.ca/strategicplan/strategic-objectives"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:3c67c6ac-a729-407b-9770-8683076bad18",
+    "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1681",
+    "discovered_by": [
+      "https://health.ubc.ca/awards-scholarships/award-excellence-interprofessional-teaching-and-learning"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:6d3f98f5-477a-4622-9bd2-51566da1646f",
+    "resolved_url": "https://health.ubc.ca/what-ubc-health/ubc-health-structure/ubc-health-awards-committee"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1687",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/caucuscompetition"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:816dd7f3-f4ea-46b5-8b73-a2d9297a5e71",
+    "resolved_url": "https://health.ubc.ca/what-ubc-health/ubc-health-structure/health-student-caucus"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1709",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/aug-8-2017-recognizing-excellence-health-research-mentorship"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/1709; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/1709",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/1735",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/practice-education"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:b2040869-8553-4639-9bd1-83ce24498138",
+    "resolved_url": "https://health.ubc.ca/awards-scholarships/practice-education-team-award"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1749",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/apr-8-2019-meet-latest-winners-r-paul-kerston-award"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:db91b490-dff5-4db0-b69c-277134868299",
+    "resolved_url": "https://health.ubc.ca/awards-scholarships/r-paul-kerston-community-educator-award"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1789",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/2021awardscompetition"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/1789; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/1789",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/1805",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/dec-20-2017-announcing-2017-ubc-health-award-winners"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/1805; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/1805",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/1811",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/news/jan-25-2018-check-out-our-updated-guidelines-page-which-apply-staff-faculty-and-pre"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:bf54431838d1bf4fdf3ef53e",
+    "resolved_url": "https://health.ubc.ca/education/resources/guidelines"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1823",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/jun-28-2018-2017-2018-ubc-health-activities-report"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/1823; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/1823",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/1841",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/projectsactivities/past-projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:bd19013c-353e-4f37-bbd0-f742d575e4b3",
+    "resolved_url": "https://health.ubc.ca/pcpe/projectsactivities/past-projects/talk-your-doc-ttyd"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1861",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/projectsactivities/patient-community-voices-workshop-series"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:1c6d2ba4-1ada-4fce-a546-48710339a342",
+    "resolved_url": "https://health.ubc.ca/pcpe/projectsactivities/workshop-and-resource-development"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1863",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/livinglibraryvideos"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9a3c5ab3-d832-4233-8be0-d4e7158d763c",
+    "resolved_url": "https://health.ubc.ca/pcpe/projectsactivities/living-library"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1865",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/healthmentors10years"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:db663cbd-7e15-4f6d-8a08-5516883d6f0e",
+    "resolved_url": "https://health.ubc.ca/pcpe/projectsactivities/interprofessional-health-mentors-program"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1871",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/projectsactivities/past-projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:ecbcc8b4-531f-4f3f-9af2-5fd10b34619d",
+    "resolved_url": "https://health.ubc.ca/pcpe/projectsactivities/community-teacher-cultural-camps"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1904",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/partnershipscollaborators"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:ab4ac2f3476cd589e511acf8",
+    "resolved_url": "https://health.ubc.ca/pcpe/partnershipscollaborators/patients-education-pie"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1909",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/apr-5-2019-8th-annual-ubc-interprofessional-health-mentors-symposium-april-24"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:3670f748-6967-4173-97c6-16d9681ec397",
+    "resolved_url": "https://health.ubc.ca/pcpe"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1912",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe/projectsactivities/community-teacher-cultural-camps"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:fd80c582b734874612f3af34",
+    "resolved_url": "https://health.ubc.ca/pcpe/projectsactivities/past-projects"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1981",
+    "discovered_by": [
+      "https://health.ubc.ca/backup-health-systems"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:78a47d8c-67ab-41a7-ac45-0d43bfbd7192",
+    "resolved_url": "https://health.ubc.ca/tbc"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1985",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/tbcmodules"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:10032c6a-b656-4f94-b533-c9ff2355e375",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education/tbc-run"
+  },
+  {
+    "url": "https://health.ubc.ca/node/1999",
+    "discovered_by": [
+      "https://health.ubc.ca/backup-health-systems"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:bef6b863efea94b2b8c9d55f",
+    "resolved_url": "https://health.ubc.ca/what-ubc-health/ubc-health-structure/bc-health-systems-partnership"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2001",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/ubchealthawards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/2001; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/2001",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/2006",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/healthyagingresearch"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/2006; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/2006",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/2007",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/johnmcneill"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:9f55d7f005174a9f27e355a6",
+    "resolved_url": "https://health.ubc.ca/awards-scholarships/john-mcneill-excellence-health-research-mentorship-award"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2013",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/tbcubcnetwork"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:4d5c09eb00528498937c8b44",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/tbcvision"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2031",
+    "discovered_by": [
+      "https://health.ubc.ca/interdisciplinary-health-research/ubc-health-dialogue-series"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:813517bd61def4c476bc27a2",
+    "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research/disaggregated-data"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2033",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/avp"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:ff4534efba94f8f9d61b37ea",
+    "resolved_url": "https://health.ubc.ca/strategicplan"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2043",
+    "discovered_by": [
+      "https://health.ubc.ca/interdisciplinary-health-research/public-scholars-initiative-health-equity-stream"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:524294565de40db3155dd590",
+    "resolved_url": "https://health.ubc.ca/what-ubc-health/definition-health"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2044",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/stratplaneducation"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:4476e33087e2ec00c83b4b8f",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/stratplanlaunch"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2045",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/stratplanlaunch"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:d42b2525bb71b8bbc8028d51",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/stratplaneducation"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2046",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/stratplaneducation"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:272360fcabe3891561f07764",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/stratplanresearch"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2047",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/stratplaneducation"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:7670dfd98f47821135ea9b67",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/stratplansystems"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2048",
+    "discovered_by": [
+      "https://health.ubc.ca/interdisciplinary-health-research/ubc-health-dialogue-series"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/2048; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/2048",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/2049",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/ruralplacementproject"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:ee9ea8f068aed0722602c162",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education/collaborative-health-education-symposia"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2051",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/ha2020dialoguesessions"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:22e0bfde7b60461e50985fc5",
+    "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research/health-after-2020/health-after-2020-dialogue-sessions"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2066",
+    "discovered_by": [
+      "https://health.ubc.ca/reach"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:2bf458d30df1e54946fed7b3",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/ruralplacementproject"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2067",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/healthafter2020recipients"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:816f11ab16a2663c7aed1893",
+    "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research/ubc-health-dialogue-series"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2071",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/stigmaworkshop"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:4b2e4d0144236b4d54c6db2f",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education/substance-use-and-addiction-education"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2072",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/practice-education"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:364b717348eec4772cdd470f",
+    "resolved_url": "https://health.ubc.ca/reach"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2080",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/ha2020teams"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:dfd3daab7e399c8e8a13e9b4",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/healthafter2020recipients"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2086",
+    "discovered_by": [
+      "https://health.ubc.ca/tbc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:7f3b0c4f0d1bf853d6c84b04",
+    "resolved_url": "https://health.ubc.ca/tbc/partners-and-resources"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2096",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/enrichmentactivities"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:234124dcc2989fb30f0bbf98",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education/interprofessional-health-education-hub"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2116",
+    "discovered_by": [
+      "https://health.ubc.ca/reach"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:b8f8d439d9e031ff83fa1fc4",
+    "resolved_url": "https://health.ubc.ca/reach/video-testimonials"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2118",
+    "discovered_by": [
+      "https://health.ubc.ca/reach"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:ed449366820a44697c3fb4cb",
+    "resolved_url": "https://health.ubc.ca/reach/distributed-health-programs"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2122",
+    "discovered_by": [
+      "https://health.ubc.ca/strategicplan/strategic-objectives"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:567729381b25e4ddf043eb57",
+    "resolved_url": "https://health.ubc.ca/strategicplan/our-plan-action"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2128",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/cedarlodge"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/2128; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/2128",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/2136",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/ha2020participants2022"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:f724452d3115050830bb5ca0",
+    "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research/health-after-2020/participants"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2142",
+    "discovered_by": [
+      "https://health.ubc.ca/backup-strategic-plan"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:811dca37c58ebc792b4b846b",
+    "resolved_url": "https://health.ubc.ca/strategicplan/strategic-objectives"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2165",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/seedgrant"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:013481f1669dc3112f50ff7a",
+    "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research/ministry-health-research-seed-grant-program"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2169",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/psi"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:b854a5534dff7e6bad635e0d",
+    "resolved_url": "https://health.ubc.ca/interdisciplinary-health-research/public-scholars-initiative-health-equity-stream"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2173",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/awardscelebration2023"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/2173; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/2173",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/2178",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/ipescholars"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:7c5a203f66762c3105627901",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education/ipe-scholars-program"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2215",
+    "discovered_by": [
+      "https://health.ubc.ca/backup-health-systems"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/node/2215; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/node/2215",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://health.ubc.ca/node/2216",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/awardscompetition2023"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:0de39ad3fbd23a4af4548bf8",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/johnmcneill"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2225",
+    "discovered_by": [
+      "https://health.ubc.ca/news-events/stories/silosdialogue"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:a4b77ef4bd661314fde1cc72",
+    "resolved_url": "https://health.ubc.ca/news-events/stories/summitthemes"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2226",
+    "discovered_by": [
+      "https://health.ubc.ca/backup-health-systems"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:36d296265569ae92b4949ffb",
+    "resolved_url": "https://health.ubc.ca/health-systems/cross-sector-dialogue"
+  },
+  {
+    "url": "https://health.ubc.ca/node/2249",
+    "discovered_by": [
+      "https://health.ubc.ca/interdisciplinary-health-research/public-scholars-initiative-health-equity-stream"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:45ba35417ae652fa2e2a4f83",
+    "resolved_url": "https://health.ubc.ca/news/september-09-2024/voices-health-equity-2024"
+  },
+  {
     "url": "https://health.ubc.ca/now-hiring-join-gateway-team-based-care-teaching-clinic-team",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
@@ -3869,6 +5391,17 @@
     "source_modified_at": "2026-09-15T20:59:12+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:health.ubc.ca:ec43581d-35c4-43cf-9805-39fc53a71f42",
+    "resolved_url": "https://health.ubc.ca/now-hiring-join-gateway-team-based-care-teaching-clinic-team"
+  },
+  {
+    "url": "https://health.ubc.ca/now-hiring-join-team-based-care-teaching-clinic-gateway-team",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/centre-innovation-collaborative-health-education-and-team"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:health.ubc.ca:ec43581d-35c4-43cf-9805-39fc53a71f42",
     "resolved_url": "https://health.ubc.ca/now-hiring-join-gateway-team-based-care-teaching-clinic-team"
   },
@@ -3900,6 +5433,7 @@
     "url": "https://health.ubc.ca/pcpe",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-05-29T19:47:34+00:00",
@@ -3911,7 +5445,8 @@
   {
     "url": "https://health.ubc.ca/pcpe/about-us",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-05-21T14:38:23-07:00",
     "status": "collected",
@@ -3954,7 +5489,8 @@
   {
     "url": "https://health.ubc.ca/pcpe/awardsscholarships",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-05-26T15:45:17-07:00",
     "status": "collected",
@@ -3965,7 +5501,8 @@
   {
     "url": "https://health.ubc.ca/pcpe/dissemination",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-05-29T10:30:53-07:00",
     "status": "collected",
@@ -4010,7 +5547,8 @@
   {
     "url": "https://health.ubc.ca/pcpe/partnershipscollaborators",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-05-26T15:38:31-07:00",
     "status": "collected",
@@ -4043,7 +5581,8 @@
   {
     "url": "https://health.ubc.ca/pcpe/projectsactivities",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-05-29T11:22:25-07:00",
     "status": "collected",
@@ -4149,7 +5688,8 @@
   {
     "url": "https://health.ubc.ca/pcpe/work-us",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-05-26T15:32:12-07:00",
     "status": "collected",
@@ -4171,7 +5711,8 @@
   {
     "url": "https://health.ubc.ca/position-statement-ubc-health%E2%80%99s-commitment-patient-and-community-engagement-research",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-09-05T14:56:44-07:00",
     "status": "collected",
@@ -4584,6 +6125,105 @@
     "resolved_url": "https://health.ubc.ca/reach/video-testimonials"
   },
   {
+    "url": "https://health.ubc.ca/resource-category/assessment",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/assessment-tools"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:d293074971be69f51b6af90d",
+    "resolved_url": "https://health.ubc.ca/resource-category/assessment"
+  },
+  {
+    "url": "https://health.ubc.ca/resource-category/bibliography",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/reports-and-publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:7e2d90d167d112ba9d02af49",
+    "resolved_url": "https://health.ubc.ca/resource-category/bibliography"
+  },
+  {
+    "url": "https://health.ubc.ca/resource-category/documents",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/assessment-tools"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:4000f7139b21a85c4321d74b",
+    "resolved_url": "https://health.ubc.ca/resource-category/documents"
+  },
+  {
+    "url": "https://health.ubc.ca/resource-category/guides",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:3d709562547a5fb457d9dfc3",
+    "resolved_url": "https://health.ubc.ca/resource-category/guides"
+  },
+  {
+    "url": "https://health.ubc.ca/resource-category/health-care-team-challenge",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/health-care-team-challenge-tools"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:b54bf24cd0c0e4426d02f825",
+    "resolved_url": "https://health.ubc.ca/resource-category/health-care-team-challenge"
+  },
+  {
+    "url": "https://health.ubc.ca/resource-category/interprofessional-collaboration",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/interprofessional-education-collaborative-practice-frameworks"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:943e9bed9f5b22cd2f6191b6",
+    "resolved_url": "https://health.ubc.ca/resource-category/interprofessional-collaboration"
+  },
+  {
+    "url": "https://health.ubc.ca/resource-category/interprofessional-education",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:cfc7f8830a15f4a33dd517f2",
+    "resolved_url": "https://health.ubc.ca/resource-category/interprofessional-education"
+  },
+  {
+    "url": "https://health.ubc.ca/resource-category/publications",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/reports-and-publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:ee8d13e7d0a3f3e8f83c2522",
+    "resolved_url": "https://health.ubc.ca/resource-category/publications"
+  },
+  {
+    "url": "https://health.ubc.ca/resource-category/tools",
+    "discovered_by": [
+      "https://health.ubc.ca/education/resources/interprofessional-education-collaborative-practice-frameworks"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:health.ubc.ca:7dd86976b0970e433797c217",
+    "resolved_url": "https://health.ubc.ca/resource-category/tools"
+  },
+  {
     "url": "https://health.ubc.ca/resources-bc-centre-substance-use-bc-echo-substance-use",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml"
@@ -4620,7 +6260,8 @@
   {
     "url": "https://health.ubc.ca/strategicplan",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-11-17T14:20:09-07:00",
     "status": "collected",
@@ -4654,6 +6295,7 @@
     "url": "https://health.ubc.ca/tbc",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-03T23:40:36+00:00",
@@ -4685,6 +6327,28 @@
     "resolved_url": "https://health.ubc.ca/tbc/partners-and-resources"
   },
   {
+    "url": "https://health.ubc.ca/tbc/tbcontherun",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/resources"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:10032c6a-b656-4f94-b533-c9ff2355e375",
+    "resolved_url": "https://health.ubc.ca/collaborative-health-education/tbc-run"
+  },
+  {
+    "url": "https://health.ubc.ca/team-based-care-teaching-clinic-gateway",
+    "discovered_by": [
+      "https://health.ubc.ca/collaborative-health-education/centre-innovation-collaborative-health-education-and-team"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/team_based_care_teaching_clinic_at_gateway; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/team_based_care_teaching_clinic_at_gateway",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://health.ubc.ca/team-based-care-videointerview-files",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml"
@@ -4705,6 +6369,17 @@
     "reason": null,
     "article_id": "prose:health.ubc.ca:291d9ca1dfb403841d0c9d38",
     "resolved_url": "https://health.ubc.ca/team-reflections"
+  },
+  {
+    "url": "https://health.ubc.ca/team_based_care_teaching_clinic_at_gateway",
+    "discovered_by": [
+      "https://health.ubc.ca/news/september-09-2025/message-associate-vice-president-health"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://health.ubc.ca/team_based_care_teaching_clinic_at_gateway; browser escalation failed with Rendered HTTP 403: https://health.ubc.ca/team_based_care_teaching_clinic_at_gateway",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://health.ubc.ca/test-0",
@@ -4775,9 +6450,21 @@
     "resolved_url": "https://health.ubc.ca/wellbeing-tour-and-map-resources"
   },
   {
+    "url": "https://health.ubc.ca/what-ubc-health",
+    "discovered_by": [
+      "https://health.ubc.ca/interdisciplinary-health-research/public-scholars-initiative-health-equity-stream"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:32897eb3-048c-4a99-aa01-dd07ed5989cd",
+    "resolved_url": "https://health.ubc.ca/about%20us"
+  },
+  {
     "url": "https://health.ubc.ca/what-ubc-health/contact-us",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2026-06-03T13:39:18-07:00",
     "status": "collected",
@@ -4810,7 +6497,8 @@
   {
     "url": "https://health.ubc.ca/what-ubc-health/team",
     "discovered_by": [
-      "https://health.ubc.ca/sitemap.xml"
+      "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/"
     ],
     "source_modified_at": "2025-05-20T12:07:58-07:00",
     "status": "collected",
@@ -4822,6 +6510,7 @@
     "url": "https://health.ubc.ca/what-ubc-health/ubc-health-structure",
     "discovered_by": [
       "https://health.ubc.ca/sitemap.xml",
+      "https://health.ubc.ca/",
       "https://health.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-05-29T22:24:48+00:00",
@@ -4934,6 +6623,17 @@
     "reason": null,
     "article_id": "prose:health.ubc.ca:b906d838-04b4-4fa1-a6aa-fb518306863e",
     "resolved_url": "https://health.ubc.ca/what-ubc-health/ubc-health-structure/ubc-health-executive"
+  },
+  {
+    "url": "https://health.ubc.ca/work-us",
+    "discovered_by": [
+      "https://health.ubc.ca/pcpe"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:health.ubc.ca:08fef6743662e61cfccefa0d",
+    "resolved_url": "https://health.ubc.ca/pcpe/work-us"
   },
   {
     "url": "https://health.ubc.ca/wptv-page-draft",

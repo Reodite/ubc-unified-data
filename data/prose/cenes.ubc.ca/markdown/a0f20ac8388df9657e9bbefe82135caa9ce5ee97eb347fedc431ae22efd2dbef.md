@@ -1,0 +1,1 @@
+Congratulations to Dr\. Karwowska on the publication of her chapter on Olga Tokarczuk, the 2018 recipient of The International Man Booke Prize in the recently published book *Being Poland: A New History of Polish Literature and Culture since 1917\.* For more information, please visit [here](https://utorontopress.com/ca/being-poland-2)\.

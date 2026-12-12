@@ -1,0 +1,1 @@
+The paper, titled “[Facial Masks Affect Emotion Recognition in the General Population and Individuals with Autistic Traits](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257740)“, is published in the journal PLOS One\. Congrats to Leilani and Farid\!

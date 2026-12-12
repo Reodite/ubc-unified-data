@@ -3,12 +3,14 @@
     "url": "https://extendedlearning.ubc.ca/",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-11-19T14:50:21-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
-    "article_id": null
+    "article_id": null,
+    "resolved_url": "https://extendedlearning.ubc.ca/node/1"
   },
   {
     "url": "https://extendedlearning.ubc.ca/403-access-denied-error",
@@ -47,6 +49,7 @@
     "url": "https://extendedlearning.ubc.ca/about",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-17T13:51:29-07:00",
@@ -636,7 +639,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/about/contact",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-17T13:49:50-07:00",
     "status": "collected",
@@ -648,6 +652,7 @@
     "url": "https://extendedlearning.ubc.ca/about/contact/how-find-us",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-31T14:06:24-07:00",
@@ -673,9 +678,9 @@
       "https://extendedlearning.ubc.ca/about"
     ],
     "source_modified_at": null,
-    "status": "excluded",
-    "reason": "Outside UBC Extended Learning's program and registration sections.",
-    "article_id": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:extended-learning:133",
     "resolved_url": "https://claf.ubc.ca/"
   },
   {
@@ -740,6 +745,7 @@
     "url": "https://extendedlearning.ubc.ca/about/news-press",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T01:18:47-07:00",
@@ -774,6 +780,7 @@
     "url": "https://extendedlearning.ubc.ca/about/our-instructors",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T01:17:34-07:00",
@@ -895,7 +902,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/about/our-instructors?page=9",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/about/our-instructors?page=5"
+      "https://extendedlearning.ubc.ca/about/our-instructors"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -907,6 +914,7 @@
     "url": "https://extendedlearning.ubc.ca/about/our-team",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T00:40:05-07:00",
@@ -974,6 +982,7 @@
     "url": "https://extendedlearning.ubc.ca/about/privacy-policy",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T00:41:34-07:00",
@@ -986,6 +995,7 @@
     "url": "https://extendedlearning.ubc.ca/about/privacy-policy/cookie-policy",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T00:43:43-07:00",
@@ -998,6 +1008,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-20T12:26:53-07:00",
@@ -1010,6 +1021,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/coaching",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-17T13:52:39-07:00",
@@ -1154,6 +1166,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/communication",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-11T10:11:16-07:00",
@@ -1238,6 +1251,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/environment-sustainability",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-20T13:10:21-07:00",
@@ -1274,6 +1288,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/equity-diversity-inclusion-anti-racism",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-11-27T12:18:27-08:00",
@@ -1334,6 +1349,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/health-medicine",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-24T10:54:43-07:00",
@@ -1394,6 +1410,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/languages",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-21T14:29:57-07:00",
@@ -1574,6 +1591,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/pre-university",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-15T09:39:45-07:00",
@@ -1730,6 +1748,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/technology",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-12-02T13:25:45-07:00",
@@ -1814,6 +1833,7 @@
     "url": "https://extendedlearning.ubc.ca/about/student-profiles/writing",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-17T13:53:52-07:00",
@@ -1886,6 +1906,7 @@
     "url": "https://extendedlearning.ubc.ca/about/subscribe-news-updates",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T01:15:54-07:00",
@@ -1898,6 +1919,7 @@
     "url": "https://extendedlearning.ubc.ca/about/ubc-extended-learning",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T00:45:13-07:00",
@@ -1909,7 +1931,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/about/work-with-us",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-17T13:46:22-07:00",
     "status": "collected",
@@ -1921,6 +1944,7 @@
     "url": "https://extendedlearning.ubc.ca/about/work-with-us/pre-university",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-18T12:46:23-07:00",
@@ -1944,6 +1968,7 @@
     "url": "https://extendedlearning.ubc.ca/areas-study",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-19T14:53:19-07:00",
@@ -1966,9 +1991,10 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/advanced-coaching-education",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
-    "source_modified_at": "2026-11-04T11:56:19-07:00",
+    "source_modified_at": "2026-12-09T13:40:12-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:90e6a215f990d3ff0ecd12ce",
@@ -1977,7 +2003,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/american-sign-language",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:56:34-07:00",
     "status": "collected",
@@ -2010,7 +2037,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/anti-racism",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:48:23-07:00",
     "status": "collected",
@@ -2021,7 +2049,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/arabic",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:57:33-07:00",
     "status": "collected",
@@ -2032,7 +2061,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/artificial-intelligence-ai",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-06T09:29:12-07:00",
     "status": "collected",
@@ -2112,7 +2142,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/blue-economy",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-24T13:17:18-07:00",
     "status": "collected",
@@ -2123,7 +2154,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/chinese-reading-writing",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:58:09-07:00",
     "status": "collected",
@@ -2134,7 +2166,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/climate-change",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:59:49-07:00",
     "status": "collected",
@@ -2145,7 +2178,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/cloud-computing",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:43:27-07:00",
     "status": "collected",
@@ -2168,7 +2202,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/communication",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:35:03-07:00",
     "status": "collected",
@@ -2201,7 +2236,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/core-competency-coaching-education",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:49:05-07:00",
     "status": "collected",
@@ -2212,7 +2248,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/creative-writing",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-09-18T14:10:16-07:00",
     "status": "collected",
@@ -2223,7 +2260,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/cybersecurity",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:44:46-07:00",
     "status": "collected",
@@ -2234,7 +2272,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/data-science",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:45:23-07:00",
     "status": "collected",
@@ -2257,7 +2296,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/english-communication-skills",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:00:21-07:00",
     "status": "collected",
@@ -2268,7 +2308,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/english-language-readiness",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:00:51-07:00",
     "status": "collected",
@@ -2279,7 +2320,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/environment-sustainability",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:01:17-07:00",
     "status": "collected",
@@ -2290,7 +2332,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/equitable-systems-design",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:49:40-07:00",
     "status": "collected",
@@ -2301,7 +2344,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/equity-diversity-inclusion",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-23T15:23:43-07:00",
     "status": "collected",
@@ -2312,7 +2356,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/equity-diversity-inclusion-anti-racism",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-23T15:23:43-07:00",
     "status": "collected",
@@ -2390,7 +2435,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/foundational-writing",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:02:17-07:00",
     "status": "collected",
@@ -2401,7 +2447,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/freelance-writing-self-expression",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:03:45-07:00",
     "status": "collected",
@@ -2412,7 +2459,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/french-conversation",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:04:36-07:00",
     "status": "collected",
@@ -2423,7 +2471,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/french-reading-writing",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:03:55-07:00",
     "status": "collected",
@@ -2435,6 +2484,7 @@
     "url": "https://extendedlearning.ubc.ca/areas-study/game-design-development",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-15T10:01:22-07:00",
@@ -2446,7 +2496,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/german",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:04:46-07:00",
     "status": "collected",
@@ -2457,7 +2508,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/health-analytics",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:07:07-07:00",
     "status": "collected",
@@ -2468,7 +2520,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/health-medicine",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:09:13-07:00",
     "status": "collected",
@@ -2512,7 +2565,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/healthcare-financial-management",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:07:37-07:00",
     "status": "collected",
@@ -2523,7 +2577,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/healthy-aging",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-06-12T15:54:42-07:00",
     "status": "collected",
@@ -2534,7 +2589,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/hindi",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:05:29-07:00",
     "status": "collected",
@@ -2545,7 +2601,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/humanities-social-sciences",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:35:24-07:00",
     "status": "collected",
@@ -2556,7 +2613,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/indigenous-health-administration",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:51:37-07:00",
     "status": "collected",
@@ -2567,7 +2625,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/intercultural-communication",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:52:21-07:00",
     "status": "collected",
@@ -2578,7 +2637,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/italian",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:06:22-07:00",
     "status": "collected",
@@ -2589,7 +2649,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/japanese",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-09-04T15:22:37-07:00",
     "status": "collected",
@@ -2600,7 +2661,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/korean",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-09-22T16:25:21-07:00",
     "status": "collected",
@@ -2611,7 +2673,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/languages",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:08:02-07:00",
     "status": "collected",
@@ -2734,7 +2797,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/law",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:35:50-07:00",
     "status": "collected",
@@ -2745,7 +2809,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/mandarin",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:08:42-07:00",
     "status": "collected",
@@ -2756,7 +2821,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/marketing-website-writing",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:09:46-07:00",
     "status": "collected",
@@ -2767,7 +2833,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/mental-health-substance-use",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:36:56-07:00",
     "status": "collected",
@@ -2778,7 +2845,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/mining-law",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T14:40:12-07:00",
     "status": "collected",
@@ -2789,7 +2857,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/neuroscience",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-06T13:41:58-07:00",
     "status": "collected",
@@ -2800,7 +2869,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/occupational-health-safety",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:10:19-07:00",
     "status": "collected",
@@ -2811,7 +2881,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/organizational-coaching",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-10-05T14:23:43-07:00",
     "status": "collected",
@@ -2844,7 +2915,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/persian",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:09:19-07:00",
     "status": "collected",
@@ -2855,7 +2927,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/political-science",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-25T17:46:17-07:00",
     "status": "collected",
@@ -2866,9 +2939,10 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/portuguese",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
-    "source_modified_at": "2026-08-14T10:09:52-07:00",
+    "source_modified_at": "2026-12-10T15:33:08-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:19ff3df8053984ffa0005bc9",
@@ -2877,7 +2951,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/pre-university-high-school-students",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:13:16-07:00",
     "status": "collected",
@@ -2932,7 +3007,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/quantum",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:10:49-07:00",
     "status": "collected",
@@ -2943,7 +3019,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/regulatory-affairs",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:10:22-07:00",
     "status": "collected",
@@ -2954,7 +3031,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/russian",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-09-28T13:33:49-07:00",
     "status": "collected",
@@ -2965,7 +3043,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/science-communication",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-10-05T13:27:30-07:00",
     "status": "collected",
@@ -2976,9 +3055,10 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/software-development",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
-    "source_modified_at": "2026-08-12T14:45:54-07:00",
+    "source_modified_at": "2026-12-09T15:39:28-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:6f5391f6620c9690d1e7dbee",
@@ -2987,7 +3067,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/spanish-conversation",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:14:24-07:00",
     "status": "collected",
@@ -2998,7 +3079,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/spanish-reading-writing-latin-american-culture",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:14:54-07:00",
     "status": "collected",
@@ -3009,7 +3091,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/specialized-coaching-education",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-03T14:32:40-07:00",
     "status": "collected",
@@ -3020,7 +3103,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/swahili",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:15:19-07:00",
     "status": "collected",
@@ -3031,7 +3115,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/tagalog",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:15:48-07:00",
     "status": "collected",
@@ -3042,7 +3127,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/technology",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-12T11:31:49-07:00",
     "status": "collected",
@@ -3054,6 +3140,7 @@
     "url": "https://extendedlearning.ubc.ca/areas-study/technology-courses-teens",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-04T12:31:10-07:00",
@@ -3152,20 +3239,10 @@
     "resolved_url": "https://extendedlearning.ubc.ca/areas-study/technology"
   },
   {
-    "url": "https://extendedlearning.ubc.ca/areas-study/technology?page=4",
-    "discovered_by": [
-      "https://extendedlearning.ubc.ca/areas-study/technology"
-    ],
-    "source_modified_at": null,
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:extended-learning:64f87620b05563f15d644a80",
-    "resolved_url": "https://extendedlearning.ubc.ca/areas-study/technology"
-  },
-  {
     "url": "https://extendedlearning.ubc.ca/areas-study/university-applications-skills",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-14T10:13:20-07:00",
     "status": "collected",
@@ -3176,7 +3253,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/workplace-writing",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:11:54-07:00",
     "status": "collected",
@@ -3187,7 +3265,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/areas-study/writing",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-08-12T15:12:22-07:00",
     "status": "collected",
@@ -3243,6 +3322,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-19T15:29:04-07:00",
@@ -3255,6 +3335,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/faculty-partnership-programs",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-13T16:07:40-07:00",
@@ -3267,6 +3348,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/other-ubc-learning-opportunities",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T01:15:09-07:00",
@@ -3279,6 +3361,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-10-31T11:49:43-07:00",
@@ -3312,7 +3395,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=10",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=6"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3323,7 +3406,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=11",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=7"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3334,7 +3417,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=12",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=8"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3345,7 +3428,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=13",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=9"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3356,7 +3439,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=14",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=10"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3367,7 +3450,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=15",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=23"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3378,7 +3461,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=16",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=23"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3389,7 +3472,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=17",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=23"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3400,7 +3483,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=18",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=23"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3411,7 +3494,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=19",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=23"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3433,7 +3516,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=20",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=23"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3444,7 +3527,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=21",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=23"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3455,7 +3538,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=22",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=23"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3543,7 +3626,7 @@
   {
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=9",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/courses-programs/our-courses?page=5"
+      "https://extendedlearning.ubc.ca/courses-programs/our-courses"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -3555,6 +3638,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-programs-credentials",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-05-14T10:02:46-07:00",
@@ -3567,6 +3651,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/our-programs-credentials/types-credentials",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T01:17:58-07:00",
@@ -3612,6 +3697,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/programs-high-school-students",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-29T15:59:51-07:00",
@@ -3624,6 +3710,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/summer-language-institutes",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-03-28T15:28:05-07:00",
@@ -3636,6 +3723,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/summer-language-institutes/american-sign-language-summer-institutes-asl",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-08T16:11:54-07:00",
@@ -3648,6 +3736,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/summer-language-institutes/french-summer-institutes",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-08T16:10:48-07:00",
@@ -3672,6 +3761,7 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/summer-language-institutes/spanish-summer-institutes",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-08T15:26:17-07:00",
@@ -3684,12 +3774,13 @@
     "url": "https://extendedlearning.ubc.ca/courses-programs/vancouver-summer-program",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-02-21T17:42:44-08:00",
-    "status": "excluded",
-    "reason": "Outside UBC Extended Learning's program and registration sections.",
-    "article_id": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:extended-learning:4baa4da2-5d71-4b88-add7-25039959b352",
     "resolved_url": "https://vancouversummerprogram.ubc.ca/"
   },
   {
@@ -3717,7 +3808,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:22:04-07:00",
+    "source_modified_at": "2026-12-07T12:40:14-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -3837,7 +3928,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:22:04-07:00",
+    "source_modified_at": "2026-12-10T15:30:14-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -4037,7 +4128,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
+    "source_modified_at": "2026-12-08T09:05:39-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -4357,7 +4448,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T12:13:17-07:00",
+    "source_modified_at": "2026-12-07T16:08:26-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -4467,7 +4558,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:17:59-07:00",
+    "source_modified_at": "2026-12-07T10:49:01-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -4717,7 +4808,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
+    "source_modified_at": "2026-12-09T11:23:46-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -4757,7 +4848,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-29T09:45:25-07:00",
+    "source_modified_at": "2026-12-10T06:18:43-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -4897,7 +4988,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-18T06:18:43-07:00",
+    "source_modified_at": "2026-12-08T12:43:16-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -4977,7 +5068,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
+    "source_modified_at": "2026-12-10T06:18:43-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -5137,7 +5228,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
+    "source_modified_at": "2026-12-09T12:40:13-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -5147,7 +5238,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-26T09:50:14-07:00",
+    "source_modified_at": "2026-12-10T06:18:43-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -5157,7 +5248,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:22:04-07:00",
+    "source_modified_at": "2026-12-08T21:35:13-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -5187,7 +5278,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-19T14:25:37-07:00",
+    "source_modified_at": "2026-12-10T15:58:16-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -5257,27 +5348,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-03T16:15:15-07:00",
-    "status": "excluded",
-    "reason": "Outside UBC Extended Learning's program and registration sections.",
-    "article_id": null
-  },
-  {
-    "url": "https://extendedlearning.ubc.ca/courses/intro-systematic-program-design-python-part-1/0099",
-    "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
-    "status": "excluded",
-    "reason": "Outside UBC Extended Learning's program and registration sections.",
-    "article_id": null
-  },
-  {
-    "url": "https://extendedlearning.ubc.ca/courses/intro-systematic-program-design-python-part-2/0100",
-    "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
+    "source_modified_at": "2026-12-07T10:46:59-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -5973,26 +6044,6 @@
     "article_id": null
   },
   {
-    "url": "https://extendedlearning.ubc.ca/courses/memoir-writing-make-your-narrator-come-alive/0620",
-    "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-28T12:48:29-07:00",
-    "status": "excluded",
-    "reason": "Outside UBC Extended Learning's program and registration sections.",
-    "article_id": null
-  },
-  {
-    "url": "https://extendedlearning.ubc.ca/courses/memoir-writing-turning-theme-journey/0759",
-    "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-10-21T11:33:36-07:00",
-    "status": "excluded",
-    "reason": "Outside UBC Extended Learning's program and registration sections.",
-    "article_id": null
-  },
-  {
     "url": "https://extendedlearning.ubc.ca/courses/mental-health/0514",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
@@ -6007,7 +6058,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
+    "source_modified_at": "2026-12-09T18:18:43-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6137,7 +6188,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:22:04-07:00",
+    "source_modified_at": "2026-12-10T15:48:18-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6147,7 +6198,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:22:04-07:00",
+    "source_modified_at": "2026-12-10T15:48:18-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6177,7 +6228,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-02-18T11:58:41-08:00",
+    "source_modified_at": "2026-12-10T15:48:18-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6187,7 +6238,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-02-18T11:58:41-08:00",
+    "source_modified_at": "2026-12-10T15:48:18-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6217,7 +6268,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
+    "source_modified_at": "2026-12-07T12:40:14-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6287,7 +6338,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:22:04-07:00",
+    "source_modified_at": "2026-12-07T12:40:14-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6637,7 +6688,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:20:29-07:00",
+    "source_modified_at": "2026-12-07T12:40:14-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6647,7 +6698,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:22:04-07:00",
+    "source_modified_at": "2026-12-09T10:00:38-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -6837,7 +6888,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-19T15:43:19-07:00",
+    "source_modified_at": "2026-12-07T06:18:44-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -7093,6 +7144,16 @@
     "article_id": null
   },
   {
+    "url": "https://extendedlearning.ubc.ca/courses/writing-memoir/0620",
+    "discovered_by": [
+      "https://extendedlearning.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-07T11:29:52-07:00",
+    "status": "excluded",
+    "reason": "Outside UBC Extended Learning's program and registration sections.",
+    "article_id": null
+  },
+  {
     "url": "https://extendedlearning.ubc.ca/courses/writing-picture-books/0617",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
@@ -7228,7 +7289,7 @@
       "https://extendedlearning.ubc.ca/sitemap.xml",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-08-17T13:53:01-07:00",
+    "source_modified_at": "2026-12-09T15:58:30-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -7470,7 +7531,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-30T10:35:23-07:00",
+    "source_modified_at": "2026-12-10T15:30:18-07:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:extended-learning:00b607a7-a847-42be-9c18-f46889723c80",
@@ -7492,7 +7553,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-01T12:23:44-07:00",
+    "source_modified_at": "2026-12-08T10:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:c740f33d2773fdc3a8527e9e",
@@ -7569,7 +7630,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-10T18:18:46-07:00",
+    "source_modified_at": "2026-12-09T10:01:11-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:5d51073c3681ff542e8b9c5f",
@@ -7580,7 +7641,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-02T16:23:43-07:00",
+    "source_modified_at": "2026-12-10T14:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:e38bcdeca279f714428a176c",
@@ -7690,7 +7751,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-25T10:23:44-07:00",
+    "source_modified_at": "2026-12-09T12:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:82c5c52d783732005ed765cf",
@@ -7721,9 +7782,10 @@
   {
     "url": "https://extendedlearning.ubc.ca/programs-credentials/essentials-neuroscience-certificate",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
-    "source_modified_at": "2026-10-29T15:23:43-07:00",
+    "source_modified_at": "2026-12-10T12:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:8c0eaff2e8ef4ceb9397ee7c",
@@ -7756,7 +7818,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-25T13:25:47-07:00",
+    "source_modified_at": "2026-12-10T14:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:65269d1924c1fe8aea5fe15a",
@@ -7776,7 +7838,8 @@
   {
     "url": "https://extendedlearning.ubc.ca/programs-credentials/healthy-aging-microcertificate",
     "discovered_by": [
-      "https://extendedlearning.ubc.ca/sitemap.xml"
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-18T17:57:09-07:00",
     "status": "collected",
@@ -7789,7 +7852,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-23T14:23:44-07:00",
+    "source_modified_at": "2026-12-07T10:23:44-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:9d4a045ff190b5318619f0c0",
@@ -7822,7 +7885,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-01T14:23:44-07:00",
+    "source_modified_at": "2026-12-09T16:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:db9babc4d3b7b5c74d6bad7a",
@@ -7833,7 +7896,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:18:44-07:00",
+    "source_modified_at": "2026-12-09T16:08:59-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:83cec3fb23cf18c75a76ce72",
@@ -7866,7 +7929,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-26T13:01:06-07:00",
+    "source_modified_at": "2026-12-09T14:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:721fbf16de073ac3526cecef",
@@ -7877,7 +7940,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-12-04T14:23:44-07:00",
+    "source_modified_at": "2026-12-10T14:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:c8e40929250bea1e8cb49951",
@@ -7899,7 +7962,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-29T15:23:43-07:00",
+    "source_modified_at": "2026-12-09T14:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:b45f2355e152d4e7b3729e9b",
@@ -7965,7 +8028,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-10-29T15:23:43-07:00",
+    "source_modified_at": "2026-12-09T14:23:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:27915a4012f385027e47f428",
@@ -8064,7 +8127,18 @@
       "https://extendedlearning.ubc.ca/sitemap.xml",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-11-16T13:54:28-07:00",
+    "source_modified_at": "2026-12-09T13:47:47-07:00",
+    "status": "excluded",
+    "reason": "Outside UBC Extended Learning's program and registration sections.",
+    "article_id": null
+  },
+  {
+    "url": "https://extendedlearning.ubc.ca/programs-high-school-students/ubc-future-global-leaders/on-campus/courses-mini-schools",
+    "discovered_by": [
+      "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
+    ],
+    "source_modified_at": "2026-12-09T13:48:06-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -8085,7 +8159,7 @@
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-12T09:24:45-07:00",
+    "source_modified_at": "2026-12-09T13:33:44-07:00",
     "status": "excluded",
     "reason": "Outside UBC Extended Learning's program and registration sections.",
     "article_id": null
@@ -8180,6 +8254,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-17T13:56:11-07:00",
@@ -8192,6 +8267,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/eligibility-admissions-accommodations",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T11:42:48-07:00",
@@ -8204,6 +8280,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/financial-assistance",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-09T16:00:00-07:00",
@@ -8216,9 +8293,10 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/financial-assistance/strongerbc-future-skills-grant",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-12-04T13:30:42-07:00",
+    "source_modified_at": "2026-12-07T09:43:18-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:extended-learning:7c20bde5-b2e0-4b27-b349-573918749d71",
@@ -8228,6 +8306,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/how-log-in-create-account",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T11:44:11-07:00",
@@ -8240,6 +8319,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/how-online-courses-work",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T11:44:28-07:00",
@@ -8252,6 +8332,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/how-pay",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T11:44:54-07:00",
@@ -8264,6 +8345,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/how-register-apply",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T11:45:26-07:00",
@@ -8276,6 +8358,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/refunds-cancellations-transfers",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-04T14:04:51-07:00",
@@ -8288,6 +8371,7 @@
     "url": "https://extendedlearning.ubc.ca/registration-info/registration-technical-support",
     "discovered_by": [
       "https://extendedlearning.ubc.ca/sitemap.xml",
+      "https://extendedlearning.ubc.ca/",
       "https://extendedlearning.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T11:47:07-07:00",

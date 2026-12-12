@@ -1,0 +1,126 @@
+[
+  {
+    "url": "https://101.science.ubc.ca/",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml",
+      "https://101.science.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2024-03-06T14:48:46-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:101.science.ubc.ca:917189255d7b17e3b5c6cd97",
+    "resolved_url": "https://101.science.ubc.ca/node/1"
+  },
+  {
+    "url": "https://101.science.ubc.ca/alumni",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml",
+      "https://101.science.ubc.ca/",
+      "https://101.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2023-04-05T20:38:57+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:101.science.ubc.ca:709f5cde-66f7-477d-bc16-a4daa5627d3d",
+    "resolved_url": "https://101.science.ubc.ca/alumni"
+  },
+  {
+    "url": "https://101.science.ubc.ca/apply",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml",
+      "https://101.science.ubc.ca/",
+      "https://101.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2026-06-15T14:27:26+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:101.science.ubc.ca:8c146be8-d705-4755-9bed-42980ed1315d",
+    "resolved_url": "https://101.science.ubc.ca/apply"
+  },
+  {
+    "url": "https://101.science.ubc.ca/coordinators-volunteers",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml",
+      "https://101.science.ubc.ca/",
+      "https://101.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2024-03-13T20:02:49+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:101.science.ubc.ca:9c667285-6db5-4a87-a6d5-7897ed86601d",
+    "resolved_url": "https://101.science.ubc.ca/coordinators-volunteers"
+  },
+  {
+    "url": "https://101.science.ubc.ca/instructors",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml",
+      "https://101.science.ubc.ca/",
+      "https://101.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2023-03-30T21:23:05+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:101.science.ubc.ca:0c4730f3-d816-4b0a-868f-c6e25814b46b",
+    "resolved_url": "https://101.science.ubc.ca/instructors"
+  },
+  {
+    "url": "https://101.science.ubc.ca/media/17",
+    "discovered_by": [
+      "https://101.science.ubc.ca/program-coordinators"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://101.science.ubc.ca/media/17; browser escalation failed with Rendered HTTP 403: https://101.science.ubc.ca/media/17",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://101.science.ubc.ca/node/1",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2024-03-06T14:48:46-08:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:101.science.ubc.ca:917189255d7b17e3b5c6cd97",
+    "resolved_url": "https://101.science.ubc.ca/node/1"
+  },
+  {
+    "url": "https://101.science.ubc.ca/program-coordinators",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml",
+      "https://101.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2026-06-15T14:31:57+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:101.science.ubc.ca:75f4af7b-8996-4541-9788-6fbd6ee8abac",
+    "resolved_url": "https://101.science.ubc.ca/program-coordinators"
+  },
+  {
+    "url": "https://101.science.ubc.ca/students",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml",
+      "https://101.science.ubc.ca/",
+      "https://101.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2026-06-15T14:21:38+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:101.science.ubc.ca:8caf6003-e85c-4b7d-915b-ffeeef43a310",
+    "resolved_url": "https://101.science.ubc.ca/students"
+  },
+  {
+    "url": "https://101.science.ubc.ca/volunteer",
+    "discovered_by": [
+      "https://101.science.ubc.ca/sitemap.xml",
+      "https://101.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2026-06-15T14:23:24+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:101.science.ubc.ca:fc096a8c-f4d5-485e-b943-908aa9cf29ae",
+    "resolved_url": "https://101.science.ubc.ca/volunteer"
+  }
+]

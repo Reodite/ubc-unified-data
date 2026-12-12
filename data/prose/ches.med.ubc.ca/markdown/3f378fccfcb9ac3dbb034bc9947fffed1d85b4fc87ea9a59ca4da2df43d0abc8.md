@@ -1,0 +1,1 @@
+Tavares W, Boet S, Theriault R, Mallette T, Eva KW\. [Global rating scale for the assessment of paramedic clinical competence](https://www.tandfonline.com/doi/abs/10.3109/10903127.2012.702194)\. Prehospital emergency care\. 2013 Jan 1;17\(1\):57\-67\.

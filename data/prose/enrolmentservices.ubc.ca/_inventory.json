@@ -3,6 +3,7 @@
     "url": "https://enrolmentservices.ubc.ca/",
     "discovered_by": [
       "https://enrolmentservices.ubc.ca/sitemap.xml",
+      "https://enrolmentservices.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-04-02T14:21:44-07:00",
@@ -10,6 +11,358 @@
     "reason": null,
     "article_id": "prose:enrolmentservices.ubc.ca:162c1dcb7752b8ffd732913f",
     "resolved_url": "https://enrolmentservices.ubc.ca/node/1"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/2025-presidents-advisory-committee-selection-vice-president-research-and-innovation",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:6931ad780ff13578cc0da204",
+    "resolved_url": "https://enrolmentservices.ubc.ca/2025-presidents-advisory-committee-selection-vice-president-research-and-innovation"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/2025-ubc-faculty-pension-plan-election",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:b3f530c497a6b417831c9fe6",
+    "resolved_url": "https://enrolmentservices.ubc.ca/2025-ubc-faculty-pension-plan-election"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/202526-aaps-board-directors-election",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:b255f9fdbbfd4bc3ff61773f",
+    "resolved_url": "https://enrolmentservices.ubc.ca/202526-aaps-board-directors-election"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/2026-presidents-advisory-committee-extension-appointment-dean-faculty-forestry-and-environmental",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:d35db544982ad121fe0c0b81",
+    "resolved_url": "https://enrolmentservices.ubc.ca/2026-presidents-advisory-committee-extension-appointment-dean-faculty-forestry-and-environmental"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/about-es",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/academic-calendars",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/access-security",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/booking-requests",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/booking-requests/priorities",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/external-room-bookings"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:a509783dff6dead79f5c4fbd",
+    "resolved_url": "https://enrolmentservices.ubc.ca/booking-requests/priorities"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/booking-requests/procedures",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/booking-requests/priorities"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/booking-requests/special-event-permits",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/booking-requests/priorities"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:8e96eaf4eef4e5715b8c8a67",
+    "resolved_url": "https://enrolmentservices.ubc.ca/booking-requests/special-event-permits"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/contacts",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/course-scheduling",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/degree-verifications",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:60bf187509196749c56d3710",
+    "resolved_url": "https://enrolmentservices.ubc.ca/degree-verifications"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:078a160ba96c665a94fa74ed",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2025-2026-triennial-elections",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:be52e550d7f610fed6d6eac2",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2025-2026-triennial-elections"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2025-2026-triennial-elections/board-governors-2025-2026-triennial-elections",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/2025-2026-triennial-elections"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:5deaede529a0bb4fcc598803",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2025-2026-triennial-elections/board-governors-2025-2026-triennial-elections"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2025-aaps-collective-agreement-ratification-vote",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:1dcf8939d90594b9e5d7c11f",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2025-aaps-collective-agreement-ratification-vote"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-faculty-arts-faculty-council-elections",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:27e5d9cf82dcc52a90f051ac",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-faculty-arts-faculty-council-elections"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-applied-science",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:04ae93bd0710bb4d884455fe",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-applied-science"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-dentistry",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:045954acb7469947519fb678",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-dentistry"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-dentistry/faculty-member-representatives-2026-presidents-advisory-committee-selection-new-dean-faculty",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-dentistry"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:bfe57e67a26c0e343e3d9dfb",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-dentistry/faculty-member-representatives-2026-presidents-advisory-committee-selection-new-dean-faculty"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-stu/faculty-member-representatives-2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-studies-and",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-studies-and"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:d467d63b85d961c0c125cca1",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-stu/faculty-member-representatives-2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-studies-and"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-studies-and",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:470eedd63cc9ba2d468ddd52",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-studies-and"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-studies-and/graduate-student-representative-2026-presidents-advisory-committee-selection-new-dean-faculty",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-studies-and"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:6dc5c7db75907f4c74c4a175",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-graduate-and-postdoctoral-studies-and/graduate-student-representative-2026-presidents-advisory-committee-selection-new-dean-faculty"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-health-and-social-development",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:b0eab3d93e11ef284c6f1ea5",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-faculty-health-and-social-development"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-peter-allard-school-law",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:515cb8d7f077da349781107a",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-presidents-advisory-committee-selection-new-dean-peter-allard-school-law"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-ubc-staff-pension-plan-election",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:10b155aeb77553cd56c3639b",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-ubc-staff-pension-plan-election"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-vancouver-senate-election",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:8ac0caa658adf2eb7cc1bc01",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/2026-vancouver-senate-election"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/202627-aaps-board-directors-election",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:c8447311e19c9c3ff26c8731",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/202627-aaps-board-directors-election"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/faculty-council-vote-proposed-new-arts-faculty",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:bc5536f48ea1a11233884dc4",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/faculty-council-vote-proposed-new-arts-faculty"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/past",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/elections-and-search-committees"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:2baa4b1de7ac81b9a708f293",
+    "resolved_url": "https://enrolmentservices.ubc.ca/elections-and-search-committees/past"
   },
   {
     "url": "https://enrolmentservices.ubc.ca/enrolment-services-christmas-party",
@@ -23,6 +376,127 @@
     "resolved_url": "https://enrolmentservices.ubc.ca/enrolment-services-christmas-party"
   },
   {
+    "url": "https://enrolmentservices.ubc.ca/enrolment-services-updates",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/exams",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/external-room-bookings",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:c31b3f26949bd8b7bbe18a38",
+    "resolved_url": "https://enrolmentservices.ubc.ca/external-room-bookings"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/finances",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/graduation",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/learning-and-engagements/learning-centre",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/learning-and-engagements/upcoming-engagements",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/learning-centre-es-staff",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/news/december-12-2026/2026w-term-1-add-date-gns",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/news/december-12-2026/see-red-border-around-students-photo-check-their-note-history",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/news/december-12-2026/student-academics-app-menu-improvements",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://enrolmentservices.ubc.ca/node/1",
     "discovered_by": [
       "https://enrolmentservices.ubc.ca/sitemap.xml"
@@ -32,5 +506,82 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:enrolmentservices.ubc.ca:162c1dcb7752b8ffd732913f",
     "resolved_url": "https://enrolmentservices.ubc.ca/node/1"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/student-data-reporting",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/subscribe-to-es-updates",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/training-document-index",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/training-hub-instructors",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/training-hub-staff",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/transfer-credit",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:enrolmentservices.ubc.ca:214b9859a6191993291e7697",
+    "resolved_url": "https://enrolmentservices.ubc.ca/transfer-credit"
+  },
+  {
+    "url": "https://enrolmentservices.ubc.ca/transfer-credit/faqs",
+    "discovered_by": [
+      "https://enrolmentservices.ubc.ca/transfer-credit"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://enrolmentservices.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
   }
 ]

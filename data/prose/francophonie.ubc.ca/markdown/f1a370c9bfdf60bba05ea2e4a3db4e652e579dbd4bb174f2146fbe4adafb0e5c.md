@@ -1,10 +1,5 @@
 ### Events
 
--   Dec 6
-    
-    **[French Yoga – Language in Motion 50$ for 4 sessions](https://extendedlearning.ubc.ca/courses/french-yoga-language-motion/0023)**  
-    **Online**Zoom 
-    
 -   Jan 12
     
     **[Table Française 2026 – 2027](https://francophonie.ubc.ca/events/event/table-francaise-2026-2027/)**  
@@ -26,6 +21,11 @@
      
     
 -   Jan 31
+    
+    **[French Yoga – Language in Motion 50$ for 4 sessions](https://extendedlearning.ubc.ca/courses/french-yoga-language-motion/0023)**  
+    **Online**Zoom 
+    
+-   Feb 7
     
     **[French Yoga – Language in Motion 50$ for 4 sessions](https://extendedlearning.ubc.ca/courses/french-yoga-language-motion/0023)**  
     **Online**Zoom 

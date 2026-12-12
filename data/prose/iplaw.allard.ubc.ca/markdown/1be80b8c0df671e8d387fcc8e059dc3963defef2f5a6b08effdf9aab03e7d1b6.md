@@ -1,0 +1,3 @@
+The BC city of Vernon is handing over the copyright of the name Ogopogo to Syilx Okanagan First Nation, after holding onto the name since 1950:
+
+[https://www\.castanet\.net/news/Vernon/328953/City\-of\-Vernon\-hands\-over\-copyright\-to\-name\-Ogopogo\-to\-Syilx\-Okanagan\-Nation](https://www.castanet.net/news/Vernon/328953/City-of-Vernon-hands-over-copyright-to-name-Ogopogo-to-Syilx-Okanagan-Nation)

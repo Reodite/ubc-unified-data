@@ -3,6 +3,7 @@
     "url": "https://animalresearch.ubc.ca/",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2023-04-25T16:58:33-07:00",
@@ -39,6 +40,7 @@
     "url": "https://animalresearch.ubc.ca/about-ubc-animal-research/numbers-animals",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-12-04T16:31:18+00:00",
@@ -63,6 +65,7 @@
     "url": "https://animalresearch.ubc.ca/about/animal-research-ubc",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-07T16:24:42+00:00",
@@ -75,6 +78,7 @@
     "url": "https://animalresearch.ubc.ca/about/meet-our-researchers",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-17T22:59:46+00:00",
@@ -87,6 +91,7 @@
     "url": "https://animalresearch.ubc.ca/about/ubc-discoveries",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-15T16:37:23+00:00",
@@ -99,6 +104,7 @@
     "url": "https://animalresearch.ubc.ca/about/virtual-tours",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-07-13T18:26:01+00:00",
@@ -111,6 +117,7 @@
     "url": "https://animalresearch.ubc.ca/about/why-are-animals-involved-research",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-11-28T16:20:06+00:00",
@@ -120,9 +127,32 @@
     "resolved_url": "https://animalresearch.ubc.ca/about/why-are-animals-involved-research"
   },
   {
+    "url": "https://animalresearch.ubc.ca/animal-statistics",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news/ubc-releases-2018-animal-research-statistics"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:dc14b75b-eb08-4511-948f-1dfc67ba1b14",
+    "resolved_url": "https://animalresearch.ubc.ca/about-ubc-animal-research/numbers-animals"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/animal-statistics.html",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news/ubc-releases-2017-animal-research-statistics"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalresearch.ubc.ca/animal-statistics.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://animalresearch.ubc.ca/common-questions-about-animal-research",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-06-09T18:57:05+00:00",
@@ -135,6 +165,7 @@
     "url": "https://animalresearch.ubc.ca/contact",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-03-08T17:57:00+00:00",
@@ -180,9 +211,21 @@
     "resolved_url": "https://animalresearch.ubc.ca/james-johnson"
   },
   {
+    "url": "https://animalresearch.ubc.ca/media/59",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/2010-ccac-assessment-report-animal-care-and-use-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://animalresearch.ubc.ca/media/59",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://animalresearch.ubc.ca/news",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-03-08T17:54:54+00:00",
@@ -780,10 +823,9 @@
       "https://animalresearch.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2021-12-01T13:01:20-08:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:animalresearch.ubc.ca:91156a7f00183fb719624952",
-    "resolved_url": "https://animalresearch.ubc.ca/news/long-live-queen-ubc-scientists-find-clues-queen-bee-failure"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://animalresearch.ubc.ca/news/lowering-levels-mutant-protein-causes-huntington-disease-can-restore-cognitive-function-mice",
@@ -1468,6 +1510,149 @@
     "resolved_url": "https://animalresearch.ubc.ca/news/warming-climate-shrinks-bc-beetles"
   },
   {
+    "url": "https://animalresearch.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=10",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=11",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=5",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=6",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=7",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=8",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/news?page=9",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/node/395"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:animalresearch.ubc.ca:02ad5b4c65be47d265eaf406",
+    "resolved_url": "https://animalresearch.ubc.ca/node"
+  },
+  {
     "url": "https://animalresearch.ubc.ca/node/395",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
@@ -1478,6 +1663,116 @@
     "reason": null,
     "article_id": "prose:animalresearch.ubc.ca:05ca7d8b-35d4-4a69-8d5c-a798bb82522f",
     "resolved_url": "https://animalresearch.ubc.ca/node/395"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/726",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/animal-research-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:fff33161-236b-457a-964b-f8fc889efba7",
+    "resolved_url": "https://animalresearch.ubc.ca/about/meet-our-researchers"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/727",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/animal-research-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:dc14b75b-eb08-4511-948f-1dfc67ba1b14",
+    "resolved_url": "https://animalresearch.ubc.ca/about-ubc-animal-research/numbers-animals"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/730",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/animal-research-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:ce34f82b-d7a6-4b0d-9515-edda7b645fcb",
+    "resolved_url": "https://animalresearch.ubc.ca/overseeing-animalresearch/three-rs"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/733",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/animal-research-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:b8e140af-8238-4e87-ab09-85ae79b99fb0",
+    "resolved_url": "https://animalresearch.ubc.ca/about/virtual-tours"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/740",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/common-questions-about-animal-research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:a72f3852-ffa2-42c5-b653-e3424b4cc2a8",
+    "resolved_url": "https://animalresearch.ubc.ca/news"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/777",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/meet-our-researchers"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:cd2e6208-b50d-4b6d-8531-fa9f3576b509",
+    "resolved_url": "https://animalresearch.ubc.ca/dr-cheryl-wellington"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/778",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/meet-our-researchers"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:e9d23329-7b6c-4a78-af41-41b20682c0f6",
+    "resolved_url": "https://animalresearch.ubc.ca/scott-hinch"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/786",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/meet-our-researchers"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:2b6b863e-446c-4cf6-8e19-d706f0b971d5",
+    "resolved_url": "https://animalresearch.ubc.ca/fabio-rossi"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/787",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/meet-our-researchers"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:60a788f3-b332-4e2a-986a-20d50864febf",
+    "resolved_url": "https://animalresearch.ubc.ca/james-johnson"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node/788",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/about/meet-our-researchers"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:d97ce89c-1c59-4520-89d9-ae948bd3b7a7",
+    "resolved_url": "https://animalresearch.ubc.ca/patricia-schulte"
   },
   {
     "url": "https://animalresearch.ubc.ca/node/844",
@@ -1491,9 +1786,54 @@
     "resolved_url": "https://animalresearch.ubc.ca/node/844"
   },
   {
+    "url": "https://animalresearch.ubc.ca/node?page=0",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:02ad5b4c65be47d265eaf406",
+    "resolved_url": "https://animalresearch.ubc.ca/node"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node?page=1",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:02ad5b4c65be47d265eaf406",
+    "resolved_url": "https://animalresearch.ubc.ca/node"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node?page=2",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:02ad5b4c65be47d265eaf406",
+    "resolved_url": "https://animalresearch.ubc.ca/node"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/node?page=3",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:animalresearch.ubc.ca:02ad5b4c65be47d265eaf406",
+    "resolved_url": "https://animalresearch.ubc.ca/node"
+  },
+  {
     "url": "https://animalresearch.ubc.ca/overseeing-animal-research-ubc",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-05-10T20:06:34+00:00",
@@ -1506,6 +1846,7 @@
     "url": "https://animalresearch.ubc.ca/overseeing-animalresearch/how-research-approved",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-04-25T23:01:21+00:00",
@@ -1518,6 +1859,7 @@
     "url": "https://animalresearch.ubc.ca/overseeing-animalresearch/regulations",
     "discovered_by": [
       "https://animalresearch.ubc.ca/sitemap.xml",
+      "https://animalresearch.ubc.ca/",
       "https://animalresearch.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-08-28T23:30:14+00:00",
@@ -1573,5 +1915,27 @@
     "reason": null,
     "article_id": "prose:animalresearch.ubc.ca:e9d23329-7b6c-4a78-af41-41b20682c0f6",
     "resolved_url": "https://animalresearch.ubc.ca/scott-hinch"
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/virtual-tour.html",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news/ubc-releases-2017-animal-research-statistics"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalresearch.ubc.ca/virtual-tour.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://animalresearch.ubc.ca/virtual-tours",
+    "discovered_by": [
+      "https://animalresearch.ubc.ca/news/ubc-releases-2019-animal-research-statistics"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://animalresearch.ubc.ca/virtual-tours",
+    "article_id": null,
+    "http_status": 404
   }
 ]

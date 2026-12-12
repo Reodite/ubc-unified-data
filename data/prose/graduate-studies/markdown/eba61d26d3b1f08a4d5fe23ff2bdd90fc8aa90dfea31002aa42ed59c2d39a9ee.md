@@ -501,6 +501,6 @@ If you have reviewed the information on this program page and understand the req
 
 Departments/Programs may update graduate degree program details through the [Faculty &amp; Staff](https://faculty-staff.grad.ubc.ca/degree-program-updates) portal\. To update contact details for application inquiries, please use this [form](https://faculty-staff.grad.ubc.ca/administration/program-administration)\.
 
-[Picture for Start calling Vancouver “Home”](https://www.grad.ubc.ca/sites/default/files/feature-image-bottom/full/vancouver_music.jpg)
+[Picture for Experience the colours of Vancouver](https://www.grad.ubc.ca/sites/default/files/feature-image-bottom/full/cherryblossom3.jpg)
 
-The metropolitan area is known for its diversity and UBC is one of the most international universities in Canada\. This multicultural community means we have a wide range of restaurants, grocery stores, and events to provide a sense of belonging\.
+Great academic programs, great location: the distinct seasons and mild climate are among the reasons why graduate students choose to study here \-\- from the autumn leaves to cherry blossoms, witness the many colours Vancouver has to offer\.

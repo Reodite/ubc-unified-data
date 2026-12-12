@@ -1,0 +1,2535 @@
+[
+  {
+    "url": "https://audiospeech.ubc.ca/?login",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T21:37:55Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://audiospeech.ubc.ca/?login#new_tab",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml"
+    ],
+    "source_modified_at": "2023-10-12T14:37:55-07:00",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2026-12-08T17:01:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:133",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000104-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-08-19T15:45:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2546",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000104-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000177-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-11-03T15:34:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3388",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000177-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000211-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-04-22T18:48:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3702",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000211-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000231-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-08-31T16:06:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3951",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000231-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000297-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000297-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000299-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000299-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000300-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000300-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000301-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000301-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000311-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000311-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000312-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000312-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000313-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000313-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000314-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000314-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000317-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000317-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000318-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000318-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000319-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000319-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000321-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000321-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000322-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000322-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000323-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000323-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000324-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000324-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000325-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000325-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000326-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000326-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000327-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000327-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000330-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000330-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000332-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000332-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000336-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000336-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000337-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000337-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000338-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000338-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000339-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000339-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000340-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000340-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000341-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000341-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000344-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000344-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000346-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000346-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000348-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000348-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000349-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/000349-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000471-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-10T17:31:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:6369",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000471-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000478-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-05T18:10:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:6463",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000478-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000488-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-03-27T18:35:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:6550",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000488-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000571-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-02-11T17:50:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7380",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000571-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000600-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-06-04T17:48:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7657",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000600-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000601-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-06-12T15:30:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7667",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000601-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000612-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-07-14T21:34:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7767",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000612-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000614-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-07-22T17:30:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7790",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000614-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000619-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-08-06T15:35:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7829",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000619-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000620-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-08-06T15:45:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7835",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000620-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000621-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-08-26T15:55:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7847",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000621-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000625-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-08-21T15:50:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7890",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000625-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000626-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-08-21T16:00:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7897",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000626-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000629-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-03T16:57:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7941",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000629-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000630-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-08T16:16:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7951",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000630-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000631-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-08T16:19:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7959",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000631-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000632-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-08T16:31:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7965",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000632-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000634-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-10-08T16:42:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:7981",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000634-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000636-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-03T16:27:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8007",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000636-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000637-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-03T16:33:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8016",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000637-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000638-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-03T16:40:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8022",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000638-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000639-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-06T17:04:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8035",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000639-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000640-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-06T17:08:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8041",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000640-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000641-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-06T17:16:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8048",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000641-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000642-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-06T17:22:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8056",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000642-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000643-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-16T16:40:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8065",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000643-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/000644-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-10T22:30:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:8080",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/000644-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/2020-clinical-faculty-awards/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-01-11T16:52:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3470",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/2020-clinical-faculty-awards/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/2021-clinical-faculty-awards/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-06-23T22:56:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3786",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/2021-clinical-faculty-awards/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/2025-externship-dates/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-01-09T23:04:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5150",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/2025-externship-dates/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/247-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-01-31T19:55:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:247",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/247-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/about-us/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-07-18T17:05:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:209",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/about-us/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/audi-clinical-educator-orientation/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-07-14T16:42:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5037",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/audi-clinical-educator-orientation/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/audi-education/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-03T17:10:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:331",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/audi-education/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/audi-externship-package/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-11-04T18:40:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:821",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/audi-externship-package/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/audi-externship-resources/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T22:57:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5036",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/audi-externship-resources/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/audi-practice/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-02-27T18:05:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:333",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/audi-practice/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/audiology-clinical-educator-handbooks/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-11-14T21:13:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:6450",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/audiology-clinical-educator-handbooks/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/awards/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-25T22:47:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:703",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/awards/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/awards/the-elizabeth-macleod-award-for-excellence-in-clinical-education-speech-language-pathology/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-13T20:45:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:672",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/awards/the-elizabeth-macleod-award-for-excellence-in-clinical-education-speech-language-pathology/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/awards/the-elizabeth-macleod-award-for-excellence-in-clinical-education-speech-language-pathology/the-elizabeth-macleod-award-for-excellence-in-clinical-education-slp-nomination-form/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-02-27T23:05:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:678",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/awards/the-elizabeth-macleod-award-for-excellence-in-clinical-education-speech-language-pathology/the-elizabeth-macleod-award-for-excellence-in-clinical-education-slp-nomination-form/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/awards/the-noelle-lamb-award-for-excellence-in-clinical-education-audiology/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-13T20:45:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:676",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/awards/the-noelle-lamb-award-for-excellence-in-clinical-education-audiology/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/awards/the-noelle-lamb-award-for-excellence-in-clinical-education-audiology/the-noelle-lamb-award-for-excellence-in-clinical-education-audi-nomination-form/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-02-27T19:58:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:685",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/awards/the-noelle-lamb-award-for-excellence-in-clinical-education-audiology/the-noelle-lamb-award-for-excellence-in-clinical-education-audi-nomination-form/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/bailey-fennellow/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5938",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/bailey-fennellow/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/banner-6-next-newsletter-is-ready/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-05-08T19:06:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1145",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/banner-6-next-newsletter-is-ready/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/become-clinical-faculty/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-02-12T17:14:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:297",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/become-clinical-faculty/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/clinical-educator-portal/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-15T23:03:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3928",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/clinical-educator-portal/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-awards-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2019-05-15T21:38:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2048",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-awards-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-awards-3/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-06-17T18:43:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2671",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-awards-3/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-awards/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-04-26T17:50:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1088",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-awards/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-mentoring-program-ubc-faculty-of-medicine-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-05-23T17:55:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4610",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-mentoring-program-ubc-faculty-of-medicine-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-mentoring-program-ubc-faculty-of-medicine/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-07-13T15:30:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3885",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-mentoring-program-ubc-faculty-of-medicine/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/congratulations-to-darlene-hicks/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-06-07T18:46:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3171",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/congratulations-to-darlene-hicks/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T22:54:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4528",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/additional-preceptor-training/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-05-19T21:30:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4176",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/additional-preceptor-training/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-02-29T16:39:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1811",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/become-a-clinical-educator/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-06-01T21:29:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1455",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/become-a-clinical-educator/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/clinical-reasoning-making-the-implicit-explicit-for-students-and-ces/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-01-31T18:45:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2449",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/clinical-reasoning-making-the-implicit-explicit-for-students-and-ces/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/creating-an-effective-learning-environment/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-01-21T16:45:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2229",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/creating-an-effective-learning-environment/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/creating-balance-thinking-about-your-time-during-clinical-externships/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-01-21T16:44:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1502",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/creating-balance-thinking-about-your-time-during-clinical-externships/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/giving-and-receiving-feedback-focus-on-knowledge-skills-and-attitude/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-04-17T22:44:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1488",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/giving-and-receiving-feedback-focus-on-knowledge-skills-and-attitude/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/the-21-learning-model-in-clinical-education/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-05T00:18:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2231",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/the-21-learning-model-in-clinical-education/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-teaching-mini-modules/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-05-17T17:42:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4386",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-teaching-mini-modules/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/cop-committee/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-06T18:11:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:351",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/cop-committee/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/cop-membership/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T21:40:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:295",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/cop-membership/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/covid-19-update/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-11-27T20:07:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2948",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/covid-19-update/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/covid-19/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-09-29T16:42:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3756",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/covid-19/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/creating-a-successful-learning-environment-for-the-clinical-educator-and-the-student/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-02-03T17:29:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4356",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/creating-a-successful-learning-environment-for-the-clinical-educator-and-the-student/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/education-resources-for-clinical-educators/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-05-02T21:14:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1180",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/education-resources-for-clinical-educators/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/education/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/new-learning-modules-for-clinical-educators-available-now/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1180",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/education-resources-for-clinical-educators/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/education/awards/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/clinical-faculty-awards-2/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:703",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/awards/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/education/job-posting-board/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/new-job-board-is-here/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1173",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/employer-survey/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-12-19T16:23:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:731",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/employer-survey/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/events/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-21T22:10:44Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-dates/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-09-01T21:01:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:6983",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-dates/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-overview/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-06T20:47:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:416",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-overview/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-resources/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:03:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4527",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-resources/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-resources/externship-goals-and-forms/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-05-17T18:03:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1831",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-resources/externship-goals-and-forms/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-schedule-and-goals-audiology/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-04-09T19:35:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1845",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-schedule-and-goals-audiology/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-schedule-and-goals-audiology/goals-for-first-externship-with-an-adult-in-a-amplification-setting/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:00:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1301",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-schedule-and-goals-audiology/goals-for-first-externship-with-an-adult-in-a-amplification-setting/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-schedule-and-goals-audiology/goals-for-first-externship-with-an-adult-in-a-diagnostic-setting/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:00:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1298",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-schedule-and-goals-audiology/goals-for-first-externship-with-an-adult-in-a-diagnostic-setting/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-schedule-and-goals-audiology/goals-for-first-externship-with-children/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:00:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1295",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-schedule-and-goals-audiology/goals-for-first-externship-with-children/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-schedules/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:02:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1817",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-schedules/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-schedules/externship-schedule-and-goals-speech-language-pathology/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T20:25:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1846",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-schedules/externship-schedule-and-goals-speech-language-pathology/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-schedules/externship-schedule-and-goals-speech-language-pathology/goals-for-first-externship-with-adults/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:12:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:814",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-schedules/externship-schedule-and-goals-speech-language-pathology/goals-for-first-externship-with-adults/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externship-schedules/externship-schedule-and-goals-speech-language-pathology/goals-for-first-externship-with-children/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:12:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:809",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externship-schedules/externship-schedule-and-goals-speech-language-pathology/goals-for-first-externship-with-children/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/externships-overview-audiology/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-06T20:35:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:493",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/externships-overview-audiology/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/faq/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-01-25T19:03:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:336",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/faq/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/forms/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-06-28T00:39:50Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/forms/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/get-involved/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T22:50:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:263",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/get-involved/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/get-involved/become-clinical-faculty/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/cop-membership/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:297",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/become-clinical-faculty/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/get-involved/cop-membership/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/education-resources-for-clinical-educators/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:295",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/cop-membership/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/get-involved/supervise-a-student/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/get-involved/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:293",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/supervise-a-student/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/giving-and-receiving-feedback-focus-on-knowledge-skills-and-attitude/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/creating-an-effective-learning-environment/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1488",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/giving-and-receiving-feedback-focus-on-knowledge-skills-and-attitude/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/grace-shyng/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-03-07T22:24:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3178",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/grace-shyng/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/handbooks/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:03:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1820",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/handbooks/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/home-page/externships-overview/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-07-04T16:17:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:451",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/home-page/externships-overview/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/iarc-2020/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-08-05T20:38:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2501",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/iarc-2020/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/invitation-to-virtual-clinical-educator-engagement-event-monday-may-16/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-04-22T20:28:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3667",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/invitation-to-virtual-clinical-educator-engagement-event-monday-may-16/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-10T20:38:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3841",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board-slp-jobs-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-10T20:38:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1173",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/job-posting-board-audi-jobs/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-10-13T22:13:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3840",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/job-posting-board-audi-jobs/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/job-posting-board-slp-jobs/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-12-10T22:25:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3826",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/job-posting-board-slp-jobs/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/submit-your-job-posting/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-06-10T17:48:15Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5088",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/submit-your-job-posting/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/kate-davies/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5901",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/kate-davies/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/marcia-choi/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-07-20T18:27:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1109",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/marcia-choi/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/new-job-board-is-here/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-05-18T22:05:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1257",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/new-job-board-is-here/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/new-learning-modules-for-clinical-educators-available-now-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-02-04T22:09:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2499",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/new-learning-modules-for-clinical-educators-available-now-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/new-learning-modules-for-clinical-educators-available-now/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-10-03T17:50:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1592",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/new-learning-modules-for-clinical-educators-available-now/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/orientation/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:03:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:344",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/orientation/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-news/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-18T22:22:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4537",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-news/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-07-20T18:27:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:349",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/bailey-fennellow/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-08-23T22:46:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5938",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/bailey-fennellow/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/cheryl-mcgee-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-16T15:45:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1118",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/cheryl-mcgee-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/darlene-hicks/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-16T15:44:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1116",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/darlene-hicks/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/eavan-sinden-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-16T15:45:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1122",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/eavan-sinden-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/jamie-baudru-sr-clinical-program-assistant/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-16T15:45:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:803",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/jamie-baudru-sr-clinical-program-assistant/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/kate-davies/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-12-10T23:41:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5901",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/kate-davies/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/lisa-luft/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-16T15:45:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5428",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/lisa-luft/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/sasha-brown-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-10-16T15:44:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1137",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/our-team/sass-academic-coordinator-of-clinical-education-team/sasha-brown-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/pediatric-slp-vch-richmond/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-05-02T21:46:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1200",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/pediatric-slp-vch-richmond/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/practice-issues/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-03-16T22:55:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:305",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/practice-issues/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/provide-feedback/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-06T18:11:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:578",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/provide-feedback/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/research-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-01-11T21:01:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:457",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/research-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/resources-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-05-19T21:24:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:221",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/resources-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/resources-2/clinical-educator-learning-modules/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/new-learning-modules-for-clinical-educators-available-now-2/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1811",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/clinical-educator-learning-modules/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/resources-2/continuing-professional-development/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/audi-education/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4528",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/continuing-professional-development/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/resources-2/externship-resources/externship-goals-and-forms/audi-externship-package/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/externship-resources/externship-goals-and-forms/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/resources-2/externship-resources/externship-goals-and-forms/audi-externship-package/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/resources-2/externship-resources/externship-goals-and-forms/slp-externship-package/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/externship-resources/externship-goals-and-forms/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/resources-2/externship-resources/externship-goals-and-forms/slp-externship-package/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/resources-2/externship-resources/externship-goals-and-forms/slp-externship-package/goals-for-first-externship-with-adults/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/externship-schedules/externship-schedule-and-goals-speech-language-pathology/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/resources-2/externship-resources/externship-goals-and-forms/slp-externship-package/goals-for-first-externship-with-adults/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/resources-2/externship-resources/externship-goals-and-forms/slp-externship-package/goals-for-first-externship-with-children/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/externship-schedules/externship-schedule-and-goals-speech-language-pathology/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://clinicaled.audiospeech.ubc.ca/resources-2/externship-resources/externship-goals-and-forms/slp-externship-package/goals-for-first-externship-with-children/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/resources/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-01-31T21:39:35Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/resources/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/sass-news-for-clinical-educators-newsletter/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-19T20:53:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:715",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/sass-news-for-clinical-educators-newsletter/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/save-the-date-iarc-2020/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2019-06-12T16:33:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2094",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/save-the-date-iarc-2020/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/school-of-audiology-speech-sciences-student-led-clinics/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-01-26T18:08:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3533",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/school-of-audiology-speech-sciences-student-led-clinics/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slide2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-01-31T21:24:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:256",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slide2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slide3/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-01-31T21:26:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:275",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slide3/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slide4/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-01-31T21:24:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:280",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slide4/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slide5/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2017-01-31T21:29:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:291",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slide5/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slide7-holiday-greeting/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-01-02T19:15:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5319",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slide7-holiday-greeting/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slp-clinical-educator-orientation/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-07-14T16:41:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5077",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slp-clinical-educator-orientation/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slp-externship-package/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-11-04T18:10:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:807",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slp-externship-package/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slp-externship-resources/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-12T23:07:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5074",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slp-externship-resources/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slp-practice/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-02-27T18:05:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:328",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slp-practice/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/slp/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-03T17:14:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:301",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/slp/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/speech-language-pathology-clinical-educator-handbooks/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-11-14T21:14:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:6455",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/speech-language-pathology-clinical-educator-handbooks/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/students/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-11-22T22:58:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:377",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/students/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/submit-your-job-posting-slp/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-23T22:01:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5089",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/submit-your-job-posting-slp/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/submit-your-job-posting/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/new-job-board-is-here/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5088",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/job-posting-board/submit-your-job-posting/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/summer-season-at-the-school-of-audiology-and-speech-sciences/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2019-07-05T16:38:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2142",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/summer-season-at-the-school-of-audiology-and-speech-sciences/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/supervise-a-student/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-10-18T22:00:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:293",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/supervise-a-student/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/supervise-an-audiology-student/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-24T15:58:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5103",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/supervise-an-audiology-student/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/supervise-an-slp-student/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-09-10T21:08:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5102",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/supervise-an-slp-student/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/take-our-survey/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-02-27T17:25:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:299",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/take-our-survey/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-december-issue-of-news-for-sass-clinical-educators-is-here-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-12-06T17:29:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4192",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-december-issue-of-news-for-sass-clinical-educators-is-here-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-december-issue-of-news-for-sass-clinical-educators-is-here/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-12-03T22:54:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3440",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-december-issue-of-news-for-sass-clinical-educators-is-here/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-february-issue-of-news-for-sass-clinical-educators-is-here/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-02-06T23:48:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2505",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-february-issue-of-news-for-sass-clinical-educators-is-here/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-june-issue-of-news-for-sass-clinical-educators-is-here-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-06-07T17:26:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3814",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-june-issue-of-news-for-sass-clinical-educators-is-here-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-june-issue-of-news-for-sass-clinical-educators-is-here-3/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-06-06T17:00:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4678",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-june-issue-of-news-for-sass-clinical-educators-is-here-3/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-june-issue-of-news-for-sass-clinical-educators-is-here/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-06-08T17:24:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3207",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-june-issue-of-news-for-sass-clinical-educators-is-here/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-march-issue-of-news-for-sass-clinical-educators-is-here-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-03-08T18:36:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3609",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-march-issue-of-news-for-sass-clinical-educators-is-here-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-march-issue-of-news-for-sass-clinical-educators-is-here-3/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-03-14T17:08:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4455",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-march-issue-of-news-for-sass-clinical-educators-is-here-3/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-march-issue-of-news-for-sass-clinical-educators-is-here/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-03-23T17:01:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3046",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-march-issue-of-news-for-sass-clinical-educators-is-here/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-may-issue-of-news-for-sass-clinical-educators-is-here/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2019-05-10T20:38:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2023",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-may-issue-of-news-for-sass-clinical-educators-is-here/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-next-news-for-sass-clinical-educators-is-here-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-08-30T16:29:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1432",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-next-news-for-sass-clinical-educators-is-here-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-next-news-for-sass-clinical-educators-is-here-3/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2019-05-10T20:39:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1685",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-next-news-for-sass-clinical-educators-is-here-3/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-next-news-for-sass-clinical-educators-is-here-4/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2019-05-10T20:38:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1761",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-next-news-for-sass-clinical-educators-is-here-4/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-next-news-for-sass-clinical-educators-is-here/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-05-08T22:42:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:1212",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-next-news-for-sass-clinical-educators-is-here/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-september-issue-of-news-for-sass-clinical-educators-is-here-2/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-09-21T21:07:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3315",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-september-issue-of-news-for-sass-clinical-educators-is-here-2/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-september-issue-of-news-for-sass-clinical-educators-is-here-3/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-09-13T17:03:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4008",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-september-issue-of-news-for-sass-clinical-educators-is-here-3/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-september-issue-of-news-for-sass-clinical-educators-is-here-4/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-09-21T18:04:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:4962",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-september-issue-of-news-for-sass-clinical-educators-is-here-4/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/the-september-issue-of-news-for-sass-clinical-educators-is-here/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-09-17T22:45:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:2826",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/the-september-issue-of-news-for-sass-clinical-educators-is-here/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/ubc-faculty-of-medicine-features-sass-slp-clinic/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2022-01-11T16:51:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3467",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/ubc-faculty-of-medicine-features-sass-slp-clinic/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/ubc-student-led-program-connects-people-with-communication-challenges/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-10-19T22:47:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3372",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/ubc-student-led-program-connects-people-with-communication-challenges/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/webinar-supervising-telepractice-placements/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-03-12T16:42:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3041",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/webinar-supervising-telepractice-placements/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/welcome-to-grace-shyng/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2021-06-07T18:45:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:3176",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/welcome-to-grace-shyng/"
+  },
+  {
+    "url": "https://clinicaled.audiospeech.ubc.ca/were-changing-things-up-on-the-community-of-practice/",
+    "discovered_by": [
+      "https://clinicaled.audiospeech.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://clinicaled.audiospeech.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-10-18T22:25:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:clinicaled.audiospeech.ubc.ca:5121",
+    "resolved_url": "https://clinicaled.audiospeech.ubc.ca/were-changing-things-up-on-the-community-of-practice/"
+  }
+]

@@ -1,0 +1,1 @@
+A special [seminar series](http://www.biochem.ubc.ca/?attachment_id=5227) to celebrate Dr\. Mackie’s retirement, starting February 24th ending May 20th\. Featuring: Drs\. Sidney Kushner, Stanley Dunn, George Chaconas, and George Mackie\.

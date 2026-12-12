@@ -3,6 +3,7 @@
     "url": "https://sustain.forestry.ubc.ca/",
     "discovered_by": [
       "https://sustain.forestry.ubc.ca/page-sitemap.xml",
+      "https://sustain.forestry.ubc.ca/",
       "https://sustain.forestry.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -11,6 +12,72 @@
     "reason": null,
     "article_id": "prose:sustain.forestry.ubc.ca:1830",
     "resolved_url": "https://sustain.forestry.ubc.ca/"
+  },
+  {
+    "url": "https://sustain.forestry.ubc.ca/about-2/former-students/doctorates/juan-chen/",
+    "discovered_by": [
+      "https://sustain.forestry.ubc.ca/research/places/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://sustain.forestry.ubc.ca/people/former-students/doctorates/juan-chen/"
+  },
+  {
+    "url": "https://sustain.forestry.ubc.ca/about-2/former-students/judi-krzyzanowski/",
+    "discovered_by": [
+      "https://sustain.forestry.ubc.ca/research/places/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sustain.forestry.ubc.ca/about-2/former-students/judi-krzyzanowski/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://sustain.forestry.ubc.ca/about-2/former-students/masters/arnaud-de-grave/",
+    "discovered_by": [
+      "https://sustain.forestry.ubc.ca/research/places/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://sustain.forestry.ubc.ca/people/former-students/masters/arnaud-de-grave/"
+  },
+  {
+    "url": "https://sustain.forestry.ubc.ca/about-2/former-students/masters/hannah-kent/",
+    "discovered_by": [
+      "https://sustain.forestry.ubc.ca/research/places/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://sustain.forestry.ubc.ca/people/former-students/masters/hannah-kent/"
+  },
+  {
+    "url": "https://sustain.forestry.ubc.ca/about-2/former-students/masters/robyn-hooper/",
+    "discovered_by": [
+      "https://sustain.forestry.ubc.ca/research/places/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://sustain.forestry.ubc.ca/people/former-students/masters/robyn-hooper/"
+  },
+  {
+    "url": "https://sustain.forestry.ubc.ca/about-2/research-associates/futao-guo/",
+    "discovered_by": [
+      "https://sustain.forestry.ubc.ca/research/places/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://sustain.forestry.ubc.ca/people/research-associates/futao-guo/"
   },
   {
     "url": "https://sustain.forestry.ubc.ca/contact-us/",
@@ -601,6 +668,7 @@
     "url": "https://sustain.forestry.ubc.ca/publications-2/",
     "discovered_by": [
       "https://sustain.forestry.ubc.ca/page-sitemap.xml",
+      "https://sustain.forestry.ubc.ca/",
       "https://sustain.forestry.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2015-02-04T00:20:50Z",
@@ -608,6 +676,17 @@
     "reason": null,
     "article_id": "prose:sustain.forestry.ubc.ca:272",
     "resolved_url": "https://sustain.forestry.ubc.ca/publications-2/"
+  },
+  {
+    "url": "https://sustain.forestry.ubc.ca/publications/",
+    "discovered_by": [
+      "https://sustain.forestry.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sustain.forestry.ubc.ca/publications/"
   },
   {
     "url": "https://sustain.forestry.ubc.ca/publications/changes-in-vegetation-growth-dynamics-and-relations-with-climate-over-chinas-landmass-from-1982-to-2011/",
@@ -657,6 +736,7 @@
     "url": "https://sustain.forestry.ubc.ca/research/",
     "discovered_by": [
       "https://sustain.forestry.ubc.ca/page-sitemap.xml",
+      "https://sustain.forestry.ubc.ca/",
       "https://sustain.forestry.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2011-09-19T20:24:45Z",
@@ -666,9 +746,21 @@
     "resolved_url": "https://sustain.forestry.ubc.ca/research/"
   },
   {
+    "url": "https://sustain.forestry.ubc.ca/research/places-2/",
+    "discovered_by": [
+      "https://sustain.forestry.ubc.ca/whats-new/website-updates/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sustain.forestry.ubc.ca:621",
+    "resolved_url": "https://sustain.forestry.ubc.ca/research/places/"
+  },
+  {
     "url": "https://sustain.forestry.ubc.ca/research/places/",
     "discovered_by": [
       "https://sustain.forestry.ubc.ca/page-sitemap.xml",
+      "https://sustain.forestry.ubc.ca/",
       "https://sustain.forestry.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-03-12T23:44:06Z",
@@ -681,6 +773,7 @@
     "url": "https://sustain.forestry.ubc.ca/research/themes/",
     "discovered_by": [
       "https://sustain.forestry.ubc.ca/page-sitemap.xml",
+      "https://sustain.forestry.ubc.ca/",
       "https://sustain.forestry.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2016-01-12T23:25:26Z",

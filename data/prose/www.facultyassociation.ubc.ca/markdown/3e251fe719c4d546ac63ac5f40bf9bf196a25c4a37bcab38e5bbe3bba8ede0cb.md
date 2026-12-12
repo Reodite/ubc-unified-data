@@ -1,1 +1,0 @@
-In reaction to President Arvind Gupta’s sudden resignation, UBCFA President Mark Mac Lean sent a letter to all of our members on August 10th\. View our correspondence by [following this link](https://ubcfa.wpengine.com/wp-content/uploads/FAPres_Aug10_Resignation.pdf)\.

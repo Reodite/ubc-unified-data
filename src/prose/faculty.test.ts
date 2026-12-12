@@ -12,15 +12,19 @@ describe("derived faculty prose sources", () => {
     for (const source of sources) {
       expect(source).toMatchObject({
         host: source.key,
-        title: `Public ${source.key} prose`,
+        title: source.key,
         campus: "vancouver",
         strategy: "auto",
         audience: "public_institutional",
-        followLinks: false,
         roots: [`https://${source.key}/`],
       });
       expect(source.scope).toBe(publicProseScope);
     }
+  });
+
+  it("follows in-page links so a missing or partial sitemap does not bound the inventory", () => {
+    for (const source of facultyProseSources([{ hostname: "altshuler.zoology.ubc.ca" }]))
+      expect(source.followLinks).toBeUndefined();
   });
 
   it("normalizes duplicate hostnames and rejects malformed registry entries", () => {

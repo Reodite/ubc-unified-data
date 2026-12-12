@@ -3,6 +3,7 @@
     "url": "https://global.ubc.ca/",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2025-05-07T14:50:43-07:00",
@@ -26,6 +27,7 @@
     "url": "https://global.ubc.ca/about",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-18T20:10:41+00:00",
@@ -33,6 +35,39 @@
     "reason": null,
     "article_id": "prose:global.ubc.ca:379355c7-1fea-43dd-9d50-c11e7b684322",
     "resolved_url": "https://global.ubc.ca/about"
+  },
+  {
+    "url": "https://global.ubc.ca/about-us",
+    "discovered_by": [
+      "https://global.ubc.ca/news/december-12-2023/ubc-leads-higher-ed-engagement-southeast-asia"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://global.ubc.ca/about-us-archived; browser escalation failed with Rendered HTTP 403: https://global.ubc.ca/about-us-archived",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://global.ubc.ca/about-us-archived",
+    "discovered_by": [
+      "https://global.ubc.ca/contact-us"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://global.ubc.ca/about-us-archived; browser escalation failed with Rendered HTTP 403: https://global.ubc.ca/about-us-archived",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://global.ubc.ca/about-us/meet-vice-provost-international",
+    "discovered_by": [
+      "https://global.ubc.ca/applying-your-initial-study-permit-archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/about-us/meet-vice-provost-international",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://global.ubc.ca/applying-your-initial-study-permit-archive",
@@ -55,6 +90,17 @@
     "reason": null,
     "article_id": "prose:global.ubc.ca:40d71f1c30ed10434fb5ae69",
     "resolved_url": "https://global.ubc.ca/bridging-boundaries-connecting-across-ubc-uc-chile-field-stations"
+  },
+  {
+    "url": "https://global.ubc.ca/call-proposals-s",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/call-proposals-s",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://global.ubc.ca/call-proposals-seed-funding-cooperation-global-south-2024-25",
@@ -84,6 +130,7 @@
     "url": "https://global.ubc.ca/contact-us",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-18T20:11:04+00:00",
@@ -204,6 +251,7 @@
     "url": "https://global.ubc.ca/faculty-staff-support",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-15T21:40:47+00:00",
@@ -216,6 +264,7 @@
     "url": "https://global.ubc.ca/faculty-staff-support-archive",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-02-05T21:06:56+00:00",
@@ -237,9 +286,32 @@
     "resolved_url": "https://global.ubc.ca/faq-demo"
   },
   {
+    "url": "https://global.ubc.ca/faq-type/test-employee",
+    "discovered_by": [
+      "https://global.ubc.ca/node/58"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:48971372d8340377e4794393",
+    "resolved_url": "https://global.ubc.ca/faq-type/test-employee"
+  },
+  {
+    "url": "https://global.ubc.ca/faq-type/test-student",
+    "discovered_by": [
+      "https://global.ubc.ca/node/59"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:419bb9dd725099d206f94811",
+    "resolved_url": "https://global.ubc.ca/faq-type/test-student"
+  },
+  {
     "url": "https://global.ubc.ca/global-stories-news-events",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-02-26T17:32:16+00:00",
@@ -249,6 +321,28 @@
     "resolved_url": "https://global.ubc.ca/global-stories-news-events"
   },
   {
+    "url": "https://global.ubc.ca/global-virtual-classrooms",
+    "discovered_by": [
+      "https://global.ubc.ca/news-events/stories/may-21-2024-global-exchange-insider-year-university-grenoble-france"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://global.ubc.ca/global-virtual-classrooms; browser escalation failed with Rendered HTTP 403: https://global.ubc.ca/global-virtual-classrooms",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://global.ubc.ca/go-global",
+    "discovered_by": [
+      "https://global.ubc.ca/news-events/news/jan-10-2024-ubc-celebrates-lunar-new-year"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:d598397edeaa6c8ce168836d",
+    "resolved_url": "https://goglobal.ubc.ca/news-events/stories/jul-19-2024-global-exchange-insider-immersion-barcelona%E2%80%99s-literature"
+  },
+  {
     "url": "https://global.ubc.ca/go-global/coming-ubc-study-abroad",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
@@ -256,9 +350,75 @@
     ],
     "source_modified_at": "2024-01-30T04:33:25+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://goglobal.ubc.ca/go-global/coming-ubc-study-abroad",
+    "reason": "ProseFetchError: HTTP 403: https://goglobal.ubc.ca/go-global/coming-ubc-study-abroad; browser escalation failed with Rendered HTTP 403: https://goglobal.ubc.ca/go-global/coming-ubc-study-abroad",
     "article_id": null,
     "http_status": 403
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/coming-ubc-study-abroad/research-abroad/city-university-hong-kong-college-science-and",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/international-experiences/research-abroad"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/coming-ubc-study-abroad/research-abroad/city-university-hong-kong-college-science-and",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/coming-ubc-study-abroad/tec-de-monterrey-ubc-joint-academic-program/certificates-specialty",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/coming-ubc/tec-de-monterrey-ubc-joint-academic-program-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/coming-ubc-study-abroad/tec-de-monterrey-ubc-joint-academic-program/certificates-specialty",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/coming-ubc-study-abroad/tec-de-monterrey-ubc-joint-academic-program/finances-and-logistics",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/coming-ubc/tec-de-monterrey-ubc-joint-academic-program-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/coming-ubc-study-abroad/tec-de-monterrey-ubc-joint-academic-program/finances-and-logistics",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/coming-ubc-study-abroad/tec-de-monterrey-ubc-joint-academic-program/joint-academic-program",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/coming-ubc/tec-de-monterrey-ubc-joint-academic-program-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/coming-ubc-study-abroad/tec-de-monterrey-ubc-joint-academic-program/joint-academic-program",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/coming-ubc-study-abroad/tec-de-monterrey-ubc-joint-academic-program/summer-programs-tec",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/coming-ubc/tec-de-monterrey-ubc-joint-academic-program-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/coming-ubc-study-abroad/tec-de-monterrey-ubc-joint-academic-program/summer-programs-tec",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/coming-ubc-study-abroad/visiting-international-research-students-virs",
+    "discovered_by": [
+      "https://global.ubc.ca/news/february-02-2026/government-canada-student-exchange-and-research-scholarships-0"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:bff77b7af1c0c59b119b0472",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/coming-ubc/visiting-international-research-students"
   },
   {
     "url": "https://global.ubc.ca/go-global/coming-ubc/tec-de-monterrey-ubc-joint-academic-program-0",
@@ -284,6 +444,94 @@
     "resolved_url": "https://goglobal.ubc.ca/go-global/coming-ubc/tec-de-monterrey-ubc-joint-academic-program/application-process"
   },
   {
+    "url": "https://global.ubc.ca/go-global/coming-ubc/visiting-international-research-students",
+    "discovered_by": [
+      "https://global.ubc.ca/news/july-03-2025/bridging-oceans-and-cultures-professor-raymond-andersens-journey-science"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:bff77b7af1c0c59b119b0472",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/coming-ubc/visiting-international-research-students"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/faculty-staff-resources",
+    "discovered_by": [
+      "https://global.ubc.ca/news/october-10-2024/ubc-singapore-undergrads-see-firsthand-what-makes-livable-city-global-seminar"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:25dae4898bf9d9f1d3f7d1c0",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/faculty-staff-resources"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/go-global-facultystaff/running-global-seminar",
+    "discovered_by": [
+      "https://global.ubc.ca/news/april-04-2023/ubc-faculty-take-your-students-around-world-next-year-apply-now"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/go-global-facultystaff/running-global-seminar",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences",
+    "discovered_by": [
+      "https://global.ubc.ca/news/may-05-2023/ubc-architecture-activists-cast-global-spotlight-canadian-housing-crisis"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://goglobal.ubc.ca/go-global/international-experiences; browser escalation failed with Rendered HTTP 403: https://goglobal.ubc.ca/go-global/international-experiences",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/awards-students-participating-go-global",
+    "discovered_by": [
+      "https://global.ubc.ca/news/september-09-2022/ubc-students-apply-now-global-exchange-funding"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/awards-students-participating-go-global",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/eligibility-exchange-research-study-abroad",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/new-programs-ubc-students/new-student-resources/awards-students-participating-go-global"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:f125cd54f27822d8d55c9398",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/international-experiences/eligibility-exchange-research-study-abroad"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/exchange",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/international-experiences/eligibility-exchange-research-study-abroad"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/exchange",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/exchange/transfer-credits-go-global",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/international-experiences/eligibility-exchange-research-study-abroad"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/exchange/transfer-credits-go-global",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://global.ubc.ca/go-global/international-experiences/global-seminars",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
@@ -296,6 +544,83 @@
     "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars"
   },
   {
+    "url": "https://global.ubc.ca/go-global/international-experiences/global-seminars/european-study-tour-research-seminar",
+    "discovered_by": [
+      "https://global.ubc.ca/news/april-04-2023/ubc-faculty-take-your-students-around-world-next-year-apply-now"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://goglobal.ubc.ca/go-global/international-experiences/global-seminars/european-study-tour-research-seminar; browser escalation failed with Rendered HTTP 403: https://goglobal.ubc.ca/go-global/international-experiences/global-seminars/european-study-tour-research-seminar",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/global-seminars/global-contemporary-performance-sibiu",
+    "discovered_by": [
+      "https://global.ubc.ca/news/april-04-2023/ubc-faculty-take-your-students-around-world-next-year-apply-now"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:46817725cf1c750a90816755",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/international-experiences/global-seminars/global-contemporary-performance-sibiu"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/global-seminars/poland-witnessing-auschwitz-representations",
+    "discovered_by": [
+      "https://global.ubc.ca/news-events/news/jan-10-2024-ubc-celebrates-lunar-new-year"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:35227e0f91c2ec4f530280d6",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/international-experiences/global-seminars/poland-witnessing-auschwitz-representations"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/international-conferences-special-programs",
+    "discovered_by": [
+      "https://global.ubc.ca/news/february-02-2023/undergrads-apply-march-1-sustainable-cities-development-leadership-program"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://goglobal.ubc.ca/go-global/international-experiences/international-conferences-special-programs; browser escalation failed with Rendered HTTP 403: https://goglobal.ubc.ca/go-global/international-experiences/international-conferences-special-programs",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/international-conferences-special-programs/indigenous-global",
+    "discovered_by": [
+      "https://global.ubc.ca/applying-your-initial-study-permit-archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/international-conferences-special-programs/indigenous-global",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/international-conferences-special-programs/yale-ubc-fox",
+    "discovered_by": [
+      "https://global.ubc.ca/news/november-11-2022/grad-students-apply-prestigious-fellowship-1-year-exchange-yale"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/international-conferences-special-programs/yale-ubc-fox",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/international-conferences-special-programs/yenching-academy",
+    "discovered_by": [
+      "https://global.ubc.ca/news/october-10-2022/apply-nov-18-fully-funded-china-masters-program-peking-university"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/international-conferences-special-programs/yenching-academy",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://global.ubc.ca/go-global/international-experiences/research-abroad",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
@@ -306,6 +631,50 @@
     "reason": null,
     "article_id": "prose:global.ubc.ca:d7f1ef10-53b9-48b1-89e9-285450ebbf7c",
     "resolved_url": "https://goglobal.ubc.ca/go-global/international-experiences/research-abroad"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/research-abroad/self-directed-research-abroad",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/international-experiences/research-abroad"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/research-abroad/self-directed-research-abroad",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/research-abroad/university-western-australia-research-internship",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/international-experiences/research-abroad"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/research-abroad/university-western-australia-research-internship",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/international-experiences/summer-abroad",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/international-experiences/eligibility-exchange-research-study-abroad"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://goglobal.ubc.ca/go-global/international-experiences/summer-abroad",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/new-programs-ubc-students/new-student-resources/awards-students-participating-go-global",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/nepal-global-indigeneities"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:deaae677051cef1054d59235",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/new-programs-ubc-students/new-student-resources/awards-students-participating-go-global"
   },
   {
     "url": "https://global.ubc.ca/go-global/new-student-experiences/global-ambassadors-and-global-cultural-ambassadors",
@@ -330,6 +699,17 @@
     "reason": null,
     "article_id": "prose:global.ubc.ca:d679699a-1d4a-4a9b-8cac-6b862f22c165",
     "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/programs-ubc-students/exchange/find-partner-school",
+    "discovered_by": [
+      "https://global.ubc.ca/news/february-02-2026/government-canada-student-exchange-and-research-scholarships-0"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:ab779070083c987483d316a5",
+    "resolved_url": "https://goglobal.ubc.ca/partner-universities"
   },
   {
     "url": "https://global.ubc.ca/go-global/programs-ubc-students/exchange/stellenbosch-university",
@@ -365,6 +745,83 @@
     "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-conferences-special-programs/university-macau-summer-camp"
   },
   {
+    "url": "https://global.ubc.ca/go-global/programs-ubc-students/global-conferences-special-programs/yenching-academy-graduate",
+    "discovered_by": [
+      "https://global.ubc.ca/news/september-09-2024/ubc-4th-year-undergrad-students-and-alumni-apply-beijing-fully-funded"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:e8588348aa826f89da0db1b9",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-conferences-special-programs/yenching-academy-graduate"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/programs-ubc-students/global-seminars",
+    "discovered_by": [
+      "https://global.ubc.ca/news/january-01-2024/growth-and-transformation-reflecting-semester-national-university-singapore"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:1fd04b01-e6aa-4c0a-8426-b3036b1813d0",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/programs-ubc-students/global-seminars/preparing-apply",
+    "discovered_by": [
+      "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/singapore-and-vancouver-%E2%80%98livable-city%E2%80%99"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:c42cc007529beaae699b1cc2",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars/preparing-apply"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/programs-ubc-students/global-seminars/programs",
+    "discovered_by": [
+      "https://global.ubc.ca/news/october-10-2023/learning-doing-south-american-rainforest"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:d969af014c1cc8ee1c4d900d",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars/programs"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/chile-field-school-natural-and-planted",
+    "discovered_by": [
+      "https://global.ubc.ca/news/october-10-2023/learning-doing-south-american-rainforest"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:c17fce042aeb2ee14c7f9595",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/chile-field-school-natural-and-planted"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/ecuador-international-conservation-and",
+    "discovered_by": [
+      "https://global.ubc.ca/news/october-10-2023/learning-doing-south-american-rainforest"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:4d7f51f7a978bd18b38d4f3b",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/ecuador-international-conservation-and"
+  },
+  {
+    "url": "https://global.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/nepal-global-indigeneities",
+    "discovered_by": [
+      "https://global.ubc.ca/news/october-10-2024/collaborative-online-international-learning-sparks-lasting-meaningful-global-0"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:3ac33849eb70913f5df79d2a",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/nepal-global-indigeneities"
+  },
+  {
     "url": "https://global.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/singapore-and-vancouver-%E2%80%98livable-city%E2%80%99",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml"
@@ -374,6 +831,17 @@
     "reason": null,
     "article_id": "prose:global.ubc.ca:17106193a22e44c478f7fd61",
     "resolved_url": "https://goglobal.ubc.ca/go-global/programs-ubc-students/global-seminars/programs/singapore-and-vancouver-%E2%80%98livable-city%E2%80%99"
+  },
+  {
+    "url": "https://global.ubc.ca/network-intercultural-competence-facilitate-entrepreneurship-nice",
+    "discovered_by": [
+      "https://global.ubc.ca/news-events/stories/may-21-2024-global-exchange-insider-year-university-grenoble-france"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/network-intercultural-competence-facilitate-entrepreneurship-nice",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://global.ubc.ca/news",
@@ -464,6 +932,17 @@
     "resolved_url": "https://global.ubc.ca/news-events/news/mar-3-2024-reps-australias-monash-u-visit-ubc-discuss-first-nations-contributions"
   },
   {
+    "url": "https://global.ubc.ca/news-events/stories/dec-11-2023-ubc-leads-higher-ed-engagement-southeast-asia",
+    "discovered_by": [
+      "https://global.ubc.ca/news/march-03-2024/ubc-experts-talk-global-food-security-climate-solutions-canada-asia-conferences"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/news-events/stories/dec-11-2023-ubc-leads-higher-ed-engagement-southeast-asia",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://global.ubc.ca/news-events/stories/dec-4-2023-new-okanagan-global-summer-program-launches-2024",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml"
@@ -485,6 +964,17 @@
     "resolved_url": "https://global.ubc.ca/news-events/stories/jan-30-2024-global-exchange-story-jacquelin-han-uc-berkeley"
   },
   {
+    "url": "https://global.ubc.ca/news-events/stories/jul-26-2023-taking-ubc%E2%80%99s-vietnam-connection-next-level",
+    "discovered_by": [
+      "https://global.ubc.ca/news/march-03-2024/ubc-experts-talk-global-food-security-climate-solutions-canada-asia-conferences"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/news-events/stories/jul-26-2023-taking-ubc%E2%80%99s-vietnam-connection-next-level",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://global.ubc.ca/news-events/stories/jun-12-2024-ubc-global-experts-grow-%E2%80%98new-carbon-economy%E2%80%99-combat-climate",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml"
@@ -494,6 +984,28 @@
     "reason": null,
     "article_id": "prose:global.ubc.ca:229615c8a99d0bfdb55e3f20",
     "resolved_url": "https://global.ubc.ca/news-events/stories/jun-12-2024-ubc-global-experts-grow-%E2%80%98new-carbon-economy%E2%80%99-combat-climate"
+  },
+  {
+    "url": "https://global.ubc.ca/news-events/stories/mar-11-2021-deep-dive-dr-sumaila-sustainable-ocean-management-global-partnership",
+    "discovered_by": [
+      "https://global.ubc.ca/news/january-01-2024/dr-rashid-sumaila-among-2023s-top-most-influential-africans"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/news-events/stories/mar-11-2021-deep-dive-dr-sumaila-sustainable-ocean-management-global-partnership",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/news-events/stories/may-14-2021-orthopaedics-designing-local-programs-worldwide-roll-out",
+    "discovered_by": [
+      "https://global.ubc.ca/news/june-06-2022/dr-kishore-mulpuri-local-global-local"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/news-events/stories/may-14-2021-orthopaedics-designing-local-programs-worldwide-roll-out",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://global.ubc.ca/news-events/stories/may-21-2024-global-exchange-insider-year-university-grenoble-france",
@@ -529,6 +1041,39 @@
     "resolved_url": "https://global.ubc.ca/news-events/stories/may-30-2024-ubc-forestry-extends-career-development-opportunities-additional"
   },
   {
+    "url": "https://global.ubc.ca/news-events/stories/nov-1-2022-ubc-experts-talk-higher-ed-best-practices-vietnam-university",
+    "discovered_by": [
+      "https://global.ubc.ca/news/march-03-2023/ubc-strengthens-indo-pacific-ties-thailand-conference"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/news-events/stories/nov-1-2022-ubc-experts-talk-higher-ed-best-practices-vietnam-university",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/news-events/stories/sep-14-2021-spotlight-demet-kirmizibayrak-pandemic-lock-down-hero",
+    "discovered_by": [
+      "https://global.ubc.ca/news/august-08-2022/tap-dancing-and-slam-poetry-st-johns-college"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/news-events/stories/sep-14-2021-spotlight-demet-kirmizibayrak-pandemic-lock-down-hero",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:global.ubc.ca:09e45632f6014d05dd0a1b34",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events"
+  },
+  {
     "url": "https://global.ubc.ca/news-global-stories-events/news",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
@@ -537,6 +1082,237 @@
     "source_modified_at": "2024-06-24T21:05:42+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=0",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=1",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=10",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=11",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=12",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=13",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=14",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=15",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=16",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=17",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=18",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=19",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=2",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=20",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=3",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=4",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=5",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=6",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=7",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=8",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news-global-stories-events/news?page=9",
+    "discovered_by": [
+      "https://global.ubc.ca/news-global-stories-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:global.ubc.ca:6f66af5e-326e-4595-ae8b-5b9297c2d1d3",
     "resolved_url": "https://global.ubc.ca/news-global-stories-events/news"
   },
@@ -1104,7 +1880,8 @@
   {
     "url": "https://global.ubc.ca/news/how-erasmus-connects-ubc-students-faculty-and-staff-through-global",
     "discovered_by": [
-      "https://global.ubc.ca/sitemap.xml"
+      "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T10:32:56-07:00",
     "status": "collected",
@@ -1378,7 +2155,8 @@
   {
     "url": "https://global.ubc.ca/news/july-17-2026/ubc-expertise-southeast-asia-featured-asean-future-forum-2026",
     "discovered_by": [
-      "https://global.ubc.ca/sitemap.xml"
+      "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/"
     ],
     "source_modified_at": "2026-07-17T10:00:00-07:00",
     "status": "collected",
@@ -2002,6 +2780,17 @@
     "resolved_url": "https://global.ubc.ca/news/may-05-2025/next-gen-technology-helps-high-rises-ride-out-earthquakes"
   },
   {
+    "url": "https://global.ubc.ca/news/may-14-2026/(global.partnerships@ubc.ca",
+    "discovered_by": [
+      "https://global.ubc.ca/news/may-14-2026/funding-opportunity-building-prosperity-through-canada-mexico-academic"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/news/may-14-2026/(global.partnerships@ubc.ca",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://global.ubc.ca/news/may-14-2026/funding-opportunity-building-prosperity-through-canada-mexico-academic",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml"
@@ -2323,7 +3112,8 @@
   {
     "url": "https://global.ubc.ca/news/october-10-2026/educanada-launches-faculty-mobility-partnership-building-program-2027-28",
     "discovered_by": [
-      "https://global.ubc.ca/sitemap.xml"
+      "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/"
     ],
     "source_modified_at": "2026-10-30T12:48:41-07:00",
     "status": "collected",
@@ -2519,6 +3309,226 @@
     "resolved_url": "https://global.ubc.ca/news/september-09-2025/improving-womens-cardiovascular-health-outcomes-nepal-and-globally"
   },
   {
+    "url": "https://global.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=10",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=11",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=5",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=6",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=7",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=8",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/news?page=9",
+    "discovered_by": [
+      "https://global.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:616a6a79-b5d4-40e7-8db7-9d92bf42ac39",
+    "resolved_url": "https://global.ubc.ca/news"
+  },
+  {
+    "url": "https://global.ubc.ca/node/1968",
+    "discovered_by": [
+      "https://global.ubc.ca/about"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:a665cf16-ad91-4587-8eac-3f204387e33f",
+    "resolved_url": "https://global.ubc.ca/partner-ubc"
+  },
+  {
+    "url": "https://global.ubc.ca/node/1972",
+    "discovered_by": [
+      "https://global.ubc.ca/faculty-staff-support"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:379355c7-1fea-43dd-9d50-c11e7b684322",
+    "resolved_url": "https://global.ubc.ca/about"
+  },
+  {
+    "url": "https://global.ubc.ca/node/1982",
+    "discovered_by": [
+      "https://global.ubc.ca/news/may-05-2021/ubc-partners-indias-manipal-academy-higher-education-address-issues-global"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/node/1982",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/node/2019",
+    "discovered_by": [
+      "https://global.ubc.ca/news-events/news/jan-10-2024-ubc-celebrates-lunar-new-year"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/node/2019",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/node/2056",
+    "discovered_by": [
+      "https://global.ubc.ca/partner-ubc"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:e6d535e2-c572-444a-ab2a-b07a0223bc9a",
+    "resolved_url": "https://global.ubc.ca/news-global-stories-events/partnership-opportunities"
+  },
+  {
+    "url": "https://global.ubc.ca/node/2124",
+    "discovered_by": [
+      "https://global.ubc.ca/programs-visiting-students"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://global.ubc.ca/node/2124; browser escalation failed with Rendered HTTP 403: https://global.ubc.ca/node/2124",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://global.ubc.ca/node/2141",
+    "discovered_by": [
+      "https://global.ubc.ca/programs-visiting-students"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:global.ubc.ca:fba25263-024c-42ed-9d65-ca104b40aa7c",
+    "resolved_url": "https://goglobal.ubc.ca/go-global/coming-ubc/tec-de-monterrey-ubc-joint-academic-program-0"
+  },
+  {
+    "url": "https://global.ubc.ca/node/2624",
+    "discovered_by": [
+      "https://global.ubc.ca/programs-visiting-students"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/node/2624",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://global.ubc.ca/node/58",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml"
@@ -2567,6 +3577,7 @@
     "url": "https://global.ubc.ca/partner-ubc",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-09-19T16:56:38+00:00",
@@ -2576,9 +3587,21 @@
     "resolved_url": "https://global.ubc.ca/partner-ubc"
   },
   {
+    "url": "https://global.ubc.ca/partner-ubc&apos;",
+    "discovered_by": [
+      "https://global.ubc.ca/news/march-03-2025/ubc-office-global-engagement-welcomes-8-delegations-around-world-early-2025"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/partner-ubc&apos;",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://global.ubc.ca/partner-ubc/current-partnerships",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-17T23:54:39+00:00",
@@ -2591,6 +3614,7 @@
     "url": "https://global.ubc.ca/partner-ubc/erasmus",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-02-05T00:25:52+00:00",
@@ -2615,6 +3639,7 @@
     "url": "https://global.ubc.ca/partner-ubc/global-networks",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-19T23:20:17+00:00",
@@ -2627,6 +3652,7 @@
     "url": "https://global.ubc.ca/partner-ubc/international-visits-delegations",
     "discovered_by": [
       "https://global.ubc.ca/sitemap.xml",
+      "https://global.ubc.ca/",
       "https://global.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-09-18T21:01:45+00:00",
@@ -2646,6 +3672,28 @@
     "reason": null,
     "article_id": "prose:global.ubc.ca:1110ee0f-7b8d-4c36-b992-8a09efea8ab5",
     "resolved_url": "https://global.ubc.ca/partnership-agreement-support-and-guidance"
+  },
+  {
+    "url": "https://global.ubc.ca/partnership-opportunities",
+    "discovered_by": [
+      "https://global.ubc.ca/news/december-12-2022/ubc-deepens-collaboration-university-stuttgart-science-technology-and"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/partnership-opportunities",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/partnership-opportunities/current-partnerships",
+    "discovered_by": [
+      "https://global.ubc.ca/news/november-11-2022/ubc-experts-talk-higher-ed-best-practices-vietnam-university-administrators"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/partnership-opportunities/current-partnerships",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://global.ubc.ca/programs-visiting-students",
@@ -2693,6 +3741,28 @@
     "reason": null,
     "article_id": "prose:global.ubc.ca:519c7a08-aa9d-450a-9eb8-343f313921c0",
     "resolved_url": "https://global.ubc.ca/test-page"
+  },
+  {
+    "url": "https://global.ubc.ca/ubc-aga-khan-university-student-research-forum-2023",
+    "discovered_by": [
+      "https://global.ubc.ca/news/february-02-2024/ubc-aga-khan-u-convene-global-virtual-research-forum-problem-solve-climate"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://global.ubc.ca/ubc-aga-khan-university-student-research-forum-2023",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://global.ubc.ca/ubc-global-engagement-strategy",
+    "discovered_by": [
+      "https://global.ubc.ca/applying-your-initial-study-permit-archive"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://global.ubc.ca/ubc-global-engagement-strategy; browser escalation failed with Rendered HTTP 403: https://global.ubc.ca/ubc-global-engagement-strategy",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://global.ubc.ca/ubc-in-service",

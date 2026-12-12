@@ -3,6 +3,7 @@
     "url": "https://www.crpid.ubc.ca/",
     "discovered_by": [
       "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-10-15",
@@ -14,25 +15,25 @@
   {
     "url": "https://www.crpid.ubc.ca/about-us",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.crpid.ubc.ca:2bfc79f859a2be11380d3cd3",
-    "resolved_url": "https://www.crpid.ubc.ca/about-us"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://www.crpid.ubc.ca/blog",
     "discovered_by": [
       "https://www.crpid.ubc.ca/blog-categories-sitemap.xml",
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.crpid.ubc.ca:7034d93ab7a3d76061f56fd3",
-    "resolved_url": "https://www.crpid.ubc.ca/blog"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://www.crpid.ubc.ca/blog/hashtags/dream",
@@ -40,10 +41,9 @@
       "https://www.crpid.ubc.ca/post/grow-your-blog-community"
     ],
     "source_modified_at": null,
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.crpid.ubc.ca:f40a7864733a06975a3349f5",
-    "resolved_url": "https://www.crpid.ubc.ca/blog/hashtags/dream"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://www.crpid.ubc.ca/blog/hashtags/hashtag",
@@ -68,31 +68,10 @@
     "resolved_url": "https://www.crpid.ubc.ca/blog/hashtags/summer"
   },
   {
-    "url": "https://www.crpid.ubc.ca/blog/page/2",
-    "discovered_by": [
-      "https://www.crpid.ubc.ca/blog"
-    ],
-    "source_modified_at": null,
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.crpid.ubc.ca:29f04b2689ca859584db9f86",
-    "resolved_url": "https://www.crpid.ubc.ca/blog/page/2"
-  },
-  {
-    "url": "https://www.crpid.ubc.ca/blog/page/3",
-    "discovered_by": [
-      "https://www.crpid.ubc.ca/blog"
-    ],
-    "source_modified_at": null,
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.crpid.ubc.ca:4d1d40bb850caa8d0fcc5863",
-    "resolved_url": "https://www.crpid.ubc.ca/blog/page/3"
-  },
-  {
     "url": "https://www.crpid.ubc.ca/building-capacity-project",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -103,29 +82,31 @@
   {
     "url": "https://www.crpid.ubc.ca/completed",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.crpid.ubc.ca:016500a92eb86384e7504e53",
-    "resolved_url": "https://www.crpid.ubc.ca/completed"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://www.crpid.ubc.ca/contact-us",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.crpid.ubc.ca:454768a5106a3a6cecaf6542",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
     "resolved_url": "https://www.crpid.ubc.ca/contact-us"
   },
   {
     "url": "https://www.crpid.ubc.ca/copy-of-partners-collaborators",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -136,18 +117,19 @@
   {
     "url": "https://www.crpid.ubc.ca/copy-of-past-events",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.crpid.ubc.ca:a75fd59cfaed50b56374d325",
-    "resolved_url": "https://www.crpid.ubc.ca/copy-of-past-events"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://www.crpid.ubc.ca/current",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -158,7 +140,8 @@
   {
     "url": "https://www.crpid.ubc.ca/donate",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -169,7 +152,8 @@
   {
     "url": "https://www.crpid.ubc.ca/flipping-stigma-1",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -180,7 +164,8 @@
   {
     "url": "https://www.crpid.ubc.ca/investigators",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -191,7 +176,8 @@
   {
     "url": "https://www.crpid.ubc.ca/multimedia",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -202,7 +188,8 @@
   {
     "url": "https://www.crpid.ubc.ca/partnersandcollaborators",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -675,7 +662,8 @@
   {
     "url": "https://www.crpid.ubc.ca/presentations",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -686,7 +674,8 @@
   {
     "url": "https://www.crpid.ubc.ca/publications",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -697,7 +686,8 @@
   {
     "url": "https://www.crpid.ubc.ca/research-partners-1",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -708,7 +698,8 @@
   {
     "url": "https://www.crpid.ubc.ca/researchstaff",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "duplicate",
@@ -719,7 +710,8 @@
   {
     "url": "https://www.crpid.ubc.ca/trainees",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -730,7 +722,8 @@
   {
     "url": "https://www.crpid.ubc.ca/training-job-opportunities",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -741,7 +734,8 @@
   {
     "url": "https://www.crpid.ubc.ca/upcoming-events",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",
@@ -752,7 +746,8 @@
   {
     "url": "https://www.crpid.ubc.ca/webinar-series",
     "discovered_by": [
-      "https://www.crpid.ubc.ca/pages-sitemap.xml"
+      "https://www.crpid.ubc.ca/pages-sitemap.xml",
+      "https://www.crpid.ubc.ca/"
     ],
     "source_modified_at": "2026-10-15",
     "status": "collected",

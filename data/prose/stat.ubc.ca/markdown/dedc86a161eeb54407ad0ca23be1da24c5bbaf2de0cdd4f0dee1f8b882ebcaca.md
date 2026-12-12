@@ -1,0 +1,1 @@
+Song Cai, James V Zidek, Nathaniel K Newlands: "Predicting Phenological Events Using Event\-History Analysis", Sep 2010\.

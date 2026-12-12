@@ -3,6 +3,7 @@
     "url": "https://drrn.ubc.ca/",
     "discovered_by": [
       "https://drrn.ubc.ca/sitemap.xml",
+      "https://drrn.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-08-17T13:48:35-07:00",
@@ -10,6 +11,17 @@
     "reason": null,
     "article_id": "prose:drrn.ubc.ca:5d3771d9aa270e34fe9b0664",
     "resolved_url": "https://drrn.ubc.ca/node/1"
+  },
+  {
+    "url": "https://drrn.ubc.ca/2022-23-research-seminar-series",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:e49b193b3cfd931c021d7a06",
+    "resolved_url": "https://drrn.ubc.ca/2022-23-research-seminar-series"
   },
   {
     "url": "https://drrn.ubc.ca/2023",
@@ -25,6 +37,7 @@
   {
     "url": "https://drrn.ubc.ca/about",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-28T20:10:37+00:00",
@@ -32,6 +45,39 @@
     "reason": null,
     "article_id": "prose:drrn.ubc.ca:7a73bf9e-f2ca-4316-afeb-5e3fb2940ed5",
     "resolved_url": "https://drrn.ubc.ca/about"
+  },
+  {
+    "url": "https://drrn.ubc.ca/about-old-version",
+    "discovered_by": [
+      "https://drrn.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://drrn.ubc.ca/about-old-version; browser escalation failed with Rendered HTTP 403: https://drrn.ubc.ca/about-old-version",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://drrn.ubc.ca/apply-for-postdoc",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ef10aa9f5836e5a1bee6db75",
+    "resolved_url": "https://drrn.ubc.ca/apply-for-postdoc"
+  },
+  {
+    "url": "https://drrn.ubc.ca/atlas-of-disaster",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/june-06-2025/drrn-spring-2025-workshop-highlights"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://drrn.ubc.ca/atlas-of-disaster; browser escalation failed with Rendered HTTP 403: https://drrn.ubc.ca/atlas-of-disaster",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://drrn.ubc.ca/bc-disaster-resilience-literature-review",
@@ -45,8 +91,75 @@
     "resolved_url": "https://drrn.ubc.ca/bc-disaster-resilience-literature-review"
   },
   {
+    "url": "https://drrn.ubc.ca/campus/vancouver",
+    "discovered_by": [
+      "https://drrn.ubc.ca/publications/abiotic-disturbances-fire-and-climate"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:1e7eaab38eb3f0dd9fc8dc15",
+    "resolved_url": "https://drrn.ubc.ca/campus/vancouver"
+  },
+  {
+    "url": "https://drrn.ubc.ca/campus/vancouver?page=0",
+    "discovered_by": [
+      "https://drrn.ubc.ca/campus/vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:1e7eaab38eb3f0dd9fc8dc15",
+    "resolved_url": "https://drrn.ubc.ca/campus/vancouver"
+  },
+  {
+    "url": "https://drrn.ubc.ca/campus/vancouver?page=1",
+    "discovered_by": [
+      "https://drrn.ubc.ca/campus/vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:1e7eaab38eb3f0dd9fc8dc15",
+    "resolved_url": "https://drrn.ubc.ca/campus/vancouver"
+  },
+  {
+    "url": "https://drrn.ubc.ca/campus/vancouver?page=2",
+    "discovered_by": [
+      "https://drrn.ubc.ca/campus/vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:1e7eaab38eb3f0dd9fc8dc15",
+    "resolved_url": "https://drrn.ubc.ca/campus/vancouver"
+  },
+  {
+    "url": "https://drrn.ubc.ca/campus/vancouver?page=3",
+    "discovered_by": [
+      "https://drrn.ubc.ca/campus/vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:1e7eaab38eb3f0dd9fc8dc15",
+    "resolved_url": "https://drrn.ubc.ca/campus/vancouver"
+  },
+  {
+    "url": "https://drrn.ubc.ca/campus/vancouver?page=4",
+    "discovered_by": [
+      "https://drrn.ubc.ca/campus/vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:1e7eaab38eb3f0dd9fc8dc15",
+    "resolved_url": "https://drrn.ubc.ca/campus/vancouver"
+  },
+  {
     "url": "https://drrn.ubc.ca/get-involved",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-31T17:22:39+00:00",
@@ -58,6 +171,7 @@
   {
     "url": "https://drrn.ubc.ca/get-involved/become-external-partner",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-10-23T19:37:56+00:00",
@@ -69,6 +183,7 @@
   {
     "url": "https://drrn.ubc.ca/get-involved/contact-us",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-27T18:46:45+00:00",
@@ -80,6 +195,7 @@
   {
     "url": "https://drrn.ubc.ca/get-involved/join-network",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-10-28T19:17:44+00:00",
@@ -102,6 +218,7 @@
   {
     "url": "https://drrn.ubc.ca/media",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-30T07:57:39+00:00",
@@ -111,8 +228,141 @@
     "resolved_url": "https://drrn.ubc.ca/media"
   },
   {
+    "url": "https://drrn.ubc.ca/media/document/drrn-collaborative-research-agenda20250430pdf",
+    "discovered_by": [
+      "https://drrn.ubc.ca/research-activities/research-activities/emcr-collaboration-2023-2025"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/document/drrn-collaborative-research-agenda20250430pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/document/learning-disasters-2026-reportfinalpdf",
+    "discovered_by": [
+      "https://drrn.ubc.ca/learning-disasters-scholarship-practice"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/document/learning-disasters-2026-reportfinalpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/charlotte-milnes-presentation-slide",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/october-10-2025/drrn-graduate-student-members-win-presentation-awards-idrim-2025"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/charlotte-milnes-presentation-slide",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/grad-spotlight-darren-blackburn",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/grad-spotlight-darren-blackburn",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/grad-spotlight-ehsan-hassanzadeh",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/grad-spotlight-ehsan-hassanzadeh",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/grad-spotlight-hayfaa-abou-ibrahim",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/grad-spotlight-hayfaa-abou-ibrahim",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/grad-spotlight-jonathan-eaton",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/grad-spotlight-jonathan-eaton",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/grad-spotlight-juri-kim",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/grad-spotlight-juri-kim",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/grad-spotlight-maya-daurio",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/grad-spotlight-maya-daurio",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/grad-spotlight-sarah-smith-tripp",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/grad-spotlight-sarah-smith-tripp",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/grad-spotlight-tanya-dawar",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/grad-spotlight-tanya-dawar",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://drrn.ubc.ca/media/image/juri-kims-presentation-slide",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/october-10-2025/drrn-graduate-student-members-win-presentation-awards-idrim-2025"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://drrn.ubc.ca/media/image/juri-kims-presentation-slide",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://drrn.ubc.ca/network-members",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-31T17:22:39+00:00",
@@ -124,6 +374,7 @@
   {
     "url": "https://drrn.ubc.ca/news-events",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-31T17:22:36+00:00",
@@ -143,6 +394,666 @@
     "article_id": null
   },
   {
+    "url": "https://drrn.ubc.ca/news/april-04-2023/new-publication-satisfaction-post-earthquake-recovery-nepal",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:b15cc9e6a4e2dade244a1475",
+    "resolved_url": "https://drrn.ubc.ca/news/april-04-2023/new-publication-satisfaction-post-earthquake-recovery-nepal"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/april-04-2024/drrn-highlights-graduate-student-research-disasters",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:99389c50763c26ef6baf16ae",
+    "resolved_url": "https://drrn.ubc.ca/news/april-04-2024/drrn-highlights-graduate-student-research-disasters"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/april-04-2025/drrn-member-highlights-amy-kim",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ea62201c17f099c90ee96dba",
+    "resolved_url": "https://drrn.ubc.ca/news/april-04-2025/drrn-member-highlights-amy-kim"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/april-04-2026/drrn-external-partner-highlights-emily-pletsch",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:e6ec87d7e9d6220e1a749477",
+    "resolved_url": "https://drrn.ubc.ca/news/april-04-2026/drrn-external-partner-highlights-emily-pletsch"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/april-04-2026/drrn-member-highlights-jen-walker",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:db5646a51e8eb75f3b1dfd39",
+    "resolved_url": "https://drrn.ubc.ca/news/april-04-2026/drrn-member-highlights-jen-walker"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/august-08-2023/apply-be-disaster-resilience-student-engagement-coordinator",
+    "discovered_by": [
+      "https://drrn.ubc.ca/student-engagement-coordinator-application"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:bb454575a06cde3f71e73832",
+    "resolved_url": "https://drrn.ubc.ca/student-engagement"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/august-08-2025/drrn-members-participate-inaugural-participatory-mapping-workshop-ubc",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ddf2f35643dcb1413c1ef1be",
+    "resolved_url": "https://drrn.ubc.ca/news/august-08-2025/drrn-members-participate-inaugural-participatory-mapping-workshop-ubc"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/december-12-2024/academic-advisory-panel-bc-ministry-emcr-launched",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:6fdd75b9b113cd612fd33157",
+    "resolved_url": "https://drrn.ubc.ca/news/december-12-2024/academic-advisory-panel-bc-ministry-emcr-launched"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/december-12-2024/drrn-member-highlights-david-edgington",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:c038e785866ce5f1ef84accb",
+    "resolved_url": "https://drrn.ubc.ca/news/december-12-2024/drrn-member-highlights-david-edgington"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/december-12-2024/drrn-member-highlights-suliman-gargoum",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:1835f944ea027a8abe492349",
+    "resolved_url": "https://drrn.ubc.ca/news/december-12-2024/drrn-member-highlights-suliman-gargoum"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/december-12-2025/drrn-member-highlights-enda-murphy",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:7e8c56ba36a2ff33e3e51751",
+    "resolved_url": "https://drrn.ubc.ca/news/december-12-2025/drrn-member-highlights-enda-murphy"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/december-12-2025/spotlight-new-book-stephanie-chang",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:54486d18ce4301bb564eaabd",
+    "resolved_url": "https://drrn.ubc.ca/news/december-12-2025/spotlight-new-book-stephanie-chang"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/february-02-2023/new-publication-long-term-disaster-recovery",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:7a743775999786c93c906a6c",
+    "resolved_url": "https://drrn.ubc.ca/news/february-02-2023/new-publication-long-term-disaster-recovery"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/february-02-2025/drrn-member-highlights-ethan-raker",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:92bb53ab352d1cfa6f04b648",
+    "resolved_url": "https://drrn.ubc.ca/news/february-02-2025/drrn-member-highlights-ethan-raker"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:2a7024df8b3d8d4aa107a20a",
+    "resolved_url": "https://drrn.ubc.ca/news/february-02-2025/highlights-drrn-grad-student-spotlight"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/february-02-2025/new-publication-wildfire-and-flood-evacuations-british-columbia",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:06daeb79ce11bbde5fbf60d0",
+    "resolved_url": "https://drrn.ubc.ca/news/february-02-2025/new-publication-wildfire-and-flood-evacuations-british-columbia"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/february-02-2026/drrn-member-highlights-jocelyn-stacey",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:5f2be19b8789682853d6d7a8",
+    "resolved_url": "https://drrn.ubc.ca/news/february-02-2026/drrn-member-highlights-jocelyn-stacey"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/february-02-2026/drrn-member-highlights-theodore-lim",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:522de9fde1f73c54090f297a",
+    "resolved_url": "https://drrn.ubc.ca/news/february-02-2026/drrn-member-highlights-theodore-lim"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/february-02-2026/help-shape-emergency-preparedness-ubc",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:c22e337a7f3bb7f5969ccb1b",
+    "resolved_url": "https://drrn.ubc.ca/news/february-02-2026/help-shape-emergency-preparedness-ubc"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/january-01-2023/welcome-disaster-resilience-graduate-fellows",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ceb589596ee3b750d28799c3",
+    "resolved_url": "https://drrn.ubc.ca/news/january-01-2023/welcome-disaster-resilience-graduate-fellows"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/january-01-2025/drrn-member-highlights-kees-lokman",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:21c62b47651bdfe002685b68",
+    "resolved_url": "https://drrn.ubc.ca/news/january-01-2025/drrn-member-highlights-kees-lokman"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/january-01-2025/graduate-research-assistant-position-international-climate-disaster-law",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:c5e2c3d8a3e4ad9098c86627",
+    "resolved_url": "https://drrn.ubc.ca/news/january-01-2025/graduate-research-assistant-position-international-climate-disaster-law"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/january-01-2025/highlights-presenting-disaster-research-government-reports",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:dc93def48861c76a54c709f8",
+    "resolved_url": "https://drrn.ubc.ca/news/january-01-2025/highlights-presenting-disaster-research-government-reports"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/july-07-2025/ubc-courses-related-disasters-and-disaster-resilience-2025-26",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ea8e4c5c328e148a36015f1d",
+    "resolved_url": "https://drrn.ubc.ca/news/july-07-2025/ubc-courses-related-disasters-and-disaster-resilience-2025-26"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/june-06-2024/ubc-courses-related-disasters",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:772842814ee6874d65ce6c74",
+    "resolved_url": "https://drrn.ubc.ca/news/june-06-2024/ubc-courses-related-disasters"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/june-06-2025/drrn-spring-2025-workshop-highlights",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:cff22def1af94caa436c6b3c",
+    "resolved_url": "https://drrn.ubc.ca/news/june-06-2025/drrn-spring-2025-workshop-highlights"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/june-06-2026/drrn-activities-and-events-2025-2026",
+    "discovered_by": [
+      "https://drrn.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ddc921933ba73d38c6a9c6b4",
+    "resolved_url": "https://drrn.ubc.ca/news/june-06-2026/drrn-activities-and-events-2025-2026"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/march-03-2024/drrn-partnership-wins-campus-living-lab-grand-challenge",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ae6cadc3ebe92b1d80fd655f",
+    "resolved_url": "https://drrn.ubc.ca/news/march-03-2024/drrn-partnership-wins-campus-living-lab-grand-challenge"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/march-03-2025/drrn-member-highlights-babak-tosarkani",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:7d101f48124012635c928066",
+    "resolved_url": "https://drrn.ubc.ca/news/march-03-2025/drrn-member-highlights-babak-tosarkani"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/march-03-2025/drrn-member-highlights-sara-shneiderman",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:0e775e8675a5ed17985903f1",
+    "resolved_url": "https://drrn.ubc.ca/news/march-03-2025/drrn-member-highlights-sara-shneiderman"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/march-03-2026/climate-community-and-costs-reflections-bc-climate-resilience-summit-2026",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:4979ec32e269c6bae104b64c",
+    "resolved_url": "https://drrn.ubc.ca/news/march-03-2026/climate-community-and-costs-reflections-bc-climate-resilience-summit-2026"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/march-03-2026/drrn-collects-feedback-federal-support-emergency-management",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ab5f0c449c10053620a18fff",
+    "resolved_url": "https://drrn.ubc.ca/news/march-03-2026/drrn-collects-feedback-federal-support-emergency-management"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/march-03-2026/drrn-external-partner-highlights-maddy-laberge",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:9c8279eace79534ddd15fe2b",
+    "resolved_url": "https://drrn.ubc.ca/news/march-03-2026/drrn-external-partner-highlights-maddy-laberge"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/may-05-2023/new-publication-colonialism-law-and-indigenous-jurisdiction-disasters",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:bf572dda5be1743cad285230",
+    "resolved_url": "https://drrn.ubc.ca/news/may-05-2023/new-publication-colonialism-law-and-indigenous-jurisdiction-disasters"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/may-05-2023/new-publication-corruption-labour-agency-and-governance-post-earthquake-nepal",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:df7de68b7771ede2b2902e33",
+    "resolved_url": "https://drrn.ubc.ca/news/may-05-2023/new-publication-corruption-labour-agency-and-governance-post-earthquake-nepal"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/may-05-2023/recent-publications-assessing-and-reducing-seismic-risk",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:f606fb4ab820114c9246210b",
+    "resolved_url": "https://drrn.ubc.ca/news/may-05-2023/recent-publications-assessing-and-reducing-seismic-risk"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/may-05-2024/drrn-reflects-past-and-plans-future-spring-2024-workshop",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:05b1a78deb84ed2e021fe53c",
+    "resolved_url": "https://drrn.ubc.ca/news/may-05-2024/drrn-reflects-past-and-plans-future-spring-2024-workshop"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/november-11-2024/drrn-member-fuyubi-nakamura-explores-art-and-healing-after-disasters-her-new",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:b83bdd8fe352b78b5e08b42a",
+    "resolved_url": "https://drrn.ubc.ca/news/november-11-2024/drrn-member-fuyubi-nakamura-explores-art-and-healing-after-disasters-her-new"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/november-11-2025/drrn-member-highlights-bala-nikku",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:85e3985f2b68afaa5dbb4d4f",
+    "resolved_url": "https://drrn.ubc.ca/news/november-11-2025/drrn-member-highlights-bala-nikku"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/november-11-2025/drrn-member-highlights-michael-hooper",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:20b95d74cf097bc779b75177",
+    "resolved_url": "https://drrn.ubc.ca/news/november-11-2025/drrn-member-highlights-michael-hooper"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/november-11-2025/welcome-disaster-resilience-postdoctoral-fellow-ganesh-dhungana",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:1ee1a509adbc54bafc461930",
+    "resolved_url": "https://drrn.ubc.ca/news/november-11-2025/welcome-disaster-resilience-postdoctoral-fellow-ganesh-dhungana"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/november-11-2026/iclr-ubc-climate-week-2026",
+    "discovered_by": [
+      "https://drrn.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:a784370b42f054fec597040f",
+    "resolved_url": "https://drrn.ubc.ca/news/november-11-2026/iclr-ubc-climate-week-2026"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-10-2022/network-member-fuyubi-nakamura-awarded-michael-m-ames-prize-innovative-museum",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:9219d7db1f10168982f2bca5",
+    "resolved_url": "https://drrn.ubc.ca/news/october-10-2022/network-member-fuyubi-nakamura-awarded-michael-m-ames-prize-innovative-museum"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-10-2023/drrn-fall-workshop-held-partnership-bc-ministry-and-uw",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:9346706bd9b71a2ff966af87",
+    "resolved_url": "https://drrn.ubc.ca/news/october-10-2023/drrn-fall-workshop-held-partnership-bc-ministry-and-uw"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-10-2024/drrn-conducting-emergency-preparedness-survey-partnership-city-vancouver",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:60092ed54f37960f5d5370a1",
+    "resolved_url": "https://drrn.ubc.ca/news/october-10-2024/drrn-conducting-emergency-preparedness-survey-partnership-city-vancouver"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-10-2025/drrn-external-partner-highlights-deb-borsos",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:d2508951d41eb6c4fda9e190",
+    "resolved_url": "https://drrn.ubc.ca/news/october-10-2025/drrn-external-partner-highlights-deb-borsos"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-10-2025/drrn-graduate-student-members-win-presentation-awards-idrim-2025",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:df3418dc8e5b565629c839ff",
+    "resolved_url": "https://drrn.ubc.ca/news/october-10-2025/drrn-graduate-student-members-win-presentation-awards-idrim-2025"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-10-2025/drrn-member-highlights-kathryn-mcconnell",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:74053cc81a8e57f7c7764301",
+    "resolved_url": "https://drrn.ubc.ca/news/october-10-2025/drrn-member-highlights-kathryn-mcconnell"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-10-2025/drrn-releases-report-understanding-disaster-preparedness-vancouver",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:8d20c5af5302686a5a913b8b",
+    "resolved_url": "https://drrn.ubc.ca/news/october-10-2025/drrn-releases-report-understanding-disaster-preparedness-vancouver"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-16-2024/drrn-disaster-literature-review-highlights-strengths-and-gaps-bc-disaster",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:7bdd81cc7cef2c780957674b",
+    "resolved_url": "https://drrn.ubc.ca/news/october-16-2024/drrn-disaster-literature-review-highlights-strengths-and-gaps-bc-disaster"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-16-2024/drrn-news-sara-shneiderman-addresses-earthquake-preparedness-ctv",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ff8b6d606629bc22803be3cf",
+    "resolved_url": "https://drrn.ubc.ca/news/october-16-2024/drrn-news-sara-shneiderman-addresses-earthquake-preparedness-ctv"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/october-19-2023/drrn-receives-funding-bc-ministry-advance-research-and-policy-disaster",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:35d1a39836c89a8127116f07",
+    "resolved_url": "https://drrn.ubc.ca/news/october-19-2023/drrn-receives-funding-bc-ministry-advance-research-and-policy-disaster"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/september-09-2023/drrn-news",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:ae75df5ae4562d4452f69d23",
+    "resolved_url": "https://drrn.ubc.ca/news/september-09-2023/drrn-news"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/september-09-2023/external-news-jibc-seeking-instructors",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:c1603e7c71216c7f2c63cfe9",
+    "resolved_url": "https://drrn.ubc.ca/news/september-09-2023/external-news-jibc-seeking-instructors"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/september-09-2024/drrn-welcomes-program-assistant-mahtab-mia-ebadati",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:4b27a603814460e029758969",
+    "resolved_url": "https://drrn.ubc.ca/news/september-09-2024/drrn-welcomes-program-assistant-mahtab-mia-ebadati"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/september-09-2024/new-publication-2023-bc-wildfires",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:aa7903cf3ff7e123905f836e",
+    "resolved_url": "https://drrn.ubc.ca/news/september-09-2024/new-publication-2023-bc-wildfires"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/september-09-2024/social-science-disasters-dr-roberto-barrios-discusses-migration-solidarity",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:81c3ddb3b730611b68152332",
+    "resolved_url": "https://drrn.ubc.ca/news/september-09-2024/social-science-disasters-dr-roberto-barrios-discusses-migration-solidarity"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/september-09-2025/drrn-member-highlights-fuyubi-nakamura",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:432c680ff767193dc23a06fa",
+    "resolved_url": "https://drrn.ubc.ca/news/september-09-2025/drrn-member-highlights-fuyubi-nakamura"
+  },
+  {
+    "url": "https://drrn.ubc.ca/news/september-09-2025/research-coordinator-position-resilience-hubs-project",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:77fe5c95cf2a3e9030a1ea1a",
+    "resolved_url": "https://drrn.ubc.ca/news/september-09-2025/research-coordinator-position-resilience-hubs-project"
+  },
+  {
+    "url": "https://drrn.ubc.ca/node/235",
+    "discovered_by": [
+      "https://drrn.ubc.ca/learning-disasters-scholarship-practice"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:d9aa9e87-e5e5-4451-a43f-62650e7d90ff",
+    "resolved_url": "https://drrn.ubc.ca/research/research-activities/understanding-disaster-preparedness-vancouver"
+  },
+  {
     "url": "https://drrn.ubc.ca/people/external-partners",
     "discovered_by": [
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
@@ -151,6 +1062,17 @@
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
+  },
+  {
+    "url": "https://drrn.ubc.ca/postdoctoral-research-fellowship-application",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-call-applications-drrn-postdoctoral-research-fellow"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:58fb5d3e350b9d495666c6a1",
+    "resolved_url": "https://drrn.ubc.ca/postdoctoral-research-fellowship-application"
   },
   {
     "url": "https://drrn.ubc.ca/publications/abiotic-disturbances-fire-and-climate",
@@ -815,6 +1737,7 @@
   {
     "url": "https://drrn.ubc.ca/research-activities",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-12-03T20:52:16+00:00",
@@ -824,8 +1747,20 @@
     "resolved_url": "https://drrn.ubc.ca/research-activities"
   },
   {
+    "url": "https://drrn.ubc.ca/research-activities-old",
+    "discovered_by": [
+      "https://drrn.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://drrn.ubc.ca/research-activities-old; browser escalation failed with Rendered HTTP 403: https://drrn.ubc.ca/research-activities-old",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://drrn.ubc.ca/research-activities/research",
     "discovered_by": [
+      "https://drrn.ubc.ca/",
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-09T05:39:06+00:00",
@@ -868,6 +1803,28 @@
     "resolved_url": "https://drrn.ubc.ca/research-activities/research-activities/quantifying-natural-hazard-mitigation-investment"
   },
   {
+    "url": "https://drrn.ubc.ca/research-activities/research-activities/resilience-hubs-ubc-campus-communities-2024-2026",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/june-06-2026/drrn-activities-and-events-2025-2026"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:dcad8f70-65d5-44b5-8da1-e7590e6a155d",
+    "resolved_url": "https://drrn.ubc.ca/resilience-hubs-ubc-campus-communities"
+  },
+  {
+    "url": "https://drrn.ubc.ca/research-activities/ubc-courses-related-disasters-and-disaster-resilience-2025-26",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/june-06-2026/drrn-activities-and-events-2025-2026"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:08937998-9097-401a-b0b8-68c00e5712dd",
+    "resolved_url": "https://drrn.ubc.ca/ubc-disasters-course-list"
+  },
+  {
     "url": "https://drrn.ubc.ca/research-themes",
     "discovered_by": [
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
@@ -877,6 +1834,39 @@
     "reason": null,
     "article_id": "prose:drrn.ubc.ca:a150ca79-ff99-4668-a08a-971bf03d5552",
     "resolved_url": "https://drrn.ubc.ca/research-themes"
+  },
+  {
+    "url": "https://drrn.ubc.ca/research/research",
+    "discovered_by": [
+      "https://drrn.ubc.ca/research-activities"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:77b9d726-b640-42ad-9c57-ec22f782200d",
+    "resolved_url": "https://drrn.ubc.ca/research-activities/research"
+  },
+  {
+    "url": "https://drrn.ubc.ca/research/research-activities/emcr-collaboration-2023-2025",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/june-06-2025/drrn-spring-2025-workshop-highlights"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:5f238233-78bc-440a-9066-ee989f0eff7f",
+    "resolved_url": "https://drrn.ubc.ca/research-activities/research-activities/emcr-collaboration-2023-2025"
+  },
+  {
+    "url": "https://drrn.ubc.ca/research/research-activities/resilience-hubs-ubc-campus-communities",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/september-09-2025/research-coordinator-position-resilience-hubs-project"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://drrn.ubc.ca/research/research-activities/resilience-hubs-ubc-campus-communities; browser escalation failed with Rendered HTTP 403: https://drrn.ubc.ca/research/research-activities/resilience-hubs-ubc-campus-communities",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://drrn.ubc.ca/research/research-activities/understanding-disaster-preparedness-vancouver",
@@ -899,6 +1889,28 @@
     "reason": null,
     "article_id": "prose:drrn.ubc.ca:dcad8f70-65d5-44b5-8da1-e7590e6a155d",
     "resolved_url": "https://drrn.ubc.ca/resilience-hubs-ubc-campus-communities"
+  },
+  {
+    "url": "https://drrn.ubc.ca/student-engagement",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news-events"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:bb454575a06cde3f71e73832",
+    "resolved_url": "https://drrn.ubc.ca/student-engagement"
+  },
+  {
+    "url": "https://drrn.ubc.ca/student-engagement-coordinator-application",
+    "discovered_by": [
+      "https://drrn.ubc.ca/student-engagement"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:drrn.ubc.ca:adaf54d99c3496610a85110a",
+    "resolved_url": "https://drrn.ubc.ca/student-engagement-coordinator-application"
   },
   {
     "url": "https://drrn.ubc.ca/test",
@@ -934,6 +1946,380 @@
     "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
   },
   {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=0",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=1",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=10",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=11",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=12",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=13",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=14",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=15",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=16",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=17",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=18",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=19",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=2",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=20",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=21",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=22",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=23",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=24",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=25",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=26",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=27",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=28",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=29",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=3",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=30",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=31",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=32",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=33",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=4",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=5",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=6",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=7",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=8",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
+    "url": "https://drrn.ubc.ca/test-landing-page-carousel?page=9",
+    "discovered_by": [
+      "https://drrn.ubc.ca/test-landing-page-carousel"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:af471838-5826-4b3e-bbe4-b003196f7a41",
+    "resolved_url": "https://drrn.ubc.ca/test-landing-page-carousel"
+  },
+  {
     "url": "https://drrn.ubc.ca/testing-cards",
     "discovered_by": [
       "https://drrn.ubc.ca/jsonapi/node/ubc_landing_page"
@@ -954,5 +2340,16 @@
     "reason": null,
     "article_id": "prose:drrn.ubc.ca:08937998-9097-401a-b0b8-68c00e5712dd",
     "resolved_url": "https://drrn.ubc.ca/ubc-disasters-course-list"
+  },
+  {
+    "url": "https://drrn.ubc.ca/understanding-disaster-preparedness-vancouver",
+    "discovered_by": [
+      "https://drrn.ubc.ca/news/october-10-2025/drrn-releases-report-understanding-disaster-preparedness-vancouver"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:drrn.ubc.ca:d9aa9e87-e5e5-4451-a43f-62650e7d90ff",
+    "resolved_url": "https://drrn.ubc.ca/research/research-activities/understanding-disaster-preparedness-vancouver"
   }
 ]

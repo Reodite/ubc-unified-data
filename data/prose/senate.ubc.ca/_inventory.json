@@ -23,6 +23,7 @@
     "url": "https://senate.ubc.ca/",
     "discovered_by": [
       "https://senate.ubc.ca/page-sitemap.xml",
+      "https://senate.ubc.ca/",
       "https://senate.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -102,9 +103,21 @@
     "resolved_url": "https://senate.ubc.ca/administrative-procedures-for-faculty-membership-in-the-faculty-of-graduate-studies/"
   },
   {
+    "url": "https://senate.ubc.ca/co_policies_affiliations_other_institutions/",
+    "discovered_by": [
+      "https://senate.ubc.ca/senate-staff/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://senate.ubc.ca/files/2021/08/co_policies_affiliations_other_institutions.pdf",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://senate.ubc.ca/council/",
     "discovered_by": [
       "https://senate.ubc.ca/page-sitemap.xml",
+      "https://senate.ubc.ca/",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-27T16:24:13Z",
@@ -131,7 +144,7 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-18T18:16:56Z",
+    "source_modified_at": "2026-12-10T16:55:13Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:senate.ubc.ca:11064",
@@ -363,7 +376,7 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-10-22T23:44:11Z",
+    "source_modified_at": "2026-12-07T21:02:18Z",
     "status": "excluded",
     "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
@@ -374,7 +387,7 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-30T23:39:28Z",
+    "source_modified_at": "2026-12-07T19:41:40Z",
     "status": "excluded",
     "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
@@ -396,7 +409,7 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-17T19:49:09Z",
+    "source_modified_at": "2026-12-10T16:54:53Z",
     "status": "excluded",
     "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
@@ -572,7 +585,7 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-05T19:17:30Z",
+    "source_modified_at": "2026-12-10T15:10:28Z",
     "status": "excluded",
     "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
@@ -710,6 +723,17 @@
     "article_id": null
   },
   {
+    "url": "https://senate.ubc.ca/reports-appeals-academic-standing",
+    "discovered_by": [
+      "https://senate.ubc.ca/vancouver/rules/academic/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://senate.ubc.ca/reports-appeals-academic-standing",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://senate.ubc.ca/search/",
     "discovered_by": [
       "https://senate.ubc.ca/page-sitemap.xml",
@@ -748,6 +772,7 @@
     "url": "https://senate.ubc.ca/senate-staff/",
     "discovered_by": [
       "https://senate.ubc.ca/page-sitemap.xml",
+      "https://senate.ubc.ca/",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-04T18:02:17Z",
@@ -757,9 +782,21 @@
     "resolved_url": "https://senate.ubc.ca/senate-staff/"
   },
   {
+    "url": "https://senate.ubc.ca/sub-committee-consideration-of-the-honorary-degree-granted-to-john-fergus-ogrady/",
+    "discovered_by": [
+      "https://senate.ubc.ca/vancouver/honorary-degree/rescinded/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:senate.ubc.ca:7623",
+    "resolved_url": "https://scs-senate-2021.sites.olt.ubc.ca/vancouver/honorary-degree/sub-committee-consideration-of-the-honorary-degree-granted-to-john-fergus-ogrady/"
+  },
+  {
     "url": "https://senate.ubc.ca/vancouver/",
     "discovered_by": [
       "https://senate.ubc.ca/page-sitemap.xml",
+      "https://senate.ubc.ca/",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-27T16:23:29Z",
@@ -846,7 +883,7 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-19T16:09:18Z",
+    "source_modified_at": "2026-12-10T16:54:35Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:senate.ubc.ca:11537",
@@ -918,7 +955,7 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-12-04T15:16:36Z",
+    "source_modified_at": "2026-12-10T16:52:44Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:senate.ubc.ca:4754",
@@ -942,11 +979,22 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-12-04T15:13:43Z",
+    "source_modified_at": "2026-12-08T17:18:12Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:senate.ubc.ca:4915",
     "resolved_url": "https://senate.ubc.ca/vancouver/committees/teaching-and-learning/"
+  },
+  {
+    "url": "https://senate.ubc.ca/vancouver/committees/teaching-learning-and-library-committee/",
+    "discovered_by": [
+      "https://senate.ubc.ca/vancouver/committees/library/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://senate.ubc.ca/vancouver/committees/teaching-learning-and-library-committee/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://senate.ubc.ca/vancouver/committees/teaching-learning-and-library/",
@@ -1110,7 +1158,7 @@
       "https://senate.ubc.ca/page-sitemap.xml",
       "https://senate.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-12T21:13:25Z",
+    "source_modified_at": "2026-12-08T20:23:03Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:senate.ubc.ca:4802",
@@ -1523,6 +1571,17 @@
     "reason": null,
     "article_id": "prose:senate.ubc.ca:4760",
     "resolved_url": "https://senate.ubc.ca/vancouver/schedule/archive/"
+  },
+  {
+    "url": "https://senate.ubc.ca/vancouver/senate-membership-2023-2026/",
+    "discovered_by": [
+      "https://senate.ubc.ca/2023-2026-vancouver-senate-triennial-review/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://senate.ubc.ca/vancouver/senate-membership-2023-2026/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://senate.ubc.ca/vancouver/senate-membership-2026-2029/",

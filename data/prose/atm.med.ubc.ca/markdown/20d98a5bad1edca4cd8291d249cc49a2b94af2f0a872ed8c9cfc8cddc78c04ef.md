@@ -1,0 +1,1 @@
+[Image](https://atm.med.ubc.ca/files/2023/10/AI-in-Medicine-2.png)

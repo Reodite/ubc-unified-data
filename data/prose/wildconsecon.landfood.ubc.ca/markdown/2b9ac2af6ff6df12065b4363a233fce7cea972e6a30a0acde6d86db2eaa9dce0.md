@@ -1,0 +1,3 @@
+The Wildlife Conservation and Economics Lab is pleased to announce that our very own Raahil Madhok is the current recipient of the Nehru Humanitarian Graduate Scholarship in Indian Studies, generously made available by the Goel Family\. His work, which was recently highlighted in our Getting to Know the Lab blog series focuses on the relationship between human activity and the environment, specifically focusing on India\. The annual scholarship is awarded to a graduate student focusing on the “political, historical, economic, religious, social, or cultural study of India\.”
+
+Congratulations to the soon\-to\-be Dr\. Madhok on this impressive accomplishment\.

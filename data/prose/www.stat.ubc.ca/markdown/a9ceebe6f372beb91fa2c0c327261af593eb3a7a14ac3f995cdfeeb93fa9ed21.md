@@ -1,0 +1,1 @@
+James V\. Zidek, Jean Meloche, Gavin Shaddick, Chris Chatfield and Rick White: "A Computational Model for Estimating Personal Exposure to Air Pollutants with Application to London's PM 10 in 1997", March 13, 2003\.

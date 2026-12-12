@@ -1,0 +1,1 @@
+Luke is giving a virtual talk this week to the Psychology department at the University of Hamburg, on ‘Interacting effects of personal vulnerabilities and product features in gambling addiction’, invited by Timur Sevincer and Gabriele Oettingen\.

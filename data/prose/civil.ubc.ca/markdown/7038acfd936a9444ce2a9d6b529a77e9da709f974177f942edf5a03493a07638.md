@@ -1,0 +1,3 @@
+**Monday, April 11, 2016 \| By Lindsay Cashin**
+
+The graduate students of the Geotechnical Research Group are hosting the next Northwest Graduate Student Symposium in Geotechnical Engineering \(NGSSGE\) from May 5th to 7th, 2016 in Vancouver, B\.C\. This two\-day symposium will discuss current research activities, common regional research interests, similarities and differences of geotechnical graduate programs and cooperation possibilities for universities in the Pacific Northwest\. It is an opportunity for future geo\-professionals to share knowledge, explore opportunities for collaboration and make connections\. More info coming soon\!

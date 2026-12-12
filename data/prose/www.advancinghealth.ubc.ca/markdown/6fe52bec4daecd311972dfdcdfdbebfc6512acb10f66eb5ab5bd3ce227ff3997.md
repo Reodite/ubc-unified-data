@@ -1,0 +1,1 @@
+Sharif B, Kopec JA, Wong H, Anis AH\. **Distribution and drivers of average direct cost of osteoarthritis in Canada from 2003–2010\.** *Arthritis Care Res \(Hoboken\)\.* Epub ahead of print\. 2016 May 9\. doi: 10\.1002/acr\.22933\. PMID: 27159532\.

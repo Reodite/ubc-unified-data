@@ -1,0 +1,1 @@
+Belton J, Hoens A, Scott A, Ardern CL\. [Patients as partners in research: it’s the right thing to do](https://www.jospt.org/doi/full/10.2519/jospt.2019.0106)\. journal of orthopaedic &amp; sports physical therapy\. 2019 Sep;49\(9\):623\-626\.

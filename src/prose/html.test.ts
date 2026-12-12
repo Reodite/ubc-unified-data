@@ -30,6 +30,37 @@ describe("whole article extraction", () => {
     expect(article.content_markdown).not.toMatch(/Global chrome|Site menu|Global legal footer/);
   });
 
+  it("keeps prose from a table-layout page that has no content container", () => {
+    const body = "The institute studies the structure of the continental crust. ".repeat(10);
+    const input = extractArticle(
+      response(
+        `<html><head><title>Lithoprobe</title></head><body><table><tr><td class=header>Menu</td></tr><tr><td><h1>Lithoprobe</h1><p>${body}</p></td></tr><tr><td class=footer>Copyright</td></tr></table></body></html>`,
+      ),
+      source,
+    );
+    const article = makeArticle(source, input)!;
+    expect(article.content_markdown).toContain("continental crust");
+    expect(article.content_markdown).not.toContain("Copyright");
+    expect(article.warnings.join(" ")).toContain("no semantic content container");
+  });
+
+  it("extracts a Weebly site body from its own content container", () => {
+    const input = extractArticle(
+      {
+        ...response(
+          `<html><head><title>Altshuler Lab - Home</title></head><body><div id="wsite-nav">Menu</div><div id="wsite-content"><h1>Altshuler Lab</h1><p>Research on avian flight.</p></div></body></html>`,
+        ),
+        url: "https://altshuler.zoology.ubc.ca/",
+        requested_url: "https://altshuler.zoology.ubc.ca/",
+      },
+      { ...source, selectors: undefined },
+    );
+    const article = makeArticle({ ...source, key: "altshuler" }, input)!;
+    expect(article.title).toBe("Altshuler Lab");
+    expect(article.content_markdown).toContain("Research on avian flight");
+    expect(article.content_markdown).not.toContain("Menu");
+  });
+
   it("uses the article heading rather than a hidden search heading ahead of it", () => {
     const input = extractArticle(
       response(

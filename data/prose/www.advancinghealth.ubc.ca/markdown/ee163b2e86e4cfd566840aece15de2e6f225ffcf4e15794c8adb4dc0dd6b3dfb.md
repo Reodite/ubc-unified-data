@@ -1,0 +1,1 @@
+Teschke K, Harris MA, Reynolds CC, Winters M, Babul S, Chipman M, Cusimano MD, Brubacher JR, Hunte G, Friedman SM, Monro M, Shen H, Vernich L,Cripton PA\. **Route infrastructure and the risk of injuries to bicyclists: a case\-crossover study\.** *Am J Public Health\.* 2012 Dec;102\(12\):2336\-43\. doi: 10\.2105/AJPH\.2012\.300762\. Epub 2012 Oct 18\. PMID: 23078480

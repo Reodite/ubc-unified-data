@@ -3,6 +3,7 @@
     "url": "https://prisms.ubc.ca/",
     "discovered_by": [
       "https://prisms.ubc.ca/sitemap.xml",
+      "https://prisms.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-11-19T16:51:54-07:00",
@@ -12,15 +13,27 @@
     "resolved_url": "https://prisms.ubc.ca/node/1"
   },
   {
+    "url": "https://prisms.ubc.ca/about",
+    "discovered_by": [
+      "https://prisms.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:prisms.ubc.ca:e5420f3df718d37424a35602",
+    "resolved_url": "https://prisms.ubc.ca/about-us"
+  },
+  {
     "url": "https://prisms.ubc.ca/about-us",
     "discovered_by": [
       "https://prisms.ubc.ca/sitemap.xml",
+      "https://prisms.ubc.ca/",
       "https://prisms.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-31T17:53:20+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:prisms.ubc.ca:7c8d5ca6-c226-4c6d-a61a-3dbbcccfeb78",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:e5420f3df718d37424a35602",
     "resolved_url": "https://prisms.ubc.ca/about-us"
   },
   {
@@ -30,6 +43,16 @@
       "https://prisms.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-13T18:34:25+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://prisms.ubc.ca/events/behind-blue-look-ocean-wise-conservation-association",
+    "discovered_by": [
+      "https://prisms.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-08T12:07:38-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -168,6 +191,7 @@
     "url": "https://prisms.ubc.ca/news",
     "discovered_by": [
       "https://prisms.ubc.ca/sitemap.xml",
+      "https://prisms.ubc.ca/",
       "https://prisms.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-11-07T23:39:10+00:00",
@@ -267,7 +291,8 @@
   {
     "url": "https://prisms.ubc.ca/news/july-07-2026/ubc-hosts-nrc-ocre-delegation-advance-collaboration-arctic-marine-and-coastal",
     "discovered_by": [
-      "https://prisms.ubc.ca/sitemap.xml"
+      "https://prisms.ubc.ca/sitemap.xml",
+      "https://prisms.ubc.ca/"
     ],
     "source_modified_at": "2026-07-08T08:42:41-07:00",
     "status": "collected",
@@ -356,6 +381,7 @@
     "url": "https://prisms.ubc.ca/news/newsletters",
     "discovered_by": [
       "https://prisms.ubc.ca/sitemap.xml",
+      "https://prisms.ubc.ca/",
       "https://prisms.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-04-10T16:54:01+00:00",
@@ -444,7 +470,8 @@
   {
     "url": "https://prisms.ubc.ca/news/october-10-2026/oceansubc-symposium-connecting-ubcs-ocean-research-community",
     "discovered_by": [
-      "https://prisms.ubc.ca/sitemap.xml"
+      "https://prisms.ubc.ca/sitemap.xml",
+      "https://prisms.ubc.ca/"
     ],
     "source_modified_at": "2026-10-31T08:47:52-07:00",
     "status": "collected",
@@ -475,6 +502,38 @@
     "resolved_url": "https://prisms.ubc.ca/news/september-09-2026/september-2026"
   },
   {
+    "url": "https://prisms.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://prisms.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:f3e4abbf-da26-4749-b1f3-8d1760104a25",
+    "resolved_url": "https://prisms.ubc.ca/news"
+  },
+  {
+    "url": "https://prisms.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://prisms.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:f3e4abbf-da26-4749-b1f3-8d1760104a25",
+    "resolved_url": "https://prisms.ubc.ca/news"
+  },
+  {
+    "url": "https://prisms.ubc.ca/node",
+    "discovered_by": [
+      "https://prisms.ubc.ca/node/5"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://prisms.ubc.ca/node",
+    "article_id": null
+  },
+  {
     "url": "https://prisms.ubc.ca/node/1",
     "discovered_by": [
       "https://prisms.ubc.ca/sitemap.xml"
@@ -484,6 +543,91 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:prisms.ubc.ca:6793772738eeba4d3c0a8d45",
     "resolved_url": "https://prisms.ubc.ca/node/1"
+  },
+  {
+    "url": "https://prisms.ubc.ca/node/5",
+    "discovered_by": [
+      "https://prisms.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:prisms.ubc.ca:2d527468b842209af54d0cda",
+    "resolved_url": "https://prisms.ubc.ca/node/5"
+  },
+  {
+    "url": "https://prisms.ubc.ca/node?page=0",
+    "discovered_by": [
+      "https://prisms.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://prisms.ubc.ca/node?page=0",
+    "article_id": null
+  },
+  {
+    "url": "https://prisms.ubc.ca/node?page=1",
+    "discovered_by": [
+      "https://prisms.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:prisms.ubc.ca:6792659fe80c22c641b05c4c",
+    "resolved_url": "https://prisms.ubc.ca/node"
+  },
+  {
+    "url": "https://prisms.ubc.ca/node?page=2",
+    "discovered_by": [
+      "https://prisms.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:6792659fe80c22c641b05c4c",
+    "resolved_url": "https://prisms.ubc.ca/node"
+  },
+  {
+    "url": "https://prisms.ubc.ca/node?page=3",
+    "discovered_by": [
+      "https://prisms.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:6792659fe80c22c641b05c4c",
+    "resolved_url": "https://prisms.ubc.ca/node"
+  },
+  {
+    "url": "https://prisms.ubc.ca/node?page=4",
+    "discovered_by": [
+      "https://prisms.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://prisms.ubc.ca/node?page=4",
+    "article_id": null
+  },
+  {
+    "url": "https://prisms.ubc.ca/node?page=5",
+    "discovered_by": [
+      "https://prisms.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://prisms.ubc.ca/node?page=5",
+    "article_id": null
+  },
+  {
+    "url": "https://prisms.ubc.ca/node?page=6",
+    "discovered_by": [
+      "https://prisms.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:6792659fe80c22c641b05c4c",
+    "resolved_url": "https://prisms.ubc.ca/node"
   },
   {
     "url": "https://prisms.ubc.ca/people",
@@ -1036,6 +1180,7 @@
     "url": "https://prisms.ubc.ca/research-themes",
     "discovered_by": [
       "https://prisms.ubc.ca/sitemap.xml",
+      "https://prisms.ubc.ca/",
       "https://prisms.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-10-29T18:56:42+00:00",
@@ -1067,6 +1212,39 @@
     "resolved_url": "https://prisms.ubc.ca/research/ocean-environment-and-ecology"
   },
   {
+    "url": "https://prisms.ubc.ca/research/ocean-environment-and-ecology?page=0",
+    "discovered_by": [
+      "https://prisms.ubc.ca/research/ocean-environment-and-ecology"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:6345f9e3300890351ae2373f",
+    "resolved_url": "https://prisms.ubc.ca/research/ocean-environment-and-ecology"
+  },
+  {
+    "url": "https://prisms.ubc.ca/research/ocean-environment-and-ecology?page=1",
+    "discovered_by": [
+      "https://prisms.ubc.ca/research/ocean-environment-and-ecology"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:6345f9e3300890351ae2373f",
+    "resolved_url": "https://prisms.ubc.ca/research/ocean-environment-and-ecology"
+  },
+  {
+    "url": "https://prisms.ubc.ca/research/ocean-governance-and-economies",
+    "discovered_by": [
+      "https://prisms.ubc.ca/about-us"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:d5e35c9aef0c0fbfa4165869",
+    "resolved_url": "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies"
+  },
+  {
     "url": "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies",
     "discovered_by": [
       "https://prisms.ubc.ca/sitemap.xml"
@@ -1074,6 +1252,28 @@
     "source_modified_at": "2026-02-25T12:05:52-08:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:prisms.ubc.ca:d5e35c9aef0c0fbfa4165869",
+    "resolved_url": "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies"
+  },
+  {
+    "url": "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies?page=0",
+    "discovered_by": [
+      "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:prisms.ubc.ca:d5e35c9aef0c0fbfa4165869",
+    "resolved_url": "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies"
+  },
+  {
+    "url": "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies?page=1",
+    "discovered_by": [
+      "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:prisms.ubc.ca:d5e35c9aef0c0fbfa4165869",
     "resolved_url": "https://prisms.ubc.ca/research/oceans-governance-and-sustainable-economies"
   },

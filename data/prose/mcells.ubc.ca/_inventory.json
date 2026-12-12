@@ -3,6 +3,7 @@
     "url": "https://mcells.ubc.ca/",
     "discovered_by": [
       "https://mcells.ubc.ca/sitemap.xml",
+      "https://mcells.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2025-06-27T13:52:23-07:00",
@@ -15,6 +16,7 @@
     "url": "https://mcells.ubc.ca/about-us",
     "discovered_by": [
       "https://mcells.ubc.ca/sitemap.xml",
+      "https://mcells.ubc.ca/",
       "https://mcells.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-25T04:27:31+00:00",
@@ -24,9 +26,21 @@
     "resolved_url": "https://mcells.ubc.ca/about-us"
   },
   {
+    "url": "https://mcells.ubc.ca/announcements",
+    "discovered_by": [
+      "https://mcells.ubc.ca/cluster-events"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://mcells.ubc.ca/announcements",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://mcells.ubc.ca/cluster-events",
     "discovered_by": [
       "https://mcells.ubc.ca/sitemap.xml",
+      "https://mcells.ubc.ca/",
       "https://mcells.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-06-23T23:29:57+00:00",
@@ -39,6 +53,7 @@
     "url": "https://mcells.ubc.ca/contact-us",
     "discovered_by": [
       "https://mcells.ubc.ca/sitemap.xml",
+      "https://mcells.ubc.ca/",
       "https://mcells.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-06-23T23:28:53+00:00",
@@ -181,6 +196,7 @@
     "url": "https://mcells.ubc.ca/insights-mcells",
     "discovered_by": [
       "https://mcells.ubc.ca/sitemap.xml",
+      "https://mcells.ubc.ca/",
       "https://mcells.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-05-21T20:49:22+00:00",
@@ -291,6 +307,248 @@
     "resolved_url": "https://mcells.ubc.ca/node/1"
   },
   {
+    "url": "https://mcells.ubc.ca/node/11",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/susan-baldwin"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/14",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/barbara-conway"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/16",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/joseph-dahmen"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/17",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/e-johan-foster"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/18",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/leonard-foster"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/19",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/andrea-frommel"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/20",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/steven-hallam"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/21",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/tao-huan"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/22",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/jaya-joshi"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/23",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/maite-maldonado"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/24",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/orlando-rojas"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/25",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/sean-smukler"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/26",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/qingshi-tu"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/27",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/chris-wood"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/28",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/bernadette-mah"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/29",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/tom-pfeifer"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/32",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/angelica-aguirre"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/33",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/nicholas-lin"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/34",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/john-steen"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/40",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/nadine-borduas-dedekind"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/41",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/chunping-dai"
+  },
+  {
+    "url": "https://mcells.ubc.ca/node/42",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people-0"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://mcells.ubc.ca/profiles/yanpu-he"
+  },
+  {
     "url": "https://mcells.ubc.ca/our-people",
     "discovered_by": [
       "https://mcells.ubc.ca/sitemap.xml",
@@ -306,6 +564,7 @@
     "url": "https://mcells.ubc.ca/our-people-0",
     "discovered_by": [
       "https://mcells.ubc.ca/sitemap.xml",
+      "https://mcells.ubc.ca/",
       "https://mcells.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-25T04:28:04+00:00",
@@ -313,6 +572,61 @@
     "reason": null,
     "article_id": "prose:mcells.ubc.ca:6e86fcba-cf0d-46da-849b-c7cdaaf0f8e5",
     "resolved_url": "https://mcells.ubc.ca/our-people-0"
+  },
+  {
+    "url": "https://mcells.ubc.ca/our-people?page=0",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:mcells.ubc.ca:4327fadc-a2a4-480a-b8a8-eb5f2d9b15ab",
+    "resolved_url": "https://mcells.ubc.ca/our-people"
+  },
+  {
+    "url": "https://mcells.ubc.ca/our-people?page=1",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:mcells.ubc.ca:4327fadc-a2a4-480a-b8a8-eb5f2d9b15ab",
+    "resolved_url": "https://mcells.ubc.ca/our-people"
+  },
+  {
+    "url": "https://mcells.ubc.ca/our-people?page=2",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:mcells.ubc.ca:4327fadc-a2a4-480a-b8a8-eb5f2d9b15ab",
+    "resolved_url": "https://mcells.ubc.ca/our-people"
+  },
+  {
+    "url": "https://mcells.ubc.ca/our-people?page=3",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:mcells.ubc.ca:4327fadc-a2a4-480a-b8a8-eb5f2d9b15ab",
+    "resolved_url": "https://mcells.ubc.ca/our-people"
+  },
+  {
+    "url": "https://mcells.ubc.ca/our-people?page=4",
+    "discovered_by": [
+      "https://mcells.ubc.ca/our-people"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:mcells.ubc.ca:4327fadc-a2a4-480a-b8a8-eb5f2d9b15ab",
+    "resolved_url": "https://mcells.ubc.ca/our-people"
   },
   {
     "url": "https://mcells.ubc.ca/profiles/andrea-frommel",
@@ -548,6 +862,7 @@
     "url": "https://mcells.ubc.ca/research",
     "discovered_by": [
       "https://mcells.ubc.ca/sitemap.xml",
+      "https://mcells.ubc.ca/",
       "https://mcells.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-06-24T18:27:18+00:00",

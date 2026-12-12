@@ -3,7 +3,6 @@ import path from "node:path";
 import { parseArgs } from "node:util";
 import { readChunkedArray } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
-import { stringifyCsv } from "../core/serialization.ts";
 import { proseSummary } from "../core/summary.ts";
 import { object, string, type Row } from "../documents/source.ts";
 import { ProseFetchError, publicUbcUrl } from "../prose/client.ts";
@@ -41,7 +40,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
     check(/^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/.test(key) && !key.includes(".."), `Invalid subcategory: ${key}`);
     const summary = object(subcategories[key]);
     check(
-      ["complete", "complete_with_unavailable"].includes(String(summary.status)),
+      ["complete", "complete_with_unavailable", "complete_with_failures", "bounded"].includes(String(summary.status)),
       `Prose subcategory ${key} is ${summary.status ?? "missing"}`,
     );
     const prefix = `prose/${key}`;
@@ -69,11 +68,6 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       table?.records === articles.length && table.json === `${prefix}/articles.json` && table.status === summary.status,
       `Prose catalog mismatch: ${key}`,
     );
-    if (articles.length)
-      check(
-        (await readFile(path.join(root, prefix, "articles.csv"), "utf8")) === stringifyCsv(articles as Row[]),
-        `Prose JSON/CSV mismatch: ${key}`,
-      );
     const ids = new Set<string>();
     const urls = new Set<string>();
     for (const raw of articles) {
@@ -87,9 +81,21 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
         `Article category mismatch: ${id}`,
       );
       const title = string(article.title);
-      const markdown = string(article.content_markdown);
-      check(title && markdown.trim(), `Empty article title or Markdown: ${id}`);
-      check(!("content_html" in article) && !("content_text" in article), `Raw/parallel prose field found: ${id}`);
+      check(title, `Empty article title: ${id}`);
+      check(
+        !("content_html" in article) && !("content_text" in article) && !("content_markdown" in article),
+        `Raw/parallel prose field found: ${id}`,
+      );
+      const markdownId = string(article.markdown_id);
+      const markdownPath = localPath(root, `${prefix}/markdown/${markdownId}`, `${prefix}/markdown`);
+      check(markdownId.endsWith(".md") && path.basename(markdownId) === markdownId, `Unsafe prose path: ${markdownId}`);
+      let markdown: string;
+      try {
+        markdown = await readFile(markdownPath, "utf8");
+      } catch {
+        throw new Error(`Missing standalone Markdown: ${id}`);
+      }
+      check(markdown.trim(), `Empty article Markdown: ${id}`);
       const url = publicUbcUrl(string(article.source_url));
       check(!urls.has(url), `Duplicate canonical article URL: ${url}`);
       urls.add(url);
@@ -107,11 +113,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       const links = markdownLinks(markdown);
       check(JSON.stringify(article.links) === JSON.stringify(links), `Prose link metadata mismatch: ${id}`);
       check(article.content_sha256 === contentHash(title, markdown), `Prose content hash mismatch: ${id}`);
-      const markdownPath = localPath(root, string(article.markdown_path), `${prefix}/markdown`);
-      check(
-        markdownPath.endsWith(".md") && (await readFile(markdownPath, "utf8")) === markdown,
-        `Standalone Markdown mismatch: ${id}`,
-      );
+
       check(
         Array.isArray(article.links) && Array.isArray(article.warnings) && Array.isArray(article.source_records),
         `Missing article provenance arrays: ${id}`,
@@ -142,6 +144,7 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       failed: 0,
       duplicate: 0,
       no_prose: 0,
+      deferred: 0,
     };
     const inventoryUrls = new Set<string>();
     const collectedIds = new Set<string>();
@@ -160,9 +163,14 @@ export async function validateProseData(root = DATA_DIR, selected?: string[]): P
       } else check(string(entry.reason), `Unexplained inventory exclusion/failure: ${url}`);
     }
     check(
-      dispositions.failed === 0 && collectedIds.size === ids.size && dispositions.collected === articles.length,
+      collectedIds.size === ids.size && dispositions.collected === articles.length,
       `Incomplete article inventory accounting: ${key}`,
     );
+    if (dispositions.failed > 0)
+      check(
+        ["complete_with_failures", "partial", "bounded"].includes(String(summary.status)),
+        `Failed URLs without a failure status: ${key}`,
+      );
     for (const [status, count] of Object.entries(dispositions))
       check(
         object(coverage.dispositions)[status] === count && object(summary.dispositions)[status] === count,

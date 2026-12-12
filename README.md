@@ -16,14 +16,14 @@ Use Node 24 or newer:
 ```sh
 npm ci
 npm run update -- --list
-npm run collect:prose -- --list
+npm run list:prose
 ```
 
 Refresh selected collections:
 
 ```sh
 npm run update -- courses events
-npm run collect:prose -- workday
+npm run scrape
 ```
 
 | Collection          | Index                                                                                |
@@ -31,6 +31,7 @@ npm run collect:prose -- workday
 | Structured datasets | [`data/catalog.json`](data/catalog.json), [`data/manifest.json`](data/manifest.json) |
 | Prose articles      | [`data/prose/_catalog.json`](data/prose/_catalog.json)                               |
 | Prose failures      | [`data/prose/_failures.json`](data/prose/_failures.json)                             |
+| Sign-in blacklist   | [`data/prose/_signin-blacklist.json`](data/prose/_signin-blacklist.json)             |
 | Host articles       | [`data/official-hosts.json`](data/official-hosts.json)                               |
 
 Check source URLs and retrieval dates before using fees, rules or availability.

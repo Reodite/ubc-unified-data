@@ -1174,7 +1174,7 @@
     "discovered_by": [
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-10-06T15:39:54Z",
+    "source_modified_at": "2026-12-10T21:35:25Z",
     "status": "excluded",
     "reason": "Different source host; not traversed from this inventory.",
     "article_id": null
@@ -1273,6 +1273,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -1352,6 +1353,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:2466",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2010/05/28/may-2010-babak-shadgan-phd-candidate/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2010/05/28/may-2010-babak-shadgan-phd-candidate/babak-shadgan-w-monitor/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2010/05/28/may-2010-babak-shadgan-phd-candidate/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Babak-Shadgan-w-monitor.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2010/05/28/may-2010-elizabeth-dean/",
@@ -1449,6 +1461,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2011/01/28/january-2011-dr-lara-boyd-tia/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/01/28/january-2011-dr-lara-boyd-tia/meehan_and_edwards-brain/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/01/28/january-2011-dr-lara-boyd-tia/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Meehan_and_Edwards-Brain.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2011/02/28/february-2011-dr-michael-hunt/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -1459,6 +1482,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:2426",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2011/02/28/february-2011-dr-michael-hunt/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/02/28/february-2011-dr-michael-hunt/dr_michael_hunt19980/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/02/28/february-2011-dr-michael-hunt/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/2011/02/28/february-2011-dr-michael-hunt/dr_michael_hunt19980/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2011/03/28/march-2011-alex-scott/",
@@ -1497,6 +1531,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2011/04/28/april-2011-lara-boyd/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/04/28/april-2011-lara-boyd/brain-electric-blue/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/04/28/april-2011-lara-boyd/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Brain-Electric-Blue.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2011/05/28/may-2011-hazel-southard/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -1507,6 +1552,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:2399",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2011/05/28/may-2011-hazel-southard/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/05/28/may-2011-hazel-southard/hazel-southard-w-skeleton/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/05/28/may-2011-hazel-southard/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Hazel-Southard-w-Skeleton.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2011/06/28/june-2011-teresa-liu-ambrose/",
@@ -1533,6 +1589,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2011/07/28/july-2011-mpt-student-sarah-stroh/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/07/28/july-2011-mpt-student-sarah-stroh/sarah-stroh-headshot/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/07/28/july-2011-mpt-student-sarah-stroh/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Sarah-Stroh-Headshot.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-kristin-campbell/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -1543,6 +1610,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:2370",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-kristin-campbell/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-kristin-campbell/hunt-lab/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-kristin-campbell/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Hunt-Lab-.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-linda-li/",
@@ -1569,6 +1647,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-robin-roots/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-robin-roots/robin-roots-headshot/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-robin-roots/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Robin-Roots-Headshot.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2011/10/28/october-2011-marie-westby/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -1579,6 +1668,28 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:2339",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2011/10/28/october-2011-marie-westby/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/10/28/october-2011-marie-westby/arthritis-care-clinical-symposium-2011/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/10/28/october-2011-marie-westby/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Arthritis-Care-Clinical-Symposium-2011.gif",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2011/10/28/october-2011-marie-westby/marie-westby-headshot/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/10/28/october-2011-marie-westby/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Marie-Westby-Headshot.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2012/01/14/faculty-members-receive-funding-to-study-pulmonary-rehab/",
@@ -1713,6 +1824,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2012/04/24/april-2012-kristin-campbell-and-susan-harris/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2012/04/24/april-2012-kristin-campbell-and-susan-harris/kristin-campbell-3/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/03/28/march-2011-dr-kristin-campbell/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Kristin-Campbell.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2012/04/24/april-2012-linda-li-and-lara-boyd/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -1749,6 +1871,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2012/05/07/dr-alex-scott-and-dr-naznin-virji-babul-are-both-participating-in-events-for-the-alumni-weedend-party-at-the-point-may-26/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2012/05/07/dr-alex-scott-and-dr-naznin-virji-babul-are-both-participating-in-events-for-the-alumni-weedend-party-at-the-point-may-26/olympus-digital-camera/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/03/28/march-2011-alex-scott/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/alex_scott17059.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2012/05/23/lara-boyds-work-featured-on-radio-canadas-television-science-magazine-decouverte/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -1759,6 +1892,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:1746",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2012/05/23/lara-boyds-work-featured-on-radio-canadas-television-science-magazine-decouverte/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2012/05/23/lara-boyds-work-featured-on-radio-canadas-television-science-magazine-decouverte/boyd-by-mri-image/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2012/03/24/march-2012-lara-boyd/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/2012/05/23/lara-boyds-work-featured-on-radio-canadas-television-science-magazine-decouverte/boyd-by-mri-image/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2012/05/24/alison-hoens-may-2012/",
@@ -1952,6 +2096,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2012/05/29/october-2010-plaque-presentation/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2012/05/29/october-2010-plaque-presentation/olympic_plaque_presentation18425/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2012/05/29/october-2010-plaque-presentation/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/05/Olympic_plaque_presentation18425.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2012/06/01/may-2012-tendinopathy-task-force-toolkit-garners-broad-appeal/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -1998,6 +2153,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:3750",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2012/06/27/dr-kristin-campbells-research-on-chemobrain-featured-on-cbc/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2012/06/27/dr-kristin-campbells-research-on-chemobrain-featured-on-cbc/chemobrain-on-cbc/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2012/06/27/dr-kristin-campbells-research-on-chemobrain-featured-on-cbc/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://physicaltherapy.med.ubc.ca/files/2012/06/Chemobrain-on-CBC.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2012/06/28/dr-michael-hunt-named-a-michael-smith-for-health-research-scholar/",
@@ -2982,6 +3148,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:9503",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2014/03/03/join-us-at-the-forum-april-26-2014/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2014/03/03/join-us-at-the-forum-april-26-2014/Our%20own%20faculty%20members%20will%20be%20presenting%20beginning%20with%20Teresa%20Liu-Ambrose%20who%20will%20start%20off%20the%20Forum%20talking%20on%20a%20Healthy%20Body%20for%20a%20Healthy%20Brain%20which%20will%20cover%20the%20benefits%20of%20exercise%20on%20the%20brain.%20Importantly,%20the%20evidence%20does%20indeed%20support%20the%20notion%20that%20%E2%80%9CExercise%20is%20Medicine%E2%80%9D%20and%20that%20the%20daily%20dose%20required%20for%20neuroprotection%20is%20within%20the%20reach%20of%20many%20older%20adults.",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2014/03/03/join-us-at-the-forum-april-26-2014/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/2014/03/03/join-us-at-the-forum-april-26-2014/Our%20own%20faculty%20members%20will%20be%20presenting%20beginning%20with%20Teresa%20Liu-Ambrose%20who%20will%20start%20off%20the%20Forum%20talking%20on%20a%20Healthy%20Body%20for%20a%20Healthy%20Brain%20which%20will%20cover%20the%20benefits%20of%20exercise%20on%20the%20brain.%20Importantly,%20the%20evidence%20does%20indeed%20support%20the%20notion%20that%20%E2%80%9CExercise%20is%20Medicine%E2%80%9D%20and%20that%20the%20daily%20dose%20required%20for%20neuroprotection%20is%20within%20the%20reach%20of%20many%20older%20adults",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2014/04/01/clinical-educators-workshop-just-booked-for-may-rch-new-westminster/",
@@ -4134,6 +4311,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:13048",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2015/10/22/upcoming-presentation-therapy-in-china-lessons-of-a-ubc-grad/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2015/10/22/upcoming-presentation-therapy-in-china-lessons-of-a-ubc-grad/mail%20to:%20Brenda.wessel@ubc.ca",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2015/10/22/upcoming-presentation-therapy-in-china-lessons-of-a-ubc-grad/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/2015/10/22/upcoming-presentation-therapy-in-china-lessons-of-a-ubc-grad/mail%20to:%20Brenda.wessel@ubc.ca",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/2015/10/30/teresa-liu-ambrose-on-cbcs-quirks-and-quarks/",
@@ -5792,6 +5980,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2021/02/12/skylar-bown-meet-the-first-mpt-north-cohort/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2021/02/12/skylar-brown-meet-the-first-mpt-north-cohort/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2021/02/12/meet-the-first-mpt-north-cohort/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20997",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/2021/02/12/skylar-bown-meet-the-first-mpt-north-cohort/"
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2021/02/16/vanessa-wu-meet-the-first-mpt-north-cohort/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -7384,6 +7583,105 @@
     "article_id": null
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/for-clinical-educators/clinical-educator-awards-and-recognition/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20074",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/clinical-educator-awards-and-recognition/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/for-clinical-educators/clinical-educator-professional-development/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:28440",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/clinical-educator-professional-development/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/for-clinical-educators/clinical-educator-professional-development/additional-resources/",
+    "discovered_by": [
+      "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/clinical-educator-professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20065",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/clinical-educator-professional-development/additional-resources/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/for-clinical-educators/preceptor-support-development/preceptor-faqs/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/become-a-preceptor/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:29528",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/preceptor-faqs/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/assess-student-performance/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20035",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/assess-student-performance/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/preceptor-manual/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:29655",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/preceptor-manual/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/report-an-incident/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20037",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/report-an-incident/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/for-students/resources-while-on-placement/mistreatment-help/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-students/resources-while-on-placement/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:29681",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-students/resources-while-on-placement/mistreatment-help/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2025-update-clinical-education/non-ubc-placement-enquiries/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20629",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/non-ubc-placement-enquiries/"
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/2025/01/14/ubc-vancouver-summer-program-2025/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
@@ -7737,7 +8035,7 @@
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-10-06T15:31:49Z",
+    "source_modified_at": "2026-12-10T21:34:35Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:31565",
@@ -7749,7 +8047,7 @@
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-10-14T17:03:14Z",
+    "source_modified_at": "2026-12-10T21:34:11Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:31594",
@@ -7759,9 +8057,10 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/2026/11/20/jedi-student-feature-chelsea-dumasal/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-11-25T19:13:16Z",
+    "source_modified_at": "2026-12-10T21:33:01Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:31824",
@@ -7783,13 +8082,40 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/2026/11/25/jedi-student-feature-abigail-goldschmid/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-11-25T21:21:16Z",
+    "source_modified_at": "2026-12-10T21:32:24Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:31952",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/2026/11/25/jedi-student-feature-abigail-goldschmid/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2026/12/07/2026-application-deadline-reminder/",
+    "discovered_by": [
+      "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
+      "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-07T16:32:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:32002",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/2026/12/07/2026-application-deadline-reminder/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/2026/12/07/2026-holiday-office-hours/",
+    "discovered_by": [
+      "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
+      "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-07T16:24:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:31996",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/2026/12/07/2026-holiday-office-hours/"
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/3b-clinical-education-workshop-introduction-to-spinal-manipulation/",
@@ -7850,6 +8176,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/about-us/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-27T21:23:49Z",
@@ -7862,6 +8189,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/about-us/indigenous-health/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-17T21:13:42Z",
@@ -7910,6 +8238,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/about-us/justice-equity-diversity-inclusion-jedi/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-25T18:12:39Z",
@@ -7982,6 +8311,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/about-us/news-announcemments/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-01T20:34:01Z",
@@ -8032,7 +8362,7 @@
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2025-01-24T18:43:01Z",
+    "source_modified_at": "2026-12-10T21:20:48Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:22915",
@@ -8044,7 +8374,7 @@
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2025-01-24T18:48:22Z",
+    "source_modified_at": "2026-12-10T21:20:23Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:24978",
@@ -8056,7 +8386,7 @@
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2025-01-24T18:43:03Z",
+    "source_modified_at": "2026-12-10T21:19:34Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:28513",
@@ -8068,11 +8398,23 @@
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2025-01-24T18:43:05Z",
+    "source_modified_at": "2026-12-10T21:21:18Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:28728",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/about-us/news-announcemments/headlines-2025/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/about-us/news-announcemments/headlines-2026/",
+    "discovered_by": [
+      "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-12-10T21:37:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:32023",
+    "resolved_url": "https://www.physicaltherapy.med.ubc.ca/about-us/news-announcemments/headlines-2026/"
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/about-us/news-announcemments/older-news/",
@@ -8090,6 +8432,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/about-us/strategic-plan-2027/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-27T16:57:22Z",
@@ -8133,6 +8476,39 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:25885",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/additional-mental-health-and-wellbeing-resources-for-mpt-students/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/aecopd-project/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/safemob-project/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:3155",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/research/physical-therapy-knowledge-broker/aecopd-project/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/april-2012-linda-li-and-lara-boyd/lara-boyd-headshot/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2012/04/24/april-2012-linda-li-and-lara-boyd/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/april-2012-linda-li-and-lara-boyd/lara-boyd-headshot/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/april-2012-linda-li-and-lara-boyd/linda-li-headshot/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/09/28/september-2011-linda-li/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/april-2012-linda-li-and-lara-boyd/linda-li-headshot/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/author/amy-szeto/",
@@ -8222,6 +8598,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-13T17:18:42Z",
@@ -8229,6 +8606,28 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:29494",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clin-ed-current-students/student-placement-orientation-information/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/?post_type=view-template&p=5135"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/clin-ed-current-students/student-placement-orientation-information/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-education-manual/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-students/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20049",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-students/clinical-education-manual/"
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educator-awards-and-recognition/clinical-education-recognition-program-application-form/",
@@ -8241,6 +8640,17 @@
     "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/clinical-educator-awards-and-recognition/clinical-education-recognition-program-application-form/",
     "article_id": null,
     "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educator-awards-and-recognition/clinical-educator-award/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-educator-award-nomination/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20078",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/clinical-educator-awards-and-recognition/clinical-educator-award/"
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educator-professional-development/",
@@ -8265,9 +8675,120 @@
     "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/clinical-educator-professional-development/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educator-professional-development/additional-resources/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/preceptor-faqs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20065",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/clinical-educator-professional-development/additional-resources/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educator-professional-development/clinical-educator-workshops/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2021/07/14/ubc-department-of-physical-therapy-says-farewell-to-karen-sauve-associate-head-clinical-education/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20051",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/clinical-educator-professional-development/clinical-educator-workshops/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educator-professional-development/e-learning-modules/",
+    "discovered_by": [
+      "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/clinical-educator-professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20053",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/clinical-educator-professional-development/e-learning-modules/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educators/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2020/12/18/year-in-review-2020-ubc-department-of-physical-therapy/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:10288",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/2014/04/16/clinical-educators-workshop-just-booked-for-may-2-lions-gate-hospital-north-van/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educators/resources/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2013-community-engagement-survey-results/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:11179",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/2014/10/03/resources-available-from-presentation-thinking-differently-about-pain/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educators/ubc-mpt-placement-dates/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2013/10/31/new-printable-placement-dates-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/clinical-educators/ubc-mpt-placement-dates/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-educators/ubc-mpt-placement-dates/offers-acceptance-20142015/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2014/08/01/placement-countdown-level-2a2b/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/clinical-educators/ubc-mpt-placement-dates/offers-acceptance-20142015/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/clinical-faculty/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/get-involved/career-opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:20070",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/clinical-education/for-clinical-educators/clinical-faculty/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/contacts-clin-ed/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2020/07/10/mpt-north-newsletter-july-2020/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/contacts-clin-ed/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/excel-e-learning-modules/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2015/08/18/excel-online-e-learning-modules-for-clinical-educators/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/excel-e-learning-modules/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-13T15:31:30Z",
@@ -8484,6 +9005,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-students/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-13T15:31:27Z",
@@ -8589,9 +9111,43 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-students/student-faqs/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/frequently-asked-questions/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2021/05/04/2021clinicaleducatorawards/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:1093",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/frequently-asked-questions/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/how-to-become-a-ubc-clinical-faculty-member/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2017/10/25/toolkit-for-private-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/how-to-become-a-ubc-clinical-faculty-member/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/how-to-become-a/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2020/07/10/mpt-north-newsletter-july-2020/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/how-to-become-a/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/non-ubc-placement-enquiries/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-14T15:07:02Z",
@@ -8599,6 +9155,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:20629",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/non-ubc-placement-enquiries/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/private-practice-toolkit-module/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2017/10/25/toolkit-for-private-practice/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/private-practice-toolkit-module/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/recognition-program-awards/lifetime-contribution-to-clinical-education-award/",
@@ -8631,6 +9198,17 @@
     "source_modified_at": "2022-04-05T19:59:32Z",
     "status": "unavailable",
     "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/supervising-students/submit-an-offer-to-supervise-a-student/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/clinical-education/workshops-events/clinical-educator-workshop-calendar/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2013/11/15/spring-2014-clinical-educator-workshop-just-booked-for-lower-mainland/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/clinical-education/workshops-events/clinical-educator-workshop-calendar/",
     "article_id": null,
     "http_status": 404
   },
@@ -8817,9 +9395,21 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/csa-info-session-mpt-fraser-valley/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/current-students-2/awards-scholarships-and-grants-2/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/about-us/indigenous-health/indigenous-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:1110",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/current-students/awards-scholarships-and-grants-2/"
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/current-students/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-08T17:25:32Z",
@@ -8832,6 +9422,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/current-students/awards-scholarships-and-grants-2/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-02T16:54:06Z",
@@ -8844,6 +9435,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/current-students/counselling-for-mpt-students/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-17T17:06:59Z",
@@ -8856,6 +9448,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/current-students/curriculum/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-16T22:06:28Z",
@@ -8868,6 +9461,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/current-students/tuition-fees/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-12T17:15:07Z",
@@ -8875,6 +9469,28 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:19026",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/current-students/tuition-fees/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/curriculum/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/current-students/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:1084",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/current-students/curriculum/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/dr-teresa-liu-ambrose-april/theresa_liu_ambrose/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2011/06/28/june-2011-teresa-liu-ambrose/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/dr-teresa-liu-ambrose-april/theresa_liu_ambrose/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/draft-faq-2024/",
@@ -8992,6 +9608,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/feature-content-form/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/february-2012-jodi-edwards/jodi-edwards-headshot/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2012/02/24/february-2012-jodi-edwards/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/february-2012-jodi-edwards/jodi-edwards-headshot/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/files/2013/09/Cryotherapy-Evidence-informed-practice.pdf",
     "discovered_by": [
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
@@ -9012,9 +9639,43 @@
     "article_id": null
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/for-clinical-educators/preceptor-support-development/preceptor-faqs/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:29528",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/preceptor-faqs/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:29529",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-clinical-educators/preceptor-support-development/resources-when-hosting-a-student/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/for-students/clinical-placement-overview-requirements/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/clinical-education/for-students/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:29542",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/clinical-education/for-students/clinical-placement-overview-requirements/"
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/get-involved/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-08T18:16:06Z",
@@ -9027,6 +9688,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/get-involved/alumni/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-08T18:07:25Z",
@@ -9039,6 +9701,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/get-involved/alumni/credentialing-package/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-04-10T18:30:16Z",
@@ -9051,6 +9714,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/get-involved/career-opportunities/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-04T20:58:40Z",
@@ -9063,6 +9727,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/get-involved/contact-us/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-08T18:07:00Z",
@@ -9075,6 +9740,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/get-involved/directory/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-08T20:49:33Z",
@@ -9087,6 +9753,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/giving/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-17T20:59:31Z",
@@ -9116,6 +9783,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:20339",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/guidance-on-writing-effective-learning-objectives/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/icshar-courses/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/about-us/indigenous-health/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:31421",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/about-us/indigenous-health/icshar-courses/"
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/international-day-of-women-and-girls-in-science/",
@@ -9212,9 +9890,21 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/jedi-questions/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/jedi-resources/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/about-us/justice-equity-diversity-inclusion-jedi/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:22167",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/about-us/justice-equity-diversity-inclusion-jedi/jedi-resources/"
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/lifetime-contribution-to-clinical-education-award-2/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-19T20:39:42Z",
@@ -9227,6 +9917,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/links-2/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-07-08T16:01:02Z",
@@ -9270,6 +9961,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:1849",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/march-2012-robin-roots/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/march-2012-robin-roots/robin-roots-in-kayak/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2012/03/24/march-2012-robin-roots/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/march-2012-robin-roots/robin-roots-in-kayak/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/midterm-3b-placement-update/",
@@ -9370,6 +10072,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/national-physiotherapy-month-2026/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/naznin-virji-babul-may-2012/baby_with_eeg/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2012/05/24/naznin-virji-babul-may-2012/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/naznin-virji-babul-may-2012/baby_with_eeg/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/newsletter/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
@@ -9380,6 +10093,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:11602",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/newsletter/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/newsletter/mail%20to:%20Brenda.wessel@ubc.ca",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/newsletter/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/newsletter/mail%20to:%20Brenda.wessel@ubc.ca",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/next-generation-rehabilitation-interventions-for-pediatric-concussion-a-multi-disciplinary-international-research-symposium/",
@@ -9426,6 +10150,116 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:27871",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/pay-program-fees/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/person/alex-scott/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2020/06/23/worksafebc-recognizes-greatness-in-two-rehabilitation-science-graduate-students/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:24275",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/2022/10/11/alex-scott/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/person/courtney-pollock/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/international-day-of-women-and-girls-in-science/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:24321",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/2022/10/11/courtney-pollock/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/person/janice-eng/cropped-janice_eng_photo2705-jpg/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2010/04/28/april-2010-janice-eng/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/person/janice-eng/cropped-janice_eng_photo2705-jpg/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/person/karen-sauve/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2021/07/14/ubc-department-of-physical-therapy-says-farewell-to-karen-sauve-associate-head-clinical-education/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:29479",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/2025/08/08/karen-sauve/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/person/lara-boyd/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2021/05/06/2021-pabc-annual-awards/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:24277",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/2022/10/11/lara-boyd/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/physical-therapy-knowledge-broker/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2013-community-engagement-survey-results/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:2061",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/research/physical-therapy-knowledge-broker/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/physical-therapy-knowledge-broker/knowledge-translation-for-pain-science-division-initiative-kt4psd/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2019/10/17/the-return-of-alison-hoens-in-the-position-of-knowledge-broker/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:18242",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/research/physical-therapy-knowledge-broker/knowledge-translation-for-pain-science-division-initiative-kt4psd/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/physical-therapy-knowledge-broker/physical-activity-support-kit-initiative-paski-move-more-sit-less/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2015/05/06/survey-of-health-professional-physical-activity-practices-and-needs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:12195",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/research/physical-therapy-knowledge-broker/physical-activity-support-kit-initiative-paski-move-more-sit-less/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/physical-therapy-knowledge-broker/the-bc-pt-research-collaboration-registry2/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2016/04/05/knowledge-broker-clinical-tools-learning-modules-and-news/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:2528",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/research/physical-therapy-knowledge-broker/the-bc-pt-research-collaboration-registry2/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/physical-therapy-knowledge-broker/total-joint-arthroplasty-and-outcome-measures-tjaom-toolkit/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2021/09/28/invite-for-partners-on-tjaom-toolkit-update/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/physical-therapy-knowledge-broker/total-joint-arthroplasty-and-outcome-measures-tjaom-toolkit/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/placement-opportunities/",
@@ -9507,6 +10341,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/programs/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-24T15:54:09Z",
@@ -9516,9 +10351,32 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/programs/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2020/02/11/18788/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/programs/gcompt/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/admissions-gcompt/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2020/02/11/18788/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/programs/gcompt/admissions-gcompt/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/curriculum-and-courses/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-11-17T18:02:21Z",
@@ -9528,9 +10386,21 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/curriculum-and-courses/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/curriculum-and-courses/_wp_link_placeholder",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/curriculum-and-courses/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/programs/gcompt/curriculum-and-courses/_wp_link_placeholder",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/instructor-profiles-gcompt/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-11-20T18:16:50Z",
@@ -9555,6 +10425,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/student-profiles/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-11-17T18:21:23Z",
@@ -9576,9 +10447,76 @@
     "http_status": 404
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/graduate-certificate-in-orthopaedic-manipulative-physical-therapy/15077-2/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/programs/gcompt/international-admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:15077",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/15077-2/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/mpt-admissions/admission-requirements/",
+    "discovered_by": [
+      "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:12609",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/admission-requirements/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/mpt-admissions/forms/",
+    "discovered_by": [
+      "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:12622",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/forms/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/mpt-admissions/interviews-and-offers-of-admission/",
+    "discovered_by": [
+      "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:16911",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/interviews-and-offers-of-admission/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/mpt-admissions/search-approved-prerequisites/",
+    "discovered_by": [
+      "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:17405",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/search-approved-prerequisites/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/mpt-admissions/welcome-and-timeline/",
+    "discovered_by": [
+      "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:17830",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/welcome-and-timeline/"
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/programs/mpt-entry-level-program-3/mpt-program-accreditation-status/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-02-04T21:14:43Z",
@@ -9588,9 +10526,21 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/programs/mpt-entry-level-program-3/mpt-program-accreditation-status/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/mptphd-program-2/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2013/12/06/new-mptphd-program-now-accepting-applications/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/programs/mptphd-program-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/programs/mptphd-program/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-27T18:34:13Z",
@@ -9598,6 +10548,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:9564",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/programs/mptphd-program/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/programs/professional-development-and-continuing-education/internationally-educated-physiotherapists-program-iep/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/programs/professional-development-and-continuing-education/internationally-educated-physiotherapists-program-iep/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/",
@@ -9615,6 +10576,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/frequently-asked-questions/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-20T18:29:49Z",
@@ -9640,6 +10602,7 @@
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -9654,17 +10617,29 @@
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml"
     ],
-    "source_modified_at": "2026-10-20T20:03:17+00:00",
+    "source_modified_at": "2026-12-07T16:28:04+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:1055",
     "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/aboriginal-ancestry-admission-policy/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/about-us/indigenous-health/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/aboriginal-ancestry-admission-policy/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/admission-requirements/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/post-sitemap.xml",
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -9702,6 +10677,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/indigenous-ancestry-admission-policy/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-27T21:56:50Z",
@@ -9714,6 +10690,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/interviews-and-offers-of-admission/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-02T21:34:54Z",
@@ -9762,6 +10739,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/master-of-physical-therapy-victoria/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-14T19:18:06Z",
@@ -9786,6 +10764,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/prerequisite-request-form/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-15T18:45:30Z",
@@ -9798,6 +10777,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/search-approved-prerequisites/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-30T16:45:02Z",
@@ -9822,6 +10802,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/welcome-and-timeline/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-16T16:23:17Z",
@@ -9843,6 +10824,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/notes-for-applicants/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/programs",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:335",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/programs/"
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/research-archived/tendon-injury-prevention-and-rehabilitation-3/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
@@ -9858,6 +10850,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/research/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-29T18:03:09Z",
@@ -9870,6 +10863,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-16T19:51:52Z",
@@ -9987,6 +10981,17 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/physical-activity-support-kit-initiative-paski-move-more-sit-less/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/projects/tendinopathy-toolkit/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2012/06/01/may-2012-tendinopathy-task-force-toolkit-garners-broad-appeal/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:2855",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/research/physical-therapy-knowledge-broker/tendinopathy-toolkit/"
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/resisted-exercise-initiative-rexi-2/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
@@ -10083,9 +11088,21 @@
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/virtual-delivery-of-early-intervention-programs-in-bc-veip/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/what_is_kt_diagram20544/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/research/physical-therapy-knowledge-broker/what_is_kt_diagram20544/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/research/research-areas/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-14T15:21:11Z",
@@ -10098,6 +11115,7 @@
     "url": "https://www.physicaltherapy.med.ubc.ca/research/research-faculty/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
+      "https://physicaltherapy.med.ubc.ca/",
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-26T18:44:42Z",
@@ -10105,6 +11123,17 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:21485",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/research/research-faculty/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/research/tendon-injury-prevention-and-rehabilitation-3/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/research/research-areas/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:1956",
+    "resolved_url": "https://physicaltherapy.med.ubc.ca/research-archived/tendon-injury-prevention-and-rehabilitation-3/"
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/room-booking/",
@@ -10131,6 +11160,17 @@
     "resolved_url": "https://physicaltherapy.med.ubc.ca/site-feedback-form-2/"
   },
   {
+    "url": "https://www.physicaltherapy.med.ubc.ca/site-profiles/back-in-motion-rehabilitation-clinic-newton/students/clin-ed-current-students/sitesearch/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/?post_type=view-template&p=5135"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/site-profiles/back-in-motion-rehabilitation-clinic-newton/students/clin-ed-current-students/sitesearch/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.physicaltherapy.med.ubc.ca/staff-suggestion-box/",
     "discovered_by": [
       "https://physicaltherapy.med.ubc.ca/page-sitemap.xml",
@@ -10153,6 +11193,61 @@
     "reason": null,
     "article_id": "prose:www.physicaltherapy.med.ubc.ca:21933",
     "resolved_url": "https://www.physicaltherapy.med.ubc.ca/strategic-plan-2021/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/students/clin-ed-current-students/sitesearch",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/2014/04/30/staff-members-carolyn-andersson-ingrid-dill-win-applegarth-staff-service-award/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/students/clin-ed-current-students/sitesearch",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/students/prospective-students-2/admission-requirements/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/frequently-asked-questions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:12609",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/admission-requirements/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/students/prospective-students-2/mpt-admissions/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/programs/mptphd-program/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:1055",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/students/prospective-students-2/mpt-admissions/search-approved-prerequisites/",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/prospective-students-2/mpt-admissions/admission-requirements/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.physicaltherapy.med.ubc.ca:17405",
+    "resolved_url": "https://med-fom-clone-pt.sites.olt.ubc.ca/prospective-students-2/mpt-admissions/search-approved-prerequisites/"
+  },
+  {
+    "url": "https://www.physicaltherapy.med.ubc.ca/students_alumni/current_students/course_material/cardiac_rehab_rspt544.htm",
+    "discovered_by": [
+      "https://www.physicaltherapy.med.ubc.ca/course-material/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://physicaltherapy.med.ubc.ca/students_alumni/current_students/course_material/cardiac_rehab_rspt544.htm",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.physicaltherapy.med.ubc.ca/subscribe-for-admissions-updates/",
@@ -10479,7 +11574,7 @@
     "discovered_by": [
       "https://www.physicaltherapy.med.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-10-28T18:02:10Z",
+    "source_modified_at": "2026-12-10T21:33:42Z",
     "status": "excluded",
     "reason": "Different source host; not traversed from this inventory.",
     "article_id": null

@@ -2,7 +2,9 @@
   {
     "url": "https://sciencecoop.ubc.ca/",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/sitemap.xml"
+      "https://sciencecoop.ubc.ca/sitemap.xml",
+      "https://sciencecoop.ubc.ca/",
+      "Declared public source root"
     ],
     "source_modified_at": "2026-07-23T12:34:28-07:00",
     "status": "collected",
@@ -15,7 +17,7 @@
     "discovered_by": [
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-04-24T17:49:01-07:00",
+    "source_modified_at": "2026-11-12T16:24:26-07:00",
     "status": "excluded",
     "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/Entrepreneurial-Co-op",
     "article_id": null
@@ -109,7 +111,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/blog?page=10",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/blog?page=6"
+      "https://sciencecoop.ubc.ca/blog"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -208,23 +210,13 @@
   {
     "url": "https://sciencecoop.ubc.ca/blog?page=9",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/blog?page=5"
+      "https://sciencecoop.ubc.ca/blog"
     ],
     "source_modified_at": null,
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:science-coop:418a9360-41bc-4c1e-bcfa-34eda8c651e8",
     "resolved_url": "https://sciencecoop.ubc.ca/blog"
-  },
-  {
-    "url": "https://sciencecoop.ubc.ca/brittany-laidman",
-    "discovered_by": [
-      "https://sciencecoop.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-07-06T10:26:08-07:00",
-    "status": "excluded",
-    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/brittany-laidman",
-    "article_id": null
   },
   {
     "url": "https://sciencecoop.ubc.ca/chris-mckinnon",
@@ -247,6 +239,30 @@
     "reason": null,
     "article_id": "prose:science-coop:3e2cfa6b-e64f-4933-978f-cbd5b74c454c",
     "resolved_url": "https://sciencecoop.ubc.ca/chronichles/Ching-Zhang"
+  },
+  {
+    "url": "https://sciencecoop.ubc.ca/chronichles/Sarah-Qadar",
+    "discovered_by": [
+      "https://sciencecoop.ubc.ca/jsonapi/node/ubc_blog",
+      "https://sciencecoop.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-06T11:14:12-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:e9b78b69-59cf-4d4e-93e5-87c64f0ef1d0",
+    "resolved_url": "https://sciencecoop.ubc.ca/chronichles/Sarah-Qadar"
+  },
+  {
+    "url": "https://sciencecoop.ubc.ca/chronichles/Yash-Mali",
+    "discovered_by": [
+      "https://sciencecoop.ubc.ca/jsonapi/node/ubc_blog",
+      "https://sciencecoop.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-21T14:06:53-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:6198962a-b42c-487b-a0b6-32d67d4d1146",
+    "resolved_url": "https://sciencecoop.ubc.ca/chronichles/Yash-Mali"
   },
   {
     "url": "https://sciencecoop.ubc.ca/chronicles/Elliott-Evans",
@@ -408,7 +424,8 @@
     "url": "https://sciencecoop.ubc.ca/community",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_landing_page",
-      "https://sciencecoop.ubc.ca/sitemap.xml"
+      "https://sciencecoop.ubc.ca/sitemap.xml",
+      "https://sciencecoop.ubc.ca/"
     ],
     "source_modified_at": "2025-08-05T15:07:09-07:00",
     "status": "collected",
@@ -432,7 +449,8 @@
     "url": "https://sciencecoop.ubc.ca/community/chronicles",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_landing_page",
-      "https://sciencecoop.ubc.ca/sitemap.xml"
+      "https://sciencecoop.ubc.ca/sitemap.xml",
+      "https://sciencecoop.ubc.ca/"
     ],
     "source_modified_at": "2024-08-30T13:00:16-07:00",
     "status": "collected",
@@ -1077,7 +1095,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=10",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/community/chronicles?page=6"
+      "https://sciencecoop.ubc.ca/community/chronicles"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1088,7 +1106,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=11",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/community/chronicles?page=7"
+      "https://sciencecoop.ubc.ca/community/chronicles"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1099,7 +1117,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=12",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/community/chronicles?page=8"
+      "https://sciencecoop.ubc.ca/community/chronicles"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1110,7 +1128,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=13",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/community/chronicles?page=17"
+      "https://sciencecoop.ubc.ca/community/chronicles"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1121,7 +1139,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=14",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/community/chronicles?page=17"
+      "https://sciencecoop.ubc.ca/community/chronicles"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1132,7 +1150,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=15",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/community/chronicles?page=17"
+      "https://sciencecoop.ubc.ca/community/chronicles"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1143,7 +1161,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=16",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/community/chronicles?page=17"
+      "https://sciencecoop.ubc.ca/community/chronicles"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1153,6 +1171,17 @@
   },
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=17",
+    "discovered_by": [
+      "https://sciencecoop.ubc.ca/community/chronicles"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:science-coop:77a5cb49-b057-405f-a9d5-449983fa28e4",
+    "resolved_url": "https://sciencecoop.ubc.ca/community/chronicles"
+  },
+  {
+    "url": "https://sciencecoop.ubc.ca/community/chronicles?page=18",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/community/chronicles"
     ],
@@ -1242,7 +1271,7 @@
   {
     "url": "https://sciencecoop.ubc.ca/community/chronicles?page=9",
     "discovered_by": [
-      "https://sciencecoop.ubc.ca/community/chronicles?page=5"
+      "https://sciencecoop.ubc.ca/community/chronicles"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1268,7 +1297,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-09T14:29:04-07:00",
+    "source_modified_at": "2026-09-24T16:23:36-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:4e2bf897-ff1e-4d70-b1c0-1e1b6f5685cb",
@@ -1302,7 +1331,8 @@
     "url": "https://sciencecoop.ubc.ca/community/scsoty/winners/Thomas-van-der-Sloot",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_blog",
-      "https://sciencecoop.ubc.ca/sitemap.xml"
+      "https://sciencecoop.ubc.ca/sitemap.xml",
+      "https://sciencecoop.ubc.ca/"
     ],
     "source_modified_at": "2026-03-13T13:48:09-07:00",
     "status": "collected",
@@ -1657,7 +1687,8 @@
     "url": "https://sciencecoop.ubc.ca/contact",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_landing_page",
-      "https://sciencecoop.ubc.ca/sitemap.xml"
+      "https://sciencecoop.ubc.ca/sitemap.xml",
+      "https://sciencecoop.ubc.ca/"
     ],
     "source_modified_at": "2026-02-19T16:00:15-08:00",
     "status": "collected",
@@ -1688,12 +1719,24 @@
     "resolved_url": "https://sciencecoop.ubc.ca/draft-hire-top-emerging-talent"
   },
   {
+    "url": "https://sciencecoop.ubc.ca/eCo-opProjects",
+    "discovered_by": [
+      "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
+      "https://sciencecoop.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-09-25T12:25:57-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:620593ee-0fdc-433c-9a4d-3a7e3b2d0519",
+    "resolved_url": "https://sciencecoop.ubc.ca/eCo-opProjects"
+  },
+  {
     "url": "https://sciencecoop.ubc.ca/eCoopaward",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-11-28T11:36:41-08:00",
+    "source_modified_at": "2026-09-17T11:27:53-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:532f226f-267d-4617-a762-8df048b89f70",
@@ -1756,26 +1799,41 @@
     "resolved_url": "https://sciencecoop.ubc.ca/employer-appreciation"
   },
   {
+    "url": "https://sciencecoop.ubc.ca/employer-expectations-and-guidelines",
+    "discovered_by": [
+      "https://sciencecoop.ubc.ca/employers"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:science-coop:217ee430-f697-4dd7-90da-c9b1c19c100b",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/expectations-and-responsibilities"
+  },
+  {
     "url": "https://sciencecoop.ubc.ca/employers",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_landing_page",
-      "https://sciencecoop.ubc.ca/sitemap.xml"
+      "https://sciencecoop.ubc.ca/sitemap.xml",
+      "https://sciencecoop.ubc.ca/"
     ],
-    "source_modified_at": "2026-06-04T11:28:56-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-09-16T14:50:51-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:cacf0bf1-23fd-4df7-bebf-b6219c80433e",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/award",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
-      "https://sciencecoop.ubc.ca/sitemap.xml"
+      "https://sciencecoop.ubc.ca/sitemap.xml",
+      "https://sciencecoop.ubc.ca/"
     ],
     "source_modified_at": "2026-01-14T07:49:47-08:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:a4fdb28a-4b89-48b0-968a-c40922e188b9",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/award"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/awardcriteria",
@@ -1784,9 +1842,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-26T13:56:42-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:7aaa32b6-7df1-49ff-82ca-a9783af8a835",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/awardcriteria"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/bestpractices",
@@ -1795,9 +1854,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-01-21T17:09:58-08:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:f8124269-74eb-4068-bdc3-b3eec9912dec",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/bestpractices"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/discipline/applied-biology",
@@ -1806,9 +1866,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T13:12:45-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:3925b946-acd3-4c0f-8e0d-136b45440f86",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/discipline/applied-biology"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/discipline/fnh",
@@ -1817,9 +1878,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T13:14:25-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:d64d1ec5-0e61-48ba-9efd-61d47351c927",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/discipline/fnh"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/discipline/fnsc",
@@ -1828,9 +1890,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-09-02T13:58:51-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:9890ffb1-8ef6-47fb-a089-9cf6fbaa9fc6",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/discipline/fnsc"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/discipline/fre",
@@ -1839,9 +1902,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-09-02T14:00:21-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:43f6c184-c3fb-429b-ad86-8f46849b7363",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/discipline/fre"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/discipline/fsct",
@@ -1850,9 +1914,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T13:20:11-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:40e8d953-2efb-4b3c-84c4-8b17b0d5fe0f",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/discipline/fsct"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/discipline/grs",
@@ -1861,9 +1926,33 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T13:15:33-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:b1e68703-88de-42bd-a01e-910e13fe6865",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/discipline/grs"
+  },
+  {
+    "url": "https://sciencecoop.ubc.ca/employers/disciplines",
+    "discovered_by": [
+      "https://sciencecoop.ubc.ca/employers/why"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:science-coop:2ced0c1c-3236-4ec5-a580-deffadd38cd8",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/programsandskills"
+  },
+  {
+    "url": "https://sciencecoop.ubc.ca/employers/disciplines/DSCI",
+    "discovered_by": [
+      "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
+      "https://sciencecoop.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-09-16T15:29:52-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:d7844ed5-3779-4059-94da-25c7a0aad572",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/DSCI"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/atsc",
@@ -1872,9 +1961,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T12:11:11-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:db84f1b2-9a7c-4215-bc82-7d318a8e4533",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/atsc"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/bcs",
@@ -1883,9 +1973,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2024-08-27T15:11:44-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:23063087-5ec8-41e7-8ada-ce40f343143f",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/bcs"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/biochem",
@@ -1894,9 +1985,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-31T13:20:02-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:4e144b67-b1f8-4c9a-bb29-bad971a7ac9a",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/biochem"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/biology",
@@ -1905,9 +1997,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-09-03T08:06:03-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:37c88ba2-5057-4cbc-8d25-7aa69774d340",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/biology"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/biop",
@@ -1916,9 +2009,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2024-08-27T15:13:40-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:1f0d8092-8052-4b91-8b26-75f4155d9c2e",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/biop"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/biotech",
@@ -1926,10 +2020,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-08-27T15:13:18-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-10-07T07:49:20-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:bd0eeb75-bff6-4341-8dda-8f901215ef42",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/biotech"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/caps",
@@ -1938,9 +2033,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-09-03T08:06:45-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:ac4368b0-d91d-41fa-a6a1-bdfc69b1bc5a",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/caps"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/chem",
@@ -1949,9 +2045,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-31T13:21:16-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:64d75246-5e16-4cb9-b6b9-ecf8a8dd48fd",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/chem"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/cms",
@@ -1959,10 +2056,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-08-24T10:10:13-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-10-07T11:12:42-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:62f74b52-669b-43a7-9ff7-bcbef3a2ab6b",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/cms"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/cognitivesystems",
@@ -1971,9 +2069,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2024-08-27T15:14:36-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:98baa9ad-6133-4030-bf2b-26ecc7576ffa",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/cognitivesystems"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/cpsc",
@@ -1981,10 +2080,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-10-09T13:52:23-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-10-07T11:11:14-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:d2469269-c226-4c43-b63e-1e538dfea568",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/cpsc"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/engphys",
@@ -1992,10 +2092,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-10-08T17:25:31-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-09-16T09:57:52-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:81d8bda0-550e-45e9-81a8-b0db70e0975a",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/engphys"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/ensc",
@@ -2004,9 +2105,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T14:14:10-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:291733d9-7a8f-432d-b577-5f7d02fb69b2",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/ensc"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/eosc",
@@ -2015,9 +2117,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T12:10:46-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:7be5619f-69c4-4c1d-b1b0-84c472d09b92",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/eosc"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/geo",
@@ -2026,9 +2129,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T12:09:16-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:774fc105-708c-48ac-8b42-515608938ada",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/geo"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/insc",
@@ -2037,9 +2141,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2024-08-27T15:12:21-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:c50304dd-5b50-45ed-9115-652389665fd9",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/insc"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/lfs",
@@ -2048,9 +2153,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T12:36:27-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:389cb5ed-f12c-47ab-9f22-0c8c2985788a",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/lfs"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/math",
@@ -2059,9 +2165,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T12:01:19-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:d6fa28b5-e81c-4105-92e3-c164e0f24d47",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/math"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/microbi",
@@ -2069,10 +2176,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-08-27T15:13:29-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-10-07T07:50:00-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:6a50e49a-f725-4627-b749-d517f10a1074",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/microbi"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/neuro",
@@ -2081,9 +2189,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-21T13:06:39-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:ef37c1f5-ca28-4b3d-a19f-70f1908a3b36",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/neuro"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/pharmacology",
@@ -2092,9 +2201,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-08-28T12:02:51-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:d3479957-232b-43c4-8007-9a4fab633c0e",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/pharmacology"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/phys",
@@ -2103,9 +2213,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2024-08-27T15:11:29-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:bab6eb50-8ae6-4dc0-ab57-c134c28df873",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/phys"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/stat",
@@ -2113,10 +2224,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-08-27T15:14:13-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-09-16T15:24:53-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:9fb210c1-ffe7-4076-91db-1c66ff41222d",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/stat"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/disciplines/statg",
@@ -2125,9 +2237,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2024-08-27T15:14:03-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:3956225f-2767-495c-b99b-18d9553a86b4",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/disciplines/statg"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/equity-diversity-inclusion-and-accessibility-edia",
@@ -2136,9 +2249,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2025-07-25T14:49:11-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:6f040bff-f9f4-4534-a25a-389976381a5f",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/equity-diversity-inclusion-and-accessibility-edia"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/expectations-and-responsibilities",
@@ -2146,10 +2260,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-04-10T14:10:18-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-11-23T12:07:02-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:217ee430-f697-4dd7-90da-c9b1c19c100b",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/expectations-and-responsibilities"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/faq",
@@ -2158,9 +2273,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2025-03-10T08:58:48-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:78e96b80-381b-44d4-91be-31215bbd415e",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/faq"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/featured",
@@ -2169,9 +2285,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-01-14T11:37:46-08:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:39ac3890-8b27-4586-834d-4bd423aa37fa",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/featured"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/funding",
@@ -2179,10 +2296,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-08-19T16:27:07-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-09-23T15:20:20-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:23bb7a95-3a74-4c1b-9d8f-c1d824c90d1d",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/funding"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/hire",
@@ -2191,9 +2309,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-07-23T16:06:25-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:7b6808e4-abe2-4b4f-b8fb-d4702df17cec",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/hire"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/international",
@@ -2201,10 +2320,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-10-07T15:47:28-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-10-07T09:38:06-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:ca693051-704b-4c30-a284-65e29e145eb3",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/international"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/programsandskills",
@@ -2212,10 +2332,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-08-31T13:20:26-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-10-07T11:11:34-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:2ced0c1c-3236-4ec5-a580-deffadd38cd8",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/programsandskills"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/salaries",
@@ -2223,10 +2344,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-08-10T14:29:51-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-10-16T15:17:48-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:4fe7f83c-f1fb-4b92-bc49-94c2eeec4d61",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/salaries"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/ubcdepartments",
@@ -2234,10 +2356,11 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-09-11T13:48:58-07:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "source_modified_at": "2026-11-03T15:49:37-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:531316c6-bbfa-4960-a9c8-7374c81ec277",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/ubcdepartments"
   },
   {
     "url": "https://sciencecoop.ubc.ca/employers/why",
@@ -2246,9 +2369,10 @@
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-02-19T15:58:46-08:00",
-    "status": "excluded",
-    "reason": "Faculty, staff, instructor or employer-only section.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:science-coop:d8f640a5-00c7-48ae-90b8-a07dcb95b16e",
+    "resolved_url": "https://sciencecoop.ubc.ca/employers/why"
   },
   {
     "url": "https://sciencecoop.ubc.ca/featured-student-gina-bolognesi",
@@ -2442,7 +2566,17 @@
     ],
     "source_modified_at": "2026-08-06T09:05:29-07:00",
     "status": "excluded",
-    "reason": "Individual profile or event record; these are not prose article collections.",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://sciencecoop.ubc.ca/profiles/heather-king-andrews-leave-replacement",
+    "discovered_by": [
+      "https://sciencecoop.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-11-04T08:32:08-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
   },
   {
@@ -2452,7 +2586,7 @@
     ],
     "source_modified_at": "2026-05-25T08:20:21-07:00",
     "status": "excluded",
-    "reason": "Individual profile or event record; these are not prose article collections.",
+    "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
   },
   {
@@ -2462,7 +2596,7 @@
     ],
     "source_modified_at": "2025-08-12T09:03:46-07:00",
     "status": "excluded",
-    "reason": "Individual profile or event record; these are not prose article collections.",
+    "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
   },
   {
@@ -2472,7 +2606,7 @@
     ],
     "source_modified_at": "2026-05-25T08:21:39-07:00",
     "status": "excluded",
-    "reason": "Individual profile or event record; these are not prose article collections.",
+    "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
   },
   {
@@ -2480,9 +2614,9 @@
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_landing_page",
       "https://sciencecoop.ubc.ca/sitemap.xml",
-      "Declared public source root"
+      "https://sciencecoop.ubc.ca/"
     ],
-    "source_modified_at": "2026-08-25T07:39:20-07:00",
+    "source_modified_at": "2026-09-15T11:40:05-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:930cb3c4-6e0c-40cf-8f1b-6f15b7420d80",
@@ -2573,7 +2707,7 @@
     "discovered_by": [
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-07-23T14:43:30-07:00",
+    "source_modified_at": "2026-11-20T15:43:03-07:00",
     "status": "excluded",
     "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/prospective/apply/cogs",
     "article_id": null
@@ -2583,7 +2717,7 @@
     "discovered_by": [
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-07-23T14:40:16-07:00",
+    "source_modified_at": "2026-11-20T15:43:25-07:00",
     "status": "excluded",
     "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/prospective/apply/cogs-cognition-and-brain",
     "article_id": null
@@ -2603,7 +2737,7 @@
     "discovered_by": [
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-10T15:03:12-07:00",
+    "source_modified_at": "2026-09-16T12:06:08-07:00",
     "status": "excluded",
     "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/prospective/apply/data-science",
     "article_id": null
@@ -2685,7 +2819,7 @@
     ],
     "source_modified_at": "2026-07-29T08:41:43-07:00",
     "status": "excluded",
-    "reason": "The public prospective-program directory identifies this track as graduate-only.",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/prospective/apply/gradcpsc",
     "article_id": null
   },
   {
@@ -2695,7 +2829,7 @@
     ],
     "source_modified_at": "2026-01-02T14:52:08-08:00",
     "status": "excluded",
-    "reason": "The public prospective-program directory identifies this track as graduate-only.",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/prospective/apply/gradstats",
     "article_id": null
   },
   {
@@ -2815,7 +2949,7 @@
     ],
     "source_modified_at": "2026-01-02T14:51:25-08:00",
     "status": "excluded",
-    "reason": "The public prospective-program directory identifies this track as graduate-only.",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/prospective/apply/prodigy",
     "article_id": null
   },
   {
@@ -2823,7 +2957,7 @@
     "discovered_by": [
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-07-21T16:41:18-07:00",
+    "source_modified_at": "2026-12-10T08:58:28-07:00",
     "status": "excluded",
     "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/prospective/apply/stats",
     "article_id": null
@@ -2834,7 +2968,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-07-24T10:48:37-07:00",
+    "source_modified_at": "2026-11-20T15:41:49-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:8109849a-04b9-4104-aa7b-53b0f662b1a4",
@@ -2892,7 +3026,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-04T08:40:45-07:00",
+    "source_modified_at": "2026-09-28T11:30:26-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:9b78c76b-0362-494b-b531-ec5ef0eec810",
@@ -2903,9 +3037,9 @@
     "discovered_by": [
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-08-25T13:05:53-07:00",
+    "source_modified_at": "2026-09-18T07:59:40-07:00",
     "status": "excluded",
-    "reason": "The public prospective-program directory identifies this track as graduate-only.",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sciencecoop.ubc.ca/prospective/res",
     "article_id": null
   },
   {
@@ -2926,7 +3060,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-10-03T12:47:40-07:00",
+    "source_modified_at": "2026-10-19T13:54:43-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:22876a77-ddc5-4865-a06e-0fa0012eb8c5",
@@ -3033,7 +3167,7 @@
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_landing_page",
       "https://sciencecoop.ubc.ca/sitemap.xml",
-      "Declared public source root"
+      "https://sciencecoop.ubc.ca/"
     ],
     "source_modified_at": "2026-09-01T08:47:08-07:00",
     "status": "collected",
@@ -3071,7 +3205,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-07-06T16:48:54-07:00",
+    "source_modified_at": "2026-12-03T10:31:37-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:491497d1-c462-4d61-8844-9bac0da2838b",
@@ -3081,7 +3215,8 @@
     "url": "https://sciencecoop.ubc.ca/students/indigenous",
     "discovered_by": [
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
-      "https://sciencecoop.ubc.ca/sitemap.xml"
+      "https://sciencecoop.ubc.ca/sitemap.xml",
+      "https://sciencecoop.ubc.ca/"
     ],
     "source_modified_at": "2025-09-04T10:01:25-07:00",
     "status": "collected",
@@ -3203,7 +3338,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2025-08-12T10:36:32-07:00",
+    "source_modified_at": "2026-12-03T10:39:28-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:5af4984b-9602-47fe-b556-9b3a19b6240d",
@@ -3215,7 +3350,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-09-03T10:14:39-07:00",
+    "source_modified_at": "2026-10-02T16:37:28-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:d903572d-c88f-4624-99be-c80264f85f50",
@@ -3239,7 +3374,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-09-09T13:53:08-07:00",
+    "source_modified_at": "2026-10-14T14:11:50-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:a1e6091a-ea9d-4e76-a242-2abec2e2fc31",
@@ -3251,7 +3386,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2024-12-05T11:08:08-08:00",
+    "source_modified_at": "2026-10-07T09:36:35-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:c9033a46-6aad-4dfb-9c9a-97bdb8146fee",
@@ -3263,7 +3398,7 @@
       "https://sciencecoop.ubc.ca/jsonapi/node/ubc_page",
       "https://sciencecoop.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-04-21T10:11:17-07:00",
+    "source_modified_at": "2026-10-30T07:43:02-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:science-coop:da38eaaa-75a8-4325-bf83-1484261ad5ac",

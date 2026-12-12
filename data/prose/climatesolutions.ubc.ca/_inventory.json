@@ -3,6 +3,7 @@
     "url": "https://climatesolutions.ubc.ca/",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-10-16T11:20:52-07:00",
@@ -12,9 +13,54 @@
     "resolved_url": "https://climatesolutions.ubc.ca/node/3"
   },
   {
+    "url": "https://climatesolutions.ubc.ca/%20",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://climatesolutions.ubc.ca/%20",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/2026-climate-catalyst-award-winners",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:3a39d761-4fdf-4626-84ca-c265dd797c93",
+    "resolved_url": "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards/2026-climate-catalyst-award-recipients"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/Benson-Amram%2C%20Sarah%20%7C%20Faculty%20Profile%20%7C%20UBC%20Forestry%20%26%20Environmental%20Stewardship%20",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://climatesolutions.ubc.ca/Benson-Amram%2C%20Sarah%20%7C%20Faculty%20Profile%20%7C%20UBC%20Forestry%20%26%20Environmental%20Stewardship%20",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/Rachel%20Scholes%20-%20UBC%20Civil%20Engineering%20",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://climatesolutions.ubc.ca/Rachel%20Scholes%20-%20UBC%20Civil%20Engineering%20",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://climatesolutions.ubc.ca/about-collective",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-04T18:09:14+00:00",
@@ -27,6 +73,7 @@
     "url": "https://climatesolutions.ubc.ca/about-collective/steering-committee-staff",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-12-17T22:30:07+00:00",
@@ -39,6 +86,7 @@
     "url": "https://climatesolutions.ubc.ca/about/annual-reports",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-16T18:19:07+00:00",
@@ -62,6 +110,7 @@
     "url": "https://climatesolutions.ubc.ca/climate-solutions-research",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-10T21:58:28+00:00",
@@ -71,9 +120,21 @@
     "resolved_url": "https://climatesolutions.ubc.ca/climate-solutions-research"
   },
   {
+    "url": "https://climatesolutions.ubc.ca/climate-solutions-research/climate-researcher-database",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://climatesolutions.ubc.ca/climate-solutions-research/climate-researcher-database",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-11-19T06:41:02+00:00",
@@ -86,6 +147,7 @@
     "url": "https://climatesolutions.ubc.ca/contact-us",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-04T21:49:18+00:00",
@@ -93,6 +155,17 @@
     "reason": null,
     "article_id": "prose:climatesolutions.ubc.ca:04806bf5-fa17-46ac-86b3-abca6b75cf85",
     "resolved_url": "https://climatesolutions.ubc.ca/contact-us"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/contact-us/subscribe-updates",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/announcing-202425-solutions-scholars-projects"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://climatesolutions.ubc.ca/subscribe-updates; browser escalation failed with Rendered HTTP 403: https://climatesolutions.ubc.ca/subscribe-updates",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://climatesolutions.ubc.ca/contact-us/subscribe-updates-webform",
@@ -106,9 +179,21 @@
     "resolved_url": "https://climatesolutions.ubc.ca/contact-us/subscribe-updates-webform"
   },
   {
+    "url": "https://climatesolutions.ubc.ca/early-career-researcher-stream",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:a970a8c6-05d9-47d0-9817-90c1e58559c0",
+    "resolved_url": "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards/early-career-researcher-stream"
+  },
+  {
     "url": "https://climatesolutions.ubc.ca/events-news",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-04T18:35:48+00:00",
@@ -121,6 +206,7 @@
     "url": "https://climatesolutions.ubc.ca/find-researcher",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-04T18:31:04+00:00",
@@ -130,9 +216,142 @@
     "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
   },
   {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=0",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=1",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=10",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=11",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=2",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=3",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=4",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=5",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=6",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=7",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=8",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/find-researcher?page=9",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/find-researcher"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:51c05e3a-618c-40f1-8818-e5288101cbb2",
+    "resolved_url": "https://climatesolutions.ubc.ca/find-researcher"
+  },
+  {
     "url": "https://climatesolutions.ubc.ca/funding-opportunities",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-04T18:18:06+00:00",
@@ -145,6 +364,7 @@
     "url": "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-10T18:47:54+00:00",
@@ -183,9 +403,20 @@
       "https://climatesolutions.ubc.ca/sitemap.xml",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-11-25T21:26:11+00:00",
+    "source_modified_at": "2026-12-07T16:53:17+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:climatesolutions.ubc.ca:72e1a775-ae7d-4f1d-ad1f-b98ebc6fd416",
+    "resolved_url": "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards/knowledge-exchange-stream"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/knowledge-exchange-stream",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:climatesolutions.ubc.ca:72e1a775-ae7d-4f1d-ad1f-b98ebc6fd416",
     "resolved_url": "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards/knowledge-exchange-stream"
   },
@@ -221,6 +452,380 @@
     "reason": null,
     "article_id": "prose:climatesolutions.ubc.ca:72dbf7f05764f25c679cf148",
     "resolved_url": "https://climatesolutions.ubc.ca/mailing-list-unsubscribe"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/59",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/about/annual-reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/59",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/20242025-solution-scholar-projectspdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/20242025-solution-scholar-projectspdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/20250903csrcsummaryreportfinalpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/about-collective"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/20250903csrcsummaryreportfinalpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/2026-2027-solutions-scholars-applicationtemplatepdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/solutions-scholars-program/apply-program"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/2026-2027-solutions-scholars-applicationtemplatepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/2026csrcsummaryreportfinaloct-16pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/2026csrcsummaryreportfinaloct-16pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/2clmatejusticeedposterpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/2clmatejusticeedposterpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/3e2eghg-online-services-poster-finalpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/3e2eghg-online-services-poster-finalpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/4vernon-cec-poster-finalpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/4vernon-cec-poster-finalpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/5wisecposterpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/5wisecposterpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/6polarized-24-x-36-infinalpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/6polarized-24-x-36-infinalpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/abstractcommunicationheatwave-concernspdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/abstractcommunicationheatwave-concernspdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/beyondtheclimatebubblefinal-nov-2026pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/beyondtheclimatebubblefinal-nov-2026pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/carbon-offsetssolutions-scholars-op-edwith-linkpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/carbon-offsetssolutions-scholars-op-edwith-linkpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/catalyst-awardknowledge-exchangejanuary-2027application-templatepdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards/knowledge-exchange-stream"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/catalyst-awardknowledge-exchangejanuary-2027application-templatepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/climate-scholars-final-reportpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/climate-scholars-final-reportpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/explainer-1-agroecology-climatepdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/explainer-1-agroecology-climatepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/explainer-2-agroecology-climatepdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/explainer-2-agroecology-climatepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/gks-2026-cfp-eng-longpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/call-proposals-climate-change-climate-crisis-canadian-perspectives"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/gks-2026-cfp-eng-longpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/hottopics-mlwp-and-heatwaves-ubcpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/hottopics-mlwp-and-heatwaves-ubcpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/iasnr-conference-june-2025pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/iasnr-conference-june-2025pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/needs-assessment-report-ecccnamepdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/needs-assessment-report-ecccnamepdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/print-advancing-climate-mitigation-and-adaptation-through-agroecological-transitions",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/print-advancing-climate-mitigation-and-adaptation-through-agroecological-transitions",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/print-carbon-offsets-climate-action-or-sustainability-illusion-1pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/print-carbon-offsets-climate-action-or-sustainability-illusion-1pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/print-posterprovost-dash-cardenas-1pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/print-posterprovost-dash-cardenas-1pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/printsolutions-scholar-summit-heatwaves-poster-a1-1pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/printsolutions-scholar-summit-heatwaves-poster-a1-1pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/reflections-deep-canvassing-vernonfinal-nov-2026pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/reflections-deep-canvassing-vernonfinal-nov-2026pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/sax-2025-learning-go-experiences-researching-urban-stewardship-practices-through",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/sax-2025-learning-go-experiences-researching-urban-stewardship-practices-through",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/scholars-initative-final-report-one-page-abstractpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/scholars-initative-final-report-one-page-abstractpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/solschol042026communicating-climate-extremespdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/solschol042026communicating-climate-extremespdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/solutions-scholarsdeveloping-climate-justice-cohortpdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/solutions-scholarsdeveloping-climate-justice-cohortpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/templateclimate-catalyst-awardecr-stream2026pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/funding-opportunities/climate-catalyst-awards/early-career-researcher-stream"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/templateclimate-catalyst-awardecr-stream2026pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/wisecfinalreport-1pdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/climate-solutions-research/solutions-scholars-library"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/wisecfinalreport-1pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/media/document/workshop-1-executive-summarypdf",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/catalyst-awards-taking-shape-understanding-bc-food-systems-policy-landscape"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://climatesolutions.ubc.ca/media/document/workshop-1-executive-summarypdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/news-and-events",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:f8a0570a-773a-4cdb-8191-b821ab25841e",
+    "resolved_url": "https://climatesolutions.ubc.ca/events-news"
   },
   {
     "url": "https://climatesolutions.ubc.ca/news-and-events/ai-climate-conversation",
@@ -302,9 +907,10 @@
   {
     "url": "https://climatesolutions.ubc.ca/news-and-events/building-low-carbon-future-climate-conversation",
     "discovered_by": [
-      "https://climatesolutions.ubc.ca/sitemap.xml"
+      "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/"
     ],
-    "source_modified_at": "2026-11-29T18:17:34-07:00",
+    "source_modified_at": "2026-12-08T14:02:42-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:climatesolutions.ubc.ca:545c1fe1212daa36ad7f57c3",
@@ -355,11 +961,23 @@
     "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/carbonwaveevent"
   },
   {
+    "url": "https://climatesolutions.ubc.ca/news-and-events/catalyst-awards-taking-shape-regenerative-imagination",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/"
+    ],
+    "source_modified_at": "2026-12-08T14:01:32-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:climatesolutions.ubc.ca:1629f8f57c4f18a055130a58",
+    "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/catalyst-awards-taking-shape-regenerative-imagination"
+  },
+  {
     "url": "https://climatesolutions.ubc.ca/news-and-events/catalyst-awards-taking-shape-understanding-bc-food-systems-policy-landscape",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-18T14:06:12-07:00",
+    "source_modified_at": "2026-12-08T13:58:47-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:climatesolutions.ubc.ca:6ba6f47653df1f2f63fb20fc",
@@ -445,9 +1063,10 @@
   {
     "url": "https://climatesolutions.ubc.ca/news-and-events/climate-mixers-connect-research-kelowna-and-vancouver",
     "discovered_by": [
-      "https://climatesolutions.ubc.ca/sitemap.xml"
+      "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/"
     ],
-    "source_modified_at": "2026-12-03T10:00:25-07:00",
+    "source_modified_at": "2026-12-08T14:00:08-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:climatesolutions.ubc.ca:e629d11d07f87980acdea696",
@@ -5935,11 +6554,67 @@
     "url": "https://climatesolutions.ubc.ca/news-and-events/news",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-12-01T22:39:18+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:climatesolutions.ubc.ca:30b4d819-82ce-412b-baf6-bc9c0a8cfc7f",
+    "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/news"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/news-and-events/news?page=0",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:30b4d819-82ce-412b-baf6-bc9c0a8cfc7f",
+    "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/news"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/news-and-events/news?page=1",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:30b4d819-82ce-412b-baf6-bc9c0a8cfc7f",
+    "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/news"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/news-and-events/news?page=2",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:30b4d819-82ce-412b-baf6-bc9c0a8cfc7f",
+    "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/news"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/news-and-events/news?page=3",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:30b4d819-82ce-412b-baf6-bc9c0a8cfc7f",
+    "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/news"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/news-and-events/news?page=4",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:climatesolutions.ubc.ca:30b4d819-82ce-412b-baf6-bc9c0a8cfc7f",
     "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/news"
   },
@@ -6044,7 +6719,8 @@
   {
     "url": "https://climatesolutions.ubc.ca/news-and-events/where-are-you-finding-hope-climate-conversation-about-recent-advances-and",
     "discovered_by": [
-      "https://climatesolutions.ubc.ca/sitemap.xml"
+      "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/"
     ],
     "source_modified_at": "2026-11-25T12:29:52-07:00",
     "status": "collected",
@@ -6053,9 +6729,21 @@
     "resolved_url": "https://climatesolutions.ubc.ca/news-and-events/where-are-you-finding-hope-climate-conversation-about-recent-advances-and"
   },
   {
+    "url": "https://climatesolutions.ubc.ca/news-events",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/launching-collective-and-keeping-connected"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:f8a0570a-773a-4cdb-8191-b821ab25841e",
+    "resolved_url": "https://climatesolutions.ubc.ca/events-news"
+  },
+  {
     "url": "https://climatesolutions.ubc.ca/node/3",
     "discovered_by": [
-      "https://climatesolutions.ubc.ca/sitemap.xml"
+      "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/"
     ],
     "source_modified_at": "2026-10-16T11:20:52-07:00",
     "status": "duplicate",
@@ -12484,6 +13172,17 @@
     "article_id": null
   },
   {
+    "url": "https://climatesolutions.ubc.ca/scholar-support",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/scholars_confirmation"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://climatesolutions.ubc.ca/scholar-support; browser escalation failed with Rendered HTTP 403: https://climatesolutions.ubc.ca/scholar-support",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://climatesolutions.ubc.ca/scholars_confirmation",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
@@ -12496,27 +13195,51 @@
     "resolved_url": "https://climatesolutions.ubc.ca/scholars_confirmation"
   },
   {
+    "url": "https://climatesolutions.ubc.ca/solutions-scholars",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:climatesolutions.ubc.ca:b632b38bda72d8e44486f784",
+    "resolved_url": "https://climatesolutions.ubc.ca/solutions-scholars-program"
+  },
+  {
     "url": "https://climatesolutions.ubc.ca/solutions-scholars-program",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-11-05T18:15:53+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:climatesolutions.ubc.ca:71a1ec6a-301f-489e-8859-086386618dee",
+    "source_modified_at": "2026-12-08T21:33:28+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:b632b38bda72d8e44486f784",
     "resolved_url": "https://climatesolutions.ubc.ca/solutions-scholars-program"
   },
   {
     "url": "https://climatesolutions.ubc.ca/solutions-scholars-program/apply-program",
     "discovered_by": [
-      "https://climatesolutions.ubc.ca/sitemap.xml"
+      "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T14:45:09-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:climatesolutions.ubc.ca:a3f20e42db98a7c726e330f0",
     "resolved_url": "https://climatesolutions.ubc.ca/solutions-scholars-program/apply-program"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/solutions-scholars-program/meet-our-solutions-scholars",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/announcing-202425-solutions-scholars"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:70385fe4-2d45-4dbc-b29c-a2088edfd0a0",
+    "resolved_url": "https://climatesolutions.ubc.ca/solutions-scholars-program/meet-solutions-scholars"
   },
   {
     "url": "https://climatesolutions.ubc.ca/solutions-scholars-program/meet-our-solutions-scholars/solutions-scholars-alumni",
@@ -12534,6 +13257,7 @@
     "url": "https://climatesolutions.ubc.ca/solutions-scholars-program/meet-solutions-scholars",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-13T18:08:34+00:00",
@@ -12546,6 +13270,7 @@
     "url": "https://climatesolutions.ubc.ca/solutions-scholars-program/solutions-scholars-research-projects",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-17T17:43:00+00:00",
@@ -12558,6 +13283,7 @@
     "url": "https://climatesolutions.ubc.ca/solutions-scholars-program/submit-project-proposal",
     "discovered_by": [
       "https://climatesolutions.ubc.ca/sitemap.xml",
+      "https://climatesolutions.ubc.ca/",
       "https://climatesolutions.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-05T17:48:10+00:00",
@@ -12565,5 +13291,16 @@
     "reason": null,
     "article_id": "prose:climatesolutions.ubc.ca:b46ed7e4-6e2e-4160-bae9-ac6211210fa5",
     "resolved_url": "https://climatesolutions.ubc.ca/solutions-scholars-program/submit-project-proposal"
+  },
+  {
+    "url": "https://climatesolutions.ubc.ca/solutions-scholars/meet-our-solutions-scholars",
+    "discovered_by": [
+      "https://climatesolutions.ubc.ca/news-and-events/launching-collective-and-keeping-connected"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatesolutions.ubc.ca:70385fe4-2d45-4dbc-b29c-a2088edfd0a0",
+    "resolved_url": "https://climatesolutions.ubc.ca/solutions-scholars-program/meet-solutions-scholars"
   }
 ]

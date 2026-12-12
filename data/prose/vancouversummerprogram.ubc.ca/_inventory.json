@@ -3,6 +3,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -16,6 +17,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/after-accepted/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-10T03:59:52Z",
@@ -28,6 +30,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/after-accepted/health-insurance/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-29T16:11:00Z",
@@ -52,6 +55,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/after-accepted/travel-documents-and-forms/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-10T04:01:22Z",
@@ -64,9 +68,10 @@
     "url": "https://vancouversummerprogram.ubc.ca/after-accepted/when-plans-change/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-10-28T15:48:02Z",
+    "source_modified_at": "2026-12-09T17:28:47Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:vancouversummerprogram.ubc.ca:3256",
@@ -112,6 +117,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/apply-now/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-01T22:48:52Z",
@@ -124,6 +130,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/apply-now/application-requirements/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-02-06T21:48:12Z",
@@ -136,6 +143,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/apply-now/applying-to-ubc-vsp/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-01T16:09:43Z",
@@ -148,6 +156,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/apply-now/fees-and-expenses/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-27T16:10:50Z",
@@ -173,7 +182,7 @@
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-12-01T22:47:08Z",
+    "source_modified_at": "2026-12-08T16:01:25Z",
     "status": "excluded",
     "reason": "Source API marks the record protected or not published.",
     "article_id": null
@@ -191,9 +200,32 @@
     "resolved_url": "https://vancouversummerprogram.ubc.ca/apply-now/information-for-partner-institutions-landing/"
   },
   {
+    "url": "https://vancouversummerprogram.ubc.ca/apply-now/information-for-partner-institutions/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/apply-now/information-for-partner-institutions-landing/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vancouversummerprogram.ubc.ca/apply-now/information-for-partner-institutions/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/applying-to-ubc-vsp/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/6-awesome-spaces-to-study-on-the-ubc-vancouver-campus/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vancouversummerprogram.ubc.ca/applying-to-ubc-vsp/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://vancouversummerprogram.ubc.ca/blog/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-03-31T18:18:04Z",
@@ -213,6 +245,61 @@
     "reason": null,
     "article_id": "prose:vancouversummerprogram.ubc.ca:2017",
     "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/6-awesome-spaces-to-study-on-the-ubc-vancouver-campus/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/blog/category/uncategorized/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/category/uncategorized/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/blog/category/vsp-campus-spotlight/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/category/vsp-campus-spotlight/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/blog/category/vsp-faculty-spotlight/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/category/vsp-faculty-spotlight/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/blog/category/vsp-faq/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/category/vsp-faq/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/blog/category/vsp-misc/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/category/vsp-misc/"
   },
   {
     "url": "https://vancouversummerprogram.ubc.ca/blog/discover-the-university-of-british-columbia/",
@@ -584,10 +671,9 @@
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-info-sessions-1.xml"
     ],
     "source_modified_at": "2025-10-27T21:58:17+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:vancouversummerprogram.ubc.ca:4307",
-    "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/info-sessions/january-13-2026/"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://vancouversummerprogram.ubc.ca/blog/info-sessions/january-14-2025/",
@@ -841,6 +927,28 @@
     "reason": null,
     "article_id": "prose:vancouversummerprogram.ubc.ca:886",
     "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/info-sessions/october-26-2021/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/blog/page/2/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:vancouversummerprogram.ubc.ca:080732555ad030e20a135e89",
+    "resolved_url": "https://vancouversummerprogram.ubc.ca/blog/page/2/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/blog/post-vsp-2022-program-highlights-what-now/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/vsp-faculty-spotlight-1-a-day-in-the-life-of-ubc-nursing-student-cathy-zhu/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vancouversummerprogram.ubc.ca/blog/post-vsp-2022-program-highlights-what-now/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://vancouversummerprogram.ubc.ca/blog/student-testimonials/1187/",
@@ -1462,6 +1570,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/blog/vsp-alumni-experiences-a-vsp-friendgroup-feature/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2025-07-09T23:09:24Z",
@@ -1522,6 +1631,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/blog/vsp-alumni-experiences-winnona-wu/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2025-08-08T21:16:57Z",
@@ -1582,6 +1692,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/blog/vsp-nursing-alumni-experiences-gigi-gillian-cassandra-from-the-university-of-hong-kong/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-01-23T00:40:10Z",
@@ -1594,6 +1705,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/contact/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-02T14:30:17Z",
@@ -1606,6 +1718,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/course-packages/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-10T20:14:27Z",
@@ -1613,6 +1726,17 @@
     "reason": null,
     "article_id": "prose:vancouversummerprogram.ubc.ca:9",
     "resolved_url": "https://vancouversummerprogram.ubc.ca/course-packages/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/course-packages/architecture-landscape-architecture-2/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/vsp-faculty-spotlight-3-exploring-ubc-engineering-with-student-ahijit-banerjee/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vancouversummerprogram.ubc.ca/course-packages/architecture-landscape-architecture-2/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://vancouversummerprogram.ubc.ca/course-packages/arts-july-2027/",
@@ -1668,6 +1792,17 @@
     "reason": null,
     "article_id": "prose:vancouversummerprogram.ubc.ca:11790",
     "resolved_url": "https://vancouversummerprogram.ubc.ca/course-packages/cesd-july-2027/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/course-packages/community-and-regional-planning-3/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/vsp-faculty-spotlight-3-exploring-ubc-engineering-with-student-ahijit-banerjee/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://vancouversummerprogram.ubc.ca/course-packages/community-and-regional-planning-3/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://vancouversummerprogram.ubc.ca/course-packages/dentistry-july-2027/",
@@ -1762,7 +1897,7 @@
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/course-packages"
     ],
-    "source_modified_at": "2026-11-23T15:28:06Z",
+    "source_modified_at": "2026-12-08T16:47:29Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:vancouversummerprogram.ubc.ca:11785",
@@ -1809,6 +1944,17 @@
     "source_modified_at": "2026-11-17T17:52:35Z",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:vancouversummerprogram.ubc.ca:11781",
+    "resolved_url": "https://vancouversummerprogram.ubc.ca/course-packages/nursing-july-2027/"
+  },
+  {
+    "url": "https://vancouversummerprogram.ubc.ca/course-packages/nursing/",
+    "discovered_by": [
+      "https://vancouversummerprogram.ubc.ca/blog/vsp-faculty-spotlight-3-exploring-ubc-engineering-with-student-ahijit-banerjee/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:vancouversummerprogram.ubc.ca:11781",
     "resolved_url": "https://vancouversummerprogram.ubc.ca/course-packages/nursing-july-2027/"
   },
@@ -1896,6 +2042,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/student-life/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-03-31T18:18:05Z",
@@ -1908,6 +2055,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/student-life/accommodation/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-12T18:36:01Z",
@@ -1920,6 +2068,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/student-life/activities/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-28T18:52:49Z",
@@ -1932,6 +2081,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/student-life/program-timeline/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-09T17:13:57Z",
@@ -1944,6 +2094,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/student-life/the-ubc-campus/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-10-06T17:43:37Z",
@@ -1956,6 +2107,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/student-life/vancouver-life/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-10-06T17:42:24Z",
@@ -2004,6 +2156,7 @@
     "url": "https://vancouversummerprogram.ubc.ca/ubc-vsp-privacy-policy/",
     "discovered_by": [
       "https://vancouversummerprogram.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://vancouversummerprogram.ubc.ca/",
       "https://vancouversummerprogram.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-03-31T18:18:05Z",

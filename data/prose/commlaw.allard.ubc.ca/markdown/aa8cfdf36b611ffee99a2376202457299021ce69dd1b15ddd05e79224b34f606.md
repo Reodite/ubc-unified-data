@@ -1,0 +1,1 @@
+[https://videogamelaw\.sites\.olt\.ubc\.ca/files/2021/03/Allard\_Talk\_7\_CommLaw21\_AudioSlides\_smal\.pptx](https://videogamelaw.sites.olt.ubc.ca/files/2021/03/Allard_Talk_7_CommLaw21_AudioSlides_smal.pptx)[Image](https://coursespaces.ubc.ca/content/uploads/sites/18/2021/02/Screen-Shot-2021-03-04-at-1.28.05-AM.png)

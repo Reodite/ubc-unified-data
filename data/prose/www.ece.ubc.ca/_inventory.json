@@ -3,6 +3,7 @@
     "url": "https://www.ece.ubc.ca/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -11,6 +12,105 @@
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:133",
     "resolved_url": "https://www.ece.ubc.ca/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Egradsec/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~jurij/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~gradsec/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~gradsec/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Egrecuc//etc/www/links.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~grecuc/research.htm"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/%7Egrecuc/etc/www/links.htm",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Elemieux/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~anthonyy/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:d396e7d18ad64772dac6cb0b",
+    "resolved_url": "https://people.ece.ubc.ca/~lemieux/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Emehdia/index.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~mehdia/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/%7Emehdia/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Emehdia/misc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~mehdia/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/%7Emehdia/misc.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Emehdia/priv",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~mehdia/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/%7Emehdia/priv",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Emehdia/proj.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~mehdia/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/%7Emehdia/proj.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Emehdia/project",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~mehdia/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:1640",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/undergraduates/capstone/project-submission/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/%7Emehdia/pub.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~mehdia/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/%7Emehdia/pub.html",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.ece.ubc.ca/19223-2/",
@@ -45,6 +145,17 @@
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:20887",
     "resolved_url": "https://www.ece.ubc.ca/2023-capstone-design-innovation-day/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/2023-ece-three-minute-thesis-participants/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/student-life/ece-three-minute-thesis/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:20493",
+    "resolved_url": "https://ece.ubc.ca/2023-three-minute-thesis-ece-participants/"
   },
   {
     "url": "https://www.ece.ubc.ca/2023-three-minute-thesis-ece-participants/",
@@ -107,9 +218,21 @@
     "resolved_url": "https://ece.sites.olt.ubc.ca/25229-2/"
   },
   {
+    "url": "https://www.ece.ubc.ca/Sudip-Shekhar/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/dr-sudip-shekhar-wins-schmidt-polymaths-science-award/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4963",
+    "resolved_url": "https://ece.ubc.ca/sudip-shekhar/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/about/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-08T17:16:16Z",
@@ -134,6 +257,7 @@
     "url": "https://www.ece.ubc.ca/about/contact-us/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-11-03T19:19:54Z",
@@ -143,9 +267,21 @@
     "resolved_url": "https://www.ece.ubc.ca/about/contact-us/"
   },
   {
+    "url": "https://www.ece.ubc.ca/about/department-leadership/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/darla-la-pierre/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/about/department-leadership/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.ece.ubc.ca/about/ece-health-safety/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-23T18:51:52Z",
@@ -170,6 +306,7 @@
     "url": "https://www.ece.ubc.ca/about/ece-zoom-backgrounds-and-templates/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-10-18T18:29:18Z",
@@ -182,6 +319,7 @@
     "url": "https://www.ece.ubc.ca/about/ece-zoom-backgrounds-and-templates/ece-zoom-backgrounds/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-10-22T22:17:11Z",
@@ -194,6 +332,7 @@
     "url": "https://www.ece.ubc.ca/about/ece-zoom-backgrounds-and-templates/powerpoint-templates/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-10-18T18:23:58Z",
@@ -203,9 +342,32 @@
     "resolved_url": "https://www.ece.ubc.ca/about/ece-zoom-backgrounds-and-templates/powerpoint-templates/"
   },
   {
+    "url": "https://www.ece.ubc.ca/about/ece-zoom-backgrounds/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/about/ece-zoom-backgrounds-and-templates/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:17090",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/about/ece-zoom-backgrounds-and-templates/ece-zoom-backgrounds/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/about/faculty/",
+    "discovered_by": [
+      "https://ece.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://ece.ubc.ca/people/faculty/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/about/heads-message/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-21T18:40:27Z",
@@ -218,6 +380,7 @@
     "url": "https://www.ece.ubc.ca/about/industry/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-21T18:35:46Z",
@@ -230,6 +393,7 @@
     "url": "https://www.ece.ubc.ca/about/openings/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-12-24T00:10:41Z",
@@ -242,9 +406,10 @@
     "url": "https://www.ece.ubc.ca/about/openings/faculty-positions/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-12-03T20:32:24Z",
+    "source_modified_at": "2026-12-08T17:35:52Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:194",
@@ -254,6 +419,7 @@
     "url": "https://www.ece.ubc.ca/about/openings/staff-positions/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-06-27T18:48:29Z",
@@ -266,6 +432,7 @@
     "url": "https://www.ece.ubc.ca/about/room-bookings/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-02T17:56:59Z",
@@ -273,6 +440,28 @@
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:8200",
     "resolved_url": "https://www.ece.ubc.ca/about/room-bookings/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/academic-programs/graduate/programs/doctoral-program/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/about/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:430",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/graduate/programs/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/academic-programs/undergraduates/programs/",
+    "discovered_by": [
+      "https://ece.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:307",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/undergraduates/programs/"
   },
   {
     "url": "https://www.ece.ubc.ca/adrien-desjardins/",
@@ -429,6 +618,17 @@
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:18666",
     "resolved_url": "https://www.ece.ubc.ca/alumni-perspectives-sebastian-zhou-soc-global-routing-techniques/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/alumni/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/congratulations-2022-graduates/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:16600",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/engage-with-ece/alumni/"
   },
   {
     "url": "https://www.ece.ubc.ca/andre-ivanov/",
@@ -693,6 +893,7 @@
     "url": "https://www.ece.ubc.ca/communicate/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-12-10T19:53:00Z",
@@ -750,6 +951,1161 @@
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:4255",
     "resolved_url": "https://www.ece.ubc.ca/could-a-diy-ultrasound-be-in-your-future-ubc-breakthrough-opens-door-to-100-ultrasound-machine/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-211/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4011",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-211/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-221/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/courses/cpen-431/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4008",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-221a/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-221a/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4008",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-221a/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-221b/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:25883",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/undergraduates/courses/cpen-221b/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-223/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/tor-aaamodt/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8371",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-223/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-281-0/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3803",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-281-0/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-311/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/tor-aaamodt/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3872",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-311/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-312/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3994",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-312/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-331/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/courses/cpen-431/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4002",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-331/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-333/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/courses/cpen-441/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3864",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-333a/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-333A/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3864",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-333a/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-333B/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:25909",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/undergraduates/courses/cpen-333b/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-355/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8420",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-355/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-391/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/tor-aaamodt/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3854",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-391/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-411/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/tor-aaamodt/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3982",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-411/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-412/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3843",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-412/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-421/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3796",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-421/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-422-2/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3835",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-422-2/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-431/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3980",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-431/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-432/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3792",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-432/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-442/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8444",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-442/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-455/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8404",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-455/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-491/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/hamed-ahmadi/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3788",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-491/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-502/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8424",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-502/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-511/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8447",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/graduate/courses/cpen-511/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-514/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:21990",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/graduate/courses/cpen-514/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-elec-481/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3808",
+    "resolved_url": "https://ece.ubc.ca/courses/cpen-elec-481/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-elec-497/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8453",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/courses/cpen-elec-497/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/cpen-elec-499/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4015",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/courses/cpen-elec-499/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-549/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4115",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-549/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-550/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4121",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-550/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-553/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4099",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-553/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-555/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3898",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-555/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-560/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4185",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-560/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-562/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4199",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-562/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-565/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4191",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-565/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-566/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:13730",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-566/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-571a/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4095",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-571a/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-571e/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4101",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-571e/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-571f/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:13743",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-571f/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-571i/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:13748",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-571i/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-571l/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4155",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-571l/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-571t/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4125",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-571t/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-571z/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:13735",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-571z/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-589/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:13753",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-589/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-597/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3940",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-597/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-599/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4081",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-599/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/eece-699/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4079",
+    "resolved_url": "https://ece.ubc.ca/courses/eece-699/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-201/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3882",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-201/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-202/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3890",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-202/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-203/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3888",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-203/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-204/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3886",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-204/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-205/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3806",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-205/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-211/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3998",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-211/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-221/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3884",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-221/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-271/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/purang-abolmaesumi/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3880",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-271/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-291/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/purang-abolmaesumi/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3876",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-291/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-292/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3996",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-292/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-301/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3874",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-301/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-302/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4006",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-302/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-311/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3870",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-311/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-315/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/courses/elec-461/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4004",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-315/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-331/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3866",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-331/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-341/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3862",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-341/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-342/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3860",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-342/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-343/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4000",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-343/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-344/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3790",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-344/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-352/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3858",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-352/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-371/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3992",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-371/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-391/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3990",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-391/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-401/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3852",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-401/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-402/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3988",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-402/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-403/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3986",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-403/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-404/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3850",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-404/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-411/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3984",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-411/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-412/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4053",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-412/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-413/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4051",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-413/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-415/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3841",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-415/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-421/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3961",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-421/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-422/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3837",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-422/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-431/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3831",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-431/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-433/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3827",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-433/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-441/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3975",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-441/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-442/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3801",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-442/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-451/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3973",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-451/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-453/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3971",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-453/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-454/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3969",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-454/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-455/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3823",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-455/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-456/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3821",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-456/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-462/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4059",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-462/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-463/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4035",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-463/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-465/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4017",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-465/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-471/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3815",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-471/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-474/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3813",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-474/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-491/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/hamed-ahmadi/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3780",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-491/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-494/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/hamed-ahmadi/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3784",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-494/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-501/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8392",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-501/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-502/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8390",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-502/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-523/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/courses/elec-523/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8426",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-523/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-524/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8382",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-524/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-542/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8414",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-542/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-543/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8386",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-543/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-544/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8436",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-544/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-546/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:8428",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-546/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/course/elec-574/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4109",
+    "resolved_url": "https://ece.ubc.ca/courses/elec-574/"
   },
   {
     "url": "https://www.ece.ubc.ca/courses/",
@@ -3016,6 +4372,7 @@
     "url": "https://www.ece.ubc.ca/ece-professor-delivers-keynote-on-ai-and-the-future-of-software-engineering-education-at-fse-2026/",
     "discovered_by": [
       "https://ece.ubc.ca/post-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-08-04T16:24:44Z",
@@ -3531,6 +4888,7 @@
     "url": "https://www.ece.ubc.ca/engage-with-ece/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-03-12T18:47:56Z",
@@ -3543,6 +4901,7 @@
     "url": "https://www.ece.ubc.ca/engage-with-ece/alumni/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-22T22:56:04Z",
@@ -3555,6 +4914,7 @@
     "url": "https://www.ece.ubc.ca/engage-with-ece/edii-suggestion-box/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-06-24T21:12:17Z",
@@ -3646,6 +5006,94 @@
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:2067",
     "resolved_url": "https://www.ece.ubc.ca/faculty-staff-resources/visiting-faculty-and-students/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/faculty/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~grecuc/research.htm"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://ece.ubc.ca/people/faculty/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/faculty/ali-mesbah",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/ece-team-wins-distinguished-paper-award-at-icst-2018/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:3454",
+    "resolved_url": "https://ece.ubc.ca/ali-mesbah/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/faculty/greg-stewart",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/ece-researchers-join-the-fight-against-covid-19/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:14582",
+    "resolved_url": "https://ece.ubc.ca/greg-stewart/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/faculty/karen-cheung",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/prof-cheung-nominated-for-2020-ywca-women-of-distinction-award/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:5086",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/karen-cheung/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/faculty/lukas-chrostowski",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/prof-l-chrostowski-elected-to-royal-society-of-canadas-college-of-new-scholars-artists-and-scientists/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4715",
+    "resolved_url": "https://ece.ubc.ca/lukas-chrostowski/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/faculty/purang-abolmaesumi",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/ece-professor-elected-into-the-canadian-academy-of-engineering/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:1947",
+    "resolved_url": "https://ece.ubc.ca/purang-abolmaesumi/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/faculty/rabab-ward",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/ece-professor-elected-to-us-national-academy-of-engineering/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:6332",
+    "resolved_url": "https://ece.ubc.ca/rabab-ward/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/faculty/sid-fels",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/ece-student-pramit-saha-leads-imagine-speech-recognition-project/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4810",
+    "resolved_url": "https://ece.ubc.ca/sid-fels/"
   },
   {
     "url": "https://www.ece.ubc.ca/farshid-agharebparast/",
@@ -3759,6 +5207,7 @@
     "url": "https://www.ece.ubc.ca/graduate/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-08T17:18:26Z",
@@ -3771,6 +5220,7 @@
     "url": "https://www.ece.ubc.ca/graduate/awards-funding/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-16T17:57:37Z",
@@ -3783,6 +5233,7 @@
     "url": "https://www.ece.ubc.ca/graduate/awards-funding/teaching-assistantships/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-22T20:24:39Z",
@@ -3794,6 +5245,7 @@
   {
     "url": "https://www.ece.ubc.ca/graduate/awards-funding/teaching-assistantships/employee-id-and-employee-student-numbers/",
     "discovered_by": [
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-22T20:25:52Z",
@@ -3806,6 +5258,7 @@
     "url": "https://www.ece.ubc.ca/graduate/courses/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-23T21:55:41Z",
@@ -4055,9 +5508,21 @@
     "resolved_url": "https://www.ece.ubc.ca/graduate/courses/elec-582/"
   },
   {
+    "url": "https://www.ece.ubc.ca/graduate/doctoral-program/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:434",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/graduate/programs/doctoral-program/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/graduate/graduate-student-advising/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T16:30:24Z",
@@ -4070,6 +5535,7 @@
     "url": "https://www.ece.ubc.ca/graduate/graduate-student-newsletter-archive/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-07-16T23:11:44Z",
@@ -4079,9 +5545,21 @@
     "resolved_url": "https://www.ece.ubc.ca/graduate/graduate-student-newsletter-archive/"
   },
   {
+    "url": "https://www.ece.ubc.ca/graduate/master-applied-science/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:451",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/graduate/programs/master-applied-science/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/graduate/policies-and-procedures/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-29T18:06:34Z",
@@ -4286,6 +5764,7 @@
     "url": "https://www.ece.ubc.ca/graduate/programs/doctoral-program/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-05T16:34:49Z",
@@ -4298,6 +5777,7 @@
     "url": "https://www.ece.ubc.ca/graduate/programs/master-applied-science/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-16T18:11:21Z",
@@ -4310,6 +5790,7 @@
     "url": "https://www.ece.ubc.ca/graduate/programs/master-engineering/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-02T18:35:22Z",
@@ -5062,6 +6543,17 @@
     "resolved_url": "https://www.ece.ubc.ca/masc-student-selected-to-attend-2020-heidelberg-laureate-forum/"
   },
   {
+    "url": "https://www.ece.ubc.ca/master-engineering/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/graduate/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:461",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/graduate/programs/master-engineering/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/matei-ripeanu/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
@@ -5113,6 +6605,7 @@
     "url": "https://www.ece.ubc.ca/meet-the-students-shaping-the-future-of-automation-and-control-at-ubc/",
     "discovered_by": [
       "https://ece.ubc.ca/post-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-17T21:12:59Z",
@@ -5245,6 +6738,7 @@
     "url": "https://www.ece.ubc.ca/news-events/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T20:10:48Z",
@@ -5257,6 +6751,7 @@
     "url": "https://www.ece.ubc.ca/news-events/ececalendar/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-11-06T19:35:37Z",
@@ -5281,6 +6776,7 @@
     "url": "https://www.ece.ubc.ca/news-events/news-archive/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-09-09T18:03:02Z",
@@ -5293,6 +6789,7 @@
     "url": "https://www.ece.ubc.ca/news-events/news-archive/ece-graduate-and-postdoctoral-studies-student-perspective-stories/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-04-17T17:06:18Z",
@@ -5305,6 +6802,7 @@
     "url": "https://www.ece.ubc.ca/news-events/past-events/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-07-26T20:03:56Z",
@@ -5312,6 +6810,39 @@
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:15354",
     "resolved_url": "https://www.ece.ubc.ca/news-events/past-events/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/news/201108/ieee-vancouver-section-centennial-awards",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/biography.htm"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/news/201108/ieee-vancouver-section-centennial-awards",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/news/201201/dr-victor-leung-awarded-ubc-killam-research-prize",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/biography.htm"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/news/201201/dr-victor-leung-awarded-ubc-killam-research-prize",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/news/202006/ece-phd-candidate-awarded-prestigious-microsoft-research-grant",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~farahdeeba/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/news/202006/ece-phd-candidate-awarded-prestigious-microsoft-research-grant",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.ece.ubc.ca/nicolas-jaeger/",
@@ -5396,6 +6927,28 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ece.sites.olt.ubc.ca/organized-electrification/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/our-department/faculty/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/adrien-desjardins/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://ece.ubc.ca/people/faculty/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/our-department/openings/teaching-assistantships/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/student-life/student-checklist/before-you-come-to-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/our-department/openings/teaching-assistantships/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.ece.ubc.ca/panos-nasiopoulos/",
@@ -5634,6 +7187,17 @@
     "resolved_url": "https://www.ece.ubc.ca/professor-wei-yu-inaugural-speaker-ian-f-blake-lectureship/"
   },
   {
+    "url": "https://www.ece.ubc.ca/programs/biomedical-engineering-option/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:329",
+    "resolved_url": "https://ece.ubc.ca/undergraduates/programs/biomedical-engineering-option/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/purang-abolmaesumi/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
@@ -5721,6 +7285,7 @@
     "url": "https://www.ece.ubc.ca/research/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-08T17:17:30Z",
@@ -5733,6 +7298,7 @@
     "url": "https://www.ece.ubc.ca/research/biomedical-technologies/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T19:48:23Z",
@@ -5742,9 +7308,21 @@
     "resolved_url": "https://www.ece.ubc.ca/research/biomedical-technologies/"
   },
   {
+    "url": "https://www.ece.ubc.ca/research/biomedical-technologies/robotics-and-control/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/guy-dumont/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:4320",
+    "resolved_url": "https://ece.ubc.ca/robotics-and-control-lab-wins-student-paper-awards-at-spie-medical-imaging-2019/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/research/communication-systems/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T19:48:41Z",
@@ -5757,6 +7335,7 @@
     "url": "https://www.ece.ubc.ca/research/computer-and-software-systems/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T19:49:00Z",
@@ -5766,9 +7345,32 @@
     "resolved_url": "https://www.ece.ubc.ca/research/computer-and-software-systems/"
   },
   {
+    "url": "https://www.ece.ubc.ca/research/computer-and-software-systems/real-time-and-dependable-computing-lab-radical/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/sathish-gopalakrishnan/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:175",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/research/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/research/computer-and-software-systems/system-on-chip-soc/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/roberto-rosales/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:175",
+    "resolved_url": "https://ece.sites.olt.ubc.ca/research/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/research/emerging-micronano-technologies/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T19:49:18Z",
@@ -5781,6 +7383,7 @@
     "url": "https://www.ece.ubc.ca/research/energy-systems/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T19:49:32Z",
@@ -5793,6 +7396,7 @@
     "url": "https://www.ece.ubc.ca/research/optimization-learning-control/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-21T19:49:48Z",
@@ -6162,6 +7766,17 @@
     "resolved_url": "https://www.ece.ubc.ca/staff-perspectives-ross-sheppard-presidents-staff-award/"
   },
   {
+    "url": "https://www.ece.ubc.ca/staff/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~grecuc/research.htm"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://ece.ubc.ca/people/staff-directory/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/steve-wilton/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
@@ -6201,6 +7816,7 @@
     "url": "https://www.ece.ubc.ca/student-life/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-08T17:11:24Z",
@@ -6213,6 +7829,7 @@
     "url": "https://www.ece.ubc.ca/student-life/academic-resources/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-15T16:12:05Z",
@@ -6249,6 +7866,7 @@
     "url": "https://www.ece.ubc.ca/student-life/mentorship/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-23T23:51:51Z",
@@ -6357,6 +7975,7 @@
     "url": "https://www.ece.ubc.ca/student-life/student-design-teams/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-12-05T00:26:56Z",
@@ -6369,6 +7988,7 @@
     "url": "https://www.ece.ubc.ca/student-life/student-societies-and-clubs/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T18:34:03Z",
@@ -6381,6 +8001,7 @@
     "url": "https://www.ece.ubc.ca/student-life/student-wellness/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-23T15:58:28Z",
@@ -6609,6 +8230,7 @@
     "url": "https://www.ece.ubc.ca/ubc-ece-research-wins-best-paper-and-distinguished-paper-awards-at-dsn-2026/",
     "discovered_by": [
       "https://ece.ubc.ca/post-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-08-07T18:02:42Z",
@@ -6716,6 +8338,7 @@
     "url": "https://www.ece.ubc.ca/ubc-researchers-uncover-new-cyber-threat-to-water-and-energy-networks/",
     "discovered_by": [
       "https://ece.ubc.ca/post-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-29T15:56:57Z",
@@ -6785,6 +8408,17 @@
     "resolved_url": "https://www.ece.ubc.ca/ubcs-spring-graduation-ceremony/"
   },
   {
+    "url": "https://www.ece.ubc.ca/ugrad/electricalenergysystems/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~jurij/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ece.ubc.ca/ugrad/electricalenergysystems/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.ece.ubc.ca/undergraduate-and-graduate-ta-applications/",
     "discovered_by": [
       "https://www.ece.ubc.ca/wp-json/wp/v2/posts"
@@ -6799,6 +8433,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-29T19:13:56Z",
@@ -6808,9 +8443,21 @@
     "resolved_url": "https://www.ece.ubc.ca/undergraduates/"
   },
   {
+    "url": "https://www.ece.ubc.ca/undergraduates/academic-programs/undergraduates/programs/electrical-engineering-program/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:316",
+    "resolved_url": "https://ece.ubc.ca/undergraduates/programs/electrical-engineering-program/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/undergraduates/admissions/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-22T23:07:44Z",
@@ -6820,9 +8467,43 @@
     "resolved_url": "https://www.ece.ubc.ca/undergraduates/admissions/"
   },
   {
+    "url": "https://www.ece.ubc.ca/undergraduates/admissions/academic-programs/undergraduates/programs/biomedical-engineering-option/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:329",
+    "resolved_url": "https://ece.ubc.ca/undergraduates/programs/biomedical-engineering-option/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/undergraduates/admissions/academic-programs/undergraduates/programs/computer-engineering-program/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:335",
+    "resolved_url": "https://ece.ubc.ca/undergraduates/programs/computer-engineering-program/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/undergraduates/admissions/academic-programs/undergraduates/programs/electrical-engineering-program/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:316",
+    "resolved_url": "https://ece.ubc.ca/undergraduates/programs/electrical-engineering-program/"
+  },
+  {
     "url": "https://www.ece.ubc.ca/undergraduates/awards-funding/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T20:03:16Z",
@@ -6835,6 +8516,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/awards-funding/undergraduate-teaching-assistantships/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-27T21:56:55Z",
@@ -6859,6 +8541,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/capstone/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-07T21:06:29Z",
@@ -7122,6 +8805,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/courses/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-24T00:00:41Z",
@@ -7158,6 +8842,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/exchange/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-24T15:59:39Z",
@@ -7290,6 +8975,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/opportunities/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-02-10T02:28:12Z",
@@ -7326,6 +9012,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/peer-advisors/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-01-13T18:37:55Z",
@@ -7338,13 +9025,47 @@
     "url": "https://www.ece.ubc.ca/undergraduates/programs/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T22:47:43Z",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:www.ece.ubc.ca:307",
     "resolved_url": "https://www.ece.ubc.ca/undergraduates/programs/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/undergraduates/programs/academic-programs/undergraduates/programs/biomedical-engineering-option/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:329",
+    "resolved_url": "https://ece.ubc.ca/undergraduates/programs/biomedical-engineering-option/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/undergraduates/programs/academic-programs/undergraduates/programs/computer-engineering-program/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:335",
+    "resolved_url": "https://ece.ubc.ca/undergraduates/programs/computer-engineering-program/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/undergraduates/programs/academic-programs/undergraduates/programs/electrical-engineering-program/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/undergraduates/programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:316",
+    "resolved_url": "https://ece.ubc.ca/undergraduates/programs/electrical-engineering-program/"
   },
   {
     "url": "https://www.ece.ubc.ca/undergraduates/programs/biomedical-engineering-option/",
@@ -7376,7 +9097,7 @@
       "https://ece.ubc.ca/page-sitemap.xml",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-10-29T19:14:16Z",
+    "source_modified_at": "2026-12-08T16:20:05Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:316",
@@ -7386,6 +9107,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/undergrad-reg-guidelines/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-24T00:02:17Z",
@@ -7398,6 +9120,7 @@
     "url": "https://www.ece.ubc.ca/undergraduates/undergraduate-student-advising/",
     "discovered_by": [
       "https://ece.ubc.ca/page-sitemap.xml",
+      "https://ece.ubc.ca/",
       "https://www.ece.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-21T23:03:33Z",
@@ -7585,5 +9308,2205 @@
     "reason": null,
     "article_id": "prose:www.ece.ubc.ca:6647",
     "resolved_url": "https://www.ece.ubc.ca/zehua-wang/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~aaronsev",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~aaronsev/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~alexb",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~alexb/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~alexb/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~ameer",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~ameer/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~amesbah/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/ali-mesbah/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~amesbah/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~andrewl",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~andrewl/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~andrewl/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~anthonyy/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:a1eab4d188b6e7203b6f52aa",
+    "resolved_url": "https://people.ece.ubc.ca/~anthonyy/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~anthonyy/publications/lemieux-fpt2004.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~anthonyy/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:fd31f38198744518df447048",
+    "resolved_url": "https://people.ece.ubc.ca/~anthonyy/publications/lemieux-fpt2004.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~anthonyy/publications/resume.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~anthonyy/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~anthonyy/publications/resume.html",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~anthonyy/publications/yu-fpl2005.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~anthonyy/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:8f8dec686fa13e2427f163f8",
+    "resolved_url": "https://people.ece.ubc.ca/~anthonyy/publications/yu-fpl2005.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~anthonyy/publications/yu-fpt2005.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~anthonyy/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:ef8d5914e1c853bbb2acf48c",
+    "resolved_url": "https://people.ece.ubc.ca/~anthonyy/publications/yu-fpt2005.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~anthonyy/publications/yu-masc2005.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~anthonyy/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:eb06345d46f71991cdb1733d",
+    "resolved_url": "https://people.ece.ubc.ca/~anthonyy/publications/yu-masc2005.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~ayan",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:a83390083d162da42f57af7b",
+    "resolved_url": "https://people.ece.ubc.ca/~ayan/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~bradq",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:bf7cff8493089006091f79a0",
+    "resolved_url": "https://people.ece.ubc.ca/~bradq/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~cchou",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~cchou/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~cchou/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~chrisw",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~chrisw/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~chrisw/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~cindym",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:55bbb1d24bb979b2028ed5c6",
+    "resolved_url": "https://people.ece.ubc.ca/~cindym/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~cleung",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/cyril-leung/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~cleung/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~cwu",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~cwu/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~cwu/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~dariusc",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:932d6ccd274ee76abd67ce85",
+    "resolved_url": "https://people.ece.ubc.ca/~dariusc/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~dasj",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~dasj/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~dasj/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~davidg",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~davidg/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~dipanjan",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~dipanjan/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~dli",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~dli/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~dli/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~dsim",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~dsim/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~dsim/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~ecegsa",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/student-life/student-societies-and-clubs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.ece.ubc.ca:133",
+    "resolved_url": "https://gsa.ece.ubc.ca/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~eddyl/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~eddyl/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~eece480",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~pulfrey/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~eece480/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~eece480/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~eece577",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~pulfrey/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~eece577/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~eece577/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~elec256",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~elec256/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~elec452/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~elec452/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~elec456",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~elec456/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~elec565/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~elec565/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~elec569/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~elec569/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~farahdeeba/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/ece-phd-candidate-awarded-prestigious-microsoft-research-grant/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:154dee0d9799e62256a206d7",
+    "resolved_url": "https://people.ece.ubc.ca/~farahdeeba/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~glai",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~glai/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~grecuc/research.htm",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/cristian-sorin-grecu/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:2cfe2831498a0dc94ff4ee61",
+    "resolved_url": "https://people.ece.ubc.ca/~grecuc/research.htm"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~hameda/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/hamed-ahmadi/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:59673b49d066a4fc37c12a5f",
+    "resolved_url": "https://people.ece.ubc.ca/~hameda/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~hameda/index.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~hameda/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:ca559a3600b6effbaabc0122",
+    "resolved_url": "https://people.ece.ubc.ca/~hameda/index.htm"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~hct",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~steveo/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://hct.ece.ubc.ca/; browser escalation failed with Not a public UBC content endpoint: https://hct-lab.github.io/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~hosseino",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:51f87080f5a83a2b06a4ce1f",
+    "resolved_url": "https://people.ece.ubc.ca/~hosseino/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~ifblake/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/ian-blake/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:c10694484c3ea8a17515cdb2",
+    "resolved_url": "https://people.ece.ubc.ca/~ifblake/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~ivanov",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/faculty/andre-ivanov",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~jasony",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:bf607277755e5b4936aaf23f",
+    "resolved_url": "https://people.ece.ubc.ca/~jasony/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~jedwards",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~jedwards/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~jedwards/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~johnnyho",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 500: https://people.ece.ubc.ca/~johnnyho/; browser escalation failed with Rendered HTTP 500: https://people.ece.ubc.ca/~johnnyho/",
+    "article_id": null,
+    "http_status": 500
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~josephy",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/joseph-yan/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~josephy/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~josephy/pub.html",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/joseph-yan/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:ac20d24690a4b7f7d241ba72",
+    "resolved_url": "https://people.ece.ubc.ca/~josephy/pub.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~jpinilla/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~jpinilla/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~jrms/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/jose-marti/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:2fb13cfa9de00476508c57f2",
+    "resolved_url": "https://people.ece.ubc.ca/~jrms/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~julienl",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~julienl/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~julienl/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~julienl/activity.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/downloads.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~julienl/activity.htm; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~julienl/activity.htm",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~julienl/benchmarks.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/downloads.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~julienl/benchmarks.htm; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~julienl/benchmarks.htm",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~julienl/clock.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/downloads.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~julienl/clock.htm; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~julienl/clock.htm",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~julienl/pcad.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/downloads.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~julienl/pcad.htm; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~julienl/pcad.htm",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~jurij/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/juri-jatskevich/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:304dde23c0b8ed35ebef9fd1",
+    "resolved_url": "https://people.ece.ubc.ca/~jurij/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~karap",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:e2ded0b883bf005f8d057be4",
+    "resolved_url": "https://people.ece.ubc.ca/~karap/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~lemieux/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/guy-lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:d396e7d18ad64772dac6cb0b",
+    "resolved_url": "https://people.ece.ubc.ca/~lemieux/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~lemieux/avipollak.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:a8522d5c266cd2ed91fd5e3b",
+    "resolved_url": "https://people.ece.ubc.ca/~lemieux/avipollak.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~leos",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/leo-stocco/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~leos/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~marvint/",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~marvint/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~marvint/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~matei",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/matei-ripeanu/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~matei/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~matty/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/matthew-yedlin/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:0f7fed595766258f052e7df9",
+    "resolved_url": "https://people.ece.ubc.ca/~matty/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~mehdia",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:90a2619fe753d8efe8424c77",
+    "resolved_url": "https://people.ece.ubc.ca/~mehdia/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~mgort",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~mgort/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~miked/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/michael-davies/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:a81fa12a544a5ecbd1a376e4",
+    "resolved_url": "https://people.ece.ubc.ca/~miked/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~nathalie",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 410: https://people.ece.ubc.ca/~nathalie/",
+    "article_id": null,
+    "http_status": 410
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~nathan",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~nathan/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~panosn/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/panos-nasiopoulos/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~panosn/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~pault",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:476cabfe6f02fb304424c113",
+    "resolved_url": "https://people.ece.ubc.ca/~pault/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~peterl/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/peter-lawrence/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:d649296e545de44453920839",
+    "resolved_url": "https://people.ece.ubc.ca/~peterl/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~prp",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:9a1e8bc99b1d25b8dbfcc09b",
+    "resolved_url": "https://people.ece.ubc.ca/~prp/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~prp/contact.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~prp/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:0deac1f811bd75f6c0bf18a0",
+    "resolved_url": "https://people.ece.ubc.ca/~prp/contact.htm"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~prp/papers_b.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~prp/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:0fccfe816918c3d4ffe33535",
+    "resolved_url": "https://people.ece.ubc.ca/~prp/papers_b.htm"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~pulfrey/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/david-pulfrey/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:02267619193f3163365d63a6",
+    "resolved_url": "https://people.ece.ubc.ca/~pulfrey/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~rababw",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/rabab-ward/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:4bb17fa16a7dbba7b40b458e",
+    "resolved_url": "https://ipl.ece.ubc.ca/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~rafeef/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/rafeef-garbi/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:9314f809d9cf4e66b26fd1b8",
+    "resolved_url": "https://people.ece.ubc.ca/~rafeef/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~res",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:e4c8d517f174eeac3641a350",
+    "resolved_url": "https://people.ece.ubc.ca/~res/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~schrack/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/gunther-schrack/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:d88f02ac290520be8cd1d35d",
+    "resolved_url": "https://people.ece.ubc.ca/~schrack/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~scottc",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:8e9b2512ba850d2b0d9d595e",
+    "resolved_url": "https://people.ece.ubc.ca/~scottc/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~scottc/downloads/memory_footprint",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/downloads.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~scottc/downloads/memory_footprint",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~shahriar/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/shahriar-mirabbasi/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~shahriar/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~sinach/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/sina-chiniforoosh/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:36492f8657155d03a81be111",
+    "resolved_url": "https://people.ece.ubc.ca/~sinach/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~sohaibm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:464ff7571b02d67d70884995",
+    "resolved_url": "https://people.ece.ubc.ca/~sohaibm/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~ssfels",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/sid-fels/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:7756bf9c3a687e9574c63881",
+    "resolved_url": "https://people.ece.ubc.ca/~ssfels/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~steveo",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:f27d4f173acc3deb3b7905b3",
+    "resolved_url": "https://people.ece.ubc.ca/~steveo/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/steve-wilton/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:729fef0535e75286639c9580",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/address.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:2f74e84a264e7966930d9cd9",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/address.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/applic.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:556b368ea57dcb827eaa6e6e",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/applic.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/cacti",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/downloads.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~stevew/cacti/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/cacti.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:9a75ec6f61ffa740cbcdadf3",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/cacti.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/cacti/index.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/cacti.html"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~stevew/cacti/index.html",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/circuit/circuit_agreement.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~cindym/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:1d5b48e912763fb0c8b3ac9d",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/circuit/circuit_agreement.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/computing.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:9e4a5624799c3d159d0c8be5",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/computing.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/cpen513.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:0a8b5b05bc2f09f22526745b",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/cpen513.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/crosstalk.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:aaf71e944fb7afeb36db27a3",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/crosstalk.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/debug.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:f84705380867de509e1c20d7",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/debug.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/downloads.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:b4360a5caa284177d08cc091",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/downloads.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/embedded.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:a4d605493855005f27f0fa55",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/embedded.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/funding.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:d29053288905e9fe0723ca31",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/funding.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/microprocessor.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:4585c9336ef1497b283a07db",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/microprocessor.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/brad_thesis.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:84dbb3bc7a481b7547f73d9b",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/brad_thesis.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/ccece99.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/applic.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:5019d4f670107596595fde17",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/ccece99.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cicc00.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:b0b569ab1af9ce224505c5d9",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cicc00.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cicc03.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:0f88a80b48dadc0f6845d2cb",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cicc03.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cicc04.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:cd349358ba6ad4f8030a3331",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cicc04.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cicc2001_1.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:e528f728654beebb692e0a9f",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cicc2001_1.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cicc2001_2.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:8011ce88396097f2dc3be2f3",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cicc2001_2.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cicc95.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/standalone.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:5045244e4c34b6b6e6b62ae1",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cicc95.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cicc96.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:ddf872c10d3d0677479620c3",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cicc96.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cicc98.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/smap.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:47e7c185d06759b63ed85728",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cicc98.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/cwu_thesis.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:8416f45298ce764d835c70e4",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/cwu_thesis.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fccm06.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/sensitivity.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:3fdbb37df82fe4286aa63b4f",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fccm06.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fccm2005.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/computing.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:b22945ccc590e19aee9db80e",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fccm2005.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga00.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/smap.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:a68389f331f6bef85ceafb16",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga00.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga2001_1.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/crosstalk.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:880af5019d49b972b03d51cb",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga2001_1.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga2001_2.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:186515488417f8fc56cd7e11",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga2001_2.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga2002.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/sensitivity.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:ab9ec9ce12324c21219a11bd",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga2002.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga2003.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:fa29741203ab7671c5fc0b45",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga2003.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga2006.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/powermodel.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:47f5a15d927ad38e5a3fbebe",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga2006.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga2007a.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:c361b2da0ad629234a91b3ff",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga2007a.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga2007b.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/powermodel.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:c8a1f581b70aa526c71b227a",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga2007b.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga95.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/standalone.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:8069b27c771937b4c4e2c731",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga95.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga97.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:d7905a32befefca3d18d7506",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga97.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpga98.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/smap.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:0990b759a2e1517c668949e1",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpga98.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpl00.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/applic.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:72138b184ae692f0904bfa54",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpl00.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpl02.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/powermodel.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:d9181f457fe699da238bc7ac",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpl02.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpl04.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/powermodel.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:629d09b7284316fd28ac33fc",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpl04.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpl07a.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/debug.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:2172ce8bc7aaff91353f111b",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpl07a.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpl2001.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/smap.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:3d4a997978b9b251268fb385",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpl2001.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpl99a.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:535163422543d423b1ff8e17",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpl99a.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpl99b.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/routing.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:f7369f91792cc6e666d92796",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpl99b.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpt2003_1.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:224fc33714c1fcf797fd77e1",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpt2003_1.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpt2004a.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/computing.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:b51ed46f855b3fb667ccd0c7",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpt2004a.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpt2004b.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:e2088bd68f26c1b0f6ed687d",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpt2004b.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/fpt2005a.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/debug.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:37efd05a97e0c563af94f990",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/fpt2005a.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/gort_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:e63b1f0eaa633634f92dcbb8",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/gort_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/iccad03.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/powermodel.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:b0cde6d2c6ebedaf2b39274d",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/iccad03.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/iccd2005.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/debug.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:bac1249e9979fa24ffb65409",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/iccd2005.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/iee05.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/computing.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:bf8a6dd2b31e0a522bf213a2",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/iee05.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/imran_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:427337b7da1e86129e533013",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/imran_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/iscas04.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:2fdf832f20867556556a003c",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/iscas04.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/iscas2005.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/debug.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:785fcd01cdfa6a5758c50215",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/iscas2005.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/jssc05.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:9dccfe8b228e05093ccf0c8a",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/jssc05.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/jssc96.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/cacti.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:4fc7b0e552e827e8b10df163",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/jssc96.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/julien_thesis.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~stevew/papers/abstracts/julien_thesis.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/lam_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:7190f3ffdda4361d4bc3fe20",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/lam_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/lamoureux_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:696df04b7398c9861d6180b9",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/lamoureux_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/lin_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:d8b3035c605d50b6fac6e2af",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/lin_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/mark_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:9e6b75dbb020f36e052f6800",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/mark_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/microprocessor.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:f9a1c40fd4a47ef7749c4143",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/nathalie_thesis.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:8aa17927bfd2bec66ec9aa62",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/nathalie_thesis.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/oldridge_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:5ec84b7867b21c182f419e03",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/oldridge_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/pacrim99.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:276e771787d4ff7550f2bd70",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/pacrim99.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/pdp93.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/microprocessor.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:ada142e4e7ff6a23a8310938",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/pdp93.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/poon_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:e551cdf320b09f64a92cb5b2",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/poon_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/proc_ieee06.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:70a859286177617e90442f6b",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/proc_ieee06.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/sdd07.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/debug.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:5dc15d5d295b56fb3b420f07",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/sdd07.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/tcad00.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/smap.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:0f3d6c37e05d683c4e4a5977",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/tcad00.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/thesis.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:5e06790c1814dd37e5de6274",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/thesis.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/todaes04.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/downloads.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:3b1d520d17ef4c52e7c987ab",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/todaes04.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/tvlsi00.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/scirc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:c4efd9a3b78ae827ecd6bb21",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/tvlsi00.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/tvlsi06.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/soc.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:f0f7ffd9c6c7227d2af594f7",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/tvlsi06.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/tvlsi99.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:53355f1d462bf8c8d4695fa3",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/tvlsi99.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/wong_masc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:2868a390983e3faa081e53b0",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/wong_masc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/abstracts/yan_thesis.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:03dc90a6e8337e3c9c37d354",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/abstracts/yan_thesis.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/html/cicc95/cicc95.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/standalone.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:e1068b8e003d67776b8c7e4b",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/html/cicc95/cicc95.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/html/cicc96/w.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/embedded.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:aedb0f91701f9359f199a4ca",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/html/cicc96/w.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/html/fpga95/w.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/standalone.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:334ba72ac8926b437423a5a6",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/html/fpga95/w.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/html/jssc96/paper.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/cacti.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:0be30820ba74020a7f208171",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/html/jssc96/paper.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/papers/html/pdp93/w.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/microprocessor.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:7a0c812537ac8879122dd688",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/papers/html/pdp93/w.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/powermodel.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:c2aeacebb87ed5ed22328350",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/powermodel.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/powermodel/power_agreement.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/students.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:320e1bc9e4abc255ed6fe870",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/powermodel/power_agreement.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/projects.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:a16f6808d473978ce20c41e0",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/projects.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/req.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:49dcb6f4da6dd90a021ef990",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/req.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/routing.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:4c7eda069a19e20a89fde42c",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/routing.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/scirc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:d2921fb8090247d3704db698",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/scirc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/sensitivity.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:ebbcb83627ed4b761da762e9",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/sensitivity.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/smap.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:8e666187341a96e3e680c170",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/smap.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/soc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:463032aa1af05a21b19daf8e",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/soc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/standalone.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:10d6505379a6c40975f72593",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/standalone.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/students.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:468327eed748e4e69d7e08a9",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/students.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/tcmodel.c",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/downloads.html"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~stevew/tcmodel.c",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~stevew/twolevel.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~stevew/projects.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:1d5402ded5c877043f5a47c5",
+    "resolved_url": "https://people.ece.ubc.ca/~stevew/twolevel.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~takahata/news.html",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/kenichi-takahata/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~takahata/news.html",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~takahata/publications.html",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/kenichi-takahata/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~takahata/publications.html",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~tbd",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://people.ece.ubc.ca/~tbd/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~tims",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/tim-salcudean/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:08a0fcd8626aaeda24efcc0b",
+    "resolved_url": "https://people.ece.ubc.ca/~tims/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~uahmed",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~uahmed/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vijayb/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/vijay-bhargava/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:3a85dafea324df9757f06d40",
+    "resolved_url": "https://people.ece.ubc.ca/~vijayb/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vincentw",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/vincent-wong/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~vincentw/",
+    "article_id": null
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vleung/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/victor-leung/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:34a78cdf3c32925fb022c5a6",
+    "resolved_url": "https://people.ece.ubc.ca/~vleung/"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vleung/archPub.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/copyright.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:100147d1b7f948df70098294",
+    "resolved_url": "https://people.ece.ubc.ca/~vleung/archPub.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vleung/associates.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:252ad2563b5c433459bf2e3b",
+    "resolved_url": "https://people.ece.ubc.ca/~vleung/associates.htm"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vleung/biography.htm",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:b420f7afdcd78e1ad50c5501",
+    "resolved_url": "https://people.ece.ubc.ca/~vleung/biography.htm"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vleung/copyright.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:442fdd31fb1cd0d3bdfa489c",
+    "resolved_url": "https://people.ece.ubc.ca/~vleung/copyright.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vleung/papersConfProc.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/copyright.html"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:cd45b0a5c16a69a856928fa9",
+    "resolved_url": "https://people.ece.ubc.ca/~vleung/papersConfProc.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vleung/personal.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:c141cbc07d73e95aa3853082",
+    "resolved_url": "https://people.ece.ubc.ca/~vleung/personal.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~vleung/sponsors.html",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~vleung/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.ece.ubc.ca:67fa8e6b12d40acd780caaa2",
+    "resolved_url": "https://people.ece.ubc.ca/~vleung/sponsors.html"
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~xdong",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~xdong/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~xdong/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~xiy",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~xiy/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~xiy/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~zhiduol",
+    "discovered_by": [
+      "https://people.ece.ubc.ca/~lemieux/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://people.ece.ubc.ca/~zhiduol/; browser escalation failed with Rendered HTTP 403: https://people.ece.ubc.ca/~zhiduol/",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://www.ece.ubc.ca/~zwang/",
+    "discovered_by": [
+      "https://www.ece.ubc.ca/zehua-wang/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://people.ece.ubc.ca/~zwang/",
+    "article_id": null
   }
 ]

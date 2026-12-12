@@ -3,6 +3,7 @@
     "url": "https://researchsecurity.ubc.ca/",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-07-07T17:55:09-07:00",
@@ -27,6 +28,7 @@
     "url": "https://researchsecurity.ubc.ca/2025-research-security-conference-navigating-new-domestic-and-global-frontiers",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-06T13:11:59-08:00",
@@ -39,6 +41,7 @@
     "url": "https://researchsecurity.ubc.ca/about",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-23T16:12:41-07:00",
@@ -51,6 +54,7 @@
     "url": "https://researchsecurity.ubc.ca/about/contact-ubc-research-security",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-23T16:11:44-07:00",
@@ -60,9 +64,32 @@
     "resolved_url": "https://researchsecurity.ubc.ca/about/contact-ubc-research-security"
   },
   {
+    "url": "https://researchsecurity.ubc.ca/about/contact-us",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://researchsecurity.ubc.ca/contact-us; browser escalation failed with Rendered HTTP 403: https://researchsecurity.ubc.ca/contact-us",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/about/our-team",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/news/28-03-2024/new-research-security-guidance-released-tri-agencies-and-canada-foundation"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://researchsecurity.ubc.ca/our-team; browser escalation failed with Rendered HTTP 403: https://researchsecurity.ubc.ca/our-team",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://researchsecurity.ubc.ca/about/understanding-risks-and-research-security",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-18T10:10:23-07:00",
@@ -135,6 +162,7 @@
     "url": "https://researchsecurity.ubc.ca/about/why-safeguard-your-research",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-18T10:10:23-07:00",
@@ -142,6 +170,28 @@
     "reason": null,
     "article_id": "prose:researchsecurity.ubc.ca:887fff3b-cd61-49e8-a2f5-56884274f134",
     "resolved_url": "https://researchsecurity.ubc.ca/about/why-safeguard-your-research"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/advancing-sensitive-technology-research-areas",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:d8a2b26cd408eaaa4210e8d9",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/advancing-sensitive-technology-research-areas"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/announcements",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:e0748e3c891d92760f9ab0a0",
+    "resolved_url": "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements"
   },
   {
     "url": "https://researchsecurity.ubc.ca/applying-grants-subject-research-security-requirements",
@@ -154,6 +204,39 @@
     "reason": null,
     "article_id": "prose:researchsecurity.ubc.ca:e3abd486-9c25-46c9-a0be-f4a7f0b3f858",
     "resolved_url": "https://researchsecurity.ubc.ca/applying-grants-subject-research-security-requirements"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/canadian-research-security-policies-guidelines",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:47b568bb-9cfb-43b4-a3f1-8b5c0931933c",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-research-security-policies-guidelines"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/canadian-research-security-policies-guidelines/advancing-sensitive-technology-research-areas",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:d8a2b26cd408eaaa4210e8d9",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/advancing-sensitive-technology-research-areas"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/canadian-research-security-policies-guidelines/post-award-considerations",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:58585a7e-351c-466c-bf6d-9186fc6f0387",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/post-award-considerations"
   },
   {
     "url": "https://researchsecurity.ubc.ca/conducting-risk-assessment-research-partnerships",
@@ -170,13 +253,25 @@
   {
     "url": "https://researchsecurity.ubc.ca/connect-research-security-advisor",
     "discovered_by": [
-      "https://researchsecurity.ubc.ca/sitemap.xml"
+      "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/"
     ],
     "source_modified_at": "2026-06-18T10:10:23-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:researchsecurity.ubc.ca:8a287d014d65a9a0b27947f6",
     "resolved_url": "https://researchsecurity.ubc.ca/connect-research-security-advisor"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/contact-us",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://researchsecurity.ubc.ca/contact-us; browser escalation failed with Rendered HTTP 403: https://researchsecurity.ubc.ca/contact-us",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://researchsecurity.ubc.ca/cwl/navigating-research-security-policies-nserc-discovery-grant-2026-slide-deck",
@@ -189,6 +284,28 @@
     "reason": null,
     "article_id": "prose:researchsecurity.ubc.ca:d7852191-0429-48ca-9b70-ef25948d8e52",
     "resolved_url": "https://researchsecurity.ubc.ca/cwl/navigating-research-security-policies-nserc-discovery-grant-2026-slide-deck"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/cwl/raf-guide/main-considerations-best-practices",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/raf-guide/risk-to-research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:c38afafb-e6df-4307-bf85-e4fbf276482d",
+    "resolved_url": "https://researchsecurity.ubc.ca/raf-guide/main-considerations-best-practices"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/cwl/raf-guide/risks-associated-partner",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/raf-guide/main-considerations"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:44da0a7f-9761-4c97-bdda-76d68fa17232",
+    "resolved_url": "https://researchsecurity.ubc.ca/raf-guide/risks-associated-partner"
   },
   {
     "url": "https://researchsecurity.ubc.ca/cwl/safeguarding-your-research-cfi-if-2027-research-security-considerations-cybersecurity-services",
@@ -441,7 +558,7 @@
     ],
     "source_modified_at": "2024-12-17T11:11:50-08:00",
     "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
@@ -981,7 +1098,7 @@
     ],
     "source_modified_at": "2025-03-27T16:05:45-07:00",
     "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
@@ -991,7 +1108,7 @@
     ],
     "source_modified_at": "2025-11-12T09:28:07-08:00",
     "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
@@ -1001,7 +1118,7 @@
     ],
     "source_modified_at": "2025-03-27T16:06:16-07:00",
     "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
@@ -1025,13 +1142,23 @@
     "article_id": null
   },
   {
+    "url": "https://researchsecurity.ubc.ca/events/research-security-requirements-spring-2027-cihr-project-grant-webinar",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-08T11:58:56-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
     "url": "https://researchsecurity.ubc.ca/events/research-security-sshrc-funding-ubco",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2025-12-19T13:01:27-08:00",
     "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
@@ -1111,7 +1238,7 @@
     ],
     "source_modified_at": "2024-12-17T11:11:50-08:00",
     "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
@@ -1135,6 +1262,534 @@
     "article_id": null
   },
   {
+    "url": "https://researchsecurity.ubc.ca/federal-policies-research-funding",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/news/30-04-2024/new-updated-research-security-requirements-federal-funding-launch-may-1"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://researchsecurity.ubc.ca/federal-policies-research-funding; browser escalation failed with Rendered HTTP 403: https://researchsecurity.ubc.ca/federal-policies-research-funding",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/federal-policies-research-funding-v2/post-award-considerations",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/applying-grants-subject-research-security-requirements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:58585a7e-351c-466c-bf6d-9186fc6f0387",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/post-award-considerations"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/federal-policies-research-funding/completing-risk-assessment-form",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/news/12-07-2021/ubc-guidance-applicants-nserc-alliance-grants-program"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:94e87cd1-db4e-4b66-bfaa-ddb27a6ff586",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/completing-risk-assessment-form"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/federal-policies-research-funding/current-federal-policies/key-definitions",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/grants/biocanrx-all-funding-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:224c6c02-0ef1-4193-9481-29df62f47a3e",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/key-definitions"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/federal-policies-research-funding/grants-covered-federal-policies",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/conducting-risk-assessment-research-partnerships"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:2d84f520a4a4a4fb8fb7b548",
+    "resolved_url": "https://researchsecurity.ubc.ca/federal-policies-research-funding/grants-covered-federal-policies"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/federal-policies-research-funding/self-check",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:27b87ff1e70420e5d531113d",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/federal-research-security-funding-policy-self"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/biocanrx-all-funding-opportunities",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:2973b20efb528021ec377a83",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/biocanrx-all-funding-opportunities"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/canada-excellence-research-chairs",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:93991111da00fa78ca8436f9",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/canada-excellence-research-chairs"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/canada-research-chairs",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:0d8a023e1a76d49ac5590832",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/canada-research-chairs"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/cfi-innovation-fund",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:55199d43f54e8429b2626eb4",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/cfi-innovation-fund"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/cfi-john-r-evans-leaders-fund",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:aeb508e1b18b9d78caf0a9f8",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/cfi-john-r-evans-leaders-fund"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/cihr-operating-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:f943ead23dbb600a2ba005a3",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/cihr-operating-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/cihr-planning-dissemination-knowledge-synthesis-and-all-other-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:83a4c026a53d7c9dbedc87db",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/cihr-planning-dissemination-knowledge-synthesis-and-all-other-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/cihr-project-grant",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:cc0523cd05930e6c23328bf7",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/cihr-project-grant"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/cihr-team-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:20103ec6fa1635cab2b1960b",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/cihr-team-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/g7-countries-alliance-international-catalyst-quantum-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:82f6ead61e4d748bc052b103",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/g7-countries-alliance-international-catalyst-quantum-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/genome-canada-all-funding-opportunities",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:fac5961c2a16bcf4937a24a0",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/genome-canada-all-funding-opportunities"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/glyconet-all-funding-opportunities",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:4f70f98a5efc12c3fddff570",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/glyconet-all-funding-opportunities"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/mitacs-accelerate",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:537d096c88eaf755fcd2c059",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/mitacs-accelerate"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/national-research-council",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:8dd5d2e6cd1652e50f4d47a4",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/national-research-council"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nfrf-exploration",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:a53036a15f365795a3060318",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nfrf-exploration"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nfrf-international",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:1d606328eaa4e572b3a17f5f",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nfrf-international"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nfrf-special-calls",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:f410b7c6ba770131ca08a6bf",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nfrf-special-calls"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nfrf-transformation",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:e04565e24b292dfe64bcfb32",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nfrf-transformation"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-alliance-all-streams-including-special-calls-and-joint-funding-opportunities",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:6e69367e0b93671a92c7b285",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-alliance-all-streams-including-special-calls-and-joint-funding-opportunities"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-alliance-international-catalyst-quantum-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:58e229a4dd39fe609a4b4adb",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-alliance-international-catalyst-quantum-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-create",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:85a7111d7c41541a6efc5814",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-create"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-discovery",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:aec1f04f5a1b4a12e6d75807",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-discovery"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-idea-innovation",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:9b3de5b353d2bceb05f817cf",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-idea-innovation"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-promotion-and-prizes",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:b9a00fd38ac02f3a077ca87d",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-promotion-and-prizes"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-research-tools-and-instruments-inc-subatomic-physics",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:017a69bc4f5e12e388ce4516",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-research-tools-and-instruments-inc-subatomic-physics"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-ship-time",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:410200f549a2d50a56aa68e1",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-ship-time"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/nserc-subatomic-physics-major-resources-support-subatomic-physics-project-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:dc5bb5f1c60475c65b2bd83c",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/nserc-subatomic-physics-major-resources-support-subatomic-physics-project-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/ovarian-cancer-canada-all-funding-opportunities",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:701e19e61e91f6ded1666307",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/ovarian-cancer-canada-all-funding-opportunities"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/sshrc-impact-awards",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:9c10a267a64ff80d74007830",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/sshrc-impact-awards"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/sshrc-insight-development-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:5f91cf24f451a2a767e48530",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/sshrc-insight-development-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/sshrc-insight-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:6c03de07893ec12dcd771cd6",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/sshrc-insight-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/sshrc-partnership-development-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:bcf007ad41913330b5ac0a01",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/sshrc-partnership-development-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/sshrc-partnership-engage-grants",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:eae995b25382cad8963d89b9",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/sshrc-partnership-engage-grants"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/sshrc-partnership-grants-stage-1-and-2",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:31080ddc13426a954d9ad176",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/sshrc-partnership-grants-stage-1-and-2"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/grants/stem-cell-network-all-funding-opportunities",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:b357663415b29e1712aedd2c",
+    "resolved_url": "https://researchsecurity.ubc.ca/grants/stem-cell-network-all-funding-opportunities"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/media/document/2025-research-security-conference-final-french-reportpdf",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/2025-research-security-conference-navigating-new-domestic-and-global-frontiers"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://researchsecurity.ubc.ca/media/document/2025-research-security-conference-final-french-reportpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/media/document/2025-research-security-conference-final-reportpdf",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/2025-research-security-conference-navigating-new-domestic-and-global-frontiers"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://researchsecurity.ubc.ca/media/document/2025-research-security-conference-final-reportpdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/media/document/rs-postaward-july2025pdf",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/post-award-considerations"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://researchsecurity.ubc.ca/media/document/rs-postaward-july2025pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/media/document/safeguarding-research-topic-guides-post-award-checklist-v1pdf",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/post-award-considerations"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://researchsecurity.ubc.ca/media/document/safeguarding-research-topic-guides-post-award-checklist-v1pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/media/file/nrc-attestation-form",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/grants/national-research-council"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://researchsecurity.ubc.ca/media/file/nrc-attestation-form",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/media/file/research-security-considerations-external-engagements",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://researchsecurity.ubc.ca/media/file/research-security-considerations-external-engagements",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/media/private-file/navigating-research-security-policies-nserc-discovery-20260pdf",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/cwl/navigating-research-security-policies-nserc-discovery-grant-2026-slide-deck"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://researchsecurity.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
     "url": "https://researchsecurity.ubc.ca/mitigating-economic-andor-geopolitical-risks-sensitive-research-projects",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
@@ -1150,6 +1805,7 @@
     "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-24T13:55:53-07:00",
@@ -1186,6 +1842,7 @@
     "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-research-security-policies-guidelines",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-23T16:54:56-07:00",
@@ -1198,6 +1855,7 @@
     "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/foreign-talent-recruitment-programs",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-26T13:38:35-07:00",
@@ -1210,6 +1868,7 @@
     "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/international-guidelines",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-23T09:31:48-07:00",
@@ -1219,9 +1878,43 @@
     "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/international-guidelines"
   },
   {
+    "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-resources-and-guides/completing-risk-assessment-form",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:94e87cd1-db4e-4b66-bfaa-ddb27a6ff586",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/completing-risk-assessment-form"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-resources-and-guides/frequently-asked-questions",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:7b9cc8b4-863d-4116-b2a6-3551dce991fc",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/frequently-asked-questions"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-resources-and-guides/post-award-considerations",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:58585a7e-351c-466c-bf6d-9186fc6f0387",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/post-award-considerations"
+  },
+  {
     "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-resources-and-guides/strac-affiliation-self-check-questionnaire",
     "discovered_by": [
-      "https://researchsecurity.ubc.ca/sitemap.xml"
+      "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/"
     ],
     "source_modified_at": "2026-06-19T14:41:15-07:00",
     "status": "collected",
@@ -1230,9 +1923,21 @@
     "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-resources-and-guides/strac-affiliation-self-check-questionnaire"
   },
   {
+    "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-resources-and-guides/understanding-affiliations",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:1d67f31b-3220-491a-be6a-ada3e6795036",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/understanding-affiliations"
+  },
+  {
     "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-24T13:57:36-07:00",
@@ -1247,8 +1952,8 @@
       "https://researchsecurity.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-06-30T09:29:10-07:00",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:researchsecurity.ubc.ca:d8a2b26cd408eaaa4210e8d9",
     "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/advancing-sensitive-technology-research-areas"
   },
@@ -1256,6 +1961,7 @@
     "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/completing-risk-assessment-form",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-19T15:01:01-07:00",
@@ -1267,11 +1973,12 @@
   {
     "url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/federal-research-security-funding-policy-self",
     "discovered_by": [
-      "https://researchsecurity.ubc.ca/sitemap.xml"
+      "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/"
     ],
     "source_modified_at": "2026-06-30T09:27:35-07:00",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:researchsecurity.ubc.ca:27b87ff1e70420e5d531113d",
     "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/federal-research-security-funding-policy-self"
   },
@@ -1477,6 +2184,72 @@
     "resolved_url": "https://researchsecurity.ubc.ca/node/1"
   },
   {
+    "url": "https://researchsecurity.ubc.ca/node/284",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:de1029ee-541f-4271-abe5-19ca4b73eb71",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/node/56",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://researchsecurity.ubc.ca/node/56; browser escalation failed with Rendered HTTP 403: https://researchsecurity.ubc.ca/node/56",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/node/6",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/about"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:887fff3b-cd61-49e8-a2f5-56884274f134",
+    "resolved_url": "https://researchsecurity.ubc.ca/about/why-safeguard-your-research"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/node/87",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-research-security-policies-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:ab4e224c-e081-43b2-b5a6-6762d9005e5e",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/node/91",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/canadian-policies-guidelines/grants-covered-federal-policies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:58585a7e-351c-466c-bf6d-9186fc6f0387",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/post-award-considerations"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/node/99",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:98d5965b-2f23-4e4e-8c90-860e03db1e03",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/foreign-talent-recruitment-programs"
+  },
+  {
     "url": "https://researchsecurity.ubc.ca/profiles/akshay-singh",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml"
@@ -1527,6 +2300,61 @@
     "article_id": null
   },
   {
+    "url": "https://researchsecurity.ubc.ca/protecting-your-research",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/foreign-talent-recruitment-programs"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:49438d4b-45f4-43af-888f-c12442c287d6",
+    "resolved_url": "https://researchsecurity.ubc.ca/about/understanding-risks-and-research-security"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/protecting-your-research/choosing-vendors-when-procuring-research-goods-and-services",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/about"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:870e50f7-fc7a-4e1d-8a41-dc73dcd09134",
+    "resolved_url": "https://researchsecurity.ubc.ca/about/understanding-risks-and-research-security/choosing-vendors-when-procuring-research-goods-and"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/protecting-your-research/collaborations-partnerships",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/about/understanding-risks-and-research-security/travel-security"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:412eb475-70ad-42e4-8113-82f42c2498c5",
+    "resolved_url": "https://researchsecurity.ubc.ca/about/understanding-risks-and-research-security/collaborations-partnerships"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/protecting-your-research/foreign-talent-recruitment-programs",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/about/understanding-risks-and-research-security/travel-security"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:98d5965b-2f23-4e4e-8c90-860e03db1e03",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/foreign-talent-recruitment-programs"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/protecting-your-research/travel-security",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/about"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:7ee28bde-6726-4011-8db7-3c92d93de374",
+    "resolved_url": "https://researchsecurity.ubc.ca/about/understanding-risks-and-research-security/travel-security"
+  },
+  {
     "url": "https://researchsecurity.ubc.ca/quick-links",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
@@ -1537,6 +2365,28 @@
     "reason": null,
     "article_id": "prose:researchsecurity.ubc.ca:2226b40c-a961-4b41-9279-b181d4cf36b0",
     "resolved_url": "https://researchsecurity.ubc.ca/quick-links"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/quick-links/strac-affiliation-self-check-questionnaire",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:2b2ac75fc23a8964defdaf04",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-resources-and-guides/strac-affiliation-self-check-questionnaire"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/raf-guide/conducting-risk-assessment-research-partnerships",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:d93f8026-475a-45ad-8b76-d1b68b723d55",
+    "resolved_url": "https://researchsecurity.ubc.ca/conducting-risk-assessment-research-partnerships"
   },
   {
     "url": "https://researchsecurity.ubc.ca/raf-guide/glossary",
@@ -1623,9 +2473,33 @@
     "resolved_url": "https://researchsecurity.ubc.ca/raf-guide/step-by-step"
   },
   {
+    "url": "https://researchsecurity.ubc.ca/request-consultation",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/frequently-asked-questions"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:8a287d014d65a9a0b27947f6",
+    "resolved_url": "https://researchsecurity.ubc.ca/connect-research-security-advisor"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/research-security-considerations-external-engagements-info-guide",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2026-12-09T11:06:30-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:researchsecurity.ubc.ca:059c1e6d-c84b-4f7a-a314-c246fb9c419f",
+    "resolved_url": "https://researchsecurity.ubc.ca/research-security-considerations-external-engagements-info-guide"
+  },
+  {
     "url": "https://researchsecurity.ubc.ca/resource-hub",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-18T10:10:23-07:00",
@@ -1633,6 +2507,28 @@
     "reason": null,
     "article_id": "prose:researchsecurity.ubc.ca:f6b49f4c-4236-4c4c-bdb5-ac3e781b30dd",
     "resolved_url": "https://researchsecurity.ubc.ca/resource-hub"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/resources",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/news/15-09-2025/updates-government-canada-security-related-requirements-certain-sshrc-grant"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:d6dfcbaa-7b60-4c5a-86ff-35670999b2fa",
+    "resolved_url": "https://researchsecurity.ubc.ca/training-events-announcements"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/strac-affiliation-self-check-questionnaire",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-support-materials/understanding-affiliations"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:2b2ac75fc23a8964defdaf04",
+    "resolved_url": "https://researchsecurity.ubc.ca/navigating-policies-guidelines/ubc-resources-and-guides/strac-affiliation-self-check-questionnaire"
   },
   {
     "url": "https://researchsecurity.ubc.ca/subscribe-updates",
@@ -1665,7 +2561,7 @@
     ],
     "source_modified_at": "2025-06-13T14:52:14-07:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 500: https://researchsecurity.ubc.ca/test-3",
+    "reason": "ProseFetchError: HTTP 500: https://researchsecurity.ubc.ca/test-3; browser escalation failed with Rendered HTTP 500: https://researchsecurity.ubc.ca/test-3",
     "article_id": null,
     "http_status": 500
   },
@@ -1673,6 +2569,7 @@
     "url": "https://researchsecurity.ubc.ca/training-events-announcements",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-30T09:36:21-07:00",
@@ -1685,18 +2582,42 @@
     "url": "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-30T09:36:45-07:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:researchsecurity.ubc.ca:82fb3448-a732-4417-a64e-8a12ea17623b",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:e0748e3c891d92760f9ab0a0",
+    "resolved_url": "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements?page=0",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:e0748e3c891d92760f9ab0a0",
+    "resolved_url": "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements"
+  },
+  {
+    "url": "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements?page=1",
+    "discovered_by": [
+      "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:researchsecurity.ubc.ca:e0748e3c891d92760f9ab0a0",
     "resolved_url": "https://researchsecurity.ubc.ca/training-events-announcements/news-and-announcements"
   },
   {
     "url": "https://researchsecurity.ubc.ca/training-events-announcements/workshops-calendar",
     "discovered_by": [
       "https://researchsecurity.ubc.ca/sitemap.xml",
+      "https://researchsecurity.ubc.ca/",
       "https://researchsecurity.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-30T09:36:35-07:00",

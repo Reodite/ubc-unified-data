@@ -3,6 +3,7 @@
     "url": "https://criticalimageforum.ubc.ca/",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-02-10T16:36:28-08:00",
@@ -15,6 +16,7 @@
     "url": "https://criticalimageforum.ubc.ca/about/partner-organizations",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-11T05:40:40+00:00",
@@ -38,6 +40,7 @@
     "url": "https://criticalimageforum.ubc.ca/contact-us",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-01-05T02:53:30+00:00",
@@ -50,6 +53,7 @@
     "url": "https://criticalimageforum.ubc.ca/critical-image-forum",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-06T16:57:02+00:00",
@@ -327,7 +331,7 @@
       "https://criticalimageforum.ubc.ca/sitemap.xml",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-11-13T01:56:54+00:00",
+    "source_modified_at": "2026-12-07T05:15:27+00:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -540,6 +544,50 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:criticalimageforum.ubc.ca:7ca5d539ee35ef5a525938e6",
     "resolved_url": "https://criticalimageforum.ubc.ca/node/1"
+  },
+  {
+    "url": "https://criticalimageforum.ubc.ca/node/167",
+    "discovered_by": [
+      "https://criticalimageforum.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:criticalimageforum.ubc.ca:ec05e3d6ae031e41517c1030",
+    "resolved_url": "https://criticalimageforum.ubc.ca/projects-research"
+  },
+  {
+    "url": "https://criticalimageforum.ubc.ca/node/23",
+    "discovered_by": [
+      "https://criticalimageforum.ubc.ca/event-design-test"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://criticalimageforum.ubc.ca/node/23",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://criticalimageforum.ubc.ca/node/59",
+    "discovered_by": [
+      "https://criticalimageforum.ubc.ca/news/subscribe-our-newsletter"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://criticalimageforum.ubc.ca/node/59",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://criticalimageforum.ubc.ca/node/99",
+    "discovered_by": [
+      "https://criticalimageforum.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://criticalimageforum.ubc.ca/events"
   },
   {
     "url": "https://criticalimageforum.ubc.ca/profiles/althea-thauberger",
@@ -785,12 +833,13 @@
     "url": "https://criticalimageforum.ubc.ca/projects-research",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-06T21:18:20+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:criticalimageforum.ubc.ca:487a46e5-a24a-4f83-8d05-3291dc9d0b51",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:criticalimageforum.ubc.ca:ec05e3d6ae031e41517c1030",
     "resolved_url": "https://criticalimageforum.ubc.ca/projects-research"
   },
   {
@@ -907,6 +956,7 @@
     "url": "https://criticalimageforum.ubc.ca/projects-research/dialogue-series",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-02-03T06:36:18+00:00",
@@ -952,6 +1002,7 @@
     "url": "https://criticalimageforum.ubc.ca/projects-research/media-archive",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-02-03T06:37:10+00:00",
@@ -964,6 +1015,7 @@
     "url": "https://criticalimageforum.ubc.ca/projects-research/partnered-projects",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-07T02:22:03+00:00",
@@ -976,6 +1028,7 @@
     "url": "https://criticalimageforum.ubc.ca/projects-research/pedagogy",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-07T04:24:25+00:00",
@@ -988,6 +1041,7 @@
     "url": "https://criticalimageforum.ubc.ca/projects-research/resources",
     "discovered_by": [
       "https://criticalimageforum.ubc.ca/sitemap.xml",
+      "https://criticalimageforum.ubc.ca/",
       "https://criticalimageforum.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-26T02:28:41+00:00",
@@ -1211,10 +1265,9 @@
       "https://criticalimageforum.ubc.ca/sitemap.xml"
     ],
     "source_modified_at": "2026-01-06T15:19:57-08:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:criticalimageforum.ubc.ca:e8321bb3eae00bfd51627001",
-    "resolved_url": "https://criticalimageforum.ubc.ca/updates/episode-4-farah-nosh-intimacy-visual-storytelling-photojournalism-portraiture"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://criticalimageforum.ubc.ca/updates/episode-5-university-art-association-canada-global-photography-critical-histories",

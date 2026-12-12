@@ -1,0 +1,5 @@
+[https://irsi\-aboriginal\.sites\.olt\.ubc\.ca/files/2013/08/9515729017\_c7d1330681\_c\.jpg](https://irsi-aboriginal.sites.olt.ubc.ca/files/2013/08/9515729017_c7d1330681_c.jpg)[Adrian Stimson performance \(Buffalo Boy declares war\)](https://irsi-aboriginal.sites.olt.ubc.ca/files/2013/08/9515729017_c7d1330681_c-200x300.jpg)  
+Event: Reconsidering Reconciliation is a month\-long artist residency held at the Centre for innovation in Culture and the Arts in Canada \(CiCAC\) at Thompson River University, Kamloops, from July 15\-Aug15, 2013\. The resultant exhibition runs from Aug 15 – Sept 15 at the TRU Art Gallery\. More information including photographs, articles, videos, and other forms of artistic dissemination available at the Art\+Reconciliation MOOC at [rmooc\.ca](http://rmooc.ca/)\. Free, non\-credit registration\.
+
+Ashok Mathur  
+[amathur@tru\.ca](mailto:amathur@tru.ca)

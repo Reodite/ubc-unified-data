@@ -1,0 +1,5 @@
+[Embedded content: S2 E3: Parenting Capacity Assessments](https://www.podbean.com/player-v2/?from=embed&amp;i=z4kfy-13ee354-pb&amp;square=1&amp;share=1&amp;download=1&amp;fonts=Arial&amp;skin=1&amp;font-color=auto&amp;rtl=0&amp;logo_link=episode_page&amp;btn-skin=ff6d00&amp;size=300)
+
+On this episode of Spirit Bear’s Ask an Expert podcast, Dr\. Blackstock is joined by Dr\. Barbara Fallon, Dr\. Ashley Vandermorris, and Genevieve Sansone of the Fraser Mustard Institute for Human Development Policy Bench to discuss parenting capacity assessments and their usefulness in supporting First Nations, Inuit, and Métis kids and families\.
+
+Bear, S\. \(Host\)\. \(2023, Apr 24\)\. Parenting capacity assessments \(S2, No\. 3\) \[Audio podcast episode\]\. In *Spirit bear podcast*\. First Nations Child and Family Caring Society of Ottawa\. [https://jkingfncfcs\.podbean\.com/e/s2\-e3\-parenting\-capacity\-assessments/](https://jkingfncfcs.podbean.com/e/s2-e3-parenting-capacity-assessments/)\.

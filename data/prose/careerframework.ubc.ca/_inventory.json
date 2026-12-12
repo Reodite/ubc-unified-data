@@ -1,0 +1,572 @@
+[
+  {
+    "url": "http://careerframework.ubc.ca/career-management/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-post-1.xml"
+    ],
+    "source_modified_at": "2015-03-25T20:10:07+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: http://careerframework.ubc.ca/career-management/",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://careerframework.sites.olt.ubc.ca/introduction/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-03-25T20:21:23Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://careerframework.ubc.ca/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2025-09-04T23:00:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:1153",
+    "resolved_url": "https://careerframework.ubc.ca/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/career-framework-program/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/resources/career-framework-program/step-1/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:careerframework.ubc.ca:678",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/career-framework-program/step-1/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/resources/career-framework-program/step-2/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:careerframework.ubc.ca:683",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-1/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/career-framework-program/step-2/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/resources/career-framework-program/step-1/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:careerframework.ubc.ca:691",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-2/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/career-framework-program/step-3/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/resources/career-framework-program/step-2/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:careerframework.ubc.ca:693",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-3/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/career-framework-program/step-4/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/resources/career-framework-program/step-3/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:careerframework.ubc.ca:695",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-4/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/career-management/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2015-03-25T20:10:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:923",
+    "resolved_url": "https://careerframework.ubc.ca/career-management/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies-and-definitions/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/competencies/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:careerframework.ubc.ca:326",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competencies-and-definitions/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/posts",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-05-11T22:27:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:22",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competencies-and-definitions/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-02-03T23:19:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:326",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competencies-and-definitions/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T17:41:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:24",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/accountability/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T17:59:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:180",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/accountability/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/analytical-thinking/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T18:03:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:183",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/analytical-thinking/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/building-relationships/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T18:06:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:203",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/building-relationships/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/business-enterprise-knowledge/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T18:13:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:200",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/business-enterprise-knowledge/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/business-process-knowledge/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T19:55:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:211",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/business-process-knowledge/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/change-advocate/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T19:57:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:197",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/change-advocate/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/collaboration/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T17:51:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:170",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/collaboration/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/communication-for-results/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T19:56:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:173",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/communication-for-results/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/competencies-tips-for-employees/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-02-10T21:50:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:48",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/competencies-tips-for-employees/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/competencies-tips-for-managers/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-02-10T22:04:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:51",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/competencies-tips-for-managers/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/developing-others/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T19:58:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:220",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/developing-others/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/information-systems-knowledge/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:01:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:208",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/information-systems-knowledge/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/initiative/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:02:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:190",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/initiative/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/leading-others/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:03:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:1085",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/leading-others/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/leading-self/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:03:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:1091",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/leading-self/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/leading-the-organization/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:03:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:1089",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/leading-the-organization/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/problem-solving/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:04:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:176",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/problem-solving/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/strategic-technology-planning/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:06:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:215",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/strategic-technology-planning/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/competencies/competency-development-guide/thoroughness/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:06:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:193",
+    "resolved_url": "https://careerframework.ubc.ca/competencies/competency-development-guide/thoroughness/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/contact-us-2/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-02-10T18:49:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:507",
+    "resolved_url": "https://careerframework.ubc.ca/contact-us-2/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/faq/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-03-23T20:11:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:27",
+    "resolved_url": "https://careerframework.ubc.ca/faq/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/introduction/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-07-08T17:36:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:6",
+    "resolved_url": "https://careerframework.ubc.ca/introduction/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/job-descriptions-templates/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-02-10T19:11:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:162",
+    "resolved_url": "https://careerframework.ubc.ca/job-descriptions-templates/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/resources/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-04-01T22:06:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:30",
+    "resolved_url": "https://careerframework.ubc.ca/resources/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/resources/career-framework-program/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/posts",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-07-27T21:36:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:678",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/resources/career-framework-program/step-1/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-07-27T21:37:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:683",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-1/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/resources/career-framework-program/step-2/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-05-11T19:03:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:691",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-2/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/resources/career-framework-program/step-3/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-05-11T19:04:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:693",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-3/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/resources/career-framework-program/step-3/competencies-by-job-description/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2012-05-03T18:03:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:825",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-3/competencies-by-job-description/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/resources/career-framework-program/step-4/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-05-11T19:04:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:695",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-4/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/step-1/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/resources/career-framework-program/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:careerframework.ubc.ca:683",
+    "resolved_url": "https://careerframework.ubc.ca/resources/career-framework-program/step-1/"
+  },
+  {
+    "url": "https://careerframework.ubc.ca/success-stories/archived-success-stories/",
+    "discovered_by": [
+      "https://careerframework.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://careerframework.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-08-22T18:30:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:careerframework.ubc.ca:901",
+    "resolved_url": "https://careerframework.ubc.ca/success-stories/archived-success-stories/"
+  }
+]

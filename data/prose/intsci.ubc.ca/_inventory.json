@@ -3,6 +3,7 @@
     "url": "https://intsci.ubc.ca/",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2024-06-04T09:07:29-07:00",
@@ -12,9 +13,43 @@
     "resolved_url": "https://intsci.ubc.ca/node/1"
   },
   {
+    "url": "https://intsci.ubc.ca/2024-graduation-reception-rsvp",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news/may-05-2024/graduation-reception-may-27-lsk-464"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://intsci.ubc.ca/2024-graduation-reception-rsvp",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://intsci.ubc.ca/advising",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news/september-09-2025/isci-peer-mentor-coordinators-and-advising"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:831fc874-fdf2-4f1c-a627-626b4563f85a",
+    "resolved_url": "https://intsci.ubc.ca/students/advising"
+  },
+  {
+    "url": "https://intsci.ubc.ca/advising/curriculum-requirements",
+    "discovered_by": [
+      "https://intsci.ubc.ca/prospective/faq"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:57e7b7e7-f760-47ee-896a-658629e8949c",
+    "resolved_url": "https://intsci.ubc.ca/students/curriculum-requirements"
+  },
+  {
     "url": "https://intsci.ubc.ca/alumni",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/",
       "https://intsci.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-05-23T21:58:33+00:00",
@@ -39,6 +74,7 @@
     "url": "https://intsci.ubc.ca/apply",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/",
       "https://intsci.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-16T17:49:15+00:00",
@@ -51,6 +87,7 @@
     "url": "https://intsci.ubc.ca/courses",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/",
       "https://intsci.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-02-01T22:02:03+00:00",
@@ -58,6 +95,127 @@
     "reason": null,
     "article_id": "prose:intsci.ubc.ca:6b922e40-363f-415e-ad39-06192b05e3d6",
     "resolved_url": "https://intsci.ubc.ca/courses"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/ISCI-400",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:c0fdf732b9a3273d3b12cc32",
+    "resolved_url": "https://intsci.ubc.ca/courses/ISCI-400"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/comparative-field-research-course-systems-approaches-regional-sustainability",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:73b9d9a45bb46a9c676d20bb",
+    "resolved_url": "https://intsci.ubc.ca/courses/comparative-field-research-course-systems-approaches-regional-sustainability"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/darwinian-medicine",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:49b22a79c3407dbd6853f303",
+    "resolved_url": "https://intsci.ubc.ca/courses/darwinian-medicine"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/directed-studies",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:c18a6bc71ae5814b1fd0e676",
+    "resolved_url": "https://intsci.ubc.ca/courses/directed-studies"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/ethical-issues-science",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:674164fbd2d5d4032eeea9ed",
+    "resolved_url": "https://intsci.ubc.ca/courses/ethical-issues-science"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/field-course-systems-approaches-regional-sustainability",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:55894b7408d137faf798dac7",
+    "resolved_url": "https://intsci.ubc.ca/courses/field-course-systems-approaches-regional-sustainability"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/hawaii-field-course-systems-approaches-regional-sustainability",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:8d99d83f37897c9b721b74d1",
+    "resolved_url": "https://intsci.ubc.ca/courses/hawaii-field-course-systems-approaches-regional-sustainability"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/interdisciplinary-seminar",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:1f5cbe09263b3d05c48780d1",
+    "resolved_url": "https://intsci.ubc.ca/courses/interdisciplinary-seminar"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/isci361",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses/systems-approaches-regional-sustainability"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://intsci.ubc.ca/courses/isci361",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/non-animal-methods-biomedical-science",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:94075451cf97793f926072ba",
+    "resolved_url": "https://intsci.ubc.ca/courses/non-animal-methods-biomedical-science"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/research-development-project",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:0f235f27d4adb132e7cf4225",
+    "resolved_url": "https://intsci.ubc.ca/courses/research-development-project"
   },
   {
     "url": "https://intsci.ubc.ca/courses/research-development-project/faq",
@@ -82,6 +240,61 @@
     "reason": null,
     "article_id": "prose:intsci.ubc.ca:882b7902-66c6-431f-ba05-824ae8a12ba4",
     "resolved_url": "https://intsci.ubc.ca/courses/research-development-project/schedule"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/student-directed-seminars",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:8eae78c1df2f6df374f41d5a",
+    "resolved_url": "https://intsci.ubc.ca/courses/student-directed-seminars"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/symmetry",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:04547777af5413a891bc5fc7",
+    "resolved_url": "https://intsci.ubc.ca/courses/symmetry"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/systems-approaches-regional-sustainability",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:9b154553b749948f0cb8d70e",
+    "resolved_url": "https://intsci.ubc.ca/courses/systems-approaches-regional-sustainability"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/the-size-of-things",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:5c28088dbaa3e10af2fd772a",
+    "resolved_url": "https://intsci.ubc.ca/courses/the-size-of-things"
+  },
+  {
+    "url": "https://intsci.ubc.ca/courses/why-big-brain-evolution-human-cognition",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:0068a0cc79842b9640e12dec",
+    "resolved_url": "https://intsci.ubc.ca/courses/why-big-brain-evolution-human-cognition"
   },
   {
     "url": "https://intsci.ubc.ca/degree-proposal-planning-tool",
@@ -161,9 +374,21 @@
     "resolved_url": "https://intsci.ubc.ca/graduation-photo-gallery"
   },
   {
+    "url": "https://intsci.ubc.ca/graduation-photos",
+    "discovered_by": [
+      "https://intsci.ubc.ca/students/promotion"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:eb92e1b8-442c-41cf-ab61-8e2a485845bd",
+    "resolved_url": "https://intsci.ubc.ca/graduation-photo-gallery"
+  },
+  {
     "url": "https://intsci.ubc.ca/initiatives",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/",
       "https://intsci.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-10T17:06:34+00:00",
@@ -185,9 +410,54 @@
     "resolved_url": "https://intsci.ubc.ca/initiatives/systemsandsustainability"
   },
   {
+    "url": "https://intsci.ubc.ca/isci-320-schedule",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses/research-development-project"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:882b7902-66c6-431f-ba05-824ae8a12ba4",
+    "resolved_url": "https://intsci.ubc.ca/courses/research-development-project/schedule"
+  },
+  {
+    "url": "https://intsci.ubc.ca/isci-361461-hawaii-field-course-2023-recap",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news/september-09-2023/isci-361461-hawaii-field-school-info-session"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:1289b7ddc4b5da7b8bc87544",
+    "resolved_url": "https://intsci.ubc.ca/news/august-08-2023/isci-361461-hawaii-field-course-2023-recap"
+  },
+  {
+    "url": "https://intsci.ubc.ca/media/33",
+    "discovered_by": [
+      "https://intsci.ubc.ca/registration"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://intsci.ubc.ca/media/33; browser escalation failed with Rendered HTTP 403: https://intsci.ubc.ca/media/33",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://intsci.ubc.ca/media/35",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news/september-09-2024/study-nanyang-technological-university-singapore-info-graduate-studies"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://intsci.ubc.ca/media/35; browser escalation failed with Rendered HTTP 403: https://intsci.ubc.ca/media/35",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://intsci.ubc.ca/news",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/",
       "https://intsci.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-05-22T16:51:58+00:00",
@@ -793,7 +1063,8 @@
   {
     "url": "https://intsci.ubc.ca/news/november-11-2026/isci-systems-and-sustainability-showcase",
     "discovered_by": [
-      "https://intsci.ubc.ca/sitemap.xml"
+      "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/"
     ],
     "source_modified_at": "2026-11-23T08:17:52-07:00",
     "status": "collected",
@@ -881,7 +1152,8 @@
   {
     "url": "https://intsci.ubc.ca/news/october-10-2026/information-session-iceland-field-course-isci-361-isci-461",
     "discovered_by": [
-      "https://intsci.ubc.ca/sitemap.xml"
+      "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/"
     ],
     "source_modified_at": "2026-10-19T14:57:19-07:00",
     "status": "collected",
@@ -892,7 +1164,8 @@
   {
     "url": "https://intsci.ubc.ca/news/october-10-2026/undergraduate-academic-assistant-tlef-virtual-field-education-evaluation",
     "discovered_by": [
-      "https://intsci.ubc.ca/sitemap.xml"
+      "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/"
     ],
     "source_modified_at": "2026-10-21T10:53:10-07:00",
     "status": "collected",
@@ -1035,7 +1308,8 @@
   {
     "url": "https://intsci.ubc.ca/news/september-09-2026/integrated-sciences-program-manager-receives-2026-presidents-staff-award",
     "discovered_by": [
-      "https://intsci.ubc.ca/sitemap.xml"
+      "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/"
     ],
     "source_modified_at": "2026-09-23T14:21:05-07:00",
     "status": "collected",
@@ -1055,6 +1329,94 @@
     "resolved_url": "https://intsci.ubc.ca/news/september-09-2026/join-isci-tri-mentorship-program"
   },
   {
+    "url": "https://intsci.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:50b573e8-9986-450b-b1a2-cb5a0132a735",
+    "resolved_url": "https://intsci.ubc.ca/news"
+  },
+  {
+    "url": "https://intsci.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:50b573e8-9986-450b-b1a2-cb5a0132a735",
+    "resolved_url": "https://intsci.ubc.ca/news"
+  },
+  {
+    "url": "https://intsci.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:50b573e8-9986-450b-b1a2-cb5a0132a735",
+    "resolved_url": "https://intsci.ubc.ca/news"
+  },
+  {
+    "url": "https://intsci.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:50b573e8-9986-450b-b1a2-cb5a0132a735",
+    "resolved_url": "https://intsci.ubc.ca/news"
+  },
+  {
+    "url": "https://intsci.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:50b573e8-9986-450b-b1a2-cb5a0132a735",
+    "resolved_url": "https://intsci.ubc.ca/news"
+  },
+  {
+    "url": "https://intsci.ubc.ca/news?page=5",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:50b573e8-9986-450b-b1a2-cb5a0132a735",
+    "resolved_url": "https://intsci.ubc.ca/news"
+  },
+  {
+    "url": "https://intsci.ubc.ca/news?page=6",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:50b573e8-9986-450b-b1a2-cb5a0132a735",
+    "resolved_url": "https://intsci.ubc.ca/news"
+  },
+  {
+    "url": "https://intsci.ubc.ca/news?page=7",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:50b573e8-9986-450b-b1a2-cb5a0132a735",
+    "resolved_url": "https://intsci.ubc.ca/news"
+  },
+  {
     "url": "https://intsci.ubc.ca/node/1",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml"
@@ -1064,6 +1426,28 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:intsci.ubc.ca:563df3ba4b73ab6a86162fb7",
     "resolved_url": "https://intsci.ubc.ca/node/1"
+  },
+  {
+    "url": "https://intsci.ubc.ca/node/135",
+    "discovered_by": [
+      "https://intsci.ubc.ca/courses"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:intsci.ubc.ca:7c1e4db117a982c347417b27",
+    "resolved_url": "https://intsci.ubc.ca/node/135"
+  },
+  {
+    "url": "https://intsci.ubc.ca/node/16",
+    "discovered_by": [
+      "https://intsci.ubc.ca/students/proposal-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:57e7b7e7-f760-47ee-896a-658629e8949c",
+    "resolved_url": "https://intsci.ubc.ca/students/curriculum-requirements"
   },
   {
     "url": "https://intsci.ubc.ca/profiles/chris-andra-mcintosh",
@@ -1239,6 +1623,7 @@
     "url": "https://intsci.ubc.ca/prospective",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/",
       "https://intsci.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-04-23T19:18:21+00:00",
@@ -1246,6 +1631,17 @@
     "reason": null,
     "article_id": "prose:intsci.ubc.ca:b3ce78ee-e231-4376-9c5e-b6439ac1dcef",
     "resolved_url": "https://intsci.ubc.ca/prospective"
+  },
+  {
+    "url": "https://intsci.ubc.ca/prospective-faculty-mentors",
+    "discovered_by": [
+      "https://intsci.ubc.ca/students/proposal-guidelines"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:169db555-21c0-412c-922a-dbd8cc538a6f",
+    "resolved_url": "https://intsci.ubc.ca/students/faculty/prospective"
   },
   {
     "url": "https://intsci.ubc.ca/prospective/careers",
@@ -1308,9 +1704,21 @@
     "resolved_url": "https://intsci.ubc.ca/registration"
   },
   {
+    "url": "https://intsci.ubc.ca/sites/default/files/2026-10/2026-10-01_-_isci_workshop_slides_1.pdfHere",
+    "discovered_by": [
+      "https://intsci.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://intsci.ubc.ca/sites/default/files/2026-10/2026-10-01_-_isci_workshop_slides_1.pdfHere",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://intsci.ubc.ca/students",
     "discovered_by": [
       "https://intsci.ubc.ca/sitemap.xml",
+      "https://intsci.ubc.ca/",
       "https://intsci.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-22T22:05:43+00:00",
@@ -1352,6 +1760,28 @@
     "source_modified_at": "2024-05-24T19:09:36+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:intsci.ubc.ca:8cfc98d4-715f-4e22-96ab-1aa0acdf935e",
+    "resolved_url": "https://intsci.ubc.ca/students/ambassadors"
+  },
+  {
+    "url": "https://intsci.ubc.ca/students/ambassadors?page=0",
+    "discovered_by": [
+      "https://intsci.ubc.ca/students/ambassadors"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:intsci.ubc.ca:8cfc98d4-715f-4e22-96ab-1aa0acdf935e",
+    "resolved_url": "https://intsci.ubc.ca/students/ambassadors"
+  },
+  {
+    "url": "https://intsci.ubc.ca/students/ambassadors?page=1",
+    "discovered_by": [
+      "https://intsci.ubc.ca/students/ambassadors"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:intsci.ubc.ca:8cfc98d4-715f-4e22-96ab-1aa0acdf935e",
     "resolved_url": "https://intsci.ubc.ca/students/ambassadors"
   },

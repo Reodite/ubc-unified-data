@@ -3,6 +3,7 @@
     "url": "https://wineclimatechange.ubc.ca/",
     "discovered_by": [
       "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2024-09-13T15:47:21-07:00",
@@ -12,33 +13,50 @@
     "resolved_url": "https://wineclimatechange.ubc.ca/node/1"
   },
   {
+    "url": "https://wineclimatechange.ubc.ca/10.17660/ActaHortic.2018.1217.31",
+    "discovered_by": [
+      "https://wineclimatechange.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://wineclimatechange.ubc.ca/10.17660/ActaHortic.2018.1217.31",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://wineclimatechange.ubc.ca/about-us",
     "discovered_by": [
-      "https://wineclimatechange.ubc.ca/sitemap.xml"
+      "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/",
+      "https://wineclimatechange.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2024-09-13T12:06:55-07:00",
+    "source_modified_at": "2024-09-13T19:06:55+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:wineclimatechange.ubc.ca:0834ddc834f83bc2d212c93e",
+    "article_id": "prose:wineclimatechange.ubc.ca:a9b5f56e-d211-43f6-98be-1160d9e839f5",
     "resolved_url": "https://wineclimatechange.ubc.ca/about-us"
   },
   {
     "url": "https://wineclimatechange.ubc.ca/contact-us",
     "discovered_by": [
-      "https://wineclimatechange.ubc.ca/sitemap.xml"
+      "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/",
+      "https://wineclimatechange.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2024-10-10T12:59:04-07:00",
+    "source_modified_at": "2024-10-10T19:59:04+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:wineclimatechange.ubc.ca:48cfd6142918827bafedba0b",
+    "article_id": "prose:wineclimatechange.ubc.ca:934a3701-a13c-431b-a973-c0825f0ffb8b",
     "resolved_url": "https://wineclimatechange.ubc.ca/contact-us"
   },
   {
     "url": "https://wineclimatechange.ubc.ca/contact-us/join-us",
     "discovered_by": [
-      "https://wineclimatechange.ubc.ca/sitemap.xml"
+      "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/",
+      "https://wineclimatechange.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2024-06-20T11:14:07-07:00",
+    "source_modified_at": "2024-06-20T18:14:07+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
@@ -87,12 +105,14 @@
   {
     "url": "https://wineclimatechange.ubc.ca/news-events",
     "discovered_by": [
-      "https://wineclimatechange.ubc.ca/sitemap.xml"
+      "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/",
+      "https://wineclimatechange.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2024-09-13T15:23:13-07:00",
+    "source_modified_at": "2024-09-13T22:23:13+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:wineclimatechange.ubc.ca:668d7dc485127f440a2d0c1a",
+    "article_id": "prose:wineclimatechange.ubc.ca:27dca956-e948-413a-9d1a-f3e0e5b31991",
     "resolved_url": "https://wineclimatechange.ubc.ca/news-events"
   },
   {
@@ -109,9 +129,10 @@
   {
     "url": "https://wineclimatechange.ubc.ca/people",
     "discovered_by": [
-      "https://wineclimatechange.ubc.ca/sitemap.xml"
+      "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2024-09-13T15:41:33-07:00",
+    "source_modified_at": "2024-09-13T22:41:33+00:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -229,12 +250,14 @@
   {
     "url": "https://wineclimatechange.ubc.ca/publications",
     "discovered_by": [
-      "https://wineclimatechange.ubc.ca/sitemap.xml"
+      "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/",
+      "https://wineclimatechange.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2024-09-13T12:01:13-07:00",
+    "source_modified_at": "2024-09-13T19:01:13+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:wineclimatechange.ubc.ca:fcbd27ffa705c6cca631c2ec",
+    "article_id": "prose:wineclimatechange.ubc.ca:865cd7c2-035b-4eef-8884-2acf918a4680",
     "resolved_url": "https://wineclimatechange.ubc.ca/publications"
   },
   {
@@ -524,22 +547,58 @@
     "resolved_url": "https://wineclimatechange.ubc.ca/publications/wild-side-grape-genomics"
   },
   {
+    "url": "https://wineclimatechange.ubc.ca/publications?page=0",
+    "discovered_by": [
+      "https://wineclimatechange.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:wineclimatechange.ubc.ca:865cd7c2-035b-4eef-8884-2acf918a4680",
+    "resolved_url": "https://wineclimatechange.ubc.ca/publications"
+  },
+  {
+    "url": "https://wineclimatechange.ubc.ca/publications?page=1",
+    "discovered_by": [
+      "https://wineclimatechange.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:wineclimatechange.ubc.ca:865cd7c2-035b-4eef-8884-2acf918a4680",
+    "resolved_url": "https://wineclimatechange.ubc.ca/publications"
+  },
+  {
+    "url": "https://wineclimatechange.ubc.ca/publications?page=2",
+    "discovered_by": [
+      "https://wineclimatechange.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:wineclimatechange.ubc.ca:865cd7c2-035b-4eef-8884-2acf918a4680",
+    "resolved_url": "https://wineclimatechange.ubc.ca/publications"
+  },
+  {
     "url": "https://wineclimatechange.ubc.ca/research",
     "discovered_by": [
-      "https://wineclimatechange.ubc.ca/sitemap.xml"
+      "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/",
+      "https://wineclimatechange.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2024-09-13T15:40:13-07:00",
+    "source_modified_at": "2024-09-13T22:40:13+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:wineclimatechange.ubc.ca:56dc6dcab2f4495816df52ce",
+    "article_id": "prose:wineclimatechange.ubc.ca:3dcc590c-df3e-43b9-80c0-294b636d5da6",
     "resolved_url": "https://wineclimatechange.ubc.ca/research"
   },
   {
     "url": "https://wineclimatechange.ubc.ca/research/research-pillars",
     "discovered_by": [
-      "https://wineclimatechange.ubc.ca/sitemap.xml"
+      "https://wineclimatechange.ubc.ca/sitemap.xml",
+      "https://wineclimatechange.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2024-06-20T11:12:09-07:00",
+    "source_modified_at": "2024-06-20T18:12:09+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,

@@ -1,0 +1,1 @@
+Lavergne MR, Rudoler D, Peterson S, Stock D, Taylor C, Wilton AS, Wong ST, Scott I, McGrail KM, McCracken R, Marshall EG\. [Declining Comprehensiveness of Services Delivered by Canadian Family Physicians Is Not Driven by Early\-Career Physicians](https://www.annfammed.org/content/21/2/151.abstract)\. The Annals of Family Medicine\. 2023 Mar 1;21\(2\):151\-156\.

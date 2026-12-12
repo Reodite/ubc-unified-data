@@ -1,0 +1,3 @@
+The **BC, Musqueam and UBC flags** \(at the North Plaza of the [Life Building](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790)\) will be lowered **on Friday, January 10**, in remembrance\.
+
+Associate Professor Emeritus Joseph \(Joe\) Belanger passes away on December 26, 2019\. Dr\. Belanger taught in the Department of Language and Literacy Education in the Education Faculty, and for a period was also a member of the Senate\. Dr\. Belanger joined the Quarter Century Club in 2004\.

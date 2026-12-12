@@ -1,0 +1,13 @@
+Wednesday, July 15, 2015, 9:00 a\.m\.  
+Room 200, Graduate Student Center \(6371 Crescent Road\), UBC Point Grey Campus
+
+Title:  “Understanding Weight Restoration in Adolescent Anorexia as a Parent Project”\.
+
+Supervisor:  Dr\. Richard Young \(ECPS, CNPS\)  
+Supervisory Committee:  Dr\. Lynn Miller \(ECPS, CNPS\) &amp; Dr\. Currin Warf \(Paediatrics\)  
+University Examiners:  Dr\. Sheila Marshall \(Social Work\) &amp; Dr\. Judith Lynam \(Nursing\)  
+External Examiner:  Dr\. Merle Keitel \(Fordham University\)
+
+ABSTRACT
+
+Parent\-led weight restoration is a key intervention of family\-based treatment, an empirically\-supported approach for the treatment of adolescent anorexia\. Little is known about the processes by which parents implement weight restoration, and current understandings of this intervention are primarily informed by professional perspectives\. The aim of this study was to increase knowledge and understanding of parent\-led weight restoration by examining parents’ actions while engaged in efforts to help their adolescent recover weight\. The guiding research question was, “How do parents participate in the weight restoration of their adolescent as he or she recovers from anorexia?” This multicase study \(Stake, 2006\) used the action project method \(Young, Valach, &amp; Domené, 2005\) and conceptual framework of contextual action theory \(Valach, Young &amp; Lynam, 2002\) to examine five cases of parents engaged in actions intended to help their adolescent recover weight and to alter eating disorder behaviours\. Data were collected using multi\-part interviews, and analyzed according to the action project method and the multicase approach\. Qualitative analysis revealed parents’ treatment\-related goals of adolescent weight recovery were situated in a larger system of projects and careers in the parents’ personal and family lives\. Conceptualizing the parents’ actions within this system revealed personally and socially meaningful weight restoration projects, and the relational and social meaning of these projects was found to motivate and steer parents’ day\-to\-day weight restoration actions\. Some common joint projects emerged across the cases, such as seeking support and partnership and managing burden and distress associated with tension between weight restoration and other personal and parenting projects, especially adolescent development and parent identity processes\. Implications for counselling practice with parents implementing weight restoration treatments are drawn\.

@@ -3,10 +3,11 @@
     "url": "https://ethics.ubc.ca/",
     "discovered_by": [
       "https://ethics.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://ethics.ubc.ca/",
       "https://ethics.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
-    "source_modified_at": "2026-11-25T21:03:36Z",
+    "source_modified_at": "2026-12-08T20:19:36Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:ethics.ubc.ca:133",
@@ -66,7 +67,7 @@
       "https://ethics.ubc.ca/wp-sitemap-posts-page-1.xml",
       "https://ethics.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-25T21:06:16Z",
+    "source_modified_at": "2026-12-08T20:16:38Z",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -75,6 +76,7 @@
     "url": "https://ethics.ubc.ca/graduate-fellowship-in-applied-ethics/",
     "discovered_by": [
       "https://ethics.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://ethics.ubc.ca/",
       "https://ethics.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-09T00:22:49Z",
@@ -84,9 +86,21 @@
     "resolved_url": "https://ethics.ubc.ca/graduate-fellowship-in-applied-ethics/"
   },
   {
+    "url": "https://ethics.ubc.ca/papers/invited/colero-html/",
+    "discovered_by": [
+      "https://ethics.ubc.ca/5questions-html/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ethics.ubc.ca/papers/invited/colero-html/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ethics.ubc.ca/people-at-the-centre/",
     "discovered_by": [
       "https://ethics.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://ethics.ubc.ca/",
       "https://ethics.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-09T00:26:53Z",
@@ -195,6 +209,7 @@
     "url": "https://ethics.ubc.ca/visiting-scholars/",
     "discovered_by": [
       "https://ethics.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://ethics.ubc.ca/",
       "https://ethics.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-09T22:09:51Z",

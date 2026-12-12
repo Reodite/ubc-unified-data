@@ -3,6 +3,7 @@
     "url": "https://dsi.ubc.ca/",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-12-02T16:41:48-07:00",
@@ -27,6 +28,7 @@
     "url": "https://dsi.ubc.ca/about",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/",
       "https://dsi.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-12-06T16:21:20+00:00",
@@ -60,6 +62,17 @@
     "resolved_url": "https://dsi.ubc.ca/about/governance"
   },
   {
+    "url": "https://dsi.ubc.ca/about/staff",
+    "discovered_by": [
+      "https://dsi.ubc.ca/about-ubc-dsi"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:43b7a3bd-a0e9-4d1e-b4c3-cf90e30388ab",
+    "resolved_url": "https://dsi.ubc.ca/about/team"
+  },
+  {
     "url": "https://dsi.ubc.ca/about/team",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
@@ -70,6 +83,28 @@
     "reason": null,
     "article_id": "prose:dsi.ubc.ca:43b7a3bd-a0e9-4d1e-b4c3-cf90e30388ab",
     "resolved_url": "https://dsi.ubc.ca/about/team"
+  },
+  {
+    "url": "https://dsi.ubc.ca/cascadia-data-alliance",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:99d9fea4-67a1-45d4-b75c-5aed19a4f2f8",
+    "resolved_url": "https://dsi.ubc.ca/research/cascadia-data-alliance"
+  },
+  {
+    "url": "https://dsi.ubc.ca/data-centric-manufacturing",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:ad60aaeb-ae33-4637-abfb-8d48e00b0ec3",
+    "resolved_url": "https://dsi.ubc.ca/research/data-centric-manufacturing"
   },
   {
     "url": "https://dsi.ubc.ca/data-science",
@@ -87,6 +122,7 @@
     "url": "https://dsi.ubc.ca/data-science-catalyst-program",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/",
       "https://dsi.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-19T16:38:38+00:00",
@@ -99,6 +135,7 @@
     "url": "https://dsi.ubc.ca/data-science-social-good",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/",
       "https://dsi.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-12-02T23:35:04+00:00",
@@ -231,6 +268,7 @@
     "url": "https://dsi.ubc.ca/data-science-social-good/apply",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/",
       "https://dsi.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-12-03T15:54:49+00:00",
@@ -252,9 +290,21 @@
     "resolved_url": "https://dsi.ubc.ca/data-science-social-good/projects"
   },
   {
+    "url": "https://dsi.ubc.ca/directory",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
     "url": "https://dsi.ubc.ca/expertise",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/",
       "https://dsi.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-09-06T16:31:29+00:00",
@@ -394,6 +444,138 @@
     "status": "excluded",
     "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://dsi.ubc.ca/expertise/directory/ameli",
     "article_id": null
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=0",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=1",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=10",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=11",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=2",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=3",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=4",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=5",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=6",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=7",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=8",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
+  },
+  {
+    "url": "https://dsi.ubc.ca/expertise/directory?page=9",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/directory"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:0d739a44-fe86-406d-abc4-9b7a4fc385f2",
+    "resolved_url": "https://dsi.ubc.ca/expertise/directory"
   },
   {
     "url": "https://dsi.ubc.ca/expertise/field",
@@ -743,9 +925,21 @@
     "resolved_url": "https://dsi.ubc.ca/front/399"
   },
   {
+    "url": "https://dsi.ubc.ca/health-research",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f7b1d629-af47-4d36-8c3f-c5038a0a18f7",
+    "resolved_url": "https://dsi.ubc.ca/research/health-research"
+  },
+  {
     "url": "https://dsi.ubc.ca/news",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/",
       "https://dsi.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-10-26T21:04:13+00:00",
@@ -753,6 +947,17 @@
     "reason": null,
     "article_id": "prose:dsi.ubc.ca:5d87ef32-961a-4496-a487-cf0e4820b56d",
     "resolved_url": "https://dsi.ubc.ca/news"
+  },
+  {
+    "url": "https://dsi.ubc.ca/news/anytime-valid-pac-bayes-industrial-applications",
+    "discovered_by": [
+      "https://dsi.ubc.ca/resources-test-page"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://dsi.ubc.ca/news/anytime-valid-pac-bayes-industrial-applications",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://dsi.ubc.ca/news/april-04-2024/temporary-employment-opportunity-bc-cancer-closed",
@@ -801,7 +1006,8 @@
   {
     "url": "https://dsi.ubc.ca/news/april-04-2026/thank-you-all-your-contribution-data-science-catalyst-program-poster-session",
     "discovered_by": [
-      "https://dsi.ubc.ca/sitemap.xml"
+      "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/"
     ],
     "source_modified_at": "2026-05-06T13:26:23-07:00",
     "status": "collected",
@@ -1283,6 +1489,17 @@
     "resolved_url": "https://dsi.ubc.ca/news/may-05-2026/2026-data-science-social-good-program-kicks-may-11-2026"
   },
   {
+    "url": "https://dsi.ubc.ca/news/new-cascadia-data-discovery-initiative-accelerates-health-innovation",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research/cascadia-data-alliance"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://dsi.ubc.ca/news/new-cascadia-data-discovery-initiative-accelerates-health-innovation",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://dsi.ubc.ca/news/november-11-2023/latest-manuscript-submitted-dsi-data-scientists-and-collaborators-bc-cancer",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml"
@@ -1393,6 +1610,170 @@
     "resolved_url": "https://dsi.ubc.ca/news/three-new-research-projects-funded"
   },
   {
+    "url": "https://dsi.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:5d87ef32-961a-4496-a487-cf0e4820b56d",
+    "resolved_url": "https://dsi.ubc.ca/news"
+  },
+  {
+    "url": "https://dsi.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:5d87ef32-961a-4496-a487-cf0e4820b56d",
+    "resolved_url": "https://dsi.ubc.ca/news"
+  },
+  {
+    "url": "https://dsi.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:5d87ef32-961a-4496-a487-cf0e4820b56d",
+    "resolved_url": "https://dsi.ubc.ca/news"
+  },
+  {
+    "url": "https://dsi.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:5d87ef32-961a-4496-a487-cf0e4820b56d",
+    "resolved_url": "https://dsi.ubc.ca/news"
+  },
+  {
+    "url": "https://dsi.ubc.ca/news?page=4",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:5d87ef32-961a-4496-a487-cf0e4820b56d",
+    "resolved_url": "https://dsi.ubc.ca/news"
+  },
+  {
+    "url": "https://dsi.ubc.ca/news?page=5",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:5d87ef32-961a-4496-a487-cf0e4820b56d",
+    "resolved_url": "https://dsi.ubc.ca/news"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node/423"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/153",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research1"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://dsi.ubc.ca/node/153",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/163",
+    "discovered_by": [
+      "https://dsi.ubc.ca/data-science-social-good"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:67f62e73-5115-4a5a-8f32-875e9e4d60b3",
+    "resolved_url": "https://dsi.ubc.ca/data-science-social-good/2022"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/213",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects/2017/data-science-over-graphs-streams-and-sequences-analysis-fake-news-prediction-and"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://dsi.ubc.ca/node/213",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/221",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects/2024/prediction-and-management-long-term-environmental-risk-mine-waste-rock-piles-5g"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://dsi.ubc.ca/node/221",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/312",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news/nserc-alliance-grant-awarded-project-merging-data-science-and-composite-materials-manufacturing"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:ad60aaeb-ae33-4637-abfb-8d48e00b0ec3",
+    "resolved_url": "https://dsi.ubc.ca/research/data-centric-manufacturing"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/338",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://dsi.ubc.ca/expertise/campbell",
+    "article_id": null
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/391",
+    "discovered_by": [
+      "https://dsi.ubc.ca/data-science-social-good"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:53235c8a-4166-46e1-b458-1ec7e16946e4",
+    "resolved_url": "https://dsi.ubc.ca/data-science-social-good/2021"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/415",
+    "discovered_by": [
+      "https://dsi.ubc.ca/data-science-catalyst-program"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:196d50de-19d0-4e7f-bb90-368c0cb4b7b8",
+    "resolved_url": "https://dsi.ubc.ca/about/governance"
+  },
+  {
     "url": "https://dsi.ubc.ca/node/423",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml"
@@ -1402,6 +1783,300 @@
     "reason": null,
     "article_id": "prose:dsi.ubc.ca:82c369b689c8981452ba6e3f",
     "resolved_url": "https://dsi.ubc.ca/node/423"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/430/",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:f0b5c45521701d4ad2380236",
+    "resolved_url": "https://dsi.ubc.ca/projects/2023/technology-pipeline-development-machine-learned-interatomic-potentials"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/474",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://dsi.ubc.ca/profiles/joss-ives"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/475",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://dsi.ubc.ca/profiles/jaclyn-jackie-stewart"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/478",
+    "discovered_by": [
+      "https://dsi.ubc.ca/data-science-social-good"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:991a1b9c-3ac0-4bb4-828d-f63d04022dd5",
+    "resolved_url": "https://dsi.ubc.ca/data-science-social-good/2023"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/492",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://dsi.ubc.ca/profiles/wenying-liu"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/493",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://dsi.ubc.ca/profiles/roger-beckie"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/496/",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://dsi.ubc.ca/profiles/joel-e-saylor"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/497",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news/april-04-2026/thank-you-all-your-contribution-data-science-catalyst-program-poster-session"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:d02e63a2-c5cb-4d1f-af19-b116e27f2878",
+    "resolved_url": "https://dsi.ubc.ca/data-science-catalyst-program"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/498/",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:e534029c76968c031cc99533",
+    "resolved_url": "https://dsi.ubc.ca/projects/2024/application-untrained-machine-learning-analysis-multivariate-sediment-provenance-data"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node/507",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news/august-08-2024/congratulations-2024-dssg-fellows"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:d29d2122-6d28-4a5c-9de3-0f892c05a2b4",
+    "resolved_url": "https://dsi.ubc.ca/data-science-social-good/2024"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=0",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=1",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://dsi.ubc.ca/node?page=1",
+    "article_id": null
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=10",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=11",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node?page=7"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=12",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=13",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=2",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=3",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=4",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=5",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=6",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=7",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://dsi.ubc.ca/node?page=7",
+    "article_id": null
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=8",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f79b6e92aaafdfa4b4f2a9f9",
+    "resolved_url": "https://dsi.ubc.ca/node"
+  },
+  {
+    "url": "https://dsi.ubc.ca/node?page=9",
+    "discovered_by": [
+      "https://dsi.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://dsi.ubc.ca/node?page=9",
+    "article_id": null
+  },
+  {
+    "url": "https://dsi.ubc.ca/opportunities",
+    "discovered_by": [
+      "https://dsi.ubc.ca/about-ubc-dsi"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://dsi.ubc.ca/about/opportunities; browser escalation failed with Rendered fetch failed: Stealthpanda timed out after 30000ms loading https://dsi.ubc.ca/opportunities",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://dsi.ubc.ca/postdoctoral-exchange-program-national-university-singapore",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:8dd7710e-19eb-4201-9435-a77ddf9ce747",
+    "resolved_url": "https://dsi.ubc.ca/expertise/postdoctoral-exchange-program-national-university-singapore"
+  },
+  {
+    "url": "https://dsi.ubc.ca/postdoctoral-matching-fund",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:8b9f1abf-5751-465a-8bde-3f3858468f71",
+    "resolved_url": "https://dsi.ubc.ca/expertise/postdoctoral-matching-fund"
   },
   {
     "url": "https://dsi.ubc.ca/profiles/anoush-poursartip",
@@ -1604,6 +2279,61 @@
     "article_id": null
   },
   {
+    "url": "https://dsi.ubc.ca/project-type-tags/cascadia-data-alliance",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:0a4d153e954de0a5b2ea681c",
+    "resolved_url": "https://dsi.ubc.ca/project-type-tags/cascadia-data-alliance"
+  },
+  {
+    "url": "https://dsi.ubc.ca/project-type-tags/data-centric-manufacturing",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:8c0e88486561fe04ab45f3c7",
+    "resolved_url": "https://dsi.ubc.ca/project-type-tags/data-centric-manufacturing"
+  },
+  {
+    "url": "https://dsi.ubc.ca/project-type-tags/interdisciplinary-health-research",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:12d795a3a1ec94cadeb504aa",
+    "resolved_url": "https://dsi.ubc.ca/project-type-tags/interdisciplinary-health-research"
+  },
+  {
+    "url": "https://dsi.ubc.ca/project-type-tags/interdisciplinary-health-research?page=0",
+    "discovered_by": [
+      "https://dsi.ubc.ca/project-type-tags/interdisciplinary-health-research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:12d795a3a1ec94cadeb504aa",
+    "resolved_url": "https://dsi.ubc.ca/project-type-tags/interdisciplinary-health-research"
+  },
+  {
+    "url": "https://dsi.ubc.ca/project-type-tags/interdisciplinary-health-research?page=1",
+    "discovered_by": [
+      "https://dsi.ubc.ca/project-type-tags/interdisciplinary-health-research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:12d795a3a1ec94cadeb504aa",
+    "resolved_url": "https://dsi.ubc.ca/project-type-tags/interdisciplinary-health-research"
+  },
+  {
     "url": "https://dsi.ubc.ca/projects",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
@@ -1616,9 +2346,504 @@
     "resolved_url": "https://dsi.ubc.ca/projects"
   },
   {
+    "url": "https://dsi.ubc.ca/projects/2017/application-deep-learning-approaches-modelling-cheminformatics-data-and-discovery",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:5370e8072b127591fa279077",
+    "resolved_url": "https://dsi.ubc.ca/projects/2017/application-deep-learning-approaches-modelling-cheminformatics-data-and-discovery"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2017/data-science-over-graphs-streams-and-sequences-analysis-fake-news-prediction-and",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:62baf044de37ea07c2a3ef18",
+    "resolved_url": "https://dsi.ubc.ca/projects/2017/data-science-over-graphs-streams-and-sequences-analysis-fake-news-prediction-and"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2017/heuristics-guarantees-mathematical-foundations-algorithms-data-science",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:06d3b0b376e42360aac0c305",
+    "resolved_url": "https://dsi.ubc.ca/projects/2017/heuristics-guarantees-mathematical-foundations-algorithms-data-science"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2017/modeling-multiple-types-omics-data-understand-biology-human-exposure-pollution-and",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:895d2b9c8397c348953a334a",
+    "resolved_url": "https://dsi.ubc.ca/projects/2017/modeling-multiple-types-omics-data-understand-biology-human-exposure-pollution-and"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2017/platform-interactive-collaborative-and-repeatable-genomic-analysis",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:4ab1fa6faeeeede654b5fce4",
+    "resolved_url": "https://dsi.ubc.ca/projects/2017/platform-interactive-collaborative-and-repeatable-genomic-analysis"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2017/user-modeling-and-adaptive-support-moocsuser-modeling-and-adaptive-support-moocs",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:ebd2a01fd4ee5a8596cedc28",
+    "resolved_url": "https://dsi.ubc.ca/projects/2017/user-modeling-and-adaptive-support-moocsuser-modeling-and-adaptive-support-moocs"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2017/using-text-analysis-chronic-disease-management",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:6f2b4c4d70959e21508832b5",
+    "resolved_url": "https://dsi.ubc.ca/projects/2017/using-text-analysis-chronic-disease-management"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2018/automated-diagnosis-and-prognostication-severity-copd-deep-learning-frameworks-using",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:a8c91f692243836ba1509451",
+    "resolved_url": "https://dsi.ubc.ca/projects/2018/automated-diagnosis-and-prognostication-severity-copd-deep-learning-frameworks-using"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2018/computer-vision-and-machine-learning-techniques-video-and-facial-understanding",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:eb9c5761750e5baa145b6fb1",
+    "resolved_url": "https://dsi.ubc.ca/projects/2018/computer-vision-and-machine-learning-techniques-video-and-facial-understanding"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2018/knowledge-graphs-mining-cleaning-and-maintenance",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:7044a0cd954a0449f29880e1",
+    "resolved_url": "https://dsi.ubc.ca/projects/2018/knowledge-graphs-mining-cleaning-and-maintenance"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2018/large-scale-bayesian-modelling-drug-resistance-and-evolution-human-cancers-single",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:65c3ade1a2b932877156707e",
+    "resolved_url": "https://dsi.ubc.ca/projects/2018/large-scale-bayesian-modelling-drug-resistance-and-evolution-human-cancers-single"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2018/leveraging-eye-tracking-data-improve-reliable-detection-alzheimers-disease-and",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:7086ac8c29a558a52bce9df8",
+    "resolved_url": "https://dsi.ubc.ca/projects/2018/leveraging-eye-tracking-data-improve-reliable-detection-alzheimers-disease-and"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2018/leveraging-more-accurate-and-flexible-discourse-structures-question-answering-and",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:80afb8cf2f03f22f52527f83",
+    "resolved_url": "https://dsi.ubc.ca/projects/2018/leveraging-more-accurate-and-flexible-discourse-structures-question-answering-and"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2018/using-contact-networks-administrative-and-linked-genomic-data-understand-tuberculosis",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:a4b813e6d6dca8796e1b7429",
+    "resolved_url": "https://dsi.ubc.ca/projects/2018/using-contact-networks-administrative-and-linked-genomic-data-understand-tuberculosis"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2019/quantifying-individual-differences-complex-datasets-developmental-psychology",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:067f81da0a61a3af99ccc22d",
+    "resolved_url": "https://dsi.ubc.ca/projects/2019/quantifying-individual-differences-complex-datasets-developmental-psychology"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2019/using-machine-learning-models-understanding-role-non-coding-genome-brain-development",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:9c4f8251f4cc8b4dc714dc31",
+    "resolved_url": "https://dsi.ubc.ca/projects/2019/using-machine-learning-models-understanding-role-non-coding-genome-brain-development"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2020/data-science-composite-materials-manufacturing-nserc-allicance",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:903357fb4bbce14f9d6bf0a4",
+    "resolved_url": "https://dsi.ubc.ca/projects/2020/data-science-composite-materials-manufacturing-nserc-allicance"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2020/deep-learning-approach-analyzing-retinal-imaging-medical-diagnosis-and-prediction",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:8630b2fb97bc3baf7c838f07",
+    "resolved_url": "https://dsi.ubc.ca/projects/2020/deep-learning-approach-analyzing-retinal-imaging-medical-diagnosis-and-prediction"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2020/personalized-risk-assessment-pediatric-kidney-transplantation-using-metabolomics-data",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:508bff74cfabe3704551cd8a",
+    "resolved_url": "https://dsi.ubc.ca/projects/2020/personalized-risk-assessment-pediatric-kidney-transplantation-using-metabolomics-data"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2020/use-methods-deep-learning-virtual-screening-covid19-therapeutic-candidates",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:5252daf3d99b5590ea0695f5",
+    "resolved_url": "https://dsi.ubc.ca/projects/2020/use-methods-deep-learning-virtual-screening-covid19-therapeutic-candidates"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2020/visual-analytics-support-heidi-virtual-physician-covid-19-deployment",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:5bfc66145a1dd7a54c1809c5",
+    "resolved_url": "https://dsi.ubc.ca/projects/2020/visual-analytics-support-heidi-virtual-physician-covid-19-deployment"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2021/blessings-and-curses-overparameterized-learning-optimization-and-generalization",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:2083114ee976d71fe8824507",
+    "resolved_url": "https://dsi.ubc.ca/projects/2021/blessings-and-curses-overparameterized-learning-optimization-and-generalization"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2021/optimal-placement-low-cost-air-quality-sensors-metro-vancouver-better-predict-air",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:db4bff22e60617072f177ba2",
+    "resolved_url": "https://dsi.ubc.ca/projects/2021/optimal-placement-low-cost-air-quality-sensors-metro-vancouver-better-predict-air"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2021/quantifying-cascade-effects-mining-terrestrial-and-aquatic-ecosystems-north-american",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2021/robust-transferable-and-interpretable-natural-language-processing-psychiatric",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:eb70bc4612ba56f76561943e",
+    "resolved_url": "https://dsi.ubc.ca/projects/2021/robust-transferable-and-interpretable-natural-language-processing-psychiatric"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2022/automating-machine-learning-interatomic-potentials-green-technologies",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:c134a4b0b2bbb603b193bec9",
+    "resolved_url": "https://dsi.ubc.ca/projects/2022/automating-machine-learning-interatomic-potentials-green-technologies"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2023/anytime-valid-pac-bayes-industrial-applications",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:3c318afc3f7dc65944ae0961",
+    "resolved_url": "https://dsi.ubc.ca/projects/2023/anytime-valid-pac-bayes-industrial-applications"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2023/gaussian-processes-advancing-understanding-planetary-magnetism-spacecraft",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:780dc3f232062e3e1c0ff7cb",
+    "resolved_url": "https://dsi.ubc.ca/projects/2023/gaussian-processes-advancing-understanding-planetary-magnetism-spacecraft"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2023/innovative-deep-learning-based-program-cervical-cancer-screening",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:ac3d36f229b63bde2e1e5118",
+    "resolved_url": "https://dsi.ubc.ca/projects/2023/innovative-deep-learning-based-program-cervical-cancer-screening"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2023/technology-pipeline-development-machine-learned-interatomic-potentials",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:f0b5c45521701d4ad2380236",
+    "resolved_url": "https://dsi.ubc.ca/projects/2023/technology-pipeline-development-machine-learned-interatomic-potentials"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2024/application-untrained-machine-learning-analysis-multivariate-sediment-provenance-data",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:e534029c76968c031cc99533",
+    "resolved_url": "https://dsi.ubc.ca/projects/2024/application-untrained-machine-learning-analysis-multivariate-sediment-provenance-data"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2024/leveraging-data-science-measure-educational-equity-canadian-post-secondary-science",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:c8f2df5667a37a2937ca27fa",
+    "resolved_url": "https://dsi.ubc.ca/projects/2024/leveraging-data-science-measure-educational-equity-canadian-post-secondary-science"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2024/optimal-transport-enhances-data-privacy-diffusion-based-foundation-models",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:e0000ab9dad263138f3394bc",
+    "resolved_url": "https://dsi.ubc.ca/projects/2024/optimal-transport-enhances-data-privacy-diffusion-based-foundation-models"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2024/prediction-and-management-long-term-environmental-risk-mine-waste-rock-piles-5g",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:d1d28dcd4639d438956108c8",
+    "resolved_url": "https://dsi.ubc.ca/projects/2024/prediction-and-management-long-term-environmental-risk-mine-waste-rock-piles-5g"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2025/predicting-word-learning-infants-eye-tracking-signals",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:d1585b26c48317e118111ea1",
+    "resolved_url": "https://dsi.ubc.ca/projects/2025/predicting-word-learning-infants-eye-tracking-signals"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2025/towards-solving-adversarial-examples-dp-guided-diffusion-models",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:56f1acc6552416fb1bf22593",
+    "resolved_url": "https://dsi.ubc.ca/projects/2025/towards-solving-adversarial-examples-dp-guided-diffusion-models"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/2025/uncovering-phytoplankton-dynamics-salish-sea-through-novel-statistical-inference",
+    "discovered_by": [
+      "https://dsi.ubc.ca/expertise/postdocs"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:e5fb4960d18d65c1ce1ac409",
+    "resolved_url": "https://dsi.ubc.ca/projects/2025/uncovering-phytoplankton-dynamics-salish-sea-through-novel-statistical-inference"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/digital-learning-factory-dlf-1-canadas-digital-super-cluster",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research/data-centric-manufacturing"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:afc04b15be7a345a84f1f414",
+    "resolved_url": "https://dsi.ubc.ca/projects/digital-learning-factory-dlf-1-canadas-digital-super-cluster"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/engineering-data-science-and-ai-ubc-vpri",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:82ecad285ed459e9bd49860f",
+    "resolved_url": "https://dsi.ubc.ca/projects/engineering-data-science-and-ai-ubc-vpri"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/functional-capabilities-gut-microbiome-immune-checkpoint-inhibitor-associated-responses",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research/cascadia-data-alliance"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:a2d969768166f412c07ff619",
+    "resolved_url": "https://dsi.ubc.ca/projects/functional-capabilities-gut-microbiome-immune-checkpoint-inhibitor-associated-responses"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/monitoring-breast-cancer-bringing-single-cell-and-liquid-biopsy-analysis-cloud",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research/cascadia-data-alliance"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:594c97df517f5b0498028963",
+    "resolved_url": "https://dsi.ubc.ca/projects/monitoring-breast-cancer-bringing-single-cell-and-liquid-biopsy-analysis-cloud"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects/pathology-ai-federated-quality-assurance-program-ovarian-cancer-pilot",
+    "discovered_by": [
+      "https://dsi.ubc.ca/research/cascadia-data-alliance"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:dsi.ubc.ca:b9ca1b55c5b5f1c3ab898254",
+    "resolved_url": "https://dsi.ubc.ca/projects/pathology-ai-federated-quality-assurance-program-ovarian-cancer-pilot"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects?page=0",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:b91a285a-9896-4e2b-ac16-98bee53c1806",
+    "resolved_url": "https://dsi.ubc.ca/projects"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects?page=1",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:b91a285a-9896-4e2b-ac16-98bee53c1806",
+    "resolved_url": "https://dsi.ubc.ca/projects"
+  },
+  {
+    "url": "https://dsi.ubc.ca/projects?page=2",
+    "discovered_by": [
+      "https://dsi.ubc.ca/projects"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:b91a285a-9896-4e2b-ac16-98bee53c1806",
+    "resolved_url": "https://dsi.ubc.ca/projects"
+  },
+  {
     "url": "https://dsi.ubc.ca/research",
     "discovered_by": [
       "https://dsi.ubc.ca/sitemap.xml",
+      "https://dsi.ubc.ca/",
       "https://dsi.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-06-28T18:15:54+00:00",
@@ -1626,6 +2851,17 @@
     "reason": null,
     "article_id": "prose:dsi.ubc.ca:312df4fa-9e01-4d93-b533-6d96e10fd37b",
     "resolved_url": "https://dsi.ubc.ca/research"
+  },
+  {
+    "url": "https://dsi.ubc.ca/research-projects",
+    "discovered_by": [
+      "https://dsi.ubc.ca/news/three-new-research-projects-funded"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:dsi.ubc.ca:b91a285a-9896-4e2b-ac16-98bee53c1806",
+    "resolved_url": "https://dsi.ubc.ca/projects"
   },
   {
     "url": "https://dsi.ubc.ca/research/cascadia-data-alliance",

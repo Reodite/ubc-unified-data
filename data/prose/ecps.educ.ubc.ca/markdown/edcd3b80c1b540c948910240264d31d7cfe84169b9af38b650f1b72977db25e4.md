@@ -1,0 +1,1 @@
+[Dr\. Jennifer Shapka](https://ecps.educ.ubc.ca/person/jennifer-shapka/) has been appointed Head of the Department of Educational &amp; Counselling Psychology &amp; Special Education for a two\-year term beginning July 1, 2020\.

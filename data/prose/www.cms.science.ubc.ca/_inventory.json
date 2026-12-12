@@ -1,0 +1,149 @@
+[
+  {
+    "url": "https://www.cms.science.ubc.ca/",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://cms.science.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2026-09-22T15:50:30-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.cms.science.ubc.ca:66f15c123c3bcdc751501c97",
+    "resolved_url": "https://cms.science.ubc.ca/node/1"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/core",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://cms.science.ubc.ca/",
+      "https://www.cms.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2025-05-14T23:00:27+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.cms.science.ubc.ca:8bf41f5a-ae2f-47db-b0bc-9c35eacf4eca",
+    "resolved_url": "https://cms.science.ubc.ca/core"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/faq",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://www.cms.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2022-12-08T21:40:47+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.cms.science.ubc.ca:8bf41f5a-ae2f-47db-b0bc-9c35eacf4eca",
+    "resolved_url": "https://cms.science.ubc.ca/core"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/imagine-day",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://www.cms.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2023-09-05T23:24:38+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.cms.science.ubc.ca:10b95afe-650c-4769-a9f5-0b0dcb31e1d4",
+    "resolved_url": "https://cms.science.ubc.ca/imagine-day"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/media/document/cmsmainpackage-file2025pdf",
+    "discovered_by": [
+      "https://cms.science.ubc.ca/packages"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://cms.science.ubc.ca/media/document/cmsmainpackage-file2025pdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/media/file/2026-cms-general-information-slide",
+    "discovered_by": [
+      "https://cms.science.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://cms.science.ubc.ca/media/file/2026-cms-general-information-slide",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/node/1",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-09-22T15:50:30-07:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.cms.science.ubc.ca:66f15c123c3bcdc751501c97",
+    "resolved_url": "https://cms.science.ubc.ca/node/1"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/packages",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://cms.science.ubc.ca/",
+      "https://www.cms.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2025-11-12T23:15:37+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.cms.science.ubc.ca:c7c5931c-e054-410c-ae47-229065dfbfe0",
+    "resolved_url": "https://cms.science.ubc.ca/packages"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/packages-test",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://www.cms.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2025-07-11T16:26:29+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.cms.science.ubc.ca:ecf1eaf9-9996-4c86-8fb4-1284aa40676a",
+    "resolved_url": "https://cms.science.ubc.ca/packages-test"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/switch",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://cms.science.ubc.ca/",
+      "https://www.cms.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2023-01-12T17:45:10+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.cms.science.ubc.ca:1c6d9af1-c716-41ad-a6b3-e3dca07e61d3",
+    "resolved_url": "https://cms.science.ubc.ca/switch"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/what",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://cms.science.ubc.ca/",
+      "https://www.cms.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2022-12-08T21:38:44+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.cms.science.ubc.ca:1f0e5fea-ffa4-40d8-a209-31bcc68b8d08",
+    "resolved_url": "https://cms.science.ubc.ca/what"
+  },
+  {
+    "url": "https://www.cms.science.ubc.ca/who",
+    "discovered_by": [
+      "https://www.cms.science.ubc.ca/sitemap.xml",
+      "https://cms.science.ubc.ca/",
+      "https://www.cms.science.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2022-12-08T22:17:14+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.cms.science.ubc.ca:a48deff1-a9a0-41b0-b742-309d794fb48f",
+    "resolved_url": "https://cms.science.ubc.ca/who"
+  }
+]

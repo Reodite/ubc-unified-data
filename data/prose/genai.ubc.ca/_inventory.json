@@ -793,6 +793,7 @@
     "url": "https://genai.ubc.ca/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -1378,6 +1379,7 @@
     "url": "https://genai.ubc.ca/committee/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-30T22:44:31Z",
@@ -1390,6 +1392,7 @@
     "url": "https://genai.ubc.ca/committee/goals/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-12-11T20:11:52Z",
@@ -1402,6 +1405,7 @@
     "url": "https://genai.ubc.ca/committee/subcommittees/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-29T16:40:04Z",
@@ -1642,6 +1646,7 @@
     "url": "https://genai.ubc.ca/committee/terms-of-reference/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-12-11T20:18:55Z",
@@ -1651,9 +1656,21 @@
     "resolved_url": "https://genai.ubc.ca/committee/terms-of-reference/"
   },
   {
+    "url": "https://genai.ubc.ca/events-archive/",
+    "discovered_by": [
+      "https://genai.ubc.ca/news-events/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://genai.ubc.ca/news-events/events-archive/"
+  },
+  {
     "url": "https://genai.ubc.ca/guidance/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-13T22:59:58Z",
@@ -1666,6 +1683,7 @@
     "url": "https://genai.ubc.ca/guidance/academic-integrity-guidelines/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-20T22:29:55Z",
@@ -1678,6 +1696,7 @@
     "url": "https://genai.ubc.ca/guidance/principles/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-29T16:23:10Z",
@@ -1691,6 +1710,7 @@
     "discovered_by": [
       "https://genai.ubc.ca/post-sitemap.xml",
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/posts",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -1704,6 +1724,7 @@
     "url": "https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-20T17:16:35Z",
@@ -1716,6 +1737,7 @@
     "url": "https://genai.ubc.ca/guidance/teaching-learning-guidelines/learning-with-genai/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-18T18:48:45Z",
@@ -1728,6 +1750,7 @@
     "url": "https://genai.ubc.ca/guidance/teaching-learning-guidelines/teaching-with-genai/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-20T17:19:04Z",
@@ -1735,6 +1758,17 @@
     "reason": null,
     "article_id": "prose:genai.ubc.ca:6384",
     "resolved_url": "https://genai.ubc.ca/guidance/teaching-learning-guidelines/teaching-with-genai/"
+  },
+  {
+    "url": "https://genai.ubc.ca/guidelines-for-all-uses-of-genai-in-teaching-learning/",
+    "discovered_by": [
+      "https://genai.ubc.ca/guidance/teaching-learning-guidelines/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:genai.ubc.ca:6400",
+    "resolved_url": "https://it-genai-2023.sites.olt.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/"
   },
   {
     "url": "https://genai.ubc.ca/guidelinesx/",
@@ -1759,6 +1793,17 @@
     "reason": null,
     "article_id": "prose:genai.ubc.ca:5254",
     "resolved_url": "https://genai.ubc.ca/home-page/tools-and-training/"
+  },
+  {
+    "url": "https://genai.ubc.ca/news-archive/",
+    "discovered_by": [
+      "https://genai.ubc.ca/news-events/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://genai.ubc.ca/news-events/news-archive/"
   },
   {
     "url": "https://genai.ubc.ca/news-events/",
@@ -1800,6 +1845,7 @@
     "url": "https://genai.ubc.ca/news/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-08T22:11:28Z",
@@ -1812,6 +1858,7 @@
     "url": "https://genai.ubc.ca/privacy-and-risk/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-20T22:53:34Z",
@@ -1882,6 +1929,7 @@
     "url": "https://genai.ubc.ca/training-hub/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-15T22:09:41Z",
@@ -1906,6 +1954,7 @@
     "url": "https://genai.ubc.ca/training-hub/training-hub-for-staff/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-04T19:20:46Z",
@@ -1930,6 +1979,7 @@
     "url": "https://genai.ubc.ca/training-hub/training-hub-for-students/",
     "discovered_by": [
       "https://genai.ubc.ca/page-sitemap.xml",
+      "https://genai.ubc.ca/",
       "https://genai.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-15T23:05:52Z",

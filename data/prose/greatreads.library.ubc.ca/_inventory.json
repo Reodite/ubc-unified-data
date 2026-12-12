@@ -2,12 +2,25 @@
   {
     "url": "https://greatreads.library.ubc.ca/",
     "discovered_by": [
+      "https://greatreads.library.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
-    "source_modified_at": null,
-    "status": "unavailable",
-    "reason": "ProseFetchError: Disallowed by robots.txt: https://greatreads.library.ubc.ca/",
-    "article_id": null,
-    "http_status": null
+    "source_modified_at": "2026-02-03T23:29:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:greatreads.library.ubc.ca:109",
+    "resolved_url": "https://greatreads.library.ubc.ca/"
+  },
+  {
+    "url": "https://greatreads.library.ubc.ca/great-reads-collection-feedback/",
+    "discovered_by": [
+      "https://greatreads.library.ubc.ca/",
+      "https://greatreads.library.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-01-15T22:44:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:greatreads.library.ubc.ca:114",
+    "resolved_url": "https://greatreads.library.ubc.ca/great-reads-collection-feedback/"
   }
 ]

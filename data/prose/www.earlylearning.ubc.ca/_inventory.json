@@ -3,13 +3,15 @@
     "url": "https://www.earlylearning.ubc.ca/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
     "source_modified_at": "2026-12-01T20:40:59Z",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://earlylearning.ubc.ca/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.earlylearning.ubc.ca:6",
+    "resolved_url": "https://earlylearning.ubc.ca/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/20-years-of-edi-data-now-available-via-interactive-dashboard/",
@@ -48,6 +50,17 @@
     "resolved_url": "https://www.earlylearning.ubc.ca/2024-early-years-conference-recap/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/2024-early-years-conference-recap/).",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/2024-year-in-review/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:6547",
+    "resolved_url": "https://earlylearning.ubc.ca/2024-early-years-conference-recap/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/2024-year-in-review/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/post-sitemap.xml",
@@ -62,6 +75,7 @@
   {
     "url": "https://www.earlylearning.ubc.ca/about/",
     "discovered_by": [
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-01-30T23:08:12Z",
@@ -74,6 +88,7 @@
     "url": "https://www.earlylearning.ubc.ca/about/aboriginal-steering-committee/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-11-07T17:56:45Z",
@@ -86,6 +101,7 @@
     "url": "https://www.earlylearning.ubc.ca/about/about-help/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-23T18:27:41Z",
@@ -110,6 +126,7 @@
     "url": "https://www.earlylearning.ubc.ca/about/employment-and-student-opportunities/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-03-31T19:04:19Z",
@@ -122,6 +139,7 @@
     "url": "https://www.earlylearning.ubc.ca/about/indigenous-initiatives/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-21T21:18:23Z",
@@ -146,6 +164,7 @@
     "url": "https://www.earlylearning.ubc.ca/about/privacy-and-ethics/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-27T19:58:38Z",
@@ -177,6 +196,17 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:6517",
     "resolved_url": "https://www.earlylearning.ubc.ca/about/privacy-and-ethics/principles-in-indigenous-research/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/about/privacy-and-ethics/principles-in-indigenous-research/citation",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/about/privacy-and-ethics/principles-in-indigenous-research/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/about/privacy-and-ethics/principles-in-indigenous-research/citation",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.earlylearning.ubc.ca/ai-at-help-attendee-survey/",
@@ -217,6 +247,7 @@
     "url": "https://www.earlylearning.ubc.ca/b-c-kindergarteners-show-steepest-rise-in-developmental-health-concerns-in-25-years/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/post-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-12-02T15:56:03Z",
@@ -248,6 +279,17 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:7777",
     "resolved_url": "https://www.earlylearning.ubc.ca/building-a-community-wellness-framework-south-island-indigenous-authority/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/building-a-community-wellness-framework-south-island-indigenous-authority/).",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/2024-year-in-review/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:7777",
+    "resolved_url": "https://earlylearning.ubc.ca/building-a-community-wellness-framework-south-island-indigenous-authority/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/building-meaningful-relationships/",
@@ -304,9 +346,10 @@
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-11T17:40:07Z",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://earlylearning.ubc.ca/cheq-provincial-summary-2026/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.earlylearning.ubc.ca:9827",
+    "resolved_url": "https://earlylearning.ubc.ca/cheq-provincial-summary-2026/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/cheq-trends-and-connections-with-the-edi/",
@@ -319,6 +362,17 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:4012",
     "resolved_url": "https://www.earlylearning.ubc.ca/cheq-trends-and-connections-with-the-edi/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/cheq/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/team/martin-guhn/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:625",
+    "resolved_url": "https://earlylearning.ubc.ca/monitoring-system/cheq/cheq-overview/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/children-in-the-middle-years-trends-in-well-being-community-connections/",
@@ -345,8 +399,20 @@
     "resolved_url": "https://www.earlylearning.ubc.ca/children-of-mothers-with-congenital-heart-disease-face-higher-risk-of-developmental-vulnerability/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/compassionate-systems-leadership/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/glossary/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:14",
+    "resolved_url": "https://compassionatesystems.earlylearning.ubc.ca/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/connect/",
     "discovered_by": [
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-01-30T23:08:38Z",
@@ -359,6 +425,7 @@
     "url": "https://www.earlylearning.ubc.ca/connect/contact-us/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-21T21:26:47Z",
@@ -563,6 +630,7 @@
     "url": "https://www.earlylearning.ubc.ca/drs-anne-gadermann-eva-oberle-appointed-interim-co-directors-human-early-learning-partnership/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/post-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-07-10T22:17:09Z",
@@ -590,9 +658,10 @@
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-18T19:50:36Z",
-    "status": "no_prose",
-    "reason": "NoProseError: No recognized prose container at https://earlylearning.ubc.ca/early-years-disrupted/",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.earlylearning.ubc.ca:9347",
+    "resolved_url": "https://earlylearning.ubc.ca/early-years-disrupted/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/edi-dashboard-technical-guide/",
@@ -621,6 +690,7 @@
     "url": "https://www.earlylearning.ubc.ca/edi-w9-provincial-report/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-02T18:00:53Z",
@@ -652,6 +722,17 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:3713",
     "resolved_url": "https://earlylearning.ubc.ca/edi-wave8-provincial-synthesis/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/edi/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/team/martin-guhn/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:942",
+    "resolved_url": "https://earlylearning.ubc.ca/monitoring-system/edi/edi-overview/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/faculty-announcement-dr-lianne-tomfohr-madsen-and-dr-hali-kil/",
@@ -752,6 +833,7 @@
     "url": "https://www.earlylearning.ubc.ca/glossary/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-13T20:08:40Z",
@@ -847,6 +929,7 @@
     "url": "https://www.earlylearning.ubc.ca/help-email-sign-up/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-21T21:14:48Z",
@@ -965,6 +1048,7 @@
     "url": "https://www.earlylearning.ubc.ca/honouring-truth-through-ongoing-action/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/post-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-29T21:44:58Z",
@@ -988,6 +1072,7 @@
   {
     "url": "https://www.earlylearning.ubc.ca/impact/",
     "discovered_by": [
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-01-30T23:09:06Z",
@@ -1000,18 +1085,19 @@
     "url": "https://www.earlylearning.ubc.ca/impact/data-in-action/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-11T17:21:31Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:www.earlylearning.ubc.ca:1473",
-    "resolved_url": "https://earlylearning.ubc.ca/impact/data-in-action/"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://www.earlylearning.ubc.ca/impact/overview/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-07-24T18:39:03Z",
@@ -1208,6 +1294,17 @@
     "resolved_url": "https://www.earlylearning.ubc.ca/mary-burgaretta-and-marilyn-maychak-aboriginal-steering-committee/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/mdi-2024-provincial-summary.",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/mdi-2024-provincial-summary/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:7807",
+    "resolved_url": "https://earlylearning.ubc.ca/mdi-2024-provincial-summary/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/mdi-2024-provincial-summary/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
@@ -1291,6 +1388,17 @@
     "resolved_url": "https://www.earlylearning.ubc.ca/mdi-new-2024-2025-reports-and-resources-available/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/mdi/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/team/martin-guhn/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:64",
+    "resolved_url": "https://earlylearning.ubc.ca/monitoring-system/mdi/mdi-overview/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/media-inquiries/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
@@ -1301,6 +1409,83 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:8646",
     "resolved_url": "https://www.earlylearning.ubc.ca/media-inquiries/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/media-mentions/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/media-mentions/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/media-mentions/page/1/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/media-mentions/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/media-mentions/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/media-mentions/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/media-mentions/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/media-mentions/page/2/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/media-mentions/page/3/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/media-mentions/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/media-mentions/page/3/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/media-mentions/page/4/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/media-mentions/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/media-mentions/page/4/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/media-mentions/page/5/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/media-mentions/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/media-mentions/page/5/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/media-mentions/page/6/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/media-mentions/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/media-mentions/page/6/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/mission-youth-help-shape-city-policy-through-planh-funded-project/",
@@ -1318,6 +1503,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-27T04:18:43Z",
@@ -1330,6 +1516,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/cheq/cheq-data-collection/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-10T16:10:13Z",
@@ -1342,6 +1529,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/cheq/cheq-overview/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-03T16:27:00Z",
@@ -1354,6 +1542,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/cheq/parent-caregiver-info/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-10T16:16:29Z",
@@ -1378,6 +1567,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/edi/edi-data-collection/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-24T17:22:22Z",
@@ -1390,6 +1580,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/edi/edi-overview/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-03-24T17:50:16Z",
@@ -1402,6 +1593,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/edi/parent-caregiver-info/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-24T19:11:26Z",
@@ -1426,6 +1618,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/mdi/mdi-data-collection/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-17T21:57:57Z",
@@ -1438,6 +1631,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/mdi/mdi-overview/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-17T21:56:25Z",
@@ -1450,6 +1644,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/mdi/parent-caregiver-info/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-24T21:49:21Z",
@@ -1457,6 +1652,17 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:1769",
     "resolved_url": "https://earlylearning.ubc.ca/monitoring-system/mdi/parent-caregiver-info/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/monitoring-system/overview",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/about/about-help/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:1475",
+    "resolved_url": "https://earlylearning.ubc.ca/impact/overview/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/tdi/",
@@ -1474,6 +1680,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/tdi/tdi-overview/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-04-04T22:12:55Z",
@@ -1498,6 +1705,7 @@
     "url": "https://www.earlylearning.ubc.ca/monitoring-system/ydi/ydi-overview/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-03-19T20:27:19Z",
@@ -1522,6 +1730,7 @@
     "url": "https://www.earlylearning.ubc.ca/moving-data-to-action-in-the-middle-years-united-way-bc/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/post-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-16T21:59:08Z",
@@ -1711,6 +1920,28 @@
     "resolved_url": "https://www.earlylearning.ubc.ca/poverty-childhood-experiences-well-being-in-bc-webinar/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/poverty-childhood-experiences-well-being-in-bc-webinar/).",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/2024-year-in-review/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:6695",
+    "resolved_url": "https://earlylearning.ubc.ca/poverty-childhood-experiences-well-being-in-bc-webinar/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/principles-in-indigenous-research/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/about/privacy-and-ethics/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:6517",
+    "resolved_url": "https://earlylearning.ubc.ca/about/privacy-and-ethics/principles-in-indigenous-research/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/qa-with-an-mdi-champion-craig-mah/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/post-sitemap.xml",
@@ -1786,6 +2017,7 @@
     "url": "https://www.earlylearning.ubc.ca/reports/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-15T17:29:07Z",
@@ -1801,10 +2033,21 @@
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-02-02T18:42:47Z",
-    "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: http://earlylearning.ubc.ca/reports/",
-    "article_id": null,
-    "http_status": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.earlylearning.ubc.ca:70",
+    "resolved_url": "https://earlylearning.ubc.ca/reports/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/reports/cheq-reports/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/2022-23-cheq-and-mdi-reports/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:70",
+    "resolved_url": "https://earlylearning.ubc.ca/reports/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/reports/data-files/",
@@ -1817,6 +2060,28 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:74",
     "resolved_url": "https://www.earlylearning.ubc.ca/reports/data-files/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/reports/edi-reports/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/edi-dashboard-technical-guide/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:70",
+    "resolved_url": "https://earlylearning.ubc.ca/reports/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/reports/mdi-reports/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/2022-23-cheq-and-mdi-reports/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:70",
+    "resolved_url": "https://earlylearning.ubc.ca/reports/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/research/",
@@ -1834,6 +2099,7 @@
     "url": "https://www.earlylearning.ubc.ca/research/research-initiatives/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-12T21:02:06Z",
@@ -1846,6 +2112,7 @@
     "url": "https://www.earlylearning.ubc.ca/research/research-overview/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-02-05T19:40:52Z",
@@ -1855,9 +2122,54 @@
     "resolved_url": "https://earlylearning.ubc.ca/research/research-overview/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resource/2026-27-bc-mdi-grade-4-5-questionnaire/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/monitoring-system/mdi/mdi-data-collection/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.earlylearning.ubc.ca:10531",
+    "resolved_url": "https://earlylearning.ubc.ca/resource/2026-27-bc-mdi-grade-4-5-questionnaire/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resource/2026-27-bc-mdi-grade-6-8-questionnaire/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/monitoring-system/mdi/mdi-data-collection/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.earlylearning.ubc.ca:10530",
+    "resolved_url": "https://earlylearning.ubc.ca/resource/2026-27-bc-mdi-grade-6-8-questionnaire/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resource/cheq-citation-list-2022/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/monitoring-system/cheq/cheq-overview/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/resource/cheq-citation-list-2022/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resource/critical-difference-fact-sheet-2017/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/critical-difference/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:www.earlylearning.ubc.ca:1392",
+    "resolved_url": "https://earlylearning.ubc.ca/resource/critical-difference-fact-sheet-2017/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/page-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-30T18:27:30Z",
@@ -1869,7 +2181,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/data-in-action-profiles/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
+      "https://earlylearning.ubc.ca/mediatype-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2023-06-26T21:01:35+00:00",
     "status": "no_prose",
@@ -1880,7 +2193,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/data-library/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
+      "https://earlylearning.ubc.ca/mediatype-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-10-26T20:41:44+00:00",
     "status": "no_prose",
@@ -1891,7 +2205,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/external-links/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
+      "https://earlylearning.ubc.ca/mediatype-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-05-27T22:23:23+00:00",
     "status": "no_prose",
@@ -1902,13 +2217,25 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/fact-sheets_research-briefs/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
+      "https://earlylearning.ubc.ca/mediatype-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T18:02:40+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/fact-sheets_research-briefs/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/fact-sheets_research-briefs/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/fact-sheets_research-briefs/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/fact-sheets_research-briefs/page/2/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/help-connect/",
@@ -1924,7 +2251,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/help_reads/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
+      "https://earlylearning.ubc.ca/mediatype-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-13T17:36:21+00:00",
     "status": "no_prose",
@@ -1935,7 +2263,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/infographics/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
+      "https://earlylearning.ubc.ca/mediatype-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T17:56:11+00:00",
     "status": "no_prose",
@@ -1957,13 +2286,102 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
+      "https://earlylearning.ubc.ca/mediatype-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T21:24:55+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/2/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/3/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/3/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/4/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/4/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/5/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/5/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/6/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/6/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/7/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/7/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/8/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/8/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/9/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/peer-reviewed-publications/page/9/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/presentation-slides/",
@@ -1979,7 +2397,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/publication-lists/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
+      "https://earlylearning.ubc.ca/mediatype-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2024-07-31T15:35:37+00:00",
     "status": "no_prose",
@@ -2010,6 +2429,17 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/reports/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/mediatype/reports/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/mediatype/reports/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/mediatype/reports/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/mediatype/video/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/mediatype-sitemap.xml"
@@ -2034,7 +2464,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/biological-embedding/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-05-27T22:21:11+00:00",
     "status": "no_prose",
@@ -2045,7 +2476,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/cheq/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-24T16:36:03+00:00",
     "status": "no_prose",
@@ -2056,7 +2488,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/climate/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-05-26T13:44:16+00:00",
     "status": "no_prose",
@@ -2067,7 +2500,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/community-systems/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T21:22:55+00:00",
     "status": "no_prose",
@@ -2078,7 +2512,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/compassionate-systems-leadership/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2024-02-14T16:42:16+00:00",
     "status": "no_prose",
@@ -2089,7 +2524,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/covid-19/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-05-27T22:50:47+00:00",
     "status": "no_prose",
@@ -2098,9 +2534,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/covid-19/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/covid-19/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/covid-19/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/covid-19/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/data-files/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2023-07-10T17:39:41+00:00",
     "status": "no_prose",
@@ -2111,7 +2559,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/developmental-trajectories/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-05-27T22:41:47+00:00",
     "status": "no_prose",
@@ -2122,7 +2571,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/early-years/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T18:02:40+00:00",
     "status": "no_prose",
@@ -2131,9 +2581,32 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/early-years/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/early-years/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/early-years/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/early-years/page/2/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/early-years/page/3/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/early-years/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/early-years/page/3/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/edi/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T18:02:40+00:00",
     "status": "no_prose",
@@ -2142,9 +2615,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/edi/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/edi/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/edi/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/edi/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/epigenetics/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2023-10-31T21:37:24+00:00",
     "status": "no_prose",
@@ -2155,7 +2640,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/equity/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T21:22:55+00:00",
     "status": "no_prose",
@@ -2166,7 +2652,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/indigenous/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T16:32:54+00:00",
     "status": "no_prose",
@@ -2175,9 +2662,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/indigenous/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/indigenous/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/indigenous/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/indigenous/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/mdi/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-11-17T22:15:20+00:00",
     "status": "no_prose",
@@ -2186,9 +2685,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/mdi/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/mdi/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/mdi/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/mdi/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/mental-health/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T18:02:40+00:00",
     "status": "no_prose",
@@ -2197,9 +2708,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/mental-health/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/mental-health/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/mental-health/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/mental-health/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/monitoring-tools/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T18:02:40+00:00",
     "status": "no_prose",
@@ -2208,9 +2731,43 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/monitoring-tools/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/monitoring-tools/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/monitoring-tools/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/monitoring-tools/page/2/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/monitoring-tools/page/3/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/monitoring-tools/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/monitoring-tools/page/3/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/monitoring-tools/page/4/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/monitoring-tools/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/monitoring-tools/page/4/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/other/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2025-11-20T18:28:22+00:00",
     "status": "no_prose",
@@ -2221,7 +2778,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/outdoor-play/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T21:24:55+00:00",
     "status": "no_prose",
@@ -2230,9 +2788,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/outdoor-play/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/outdoor-play/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/outdoor-play/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/outdoor-play/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/policy-practice/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-05-27T22:50:47+00:00",
     "status": "no_prose",
@@ -2243,7 +2813,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/pop-health/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T21:22:55+00:00",
     "status": "no_prose",
@@ -2252,9 +2823,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/pop-health/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/pop-health/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/pop-health/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/pop-health/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/resilience/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T16:32:54+00:00",
     "status": "no_prose",
@@ -2265,7 +2848,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/risky-play/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T21:24:55+00:00",
     "status": "no_prose",
@@ -2276,7 +2860,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/sel-caregiver-briefs/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2023-03-29T18:59:24+00:00",
     "status": "no_prose",
@@ -2287,7 +2872,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/sel/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-05-27T22:21:11+00:00",
     "status": "no_prose",
@@ -2296,9 +2882,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/resources/topic/sel/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/resources/topic/sel/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/resources/topic/sel/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/resources/topic/sel/page/2/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/shapefiles/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2023-07-10T17:39:41+00:00",
     "status": "no_prose",
@@ -2309,7 +2907,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/social-determinants/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-05-27T22:48:07+00:00",
     "status": "no_prose",
@@ -2320,7 +2919,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/socio-economic-status/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2024-12-20T21:10:18+00:00",
     "status": "no_prose",
@@ -2331,7 +2931,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/special-needs/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T17:59:18+00:00",
     "status": "no_prose",
@@ -2342,7 +2943,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/substance-use/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T16:29:54+00:00",
     "status": "no_prose",
@@ -2353,7 +2955,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/tdi/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2023-05-25T20:31:25+00:00",
     "status": "no_prose",
@@ -2364,7 +2967,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/resources/topic/ydi/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/topic-sitemap.xml"
+      "https://earlylearning.ubc.ca/topic-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2024-06-26T18:38:21+00:00",
     "status": "no_prose",
@@ -2882,6 +3486,61 @@
     "resolved_url": "https://earlylearning.ubc.ca/school-district/pacificrim/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/school-district/page/2/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/school-district/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/school-district/page/2/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/school-district/page/3/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/school-district/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/school-district/page/3/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/school-district/page/4/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/school-district/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/school-district/page/4/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/school-district/page/5/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/school-district/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/school-district/page/5/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/school-district/page/6/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/school-district/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://earlylearning.ubc.ca/school-district/page/6/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/school-district/peace-river-north/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/schooldistrict-sitemap.xml"
@@ -3163,6 +3822,7 @@
     "url": "https://www.earlylearning.ubc.ca/starting-kindergarten-expert-tips-for-a-smooth-school-transition/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/post-sitemap.xml",
+      "https://earlylearning.ubc.ca/",
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-01T22:38:27Z",
@@ -3184,15 +3844,38 @@
     "resolved_url": "https://www.earlylearning.ubc.ca/stronger-connections-stronger-kids-new-research-highlights-the-protective-power-of-belonging-in-schools/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/tdi/tdi-overview/",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/monitoring-system/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:58",
+    "resolved_url": "https://earlylearning.ubc.ca/monitoring-system/tdi/tdi-overview/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/team/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/team-sitemap.xml"
+      "https://earlylearning.ubc.ca/team-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T20:41:32+00:00",
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://earlylearning.ubc.ca/team/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/team/Kinwa-Bluesky/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/bannock-banter-discussions-at-help-work-towards-creating-positive-change-for-indigenous-children-families-and-communities/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:1230",
+    "resolved_url": "https://earlylearning.ubc.ca/team/kinwa-bluesky/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/team/ada-leung/",
@@ -3426,6 +4109,17 @@
     "resolved_url": "https://earlylearning.ubc.ca/team/christine-voss/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/team/christine-voss/DrChristineVoss",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/team/christine-voss/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/team/christine-voss/DrChristineVoss",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/team/claire-valeria-hein-salvi/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/team-sitemap.xml"
@@ -3547,6 +4241,17 @@
     "resolved_url": "https://earlylearning.ubc.ca/team/emily-jenkins/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/team/emily-jenkins/ekjenkins",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/team/emily-jenkins/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/team/emily-jenkins/ekjenkins",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/team/eva-oberle/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/team-sitemap.xml"
@@ -3591,9 +4296,21 @@
     "resolved_url": "https://earlylearning.ubc.ca/team/hasina-samji/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/team/hasina-samji/HasinanisaH",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/team/hasina-samji/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/team/hasina-samji/HasinanisaH",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/team/hebah-hussaina/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/team-sitemap.xml"
+      "https://earlylearning.ubc.ca/team-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2025-09-03T22:25:13+00:00",
     "status": "collected",
@@ -3668,6 +4385,17 @@
     "resolved_url": "https://earlylearning.ubc.ca/team/jihye-kim/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/team/joanne-schroeder/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/data-connection-comox-valley/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/team/joanne-schroeder/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/team/johanna-sam/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/team-sitemap.xml"
@@ -3677,6 +4405,17 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:8739",
     "resolved_url": "https://earlylearning.ubc.ca/team/johanna-sam/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/team/judy-gillespie/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/2024-year-in-review/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/team/judy-gillespie/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.earlylearning.ubc.ca/team/julia-lukacs/",
@@ -3743,6 +4482,17 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:300",
     "resolved_url": "https://earlylearning.ubc.ca/team/kimberly-schonert-reichl/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/team/kimberly-schonert-reichl/kimschon",
+    "discovered_by": [
+      "https://earlylearning.ubc.ca/team/kimberly-schonert-reichl/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/team/kimberly-schonert-reichl/kimschon",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.earlylearning.ubc.ca/team/kimberly-thomson/",
@@ -3857,7 +4607,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/team/magdalena-janus/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/team-sitemap.xml"
+      "https://earlylearning.ubc.ca/team-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-12-01T20:41:32+00:00",
     "status": "collected",
@@ -4011,7 +4762,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/team/nicole-catherine/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/team-sitemap.xml"
+      "https://earlylearning.ubc.ca/team-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2026-06-04T22:45:17+00:00",
     "status": "collected",
@@ -4099,7 +4851,8 @@
   {
     "url": "https://www.earlylearning.ubc.ca/team/rachel-ramsden/",
     "discovered_by": [
-      "https://earlylearning.ubc.ca/team-sitemap.xml"
+      "https://earlylearning.ubc.ca/team-sitemap.xml",
+      "https://earlylearning.ubc.ca/"
     ],
     "source_modified_at": "2024-05-09T19:02:33+00:00",
     "status": "collected",
@@ -4185,6 +4938,17 @@
     "resolved_url": "https://earlylearning.ubc.ca/team/simran-gill/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/team/sophie-carriere/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/building-meaningful-relationships/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:7062",
+    "resolved_url": "https://earlylearning.ubc.ca/team/aria-viveiros/"
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/team/suiqiong-fan/",
     "discovered_by": [
       "https://earlylearning.ubc.ca/team-sitemap.xml"
@@ -4262,6 +5026,17 @@
     "resolved_url": "https://earlylearning.ubc.ca/team/xuejun-ryan-ji/"
   },
   {
+    "url": "https://www.earlylearning.ubc.ca/team/zakir-hossin/",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/children-of-mothers-with-congenital-heart-disease-face-higher-risk-of-developmental-vulnerability/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://earlylearning.ubc.ca/team/zakir-hossin/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://www.earlylearning.ubc.ca/technical-issues/",
     "discovered_by": [
       "https://www.earlylearning.ubc.ca/wp-json/wp/v2/pages"
@@ -4305,6 +5080,17 @@
     "reason": null,
     "article_id": "prose:www.earlylearning.ubc.ca:8040",
     "resolved_url": "https://www.earlylearning.ubc.ca/the-calm-curriculum-a-play-based-approach-to-social-emotional-learning/"
+  },
+  {
+    "url": "https://www.earlylearning.ubc.ca/the-calm-curriculum-a-play-based-approach-to-social-emotional-learning/).",
+    "discovered_by": [
+      "https://www.earlylearning.ubc.ca/2024-year-in-review/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.earlylearning.ubc.ca:8040",
+    "resolved_url": "https://earlylearning.ubc.ca/the-calm-curriculum-a-play-based-approach-to-social-emotional-learning/"
   },
   {
     "url": "https://www.earlylearning.ubc.ca/the-state-of-social-and-emotional-learning-what-do-we-know-where-do-we-go-from-here/",

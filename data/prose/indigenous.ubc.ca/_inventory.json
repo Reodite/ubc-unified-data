@@ -1,15 +1,5 @@
 [
   {
-    "url": "https://fnhl.ubc.ca/2026/05/25/indigenous-graduation-celebration-spring-2026/",
-    "discovered_by": [
-      "https://indigenous.ubc.ca/wp-json/wp/v2/posts"
-    ],
-    "source_modified_at": "2026-12-02T17:01:20Z",
-    "status": "excluded",
-    "reason": "Different source host; not traversed from this inventory.",
-    "article_id": null
-  },
-  {
     "url": "https://fnhl.ubc.ca/2026/12/01/indigenous-graduation-celebration-fall-2026/",
     "discovered_by": [
       "https://indigenous.ubc.ca/wp-json/wp/v2/posts"
@@ -43,6 +33,7 @@
     "url": "https://indigenous.ubc.ca/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -2129,6 +2120,28 @@
     "resolved_url": "https://indigenous.ubc.ca/2024/10/24/creating-a-medical-program-that-is-equitable-and-accessible-to-all/"
   },
   {
+    "url": "https://indigenous.ubc.ca/2024/10/24/creating-a-medical-program-that-is-equitable-and-accessible-to-all/ubc_20240312_pj_4169_mg-headshot-edited-2-scaled-e1713825457226-768x768/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/2024/10/24/creating-a-medical-program-that-is-equitable-and-accessible-to-all/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://indigenous.ubc.ca/files/2024/10/UBC_20240312_PJ_4169_MG-headshot-edited-2-scaled-e1713825457226-768x768-1.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://indigenous.ubc.ca/2024/10/24/creating-a-medical-program-that-is-equitable-and-accessible-to-all/ubc_20240312_pj_4264_dm-headshot-edited-scaled-e1713825641529-768x768/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/2024/10/24/creating-a-medical-program-that-is-equitable-and-accessible-to-all/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://indigenous.ubc.ca/files/2024/10/UBC_20240312_PJ_4264_DM-headshot-edited-scaled-e1713825641529-768x768-1.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://indigenous.ubc.ca/2025/04/08/forestry-launches-new-indigenous-land-stewardship-degree/",
     "discovered_by": [
       "https://indigenous.ubc.ca/post-sitemap.xml",
@@ -2242,22 +2255,22 @@
       "https://indigenous.ubc.ca/post-sitemap.xml",
       "https://indigenous.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2025-12-06T00:00:26Z",
+    "source_modified_at": "2026-01-06T17:20:46Z",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:indigenous.ubc.ca:20943",
+    "article_id": "prose:indigenous.ubc.ca:20938",
     "resolved_url": "https://indigenous.ubc.ca/2025/12/05/professor-clifford-atleo-jr-appointed-senior-advisor-and-avp-indigenous-affairs/"
   },
   {
-    "url": "https://indigenous.ubc.ca/2025/12/05/professor-clifford-atleo-jr-appointed-senior-advisor-and-avp-indigenous-affairs/#new_tab",
+    "url": "https://indigenous.ubc.ca/2026/",
     "discovered_by": [
-      "https://indigenous.ubc.ca/post-sitemap.xml"
+      "https://indigenous.ubc.ca/2026/06/02/xwi7xwa-library-head-appointment-announced/"
     ],
-    "source_modified_at": "2025-12-06T00:00:26+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:indigenous.ubc.ca:20943",
-    "resolved_url": "https://indigenous.ubc.ca/2025/12/05/professor-clifford-atleo-jr-appointed-senior-advisor-and-avp-indigenous-affairs/"
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/"
   },
   {
     "url": "https://indigenous.ubc.ca/2026/01/22/in-memoriam-madeleine-keteskwew-dion-stout/",
@@ -2296,9 +2309,32 @@
     "resolved_url": "https://indigenous.ubc.ca/2026/05/06/ubc-researchers-find-indigenous-lands-can-outperform-protected-areas-on-conservation/"
   },
   {
+    "url": "https://indigenous.ubc.ca/2026/06/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/2026/06/02/xwi7xwa-library-head-appointment-announced/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/06/"
+  },
+  {
+    "url": "https://indigenous.ubc.ca/2026/06/02/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/2026/06/02/xwi7xwa-library-head-appointment-announced/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/06/02/"
+  },
+  {
     "url": "https://indigenous.ubc.ca/2026/06/02/xwi7xwa-library-head-appointment-announced/",
     "discovered_by": [
       "https://indigenous.ubc.ca/post-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-08-05T18:40:11Z",
@@ -2331,9 +2367,32 @@
     "resolved_url": "https://indigenous.ubc.ca/2026/06/16/renewal-of-the-indigenous-strategic-initiatives-fund/"
   },
   {
+    "url": "https://indigenous.ubc.ca/2026/08/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/2026/08/05/%CC%B1wi7x%CC%B1wa-archives-adds-the-verna-j-kirkness-fonds-to-ubcs-explore-archives/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/08/"
+  },
+  {
+    "url": "https://indigenous.ubc.ca/2026/08/05/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/2026/08/05/%CC%B1wi7x%CC%B1wa-archives-adds-the-verna-j-kirkness-fonds-to-ubcs-explore-archives/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/08/05/"
+  },
+  {
     "url": "https://indigenous.ubc.ca/2026/08/05/%cc%b1wi7x%cc%b1wa-archives-adds-the-verna-j-kirkness-fonds-to-ubcs-explore-archives/",
     "discovered_by": [
       "https://indigenous.ubc.ca/post-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-08-05T18:38:40Z",
@@ -2354,9 +2413,80 @@
     "resolved_url": "https://indigenous.ubc.ca/2026/08/05/%CC%B1wi7x%CC%B1wa-archives-adds-the-verna-j-kirkness-fonds-to-ubcs-explore-archives/"
   },
   {
+    "url": "https://indigenous.ubc.ca/2026/11/",
+    "discovered_by": [
+      "https://aboriginal-2018.sites.olt.ubc.ca/2026/11/01/expanding-drone-delivery-of-essential-medical-supplies-in-northern-b-c/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/11/"
+  },
+  {
+    "url": "https://indigenous.ubc.ca/2026/11/01/",
+    "discovered_by": [
+      "https://aboriginal-2018.sites.olt.ubc.ca/2026/11/01/expanding-drone-delivery-of-essential-medical-supplies-in-northern-b-c/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/11/01/"
+  },
+  {
+    "url": "https://indigenous.ubc.ca/2026/11/01/expanding-drone-delivery-of-essential-medical-supplies-in-northern-b-c/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/post-sitemap.xml",
+      "https://indigenous.ubc.ca/",
+      "https://indigenous.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-08T22:07:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:indigenous.ubc.ca:21145",
+    "resolved_url": "https://aboriginal-2018.sites.olt.ubc.ca/2026/11/01/expanding-drone-delivery-of-essential-medical-supplies-in-northern-b-c/"
+  },
+  {
+    "url": "https://indigenous.ubc.ca/2026/11/26/",
+    "discovered_by": [
+      "https://aboriginal-2018.sites.olt.ubc.ca/2026/11/26/23-lake-babine-nation-indigenous-teachers-earn-ubc-degrees-close-to-home/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/11/26/"
+  },
+  {
+    "url": "https://indigenous.ubc.ca/2026/11/26/23-lake-babine-nation-indigenous-teachers-earn-ubc-degrees-close-to-home/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/post-sitemap.xml",
+      "https://indigenous.ubc.ca/",
+      "https://indigenous.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-08T23:01:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:indigenous.ubc.ca:21163",
+    "resolved_url": "https://aboriginal-2018.sites.olt.ubc.ca/2026/11/26/23-lake-babine-nation-indigenous-teachers-earn-ubc-degrees-close-to-home/"
+  },
+  {
+    "url": "https://indigenous.ubc.ca/2026/page/2/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/2026/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://indigenous.ubc.ca/2026/page/2/"
+  },
+  {
     "url": "https://indigenous.ubc.ca/about-the-indigenous-portal/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-05-30T17:24:29Z",
@@ -2386,6 +2516,17 @@
     "article_id": null
   },
   {
+    "url": "https://indigenous.ubc.ca/community-youth/affiliations/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/indigenous-engagement/musqueam-and-ubc/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:indigenous.ubc.ca:2028",
+    "resolved_url": "https://indigenous.ubc.ca/indigenous-engagement/affiliations/"
+  },
+  {
     "url": "https://indigenous.ubc.ca/events/",
     "discovered_by": [
       "https://indigenous.ubc.ca/post-sitemap.xml",
@@ -2402,6 +2543,7 @@
     "url": "https://indigenous.ubc.ca/faculty/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-23T22:44:04Z",
@@ -2414,6 +2556,7 @@
     "url": "https://indigenous.ubc.ca/faculty/faculty-and-staff-housing/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-23T22:42:11Z",
@@ -2426,6 +2569,7 @@
     "url": "https://indigenous.ubc.ca/faculty/indigenous-faculty/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-09T18:57:56Z",
@@ -2438,6 +2582,7 @@
     "url": "https://indigenous.ubc.ca/faculty/professional-development/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-27T21:47:29Z",
@@ -2450,6 +2595,7 @@
     "url": "https://indigenous.ubc.ca/giving/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-23T22:42:54Z",
@@ -2462,6 +2608,7 @@
     "url": "https://indigenous.ubc.ca/indigenous-engagement/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-04T20:23:47Z",
@@ -2474,6 +2621,7 @@
     "url": "https://indigenous.ubc.ca/indigenous-engagement/affiliations/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-23T22:33:00Z",
@@ -2486,6 +2634,7 @@
     "url": "https://indigenous.ubc.ca/indigenous-engagement/apology/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-23T22:33:16Z",
@@ -2498,6 +2647,7 @@
     "url": "https://indigenous.ubc.ca/indigenous-engagement/featured-initiatives/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-02T16:10:23Z",
@@ -2607,6 +2757,7 @@
     "discovered_by": [
       "https://indigenous.ubc.ca/post-sitemap.xml",
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/posts",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -2633,6 +2784,7 @@
     "discovered_by": [
       "https://indigenous.ubc.ca/post-sitemap.xml",
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/posts",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -2647,6 +2799,7 @@
     "discovered_by": [
       "https://indigenous.ubc.ca/post-sitemap.xml",
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/posts",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -2660,6 +2813,7 @@
     "url": "https://indigenous.ubc.ca/students/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-27T21:27:56Z",
@@ -2669,9 +2823,21 @@
     "resolved_url": "https://indigenous.ubc.ca/students/"
   },
   {
+    "url": "https://indigenous.ubc.ca/students/academic-advising/",
+    "discovered_by": [
+      "https://indigenous.ubc.ca/2010/01/11/the-cedar-summer-camp-program-going-strong-and-here-to-stay/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://indigenous.ubc.ca/students/academic-advising/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://indigenous.ubc.ca/students/experiential-learning/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-23T22:29:37Z",
@@ -2684,6 +2850,7 @@
     "url": "https://indigenous.ubc.ca/students/indigenous-programs/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-14T17:43:23Z",
@@ -2696,6 +2863,7 @@
     "url": "https://indigenous.ubc.ca/students/note-to-recruiters/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-27T21:45:58Z",
@@ -2708,6 +2876,7 @@
     "url": "https://indigenous.ubc.ca/students/professional-programs/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-09-23T22:30:03Z",
@@ -2720,6 +2889,7 @@
     "url": "https://indigenous.ubc.ca/students/research-mentorship/",
     "discovered_by": [
       "https://indigenous.ubc.ca/page-sitemap.xml",
+      "https://indigenous.ubc.ca/",
       "https://indigenous.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-27T21:58:43Z",

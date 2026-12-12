@@ -3,6 +3,7 @@
     "url": "https://mbim.ubc.ca/",
     "discovered_by": [
       "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2025-12-17T10:37:13-08:00",
@@ -15,6 +16,7 @@
     "url": "https://mbim.ubc.ca/about-department-microbiology-and-immunology",
     "discovered_by": [
       "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/",
       "https://mbim.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-06-30T22:00:45+00:00",
@@ -65,7 +67,7 @@
       "https://mbim.ubc.ca/sitemap.xml",
       "https://mbim.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-11-27T22:28:14+00:00",
+    "source_modified_at": "2026-12-08T19:12:33+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mbim.ubc.ca:eac883c6-39e4-48a2-a131-4615af075c48",
@@ -495,21 +497,31 @@
     "article_id": null
   },
   {
-    "url": "https://mbim.ubc.ca/events/microbiology-and-immunology-research-symposium",
+    "url": "https://mbim.ubc.ca/events/microbiology-and-immunology-research-symposium-spring-2026",
     "discovered_by": [
       "https://mbim.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-03-16T14:07:57-07:00",
+    "source_modified_at": "2026-12-10T16:07:38-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
   },
   {
-    "url": "https://mbim.ubc.ca/events/microbiology-and-immunology-research-symposium-0",
+    "url": "https://mbim.ubc.ca/events/microbiology-and-immunology-research-symposium-summer-2025",
     "discovered_by": [
       "https://mbim.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-04-07T13:38:46-07:00",
+    "source_modified_at": "2026-12-10T16:09:35-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://mbim.ubc.ca/events/microbiology-and-immunology-research-symposium-winter-2027",
+    "discovered_by": [
+      "https://mbim.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-10T16:08:41-07:00",
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
@@ -1254,6 +1266,17 @@
     "http_status": 200
   },
   {
+    "url": "https://mbim.ubc.ca/media/34",
+    "discovered_by": [
+      "https://mbim.ubc.ca/about/work-us"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://mbim.ubc.ca/media/34",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://mbim.ubc.ca/media/5",
     "discovered_by": [
       "https://mbim.ubc.ca/study"
@@ -1290,6 +1313,7 @@
     "url": "https://mbim.ubc.ca/news",
     "discovered_by": [
       "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/",
       "https://mbim.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-11-05T17:45:51+00:00",
@@ -1455,13 +1479,26 @@
   {
     "url": "https://mbim.ubc.ca/news/december-12-2026/graduate-student-uncovers-new-link-between-early-life-diarrheal-diseases-and",
     "discovered_by": [
-      "https://mbim.ubc.ca/sitemap.xml"
+      "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/"
     ],
     "source_modified_at": "2026-12-02T11:54:02-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mbim.ubc.ca:5f6d6b6b5b6076ce71936b2d",
     "resolved_url": "https://mbim.ubc.ca/news/december-12-2026/graduate-student-uncovers-new-link-between-early-life-diarrheal-diseases-and"
+  },
+  {
+    "url": "https://mbim.ubc.ca/news/december-12-2026/undergraduate-students-department-microbiology-and-immunology-win-2026",
+    "discovered_by": [
+      "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/"
+    ],
+    "source_modified_at": "2026-12-07T11:49:59-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:mbim.ubc.ca:d718ede435516ee7643520e8",
+    "resolved_url": "https://mbim.ubc.ca/news/december-12-2026/undergraduate-students-department-microbiology-and-immunology-win-2026"
   },
   {
     "url": "https://mbim.ubc.ca/news/decoding-sepsis-with-systems-immunology",
@@ -1852,7 +1889,8 @@
   {
     "url": "https://mbim.ubc.ca/news/november-11-2026/department-microbiology-and-immunology-researchers-hold-flu-outreach-event",
     "discovered_by": [
-      "https://mbim.ubc.ca/sitemap.xml"
+      "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/"
     ],
     "source_modified_at": "2026-11-12T14:18:19-07:00",
     "status": "collected",
@@ -1863,7 +1901,8 @@
   {
     "url": "https://mbim.ubc.ca/news/november-11-2026/protein-known-coordinate-embryonic-development-weakens-defense-against",
     "discovered_by": [
-      "https://mbim.ubc.ca/sitemap.xml"
+      "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/"
     ],
     "source_modified_at": "2026-11-17T12:27:06-07:00",
     "status": "collected",
@@ -2206,7 +2245,7 @@
     "discovered_by": [
       "https://mbim.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-03T11:34:31-07:00",
+    "source_modified_at": "2026-12-07T14:13:36-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mbim.ubc.ca:71cd9755cb84bf2a75e710b9",
@@ -2633,7 +2672,8 @@
   {
     "url": "https://mbim.ubc.ca/node/362",
     "discovered_by": [
-      "https://mbim.ubc.ca/sitemap.xml"
+      "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/"
     ],
     "source_modified_at": "2026-11-10T10:57:26-07:00",
     "status": "collected",
@@ -2644,7 +2684,8 @@
   {
     "url": "https://mbim.ubc.ca/node/363",
     "discovered_by": [
-      "https://mbim.ubc.ca/sitemap.xml"
+      "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/"
     ],
     "source_modified_at": "2026-11-10T13:44:16-07:00",
     "status": "collected",
@@ -2655,13 +2696,26 @@
   {
     "url": "https://mbim.ubc.ca/node/366",
     "discovered_by": [
-      "https://mbim.ubc.ca/sitemap.xml"
+      "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/"
     ],
     "source_modified_at": "2026-11-23T11:07:42-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:mbim.ubc.ca:eed3452775a7594ee207160a",
     "resolved_url": "https://mbim.ubc.ca/node/366"
+  },
+  {
+    "url": "https://mbim.ubc.ca/node/382",
+    "discovered_by": [
+      "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/"
+    ],
+    "source_modified_at": "2026-12-08T12:25:27-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:mbim.ubc.ca:25bc70053799b280221d9377",
+    "resolved_url": "https://mbim.ubc.ca/node/382"
   },
   {
     "url": "https://mbim.ubc.ca/people",
@@ -3581,6 +3635,7 @@
     "url": "https://mbim.ubc.ca/research",
     "discovered_by": [
       "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/",
       "https://mbim.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-11-20T17:16:06+00:00",
@@ -3696,6 +3751,7 @@
     "url": "https://mbim.ubc.ca/study",
     "discovered_by": [
       "https://mbim.ubc.ca/sitemap.xml",
+      "https://mbim.ubc.ca/",
       "https://mbim.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-01-05T22:35:48+00:00",

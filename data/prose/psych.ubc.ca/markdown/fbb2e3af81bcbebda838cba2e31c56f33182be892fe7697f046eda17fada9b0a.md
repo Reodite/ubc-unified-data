@@ -1,0 +1,21 @@
+[Image](https://psych.ubc.ca/wp-content/uploads/sites/2/2017/10/WinstanlyLab2reducedAR-768x513.jpg)
+
+Catharine Winstanley \(centre\)
+
+A team of researchers led by [Dr\. Catharine Winstanley](https://psych.ubc.ca/persons/catharine-winstanley/), professor in the department of psychology at UBC, have uncovered a network of regions in the brain that are involved in determining the choice of working harder to get a bigger reward, or putting in a lesser effort and receiving a smaller reward\. Understanding how the brain makes decisions is one of the most fundamental questions in neuroscience and psychology\. Sophisticated animal behavioural testing, coupled with advance brain imaging and stimulation techniques, are shedding light on this important process\.  
+These results were presented at the 2018 Canadian Neuroscience Meeting in Vancouver on May 12, 2018\.
+
+> How do you decide if you will write a grant proposal or watch netflix? [@cawinstanley](https://twitter.com/cawinstanley?ref_src=twsrc%5Etfw) neuroscience of decision\-making this AM in grand ballroom [pic\.twitter\.com/EY2Wsu3vLt](https://t.co/EY2Wsu3vLt)
+> 
+> — CAN ACN \(@CAN\_ACN\) [May 14, 2018](https://twitter.com/CAN_ACN/status/996052800244240384?ref_src=twsrc%5Etfw)
+
+Dr\. Winstanley and her team have gained insight into decision\-making by studying rats’ performance of the “rat cognitive effort task” where rats learn to earn sugary pellet treats by poking their nose into one of five response holes when a light inside one of the holes is illuminated\. Before each test, the rats can choose to press one of two levers, one lever leading to an “easy” test, where the light is on for one second, with a reward of one pellet, and the second lever leading to a more attentionally demanding task, where the light is on for only 0\.2 seconds, but results in a reward of two pellets\. Researchers have found that some rats preferentially choose the easy test \(“slackers”\), while others prefer the more challenging test \(“workers”\), and that this choice is not correlated with the rat’s ability or efficiency at completing the task\.
+
+> ### “Understanding how the brain makes decisions is one of the most fundamental questions in neuroscience today,” says Catharine Winstanley\.
+
+Through selective inactivation, the team has shown that many brain regions are involved in evaluating the required effort, and that different mechanisms are involved in accomplishing the task\. Their experiments have also showed that there is not a simple decision\-making center in the brain, but rather that signals through many brain regions and systems, which integrate information to measure information about risk, reward and effort required, resulting in the making of a decision\.  
+“Our research shows that decision\-making relies on brain regions involved in emotional responses and translating those emotions into actions but also regions of frontal cortex which are involved in detecting causal relationships between events, and evaluating outcomes,” says Catharine Winstanley\.  
+Many psychiatric disorders are associated with defects in decision making, such as bipolar mania, psychopathy, drug and gambling addiction, and suicidal ideation\. Understanding the mechanisms underlying the decision\-making process could therefore lead to the identification of new targets of intervention in these disorders\.  
+In healthy humans, the ability to choose an option that may be more dicult but may lead to a higher reward in the long run can have important consequence for individuals in terms of personal and economic success\.  
+“The degree to which we are willing to select options that require more cognitive effort but which have the potential to lead to greater rewards has far\-reaching consequences for our economic and personal success,” says Winstanley\. “The availability of a large range of behavioral tests in animals can help decipher the key players in the brain, in terms of brain regions and chemical signals, that are involved in making these decisions\. Understanding how the brain makes decisions is one of the most fundamental questions in neuroscience today\.”  
+This media release was originally published by the [Canadian Association for Neuroscience](https://can-acn.org/)\.

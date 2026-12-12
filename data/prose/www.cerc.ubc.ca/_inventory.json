@@ -103,6 +103,7 @@
     "url": "https://www.cerc.ubc.ca/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -116,6 +117,7 @@
     "url": "https://www.cerc.ubc.ca/about/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-28T22:24:48Z",
@@ -346,6 +348,7 @@
     "url": "https://www.cerc.ubc.ca/contact/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-03-14T18:18:25Z",
@@ -358,6 +361,7 @@
     "url": "https://www.cerc.ubc.ca/data-analytics-and-optimization/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-04T21:47:37Z",
@@ -370,6 +374,7 @@
     "url": "https://www.cerc.ubc.ca/economics-and-policy-analyses-of-clean-energy-systems/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-04T18:28:05Z",
@@ -382,6 +387,7 @@
     "url": "https://www.cerc.ubc.ca/education/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-25T18:48:17Z",
@@ -394,6 +400,7 @@
     "url": "https://www.cerc.ubc.ca/electricity-storage-technologies-and-delivery-systems/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-24T22:20:05Z",
@@ -552,11 +559,22 @@
       "https://cerc.ubc.ca/post-sitemap.xml",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-11-17T20:35:03Z",
+    "source_modified_at": "2026-12-09T23:03:18Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:5159",
     "resolved_url": "https://www.cerc.ubc.ca/execstaff/jian-liu/"
+  },
+  {
+    "url": "https://www.cerc.ubc.ca/execstaff/kasun-hewage/",
+    "discovered_by": [
+      "https://www.cerc.ubc.ca/data-analytics-and-optimization/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.cerc.ubc.ca:4975",
+    "resolved_url": "https://cerc.sites.olt.ubc.ca/researchers/kasun-hewage/"
   },
   {
     "url": "https://www.cerc.ubc.ca/execstaff/lee-jun-sian/",
@@ -569,6 +587,17 @@
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:8653",
     "resolved_url": "https://www.cerc.ubc.ca/execstaff/lee-jun-sian/"
+  },
+  {
+    "url": "https://www.cerc.ubc.ca/execstaff/naoko-ellis/",
+    "discovered_by": [
+      "https://www.cerc.ubc.ca/updates/alumni-ubc-webinar-harnessing-clean-energy-to-power-an-innovative-future/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.cerc.ubc.ca:2430",
+    "resolved_url": "https://cerc.sites.olt.ubc.ca/researchers/naoko-ellis/"
   },
   {
     "url": "https://www.cerc.ubc.ca/execstaff/patrick-kirchen/",
@@ -605,6 +634,17 @@
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:6610",
     "resolved_url": "https://www.cerc.ubc.ca/execstaff/siduo-zhang/"
+  },
+  {
+    "url": "https://www.cerc.ubc.ca/execstaff/tony-bi-2/",
+    "discovered_by": [
+      "https://www.cerc.ubc.ca/updates/qa-ubc-magazine-transition-to-clean-energy/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.cerc.ubc.ca:3425",
+    "resolved_url": "https://cerc.sites.olt.ubc.ca/researchers/tony-bi-2/"
   },
   {
     "url": "https://www.cerc.ubc.ca/funding/2025-eni-award-call-for-proposal/",
@@ -646,6 +686,7 @@
     "url": "https://www.cerc.ubc.ca/innovation/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-03-18T20:14:40Z",
@@ -658,6 +699,7 @@
     "url": "https://www.cerc.ubc.ca/innovation/campus-as-a-living-lab/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-02T18:42:40Z",
@@ -670,6 +712,7 @@
     "url": "https://www.cerc.ubc.ca/innovation/government-community-engagement/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-03-16T18:04:49Z",
@@ -682,6 +725,7 @@
     "url": "https://www.cerc.ubc.ca/innovation/industry-partner/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-03-18T18:55:12Z",
@@ -695,6 +739,7 @@
     "discovered_by": [
       "https://cerc.ubc.ca/post-sitemap.xml",
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/posts",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -708,6 +753,7 @@
     "url": "https://www.cerc.ubc.ca/low-carbon-fuel-systems-and-technologies/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-27T18:01:45Z",
@@ -720,6 +766,7 @@
     "url": "https://www.cerc.ubc.ca/news-events/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-12-06T21:03:17Z",
@@ -983,6 +1030,7 @@
     "url": "https://www.cerc.ubc.ca/research/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-26T21:02:50Z",
@@ -990,6 +1038,17 @@
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:158",
     "resolved_url": "https://www.cerc.ubc.ca/research/"
+  },
+  {
+    "url": "https://www.cerc.ubc.ca/research/bioenergy/",
+    "discovered_by": [
+      "https://www.cerc.ubc.ca/updates/scaling-up-the-promise-and-perils-of-canadas-biofuels-strategy/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cerc.ubc.ca/research/bioenergy/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.cerc.ubc.ca/researchers/6263/",
@@ -1002,6 +1061,17 @@
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:6263",
     "resolved_url": "https://www.cerc.ubc.ca/researchers/6263/"
+  },
+  {
+    "url": "https://www.cerc.ubc.ca/researchers/6281/",
+    "discovered_by": [
+      "https://www.cerc.ubc.ca/awards/congratulations-to-prof-jongho-lee-and-prof-feng-jiang-for-receiving-ubcs-colab-phd-funding/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.cerc.ubc.ca:6281",
+    "resolved_url": "https://cerc.ubc.ca/researchers/feng-jiang/"
   },
   {
     "url": "https://www.cerc.ubc.ca/researchers/8349/",
@@ -1472,6 +1542,17 @@
     "resolved_url": "https://www.cerc.ubc.ca/researchers/james-tansey/"
   },
   {
+    "url": "https://www.cerc.ubc.ca/researchers/jian-liu/",
+    "discovered_by": [
+      "https://www.cerc.ubc.ca/data-analytics-and-optimization/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.cerc.ubc.ca:5159",
+    "resolved_url": "https://cerc.sites.olt.ubc.ca/execstaff/jian-liu/"
+  },
+  {
     "url": "https://www.cerc.ubc.ca/researchers/jiaying-zhao/",
     "discovered_by": [
       "https://cerc.ubc.ca/post-sitemap.xml",
@@ -1561,7 +1642,7 @@
       "https://cerc.ubc.ca/post-sitemap.xml",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2025-08-07T16:20:39Z",
+    "source_modified_at": "2026-12-09T23:08:52Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:2479",
@@ -1585,7 +1666,7 @@
       "https://cerc.ubc.ca/post-sitemap.xml",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/posts"
     ],
-    "source_modified_at": "2026-10-14T18:07:43Z",
+    "source_modified_at": "2026-12-09T23:02:25Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:4975",
@@ -2207,6 +2288,7 @@
     "url": "https://www.cerc.ubc.ca/safety-resources/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-25T23:53:07Z",
@@ -2231,6 +2313,7 @@
     "url": "https://www.cerc.ubc.ca/sustainable-power-generation-systems/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-12T20:55:56Z",
@@ -2238,6 +2321,17 @@
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:9896",
     "resolved_url": "https://www.cerc.ubc.ca/sustainable-power-generation-systems/"
+  },
+  {
+    "url": "https://www.cerc.ubc.ca/tfbc",
+    "discovered_by": [
+      "https://www.cerc.ubc.ca/research-staff/omar-herrera/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cerc.ubc.ca/tfbc",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://www.cerc.ubc.ca/uncategorized/cerc-clean-energy-forum-2024-roundup/",
@@ -2495,6 +2589,7 @@
     "url": "https://www.cerc.ubc.ca/updates/congratulations-to-prof-naoko-ellis-awarded-as-a-marshall-bauder-chair-in-innovation-in-interdisciplinary-education/",
     "discovered_by": [
       "https://cerc.ubc.ca/post-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-13T17:22:08Z",
@@ -2639,6 +2734,7 @@
     "url": "https://www.cerc.ubc.ca/updates/event-announcement-greenship-2026-advancing-maritime-decarbonization/",
     "discovered_by": [
       "https://cerc.ubc.ca/post-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-05T21:46:12Z",
@@ -2710,6 +2806,7 @@
     "url": "https://www.cerc.ubc.ca/updates/thank-you-for-joining-us-state-and-future-of-maritime-fuels/",
     "discovered_by": [
       "https://cerc.ubc.ca/post-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-14T17:59:41Z",
@@ -2758,6 +2855,7 @@
     "url": "https://www.cerc.ubc.ca/urban-energy-systems-transportation-and-buildings/",
     "discovered_by": [
       "https://cerc.ubc.ca/page-sitemap.xml",
+      "https://cerc.ubc.ca/",
       "https://www.cerc.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-04T18:27:01Z",
@@ -2765,6 +2863,17 @@
     "reason": null,
     "article_id": "prose:www.cerc.ubc.ca:9884",
     "resolved_url": "https://www.cerc.ubc.ca/urban-energy-systems-transportation-and-buildings/"
+  },
+  {
+    "url": "https://www.cerc.ubc.ca/urban-freight-caff-newsletter/urban-freight-system-emissions-april-2025-newsletter/",
+    "discovered_by": [
+      "https://www.cerc.ubc.ca/innovation/urban-freight-system-emissions/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:www.cerc.ubc.ca:9388",
+    "resolved_url": "https://cerc.ubc.ca/urban-freight-newsletter/urban-freight-system-emissions-april-2025-newsletter/"
   },
   {
     "url": "https://www.cerc.ubc.ca/urban-freight-newsletter/urban-freight-system-emissions-april-2025-newsletter/",

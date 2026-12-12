@@ -17,15 +17,13 @@ This is a list of selected awards that you may be able to apply / be considered 
 
 -   [Canada Impact\+ Research Training Awards](https://www.grad.ubc.ca/awards/canada-impact-research-training-awards)
     
--   [President's Academic Excellence Initiative PhD Award](https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award)
-    
 -   [International Tuition Award](https://www.grad.ubc.ca/awards/international-tuition-award)
+    
+-   [President's Academic Excellence Initiative PhD Award](https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award)
     
 
 -   [PhD Minimum Funding](https://www.grad.ubc.ca/awards/minimum-funding-policy-phd-students)
 
-[Image](https://www.grad.ubc.ca/sites/default/files/image/pane/ebook-thumb.jpg)
+ ### Planning to do a research degree? Use our expert search to find a potential supervisor\!
 
-### Read tips on applying, reference letters, statement of interest, reaching out to prospective supervisors, interviews and more in our Application Guide\!
-
-[Request your copy](https://www.grad.ubc.ca/form/webform-19211)
+[Browse Faculty Members](https://www.grad.ubc.ca/prospective-students/research-supervisors "Research Supervisors")

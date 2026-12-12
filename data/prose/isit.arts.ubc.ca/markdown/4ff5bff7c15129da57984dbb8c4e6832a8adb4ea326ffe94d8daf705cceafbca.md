@@ -1,0 +1,1 @@
+This is a maintenance notice that we will be upgrading our Arts Content Management System \(CMS\) and Arts Internal Resource \(AIR\) servers from 8 to 10 a\.m\. \(PST\) on February 24, 2023\. The associated sites may be temporarily unavailable for a short duration during this window of time\. We apologize for the inconvenience and thank you for your understanding\.

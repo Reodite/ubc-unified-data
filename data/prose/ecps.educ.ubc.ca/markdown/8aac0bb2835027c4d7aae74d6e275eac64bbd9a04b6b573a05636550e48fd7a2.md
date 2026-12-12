@@ -1,0 +1,1 @@
+Counselling psychology research and practice in adult personality assessment, including ethics of testing and use with special populations\. Prerequisite: PSYC 303,or EPSE 528 or CNPS 532\.

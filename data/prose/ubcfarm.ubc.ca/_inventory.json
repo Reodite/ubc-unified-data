@@ -193,6 +193,7 @@
     "url": "https://ubcfarm.ubc.ca/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -237,6 +238,39 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:11214",
     "resolved_url": "https://ubcfarm.ubc.ca/11214/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/2013/10/09/mayan-refugees-cultivate-heritage-at-ubc-farm/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/tour-script/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/2013/10/09/mayan-refugees-cultivate-heritage-at-ubc-farm/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/2017/06/01/cultural-diversity-in-food-policy/hannah.wittman@ubc.ca",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-research-old/farm-to-institution/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/2017/06/01/cultural-diversity-in-food-policy/hannah.wittman@ubc.ca",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/2017/06/29/farm-to-institution-exploring-food-literacy-education-and-public-procurement-in-british-columbia-and-beyond/lisa.powell@ubc.ca",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-research-old/farm-to-institution/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/2017/06/29/farm-to-institution-exploring-food-literacy-education-and-public-procurement-in-british-columbia-and-beyond/lisa.powell@ubc.ca",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/2020-ubc-farm-saturday-farmers-market-official-map/",
@@ -454,6 +488,7 @@
     "url": "https://ubcfarm.ubc.ca/about/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-17T16:21:17Z",
@@ -463,9 +498,21 @@
     "resolved_url": "https://ubcfarm.ubc.ca/about/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/about/20th-anniversary-at-the-ubc-farm-historical-podcasts/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/about/history/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:31178",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/about/growing-a-farm-podcast/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/about/annual-reports/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-02T19:05:54Z",
@@ -502,6 +549,7 @@
     "url": "https://ubcfarm.ubc.ca/about/history/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-03-04T18:56:54Z",
@@ -533,6 +581,17 @@
     "article_id": null
   },
   {
+    "url": "https://ubcfarm.ubc.ca/about/strategic-plan-2016-2020/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/tour-script/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:56",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/about/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/action-research-tackles-the-wicked-sustainability-problem-of-agricultural-intensification/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -555,6 +614,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:37756",
     "resolved_url": "https://ubcfarm.ubc.ca/agricultural-data-governance-from-the-ground-up-exploring-data-justice-with-agri-food-movements/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/agricultural-technology-research/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-research/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:39553",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/csfs-research/agricultural-technology-research/"
   },
   {
     "url": "https://ubcfarm.ubc.ca/alex-lyon-featured-in-the-western-producer-article-b-c-researchers-focus-on-vegetable-seeds/",
@@ -1139,6 +1209,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/biolab-business-feature-researchers-probe-the-complexities-of-crop-resiliency/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/biomaterials-the-future-of-food-packaging/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/learn/future-of-food-global-dialogue-series/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/events/event/biomaterials-the-future-of-food-packaging-and-single-use-plastics/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/bird-survey-vancouver-natural-history-society-2/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -1190,9 +1271,10 @@
     "url": "https://ubcfarm.ubc.ca/bookings/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-08-14T23:02:03Z",
+    "source_modified_at": "2026-12-09T19:55:31Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:1592",
@@ -1319,6 +1401,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/canovi-carrot-breeding-webinar/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/canovi/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-research/seed-hub/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:18238",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/csfs-research/canovi/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/cbc-chocolate-might-melt-out-of-memory-if-we-dont-protect-pollinators/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -1439,6 +1532,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/certificate-in-sustainable-mixed-vegetable-production/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/certificate-in-sustainable-mixed-vegetable-production/REPLACE_WITH_SMVP_REGISTRATION_URL",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/certificate-in-sustainable-mixed-vegetable-production/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/certificate-in-sustainable-mixed-vegetable-production/REPLACE_WITH_SMVP_REGISTRATION_URL",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/changemakers-camp/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
@@ -1466,6 +1570,7 @@
     "url": "https://ubcfarm.ubc.ca/childrens-programs/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-05T19:20:06Z",
@@ -1763,6 +1868,50 @@
     "resolved_url": "https://ubcfarm.ubc.ca/community-kitchen/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/community/childrens-programs/farmwonders/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/tour-script/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:2206",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/childrens-programs/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/community/indigenous-initiatives/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/childrens-programs/childrens-programs-faq/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/community/indigenous-initiatives/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/community/practicum-in-sustainable-agriculture/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/tour-script/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/community/practicum-in-sustainable-agriculture/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/community/workshops-short-courses/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/tour-script/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/community/workshops-short-courses/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/components-page/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
@@ -1773,6 +1922,39 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:13014",
     "resolved_url": "https://ubcfarm.ubc.ca/components-page/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/components-page/2018/07/06/h4-news-title-1/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/components-page/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/components-page/2018/07/06/h4-news-title-1/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/components-page/2018/07/06/h4-news-title-2/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/components-page/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/components-page/2018/07/06/h4-news-title-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/components-page/2018/07/06/h4-news-title-3/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/components-page/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/components-page/2018/07/06/h4-news-title-3/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/consider-need-over-deals-when-black-friday-bargain-hunting/",
@@ -1790,6 +1972,7 @@
     "url": "https://ubcfarm.ubc.ca/contact-us/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-25T17:48:36Z",
@@ -1826,6 +2009,7 @@
     "url": "https://ubcfarm.ubc.ca/contact-us/upcoming-events/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-21T00:17:11Z",
@@ -1833,6 +2017,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:3283",
     "resolved_url": "https://ubcfarm.ubc.ca/contact-us/upcoming-events/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/contact-us/upcoming-events/future-of-food-global-dialogue-series/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-associate-seminars-siyun-wang/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/contact-us/upcoming-events/future-of-food-global-dialogue-series/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/cory-spencer/",
@@ -1910,9 +2105,10 @@
     "url": "https://ubcfarm.ubc.ca/csa-boxes-2/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-09-04T22:56:56Z",
+    "source_modified_at": "2026-12-08T19:45:52Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:39261",
@@ -2027,6 +2223,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/csfs-research-old/farm-to-institution/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/csfs-research-old/long-term-biodiversity-monitoring/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/the-globe-and-mail-and-national-post-accounting-of-natures-assets-and-conserving-30-of-earth/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:13373",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/csfs-research/long-term-biodiversity-monitoring/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/csfs-research-old/urban-agriculture-in-brazil/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
@@ -2042,6 +2249,7 @@
     "url": "https://ubcfarm.ubc.ca/csfs-research/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-18T00:00:34Z",
@@ -2078,6 +2286,7 @@
     "url": "https://ubcfarm.ubc.ca/csfs-research/agricultural-technology-research/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-12T00:29:15Z",
@@ -2150,6 +2359,7 @@
     "url": "https://ubcfarm.ubc.ca/csfs-research/biodiversity-research/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-12T00:27:19Z",
@@ -2186,6 +2396,7 @@
     "url": "https://ubcfarm.ubc.ca/csfs-research/climate-change-research/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-12T00:27:46Z",
@@ -2205,6 +2416,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:13728",
     "resolved_url": "https://ubcfarm.ubc.ca/csfs-research/climate-smart-agriculture-2/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/csfs-research/climate-smart-agriculture-2/INSERT%20LINK",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-research/climate-smart-agriculture-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/csfs-research/climate-smart-agriculture-2/INSERT%20LINK",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/csfs-research/contribution-of-dragonflies-to-the-regulation-of-arthropod-communities/",
@@ -2330,6 +2552,7 @@
     "url": "https://ubcfarm.ubc.ca/csfs-research/food-security-research/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-12T00:28:06Z",
@@ -2690,6 +2913,7 @@
     "url": "https://ubcfarm.ubc.ca/csfs-research/sustainable-resource-management-research/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-12T00:28:42Z",
@@ -2733,6 +2957,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:13633",
     "resolved_url": "https://ubcfarm.ubc.ca/csfs-research/thinkeatgreenschool-city-of-vancouver-food-literacy-curriculum/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/csfs-research/thinkeatgreenschool-city-of-vancouver-food-literacy-curriculum/%3Ca",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-research/thinkeatgreenschool-city-of-vancouver-food-literacy-curriculum/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/csfs-research/thinkeatgreenschool-city-of-vancouver-food-literacy-curriculum/%3Ca",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/csfs-research/too-much-water-or-too-little-climate-resilient-vegetable-farming-2/",
@@ -2836,7 +3071,7 @@
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-03-02T20:21:57Z",
+    "source_modified_at": "2026-12-09T18:52:35Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:20670",
@@ -2915,6 +3150,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/decolonizing-research-methods-workshop-presented-by-the-future-of-food-global-dialogue-series-and-the-food-systems-network/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/decolonizing-research-methods-workshop-presented-by-the-future-of-food-global-dialogue-series-and-the-food-systems-network/%22mailto:amber.heckelman@gmail.com.",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/decolonizing-research-methods-workshop-presented-by-the-future-of-food-global-dialogue-series-and-the-food-systems-network/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/decolonizing-research-methods-workshop-presented-by-the-future-of-food-global-dialogue-series-and-the-food-systems-network/%22mailto:amber.heckelman@gmail.com",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/delta-optimist-delta-seeing-decline-in-soil-organic-matter/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -2949,6 +3195,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:26153",
     "resolved_url": "https://ubcfarm.ubc.ca/dismantling-and-rebuilding-the-food-system-after-covid-19-the-5ds-of-redistribution/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/diversified-agriculture/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/learn/future-of-food-global-dialogue-series/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/diversified-agriculture/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/diversified-agro-ecosystem-research-cluster-symposium/",
@@ -2999,6 +3256,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/dr-angela-mcintyre-we-were-healthier-when-it-used-to-rain/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/dr-angela-mcintyre-we-were-healthier-when-it-used-to-rain/mail",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/dr-angela-mcintyre-we-were-healthier-when-it-used-to-rain/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/dr-angela-mcintyre-we-were-healthier-when-it-used-to-rain/mail",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/dr-bejoy-k-thomas-wastewater-reuse-in-peri-urban-bangalore/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -3009,6 +3277,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:15936",
     "resolved_url": "https://ubcfarm.ubc.ca/dr-bejoy-k-thomas-wastewater-reuse-in-peri-urban-bangalore/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/dr-bejoy-k-thomas-wastewater-reuse-in-peri-urban-bangalore/mail",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/dr-bejoy-k-thomas-wastewater-reuse-in-peri-urban-bangalore/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/dr-bejoy-k-thomas-wastewater-reuse-in-peri-urban-bangalore/mail",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/dr-claire-kremen-through-the-bees-eyes-seeking-food-system-sustainability/",
@@ -3023,6 +3302,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/dr-claire-kremen-through-the-bees-eyes-seeking-food-system-sustainability/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/dr-claire-kremen-through-the-bees-eyes-seeking-food-system-sustainability/mail",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/dr-claire-kremen-through-the-bees-eyes-seeking-food-system-sustainability/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/dr-claire-kremen-through-the-bees-eyes-seeking-food-system-sustainability/mail",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/dr-verena-seufert-what-is-this-thing-called-organic/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -3033,6 +3323,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:15928",
     "resolved_url": "https://ubcfarm.ubc.ca/dr-verena-seufert-what-is-this-thing-called-organic/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/dr-verena-seufert-what-is-this-thing-called-organic/mail",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/dr-verena-seufert-what-is-this-thing-called-organic/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/dr-verena-seufert-what-is-this-thing-called-organic/mail",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/dr-yiching-song-seed-saving-participatory-plant-breeding-and-community-supported-agriculture-multi-actor-innovation-platforms-to-support-small-scale-farming-in-southwest-china/",
@@ -3473,6 +3774,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/fall-pies-from-scratch/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/farm-markets/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/contact-us/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/farm-markets/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/farm-safety-orientation/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
@@ -3641,6 +3953,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/feeding-growth/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/feeding-the-city/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/learn/future-of-food-global-dialogue-series/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/events/event/feeding-the-city-tackling-food-insecurity-in-vancouver/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/feeding-the-community-how-little-mountain-neighbourhood-house-and-the-ubc-farm-practicum-are-tackling-food-insecurity/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -3663,6 +3986,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:34320",
     "resolved_url": "https://ubcfarm.ubc.ca/fewer-chemicals-is-good-news-for-earths-ozone-heres-why/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/field-trip-requests",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/childrens-programs/field-trips-3/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:1592",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/bookings/"
   },
   {
     "url": "https://ubcfarm.ubc.ca/finding-flowers-art-ecology-pedagogy/",
@@ -3761,6 +4095,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/food-prices-climbed-during-the-second-year-of-the-pandemic-and-climate-disasters-contributed/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/food-production/the-ubc-farms-organic-certification/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/about/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:6197",
+    "resolved_url": "https://ubcfarm.ubc.ca/markets/the-ubc-farms-organic-certification/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/food-programs-should-be-part-of-school/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -3809,9 +4154,43 @@
     "resolved_url": "https://ubcfarm.ubc.ca/food-sovereignty-africa-post-covid-19/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/food/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/childrens-programs/childrens-programs-faq/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:809",
+    "resolved_url": "https://ubcfarm.ubc.ca/markets/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/food/saturday-market-vendor-guidelines/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/markets/market-information/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:30024",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/markets/saturday-market-vendor-guidelines/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/food/the-ubc-farms-organic-certification/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/markets/market-information/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:6197",
+    "resolved_url": "https://ubcfarm.ubc.ca/markets/the-ubc-farms-organic-certification/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/for-credit-programs/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-15T23:10:36Z",
@@ -3881,6 +4260,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/future-of-food-global-dialogue-series-optimizing-organic-amendments-and-cover-crops/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/future-of-food-global-dialogue-series-optimizing-organic-amendments-and-cover-crops/mail",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/future-of-food-global-dialogue-series-optimizing-organic-amendments-and-cover-crops/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/future-of-food-global-dialogue-series-optimizing-organic-amendments-and-cover-crops/mail",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/gardening-for-pollinators-and-other-wildlife/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -3908,6 +4298,7 @@
     "url": "https://ubcfarm.ubc.ca/get-involved/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-07T22:22:04Z",
@@ -3915,6 +4306,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:39007",
     "resolved_url": "https://ubcfarm.ubc.ca/get-involved/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/get-involved/get-involved-2/ubc-farm-newsletter/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/contact-us/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:3119",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/contact-us/ubc-farm-newsletter/"
   },
   {
     "url": "https://ubcfarm.ubc.ca/get-ready-for-the-surprise-inside-this-burger/",
@@ -3932,6 +4334,7 @@
     "url": "https://ubcfarm.ubc.ca/giving/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-21T23:07:26Z",
@@ -4220,6 +4623,7 @@
     "url": "https://ubcfarm.ubc.ca/haunted-harvest-2026/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-13T21:48:53Z",
@@ -4469,6 +4873,50 @@
     "resolved_url": "https://ubcfarm.ubc.ca/innovation-on-the-farm/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/instructional-resources/additional-resources/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/teach/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:11161",
+    "resolved_url": "https://ubcfarm.ubc.ca/teach/additional-resources/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/instructional-resources/food-systems-learning-resources/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/teach/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:11156",
+    "resolved_url": "https://ubcfarm.ubc.ca/teach/food-systems-learning-resources/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/instructional-resources/tour-lecture-request-form/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/teach/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:17909",
+    "resolved_url": "https://ubcfarm.ubc.ca/teach/tour-lecture-request-form/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/integrating-environmental-health",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/learn/future-of-food-global-dialogue-series/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/integrating-environmental-health",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/intern-profile-carly-koenig/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -4539,6 +4987,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:10804",
     "resolved_url": "https://ubcfarm.ubc.ca/internship-profile-meryn-corkery/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/internships/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/darc-test/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/internships/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/intro-to-permaculture/",
@@ -4652,6 +5111,7 @@
     "url": "https://ubcfarm.ubc.ca/jobs/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-11T22:43:41Z",
@@ -4804,6 +5264,7 @@
     "url": "https://ubcfarm.ubc.ca/learn/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-17T21:32:54Z",
@@ -4849,6 +5310,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/learn/future-of-food-global-dialogue-series/building-resilient-food-systems-during-covid-19-and-beyond/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/learn/indigenous-initiatives/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/june-11-decolonizing-the-land-and-food-system-indigenous-resilience-in-times-of-crisis/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:56",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/about/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/learn/lfs496/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
@@ -4873,10 +5345,33 @@
     "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/learn/lfs496/lfs-496-internship-proposal-form/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/learn/practicum-in-sustainable-agriculture/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/applications-open-soon-ubc-farm-practicum-in-sustainable-agriculture/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:315",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/learn/practicum/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/learn/practicum-in-sustainable-agriculture/%22",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/learn/practicum/practicum-application-form/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:315",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/learn/practicum/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/learn/practicum/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/posts",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -5067,6 +5562,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/library/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/like-bees-and-carrots/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/learn/future-of-food-global-dialogue-series/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/like-bees-and-carrots/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/limiting-nutrient-pollution-in-organic-cropping-systems/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -5089,6 +5595,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:34767",
     "resolved_url": "https://ubcfarm.ubc.ca/litefarm-discover-the-farm-management-application-focused-on-sustainable-agriculture/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/litefarm/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-at-the-2020-bc-organic-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:22025",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/csfs-research/litefarm/"
   },
   {
     "url": "https://ubcfarm.ubc.ca/lobby-gallery-exhibition-nature-nourishment/",
@@ -5658,6 +6175,7 @@
     "url": "https://ubcfarm.ubc.ca/markets/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-29T23:29:10Z",
@@ -5694,6 +6212,7 @@
     "url": "https://ubcfarm.ubc.ca/markets/market-information/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-20T22:02:24Z",
@@ -5708,7 +6227,7 @@
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-28T22:12:53Z",
+    "source_modified_at": "2026-12-08T19:33:16Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:30024",
@@ -6051,6 +6570,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/npr-feature-california-farmers-try-new-strategy-to-cut-carbon/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/nutrient-circularity/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/learn/future-of-food-global-dialogue-series/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/nutrient-circularity/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/oct-2-big-food-feeding-the-hungry-poor-economic-democracy-food-justice-and-human-rights-2/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -6217,6 +6747,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:25983",
     "resolved_url": "https://ubcfarm.ubc.ca/people-draft/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/people-draft/thinkeatgree.ca",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/people-draft/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/people-draft/thinkeatgree.ca",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/permaculture-design-certification-course/",
@@ -8575,6 +9116,358 @@
     "resolved_url": "https://ubcfarm.ubc.ca/publication/organic-fertilizer-source-effects-on-protected-solanum-lycopersicon-l-tomato-production-in-south-coastal-british-columbia/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/publication/page/10/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/10/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/11/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/10/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/11/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/12/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/11/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/12/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/13/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/12/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/13/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/14/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/13/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/14/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/15/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/14/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/15/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/16/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/15/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/16/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/17/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/16/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/17/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/18/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/19/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/18/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/19/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/20/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/19/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/2/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/2/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/20/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/21/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/20/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/21/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/22/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/21/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/22/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/23/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/22/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/23/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/24/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/23/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/24/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/25/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/24/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/25/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/26/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/25/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/26/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/27/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/26/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/27/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/28/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/27/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/28/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/29/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/28/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/29/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/30/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/29/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/3/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/3/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/30/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/31/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/30/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/31/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/32/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/31/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/32/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/33/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/32/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/33/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/33/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/4/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/4/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/5/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/5/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/6/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/6/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/7/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/7/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/8/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/8/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/publication/page/9/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/publication/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/publication/page/9/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/publication/participatory-evaluation-of-improved-grasses-and-forage-legumes-for-smallholder-livestock-production-in-central-america-2/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/publication-sitemap.xml"
@@ -9887,6 +10780,28 @@
     "resolved_url": "https://ubcfarm.ubc.ca/research-area/climate-change/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/research-area/climate-change/page/2/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/climate-change/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/climate-change/page/2/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/climate-change/page/3/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/climate-change/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/climate-change/page/3/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/research-area/education/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/research-area-sitemap.xml"
@@ -9898,6 +10813,28 @@
     "resolved_url": "https://ubcfarm.ubc.ca/research-area/education/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/research-area/education/page/2/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/education/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/education/page/2/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/education/page/3/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/education/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/education/page/3/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/research-area/food-security/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/research-area-sitemap.xml"
@@ -9907,6 +10844,50 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ubcfarm.ubc.ca/research-area/food-security/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/food-security/page/2/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/food-security/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/food-security/page/2/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/food-security/page/3/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/food-security/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/food-security/page/3/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/food-security/page/4/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/food-security/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/food-security/page/4/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/food-security/page/5/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/food-security/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/food-security/page/5/"
   },
   {
     "url": "https://ubcfarm.ubc.ca/research-area/immigration-and-agriculture/",
@@ -9942,6 +10923,39 @@
     "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/page/2/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/page/2/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/page/3/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/page/3/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/page/4/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-and-food-policy/page/4/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/research-area/land-management/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/research-area-sitemap.xml"
@@ -9951,6 +10965,94 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-management/page/2/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-management/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/page/2/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-management/page/3/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-management/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/page/3/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-management/page/4/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-management/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/page/4/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-management/page/5/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-management/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/page/5/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-management/page/6/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-management/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/page/6/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-management/page/7/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-management/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/page/7/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-management/page/8/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-management/page/9/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/page/8/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/land-management/page/9/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/land-management/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/land-management/page/9/"
   },
   {
     "url": "https://ubcfarm.ubc.ca/research-area/school-food-policy/",
@@ -9973,6 +11075,83 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/2/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/sustainable-production/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/2/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/3/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/3/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/4/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/4/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/5/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/4/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/5/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/6/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/6/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/7/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/8/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/7/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/8/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/research-area/sustainable-production/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://ubcfarm.ubc.ca/research-area/sustainable-production/page/8/"
   },
   {
     "url": "https://ubcfarm.ubc.ca/research-at-the-ubc-farm/",
@@ -10468,6 +11647,28 @@
     "resolved_url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-a-bread-affair/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-a-bread-affair/%E2%80%9Dhttp://www.abreadaffair.com/our-story/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-a-bread-affair/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-a-bread-affair/%E2%80%9Dhttp:/www.abreadaffair.com/our-story/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-a-bread-affair/%E2%80%9Dhttps://https://www.instagram.com/abreadaffair/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-a-bread-affair/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-a-bread-affair/%E2%80%9Dhttps:/https:/www.instagram.com/abreadaffair/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-aurora-view-farms-2/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -10756,6 +11957,39 @@
     "resolved_url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/%E2%80%9Dhttp://www.neighbourlybee.com/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/%E2%80%9Dhttp:/www.neighbourlybee.com/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/%E2%80%9Dhttps://https://www.instagram.com/neighbourly_bee_apiary/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/%E2%80%9Dhttps:/https:/www.instagram.com/neighbourly_bee_apiary/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/%E2%80%9Dhttps://www.facebook.com/neighbourlybee/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee-2/%E2%80%9Dhttps:/www.facebook.com/neighbourlybee/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-neighbourly-bee/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -10790,6 +12024,50 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:21647",
     "resolved_url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/%E2%80%9Dhttp://www.oddsocietyspirits.com/retailers/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/%E2%80%9Dhttp:/www.oddsocietyspirits.com/retailers/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/%E2%80%9Dhttp://www.oddsocietyspirits.com/spirits/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/%E2%80%9Dhttp:/www.oddsocietyspirits.com/spirits/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/%E2%80%9Dhttps://www.facebook.com/OddSocietySpirits/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/%E2%80%9Dhttps:/www.facebook.com/OddSocietySpirits/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/%E2%80%9Dhttps://www.instagram.com/oddsocietyspirits/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-odd-society-spirits/%E2%80%9Dhttps:/www.instagram.com/oddsocietyspirits/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-one-arrow/",
@@ -10874,6 +12152,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:21515",
     "resolved_url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-pureland-greenhouse/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-pureland-greenhouse/%E2%80%9Dhttps://purelandgreenhouse.com/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-pureland-greenhouse/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-pureland-greenhouse/%E2%80%9Dhttps:/purelandgreenhouse.com/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-rockweld-farm-ltd/",
@@ -11054,6 +12343,39 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:21798",
     "resolved_url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/%E2%80%9Dhttps://https://www.instagram.com/drunkenchocolatier/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/%E2%80%9Dhttps:/https:/www.instagram.com/drunkenchocolatier/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/%E2%80%9Dhttps://www.drunkenchocolatier.com/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/%E2%80%9Dhttps:/www.drunkenchocolatier.com/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/%E2%80%9Dhttps://www.facebook.com/drunkenchocolatier/%E2%80%9D",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-drunken-chocolatier/%E2%80%9Dhttps:/www.facebook.com/drunkenchocolatier/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-the-good-chocolatier/",
@@ -11299,6 +12621,7 @@
     "url": "https://ubcfarm.ubc.ca/seeds-and-flowers-2/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-04T22:48:11Z",
@@ -11527,6 +12850,7 @@
     "url": "https://ubcfarm.ubc.ca/strategicplan/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-15T21:23:38Z",
@@ -11558,6 +12882,61 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:9773",
     "resolved_url": "https://ubcfarm.ubc.ca/student-volunteering-inquiry-form-for-instructors/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/students/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/teach/food-systems-learning-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:8278",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/learn/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/students/indigenous-initiatives/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-tal-axin-maya-in-exile-garden/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:56",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/about/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/students/lfs496//",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/lfs-496-registration-form/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ubcfarm.ubc.ca:26110",
+    "resolved_url": "https://lfs-ps-2023.sites.olt.ubc.ca/partner-with-us/practicums/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/students/practicum-in-sustainable-agriculture/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/saturday-farmers-market-vendor-feature-ubc-farm-practicum-stall/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:315",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/learn/practicum/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/students/practicum-in-sustainable-agriculture/practicum-application-form/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/practicum-program-open-house/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/learn/practicum-in-sustainable-agriculture/practicum-application-form",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/study-on-synchronised-crop-failure/",
@@ -12388,6 +13767,7 @@
     "url": "https://ubcfarm.ubc.ca/ubc-farm-pumpkins-takeover-gather-at-vanier/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-13T21:34:19Z",
@@ -12443,6 +13823,17 @@
     "reason": null,
     "article_id": "prose:ubcfarm.ubc.ca:22648",
     "resolved_url": "https://ubcfarm.ubc.ca/ubc-farm-seed-funding-for-research-application/"
+  },
+  {
+    "url": "https://ubcfarm.ubc.ca/ubc-farm-seed-funding/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/csfs-research/tree-inventory-of-ubc-farm/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://ubcfarm.ubc.ca/?p=22586",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://ubcfarm.ubc.ca/ubc-farm-seeds-of-knowledge-researcher-sign-up/",
@@ -12652,6 +14043,7 @@
     "url": "https://ubcfarm.ubc.ca/volunteer-program/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-19T16:33:26Z",
@@ -12709,6 +14101,17 @@
     "resolved_url": "https://ubcfarm.ubc.ca/web-portal-to-support-bcs-diversified-agrifood-sector/"
   },
   {
+    "url": "https://ubcfarm.ubc.ca/webinar-series-building-resilient-food-systems-during-covid-19-and-beyond/",
+    "discovered_by": [
+      "https://ubcfarm.ubc.ca/a-food-system-in-crisis-climate-change-covid-19-and-opportunities-for-change/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ubcfarm.ubc.ca:7132",
+    "resolved_url": "https://lfs-ubcfarm-clone-2018.sites.olt.ubc.ca/learn/future-of-food-global-dialogue-series/"
+  },
+  {
     "url": "https://ubcfarm.ubc.ca/wed-oct-10-infant-food-insecurity-in-canada-the-breastfeeding-paradox-politics-of-infant-food-charity-and-second-hand-baby-food-environments-with-lesley-frank/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/post-sitemap.xml",
@@ -12760,6 +14163,7 @@
     "url": "https://ubcfarm.ubc.ca/wholesale-2/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-04T22:47:27Z",
@@ -13024,6 +14428,7 @@
     "url": "https://ubcfarm.ubc.ca/workshops/",
     "discovered_by": [
       "https://ubcfarm.ubc.ca/page-sitemap.xml",
+      "https://ubcfarm.ubc.ca/",
       "https://ubcfarm.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-29T23:24:56Z",

@@ -7,7 +7,7 @@
 **Location:** Ningbo, China  
 **Language of instruction:** English  
 **Tuition payable to:** UBC  
-**Program website:** [UofN Exchange Website](https://www.nottingham.edu.cn/en/global/exchange-and-study-abroad/home.aspx)  
+**Program website:** [UofN Exchange Website](https://www.nottingham.edu.cn/en/global/exchange-and-study-abroad/inbound/exchange-in-programme.aspx)  
 **Terms available:** Term 1, Term 2, Full year Term 1 \+ 2 \(UBC Term 1 start\), Split year Term 2 \+1 \(UBC Term 2 start\)
 
 [Apply](https://goglobal.ubc.ca/node/3146)

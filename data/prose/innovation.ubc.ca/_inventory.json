@@ -3,6 +3,7 @@
     "url": "https://innovation.ubc.ca/",
     "discovered_by": [
       "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-11-16T14:41:43-07:00",
@@ -12,26 +13,49 @@
     "resolved_url": "https://innovation.ubc.ca/node/2"
   },
   {
+    "url": "https://innovation.ubc.ca/2023-investor-showcase-ventures/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/june-06-2023/looking-back-2023-investor-showcase"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/2023-investor-showcase-ventures/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/2023-investor-showcase/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/june-06-2023/looking-back-2023-investor-showcase"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/2023-investor-showcase/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://innovation.ubc.ca/2025-investor-showcase",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-04-23T12:38:09-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:96bcff9dac9428c0da822eca",
+    "article_id": "prose:innovation.ubc.ca:f3136801-012f-47ba-ab93-cceb0bf673ca",
     "resolved_url": "https://innovation.ubc.ca/2025-investor-showcase"
   },
   {
     "url": "https://innovation.ubc.ca/404-message-weve-moved",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-22T11:13:33-07:00",
     "status": "excluded",
     "reason": "Search, login or navigation interstitial rather than an article.",
-    "article_id": null,
-    "resolved_url": "https://innovation.ubc.ca/404-message-weve-moved"
+    "article_id": null
   },
   {
     "url": "https://innovation.ubc.ca/Apply-for-Venture-Founder-Fall-2026",
@@ -47,90 +71,187 @@
   {
     "url": "https://innovation.ubc.ca/about-us",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-16T14:42:10-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:ac1281ba637b46f247c5883a",
+    "article_id": "prose:innovation.ubc.ca:9d5469c7-b3bd-4870-b626-a043d9f3c492",
     "resolved_url": "https://innovation.ubc.ca/about-us"
   },
   {
     "url": "https://innovation.ubc.ca/about-us/contact-us",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-22T13:02:27-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:6fad57c479d1118ae942473e",
+    "article_id": "prose:innovation.ubc.ca:7ec850ad-d3ad-4d4a-9f13-6ce60fa07f32",
     "resolved_url": "https://innovation.ubc.ca/about-us/contact-us"
   },
   {
     "url": "https://innovation.ubc.ca/about-us/engage-us",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-29T09:28:14-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:50cc26c6184843044f188024",
+    "article_id": "prose:innovation.ubc.ca:b04b2426-c0c5-4f1c-9cac-37295709d10b",
     "resolved_url": "https://innovation.ubc.ca/about-us/engage-us"
   },
   {
     "url": "https://innovation.ubc.ca/about-us/locations",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-15T10:03:11-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:9978fb4ddb58e97128367d5a",
+    "article_id": "prose:innovation.ubc.ca:f3329bb5-eceb-4dcf-98cc-a7f4b7adc9cf",
     "resolved_url": "https://innovation.ubc.ca/about-us/locations"
   },
   {
     "url": "https://innovation.ubc.ca/about-us/our-advisory-council",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-22T13:00:34-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:98a8e257bc0ebddb60112f44",
+    "article_id": "prose:innovation.ubc.ca:01682094-9c93-4337-a976-2cab36d52981",
     "resolved_url": "https://innovation.ubc.ca/about-us/our-advisory-council"
   },
   {
     "url": "https://innovation.ubc.ca/about-us/our-entrepreneurs-residence",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-12-10T13:55:12-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:76491fba088a20e636dcd4ff",
+    "article_id": "prose:innovation.ubc.ca:5df881b1-1228-4744-a9e5-171553157383",
     "resolved_url": "https://innovation.ubc.ca/about-us/our-entrepreneurs-residence"
   },
   {
     "url": "https://innovation.ubc.ca/about-us/our-partners-funders-and-supporters",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-12T09:14:40-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:858ac0e4fe6862eaae892ca8",
+    "article_id": "prose:innovation.ubc.ca:5464e788-5d90-4ae8-aa5b-e0869b80b254",
     "resolved_url": "https://innovation.ubc.ca/about-us/our-partners-funders-and-supporters"
   },
   {
     "url": "https://innovation.ubc.ca/about-us/our-team",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-15T11:53:36-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:9372b5650c8e34d50bed71a4",
+    "article_id": "prose:innovation.ubc.ca:14d3f900-d848-42fa-88e7-06010be60ce3",
     "resolved_url": "https://innovation.ubc.ca/about-us/our-team"
+  },
+  {
+    "url": "https://innovation.ubc.ca/about-us/our-team/andrea-lloyd",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://innovation.ubc.ca/about-us/our-team/andrea-lloyd",
+    "article_id": null
+  },
+  {
+    "url": "https://innovation.ubc.ca/about-us/our-team/brett-sharp",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://innovation.ubc.ca/about-us/our-team/brett-sharp",
+    "article_id": null
+  },
+  {
+    "url": "https://innovation.ubc.ca/about-us/our-team/ian-bell",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://innovation.ubc.ca/about-us/our-team/ian-bell",
+    "article_id": null
+  },
+  {
+    "url": "https://innovation.ubc.ca/about-us/our-team/jennifer-lynett",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://innovation.ubc.ca/about-us/our-team/jennifer-lynett",
+    "article_id": null
+  },
+  {
+    "url": "https://innovation.ubc.ca/about-us/our-team/jp-heale",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://innovation.ubc.ca/about-us/our-team/jp-heale",
+    "article_id": null
+  },
+  {
+    "url": "https://innovation.ubc.ca/about-us/our-team/michelle-sklar",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://innovation.ubc.ca/about-us/our-team/michelle-sklar",
+    "article_id": null
+  },
+  {
+    "url": "https://innovation.ubc.ca/about-us/our-team/sean-lumb",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://innovation.ubc.ca/about-us/our-team/sean-lumb",
+    "article_id": null
+  },
+  {
+    "url": "https://innovation.ubc.ca/about/news/ubc-innovator-awarded-first-its-kind-portable-system-convert-crop-and-forest-residues",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/june-06-2023/ubc-entrepreneur-takachar-wins-big-2023-mitacs-entrepreneur-awards"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/about/news/ubc-innovator-awarded-first-its-kind-portable-system-convert-crop-and-forest-residues",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies",
@@ -223,189 +344,363 @@
   {
     "url": "https://innovation.ubc.ca/clinical-study-data-transfer-agreement-confirmation",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-10T11:15:55-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:6056e340794b745dc91eb22c",
+    "article_id": "prose:innovation.ubc.ca:85a72cbf-45ec-4cbf-bc48-4ab3091e1285",
     "resolved_url": "https://innovation.ubc.ca/clinical-study-data-transfer-agreement-confirmation"
+  },
+  {
+    "url": "https://innovation.ubc.ca/community/initiatives/Indigenous%20Engagement%20Resource%20Hub",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/march-03-2024/advancing-indigenous-partnerships-discovery-foundation"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://innovation.ubc.ca/community/initiatives/Indigenous%20Engagement%20Resource%20Hub; browser escalation failed with Rendered HTTP 403: https://innovation.ubc.ca/community/initiatives/Indigenous%20Engagement%20Resource%20Hub",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://innovation.ubc.ca/community/initiatives/black-advisory-hub",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-12-20T13:51:48-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:5d1e1bd2124a7fbb9e9cb851",
+    "article_id": "prose:innovation.ubc.ca:ea934200-7c6f-424e-94ec-b79b0c2c85b7",
     "resolved_url": "https://innovation.ubc.ca/community/initiatives/black-advisory-hub"
+  },
+  {
+    "url": "https://innovation.ubc.ca/community/our-collaborators",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/community"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:5464e788-5d90-4ae8-aa5b-e0869b80b254",
+    "resolved_url": "https://innovation.ubc.ca/about-us/our-partners-funders-and-supporters"
+  },
+  {
+    "url": "https://innovation.ubc.ca/cwl/clinical-study-data-transfer-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://innovation.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://innovation.ubc.ca/cwl/reciprocal-non-disclosure-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/reciprocal-non-disclosure-agreement-request-confirmation"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Redirects to the CWL sign-in (https://innovation.ubc.ca/saml/login)",
+    "article_id": null,
+    "http_status": 302
+  },
+  {
+    "url": "https://innovation.ubc.ca/engage-us/hatch-venture-builder/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/august-08-2023/meet-candry-technologies"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/engage-us/hatch-venture-builder/index.html",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-venture-building",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-16T14:42:47-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:a6000d8bfab47016f5d1d8e4",
+    "article_id": "prose:innovation.ubc.ca:2573a34a-1a17-4254-8340-f4d385bc7dec",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-venture-building"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/become-mentor",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-29T11:12:46-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:98caac97502ff700a8502b63",
+    "article_id": "prose:innovation.ubc.ca:ad74fbfa-9843-4866-9e69-5584ef2dc20d",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/become-mentor"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/community",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-04-01T09:52:12-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:dc104a533e9e3c4348cdfe1d",
+    "article_id": "prose:innovation.ubc.ca:f68b0b78-e534-45e4-a099-d76adc18b807",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/community"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-16T10:12:48-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:cf311c33d71101082052ecd2",
+    "article_id": "prose:innovation.ubc.ca:8a7c923a-04df-49cb-9050-acab3009f07b",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/accelerateip",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-01-17T14:51:45-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:08fa39540e44782995d3614d",
+    "article_id": "prose:innovation.ubc.ca:702ecbd8-b327-4039-abb9-1346a7812270",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/accelerateip"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/entrepreneurship-ecosystem",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-02-04T12:44:38-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:8fcf7e37aaeb6795d5f644f3",
+    "article_id": "prose:innovation.ubc.ca:714b3498-5505-4d99-9c73-9b3e8964ac79",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/entrepreneurship-ecosystem"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/hatch-venture-builder",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-25T14:54:32-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:d029e96654e9804ebe840630",
+    "article_id": "prose:innovation.ubc.ca:5c61739d-af3e-4a26-b71e-76994a693ea5",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/hatch-venture-builder"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/lab2market",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-22T13:10:16-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:84052243697ed32b90f7657b",
+    "article_id": "prose:innovation.ubc.ca:c19b5403-f013-40e3-bcbb-6b27453ec5be",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/lab2market"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/lab2market-discover",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-01-09T11:36:17-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:d9613f1727e1b1b6ec14ccfd",
+    "article_id": "prose:innovation.ubc.ca:c6cca9db-b867-4b2b-a837-b5d6291613b8",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/lab2market-discover"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/venture-founder",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-19T10:32:42-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:655d0031e112e3198ea47db7",
+    "article_id": "prose:innovation.ubc.ca:15e1d662-eb57-4e4d-8419-299d9c25008c",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/venture-founder"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/internships",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-17T08:49:00-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:0e909ee16b2bd624848159cf",
+    "article_id": "prose:innovation.ubc.ca:51cfdb06-e1e1-4d4b-b040-4cb9a59ce660",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/internships"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/investors",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-21T13:37:47-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:5a0bc657b525d74c3fe9eda7",
+    "article_id": "prose:innovation.ubc.ca:8cc7514e-c7e1-4ca9-b46b-a0eaac90f921",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/investors"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/policies-forms",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-22T09:36:07-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:c31e4262c639f71d6c2c6ffa",
+    "article_id": "prose:innovation.ubc.ca:2cfdf0ff-cb0f-4439-b6b0-04b9aa4db91b",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/policies-forms"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-09-17T13:12:57-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:da5a38f25d4288d89a5bb642",
+    "article_id": "prose:innovation.ubc.ca:90cde77e-2bda-4e31-895b-ea5ef34d229c",
+    "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies?page=0",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:90cde77e-2bda-4e31-895b-ea5ef34d229c",
+    "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies?page=1",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:90cde77e-2bda-4e31-895b-ea5ef34d229c",
+    "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies?page=2",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:90cde77e-2bda-4e31-895b-ea5ef34d229c",
+    "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies?page=3",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:90cde77e-2bda-4e31-895b-ea5ef34d229c",
+    "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies?page=4",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:90cde77e-2bda-4e31-895b-ea5ef34d229c",
+    "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies?page=5",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:90cde77e-2bda-4e31-895b-ea5ef34d229c",
+    "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies?page=6",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:90cde77e-2bda-4e31-895b-ea5ef34d229c",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/portfolio-companies"
   },
   {
     "url": "https://innovation.ubc.ca/entrepreneurship-ventures/support-expertise",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-16T12:29:30-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:d427bfebe421e70d5c6587b8",
+    "article_id": "prose:innovation.ubc.ca:9b6e5b2b-9236-432a-a2f5-7402d3c46c43",
     "resolved_url": "https://innovation.ubc.ca/entrepreneurship-ventures/support-expertise"
+  },
+  {
+    "url": "https://innovation.ubc.ca/entrepreneurship-ventures/support-expertise/our-mentors",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/april-04-2025/meet-17-teams-presenting-2025-investor-showcase"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://innovation.ubc.ca/entrepreneurship-ventures/support-expertise/our-mentors; browser escalation failed with Rendered HTTP 403: https://innovation.ubc.ca/entrepreneurship-ventures/support-expertise/our-mentors",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://innovation.ubc.ca/events/2025-investor-showcase",
@@ -878,42 +1173,147 @@
     "article_id": null
   },
   {
+    "url": "https://innovation.ubc.ca/home/about-us/our-advisory-council",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/april-04-2025/enhanced-services-through-innovation-ubc-sponsored-research-and-entrepreneurship"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:01682094-9c93-4337-a976-2cab36d52981",
+    "resolved_url": "https://innovation.ubc.ca/about-us/our-advisory-council"
+  },
+  {
     "url": "https://innovation.ubc.ca/immersion-week-2025",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-27T14:55:46-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:b99ed6e96a484b7286a233eb",
+    "article_id": "prose:innovation.ubc.ca:aa4f027e-4886-4013-b8bb-5074a03ea4bc",
     "resolved_url": "https://innovation.ubc.ca/immersion-week-2025"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-16T14:43:38-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:4cd125722d6d941a538c21a7",
+    "article_id": "prose:innovation.ubc.ca:925586ab-6012-4c85-a6cd-b8423eff79ed",
     "resolved_url": "https://innovation.ubc.ca/impact-updates"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates/announcements",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-03-24T12:42:46-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:cd0c34cf8815bd736e397b43",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/announcements?page=0",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/announcements?page=1",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/announcements?page=2",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/announcements?page=3",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/announcements?page=4",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/announcements?page=5",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/announcements?page=6",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/announcements?page=7",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/announcements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:b7ec9cba-2fd8-4d92-a3e4-9fbfea3767eb",
     "resolved_url": "https://innovation.ubc.ca/impact-updates/announcements"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates/events",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-18T15:04:50-07:00",
     "status": "excluded",
@@ -923,7 +1323,8 @@
   {
     "url": "https://innovation.ubc.ca/impact-updates/events/2025-venture-showcase",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-11-18T11:37:55-08:00",
     "status": "excluded",
@@ -933,7 +1334,8 @@
   {
     "url": "https://innovation.ubc.ca/impact-updates/events/2025-venture-showcase/2025-venture-showcase-agenda",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-20T10:00:29-08:00",
     "status": "excluded",
@@ -943,7 +1345,8 @@
   {
     "url": "https://innovation.ubc.ca/impact-updates/events/2025-venture-showcase/2025-venture-showcase-teams",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-11-06T11:34:42-08:00",
     "status": "excluded",
@@ -953,7 +1356,8 @@
   {
     "url": "https://innovation.ubc.ca/impact-updates/events/agenda",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-10-20T09:37:39-07:00",
     "status": "excluded",
@@ -963,222 +1367,742 @@
   {
     "url": "https://innovation.ubc.ca/impact-updates/initiatives",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-15T08:21:57-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:4ee08c238aa184a2b9514edd",
+    "article_id": "prose:innovation.ubc.ca:fadd81b1-c7ca-463a-ad24-4efd0f3448e6",
     "resolved_url": "https://innovation.ubc.ca/impact-updates/initiatives"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates/initiatives/discovery-foundation-go-market-scaling-feasibility-program",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-21T08:28:08-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:4cbb61e69f89abfe2b52be22",
+    "article_id": "prose:innovation.ubc.ca:eac44da1-a223-429f-a3ed-54bbe0698534",
     "resolved_url": "https://innovation.ubc.ca/impact-updates/initiatives/discovery-foundation-go-market-scaling-feasibility-program"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates/news",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-03-30T12:24:59-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:fd608638334fa589a89959fa",
+    "article_id": "prose:innovation.ubc.ca:a42ce650-96c7-47ac-a48e-42d3d117c049",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/news"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/news?page=0",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:a42ce650-96c7-47ac-a48e-42d3d117c049",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/news"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/news?page=1",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:a42ce650-96c7-47ac-a48e-42d3d117c049",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/news"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/news?page=2",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:a42ce650-96c7-47ac-a48e-42d3d117c049",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/news"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/news?page=3",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:a42ce650-96c7-47ac-a48e-42d3d117c049",
     "resolved_url": "https://innovation.ubc.ca/impact-updates/news"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates/portfolio-companies",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-01T13:09:47-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:9e54ec88fd748087d51c821d",
+    "article_id": "prose:innovation.ubc.ca:7bbfc5da-01d5-47a8-82c3-dcd8baa17600",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/portfolio-companies?page=0",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7bbfc5da-01d5-47a8-82c3-dcd8baa17600",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/portfolio-companies?page=1",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7bbfc5da-01d5-47a8-82c3-dcd8baa17600",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/portfolio-companies?page=2",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7bbfc5da-01d5-47a8-82c3-dcd8baa17600",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/portfolio-companies?page=3",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7bbfc5da-01d5-47a8-82c3-dcd8baa17600",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/portfolio-companies?page=4",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7bbfc5da-01d5-47a8-82c3-dcd8baa17600",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/portfolio-companies?page=5",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7bbfc5da-01d5-47a8-82c3-dcd8baa17600",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/portfolio-companies?page=6",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/portfolio-companies"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7bbfc5da-01d5-47a8-82c3-dcd8baa17600",
     "resolved_url": "https://innovation.ubc.ca/impact-updates/portfolio-companies"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates/reports",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-14T14:24:33-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:1b77728568c15f1fabffe5a3",
+    "article_id": "prose:innovation.ubc.ca:284ef3f2-1dd9-44dc-8197-4e275e9b7ccb",
     "resolved_url": "https://innovation.ubc.ca/impact-updates/reports"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates/stories",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-03-31T13:57:54-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:f38cac15970535c07e23444b",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
     "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
   },
   {
     "url": "https://innovation.ubc.ca/impact-updates/stories/beaker-banter-podcast",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-09T11:31:49-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:323fefc5f4203832256024a3",
+    "article_id": "prose:innovation.ubc.ca:8e3a30df-eb8b-4934-96d7-0b6e72fe9249",
     "resolved_url": "https://innovation.ubc.ca/impact-updates/stories/beaker-banter-podcast"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=0",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=1",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=10",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=11",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=2",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=3",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=4",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=5",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=6",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=7",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=8",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
+  },
+  {
+    "url": "https://innovation.ubc.ca/impact-updates/stories?page=9",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/stories"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:cd257a9d-59b5-4155-99c4-c3b51eee8bde",
+    "resolved_url": "https://innovation.ubc.ca/impact-updates/stories"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-11-16T14:43:13-07:00",
+    "source_modified_at": "2026-12-07T11:06:07-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:bd0434f8410baf6f0d1dd3a0",
+    "article_id": "prose:innovation.ubc.ca:e402509d-f815-43ff-8c3b-a693f3d2e768",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing/license-ubc-technologies",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-02T13:30:46-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:a8112004eee2ff32f1443d8d",
+    "article_id": "prose:innovation.ubc.ca:5207b445-8f2d-4fd9-a95c-9ba2e2321156",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing/license-ubc-technologies"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing/patenting-intellectual-property",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-06-09T13:17:56-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:aca16173d173a530ae1fbb46",
+    "article_id": "prose:innovation.ubc.ca:115b2111-f6cc-4ea8-b15c-8eabf49a8938",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing/patenting-intellectual-property"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing/patenting-intellectual-property/ip-quick-look",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-25T13:40:42-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:08127f7eb3aab19ca0a4ea3e",
+    "article_id": "prose:innovation.ubc.ca:378729e9-ef0e-49a8-a020-255dc8fecfe1",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing/patenting-intellectual-property/ip-quick-look"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing/policies-guides",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-22T09:36:23-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:862da9f806b774a70906d05e",
+    "article_id": "prose:innovation.ubc.ca:8dd36758-464b-4dce-87ec-a8b519928c9c",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing/policies-guides"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing/researchers-guide-commercialization",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-15T11:25:42-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:d2f0f0df662d6a5a96da43fd",
+    "article_id": "prose:innovation.ubc.ca:4e4558b9-ef3f-4fe5-8453-1dc9c758f1e3",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing/researchers-guide-commercialization"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing/submit-your-invention",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-08-25T11:45:34-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:60a9b834ef50b92b753ba605",
+    "article_id": "prose:innovation.ubc.ca:5967be68-6b8e-418c-8389-952d39479363",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing/submit-your-invention"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing/support-expertise",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-22T13:12:50-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:9761da670274b1ced4806398",
+    "article_id": "prose:innovation.ubc.ca:bd6cf559-7aef-453c-9001-4dc986175882",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing/support-expertise"
   },
   {
     "url": "https://innovation.ubc.ca/inventions-licensing/track-your-technology",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-03T11:15:19-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:55162d6444a164e96cb34ee5",
+    "article_id": "prose:innovation.ubc.ca:f3cb8ae0-5206-445f-b55d-d663d4a9d094",
     "resolved_url": "https://innovation.ubc.ca/inventions-licensing/track-your-technology"
   },
   {
     "url": "https://innovation.ubc.ca/lab2market-launch",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-02-25T13:13:58-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:54913f3d12ded7f742cb1664",
+    "article_id": "prose:innovation.ubc.ca:745c29c7-3ae6-43e9-ad01-93df54911595",
     "resolved_url": "https://innovation.ubc.ca/lab2market-launch"
   },
   {
     "url": "https://innovation.ubc.ca/lab2market-validate",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-11T10:59:24-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:528acbbc055058f6f4162850",
+    "article_id": "prose:innovation.ubc.ca:c5927b0e-8043-4d70-ae77-748a93a18ea0",
     "resolved_url": "https://innovation.ubc.ca/lab2market-validate"
   },
   {
     "url": "https://innovation.ubc.ca/lab2market-validate-foundations",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-10T11:11:33-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:e40ac5adb58bb5c3569aecac",
+    "article_id": "prose:innovation.ubc.ca:1d592387-500b-4dee-8e3a-0404bf0b38e6",
     "resolved_url": "https://innovation.ubc.ca/lab2market-validate-foundations"
   },
   {
     "url": "https://innovation.ubc.ca/landing-page/page",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-16T13:09:27-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:17e1df981746b87f06d629e7",
+    "article_id": "prose:innovation.ubc.ca:6b75b4ed-8cf5-490e-a5a4-82df3e86c80d",
     "resolved_url": "https://innovation.ubc.ca/landing-page/page"
+  },
+  {
+    "url": "https://innovation.ubc.ca/latest-updates/immersion-week-2023/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/june-06-2023/eiw-2023-climate-and-public-health-crisis-systems-changes-and-actions-needed"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/latest-updates/immersion-week-2023/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/latest-updates/listen-evolution/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/april-04-2022/resources-improve-your-financial-literacy-investor-kookai-chaimahawong"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/latest-updates/listen-evolution/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/151",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/capstone-projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/capstone-reciprocal-nda-innovation-ubc",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/2021-immersion-week",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/2021-immersion-week-report",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/2023-venture-showcase-report",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/2023-venture-showcase-report",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/2024-venture-showcase-report",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/2024-venture-showcase-report",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/capstone-ip-assignment-student-ubc",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/capstone-projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/capstone-ip-assignment-student-ubc",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/innovation-ubc-research-partnerships-infographic",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/innovation-ubc-research-partnerships-infographic",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/innovation-ubc-spin-offs-infographic",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/innovation-ubc-spin-offs-infographic",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/innovation-ubcmanaging-your-research-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/innovation-ubcmanaging-your-research-agreement",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/innovationubc-entrepreneurial-journeypdf",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/innovationubc-entrepreneurial-journeypdf",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/investor-showcase-2026-report",
+    "discovered_by": [
+      "https://innovation.ubc.ca/impact-updates/reports"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/investor-showcase-2026-report",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/request-issue-site-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/request-issue-site-agreement",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/researchers-guide-commercialization-vancouver",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/researchers-guide-commercialization"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/researchers-guide-commercialization-vancouver",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/ubc-capstone-project-ip-assignment-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/capstone-projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/ubc-capstone-project-ip-assignment-agreement",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/ubc-capstone-project-nda-updated",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/capstone-projects"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/ubc-capstone-project-nda-updated",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/ubc-collaborative-research-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/ubc-collaborative-research-agreement"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/ubc-collaborative-research-agreement",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/ubc-okanaganguide-navigating-sponsored-research",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement/sponsored-research-guides"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/ubc-okanaganguide-navigating-sponsored-research",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/who-does-what-ubc-unit-guide",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sponsored-research"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/who-does-what-ubc-unit-guide",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/media/file/who-does-what-ubc-unit-guide-0",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://innovation.ubc.ca/media/file/who-does-what-ubc-unit-guide-0",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://innovation.ubc.ca/mitacs-assignment-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/mitacs-agreements"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:83f09c1d43a315ab73d2114c",
+    "resolved_url": "https://innovation.ubc.ca/mitacs-assignment-agreement"
   },
   {
     "url": "https://innovation.ubc.ca/news/april-04-2019/innovative-internships-celebrating-ubc-and-mitacs-partnership",
@@ -1652,6 +2576,17 @@
     "reason": null,
     "article_id": "prose:innovation.ubc.ca:940af57ec4e249731598b6a2",
     "resolved_url": "https://innovation.ubc.ca/news/dream-photonics-wins-top-prize-2026-new-ventures-bc-competition"
+  },
+  {
+    "url": "https://innovation.ubc.ca/news/episode-2-planet-hunters-guide-galaxy",
+    "discovered_by": [
+      "https://innovation.ubc.ca/beaker-banter-podcast/episode-1-nanoparticles-rescue"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7da54e83860609a985135247",
+    "resolved_url": "https://innovation.ubc.ca/beaker-banter-podcast/episode-2-planet-hunters-guide-galaxy"
   },
   {
     "url": "https://innovation.ubc.ca/news/february-02-2020/innovation-ubc-announces-lab2launch-venture-building-program",
@@ -2182,6 +3117,17 @@
     "resolved_url": "https://innovation.ubc.ca/news/june-06-2026/6-ubc-spin-offs-recognized-28th-annual-life-sciences-bc-awards"
   },
   {
+    "url": "https://innovation.ubc.ca/news/june-06-2026/episode-0-marissa-spills-tea",
+    "discovered_by": [
+      "https://innovation.ubc.ca/beaker-banter-podcast/episode-1-nanoparticles-rescue"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:a36a6f9b9a741dc942b14660",
+    "resolved_url": "https://innovation.ubc.ca/beaker-banter-podcast/june-06-2026/episode-0-marissa-spills-tea"
+  },
+  {
     "url": "https://innovation.ubc.ca/news/june-06-2026/innovation-ubc-launches-science-entertainment-podcast-beaker-banter",
     "discovered_by": [
       "https://innovation.ubc.ca/sitemap.xml"
@@ -2488,6 +3434,17 @@
     "reason": null,
     "article_id": "prose:innovation.ubc.ca:4d426466840a378bde2f6e60",
     "resolved_url": "https://innovation.ubc.ca/news/may-05-2026/dream-photonics-receives-11m-pacifican-accelerate-commercialization-ai-and-quantum"
+  },
+  {
+    "url": "https://innovation.ubc.ca/news/may-05-2026/meet-founders-coming-out-venture-founder-fall-2025-cohort",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/venture-founder"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:ad82a2d3a35b74b303303f2d",
+    "resolved_url": "https://innovation.ubc.ca/stories/may-05-2026/meet-founders-coming-out-venture-founder-fall-2025-cohort"
   },
   {
     "url": "https://innovation.ubc.ca/news/may-05-2026/sensenet-inc-venture-founder-alumnus-recognized-leading-ai-company-evan-solomon",
@@ -2897,6 +3854,28 @@
     "resolved_url": "https://innovation.ubc.ca/news/september-09-2026/scaling-canadian-innovation-economic-growth"
   },
   {
+    "url": "https://innovation.ubc.ca/node/15",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:df2c3a37-c909-4df0-958e-44ced2605f6f",
+    "resolved_url": "https://innovation.ubc.ca/sponsored-research/support-expertise"
+  },
+  {
+    "url": "https://innovation.ubc.ca/node/17",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/our-technology-transfer-process"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/node/17",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://innovation.ubc.ca/node/2",
     "discovered_by": [
       "https://innovation.ubc.ca/sitemap.xml"
@@ -2908,168 +3887,630 @@
     "resolved_url": "https://innovation.ubc.ca/node/2"
   },
   {
-    "url": "https://innovation.ubc.ca/partner-ubc",
+    "url": "https://innovation.ubc.ca/node/23",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/about-us/our-team"
     ],
-    "source_modified_at": "2026-07-08T08:34:26-07:00",
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:bd6cf559-7aef-453c-9001-4dc986175882",
+    "resolved_url": "https://innovation.ubc.ca/inventions-licensing/support-expertise"
+  },
+  {
+    "url": "https://innovation.ubc.ca/node/550",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/mitacs-agreements"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:94663a381fd526821f164c76",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/mitacs-agreements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/node/552",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/mitacs-agreements"
+    ],
+    "source_modified_at": null,
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:0a5550d0008e73a0ea3c1406",
-    "resolved_url": "https://innovation.ubc.ca/partner-ubc"
+    "article_id": "prose:innovation.ubc.ca:2ca58b3d6ea5a914abeb5d45",
+    "resolved_url": "https://innovation.ubc.ca/mitacs-option-agreement"
+  },
+  {
+    "url": "https://innovation.ubc.ca/node/566",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/track-your-technology"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:ef200c1228bcd1490f4d55e6",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/submitting-inventions-and-reviewing-research-agreements-wellsprings-sophia-database"
+  },
+  {
+    "url": "https://innovation.ubc.ca/node/585",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://innovation.ubc.ca/node/585; browser escalation failed with Rendered HTTP 403: https://innovation.ubc.ca/node/585",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://innovation.ubc.ca/node/611",
+    "discovered_by": [
+      "https://innovation.ubc.ca/about-us/our-team"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:5df881b1-1228-4744-a9e5-171553157383",
+    "resolved_url": "https://innovation.ubc.ca/about-us/our-entrepreneurs-residence"
+  },
+  {
+    "url": "https://innovation.ubc.ca/node/751",
+    "discovered_by": [
+      "https://innovation.ubc.ca/2025-investor-showcase"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:0ef02088f2210fac8b337364",
+    "resolved_url": "https://innovation.ubc.ca/news/april-04-2025/meet-17-teams-presenting-2025-investor-showcase"
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
+    ],
+    "source_modified_at": "2026-07-08T08:34:26-07:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://innovation.ubc.ca/partner-ubc; browser escalation failed with Rendered fetch failed: Stealthpanda is not reachable at http://127.0.0.1:9222; start it with \"npm run stealthpanda:up\": TimeoutError: The operation was aborted due to timeout",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc-0",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:a4b72c37ac072888ce2b59fd",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc-0"
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc/priority-areas",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:6019cb1ca3f06889618ada0e",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc/priority-areas"
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc/priority-areas/agriculture-aquaculture-innovation-food-security-and-sustainability",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:1a285a47de5da81be54c819e",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc/priority-areas/agriculture-aquaculture-innovation-food-security-and-sustainability"
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc/priority-areas/ai-quantum-computing-and-digital-sovereignty",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:eb445f6d7f0268dfdbdfa067",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc/priority-areas/ai-quantum-computing-and-digital-sovereignty"
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc/priority-areas/clean-energy-critical-minerals-and-climate-competitiveness",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:46e26de80198e9ed9830421e",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc/priority-areas/clean-energy-critical-minerals-and-climate-competitiveness"
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc/priority-areas/defence-innovation-cybersecurity-and-dual-use-technologies",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:b408e5e81cb0b40f65a46109",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc/priority-areas/defence-innovation-cybersecurity-and-dual-use-technologies"
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc/priority-areas/life-sciences-precision-health-and-biomedical-engineering",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:30b1eb157a093b4db3cb168e",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc/priority-areas/life-sciences-precision-health-and-biomedical-engineering"
+  },
+  {
+    "url": "https://innovation.ubc.ca/partner-ubc/work-us",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:7bd1c122b54a1ae0edbd64f5",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc/work-us"
   },
   {
     "url": "https://innovation.ubc.ca/partnerships/how-partner",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-08T08:31:11-07:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:innovation.ubc.ca:f779db1a06154a1ecbd595d4",
-    "resolved_url": "https://innovation.ubc.ca/partnerships/how-partner"
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://innovation.ubc.ca/how-partner; browser escalation failed with Rendered HTTP 403: https://innovation.ubc.ca/how-partner",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://innovation.ubc.ca/partnerships/support-expertise",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/july-07-2024/ubc-rogers-partnership-creates-opportunities-ai-enabled-research-redefine"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/partnerships/support-expertise",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://innovation.ubc.ca/partnerships/why-partner-ubc",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-09T12:11:13-07:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:innovation.ubc.ca:7e579eb8c433a0f1026cc02b",
-    "resolved_url": "https://innovation.ubc.ca/partnerships/why-partner-ubc"
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://innovation.ubc.ca/why-partner-ubc; browser escalation failed with Rendered HTTP 403: https://innovation.ubc.ca/why-partner-ubc",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://innovation.ubc.ca/partnerships/work-us",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-23T14:08:26-07:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:innovation.ubc.ca:5290fca483f7b7b95479f3ea",
-    "resolved_url": "https://innovation.ubc.ca/partnerships/work-us"
-  },
-  {
-    "url": "https://innovation.ubc.ca/priority-areas",
-    "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-12-04T11:32:28-07:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:innovation.ubc.ca:641938620c56235d27404a3f",
-    "resolved_url": "https://innovation.ubc.ca/priority-areas"
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:7bd1c122b54a1ae0edbd64f5",
+    "resolved_url": "https://innovation.ubc.ca/partner-ubc/work-us"
   },
   {
     "url": "https://innovation.ubc.ca/reciprocal-non-disclosure-agreement-request-confirmation",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-18T10:45:40-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:3f3e3e937d2e0fd855922c89",
+    "article_id": "prose:innovation.ubc.ca:6ed817ab-7da3-4d6d-918c-2a49a713ed55",
     "resolved_url": "https://innovation.ubc.ca/reciprocal-non-disclosure-agreement-request-confirmation"
+  },
+  {
+    "url": "https://innovation.ubc.ca/researchers-guide-commercialization",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:4e4558b9-ef3f-4fe5-8453-1dc9c758f1e3",
+    "resolved_url": "https://innovation.ubc.ca/inventions-licensing/researchers-guide-commercialization"
   },
   {
     "url": "https://innovation.ubc.ca/resource-hub",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2025-07-30T10:12:48-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:a8d8d1e6dfe5c45cf03e5230",
+    "article_id": "prose:innovation.ubc.ca:87d17092-0a3e-4ba3-9bf3-0f2039d38b52",
     "resolved_url": "https://innovation.ubc.ca/resource-hub"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/capstone-projects",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:25cf9d6827d1d09b30e3cf98",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/capstone-projects"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/computer-software-inventorship",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/policies-guides"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:78bcb67a625dd73c766933b7",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/computer-software-inventorship"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/guide-setting-your-research-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:b558cc6cbf6f2e26f494c708",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/guide-setting-your-research-agreement"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/guidelines-licensees-investors",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:7d5eb03890f53fa1b1cea7fd",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/guidelines-licensees-investors"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/inventions-inventorship",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/patenting-intellectual-property"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:48bcf4746ddfbd8711c57c66",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/inventions-inventorship"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/inventions-policy-lr11",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/patenting-intellectual-property"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:9f14cbdeecfb55a1a62d957d",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/inventions-policy-lr11"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/mitacs-agreements",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:94663a381fd526821f164c76",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/mitacs-agreements"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/non-commercial-mobilization",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/policies-guides"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:c232e7bfd13222399c79f28b",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/non-commercial-mobilization"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/our-technology-transfer-process",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:147882589222dcd7a8821cb1",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/our-technology-transfer-process"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/ownership-inventions-ubc",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/patenting-intellectual-property"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:db04b8821b5f2c893751069c",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/ownership-inventions-ubc"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/risk-assessment-requirements-nserc-alliance-application",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:a01c93fdc0e22320ebd2d11b",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/risk-assessment-requirements-nserc-alliance-application"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/rpif-explainer-video",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:7b2a0ebfbfaa76a14afc6dc1",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/rpif-explainer-video"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/stats",
+    "discovered_by": [
+      "https://innovation.ubc.ca/entrepreneurship-ventures/policies-forms"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:bb74c855c739fde95bc581b9",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/stats"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/submitting-inventions-and-reviewing-research-agreements-wellsprings-sophia-database",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/policies-guides"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:ef200c1228bcd1490f4d55e6",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/submitting-inventions-and-reviewing-research-agreements-wellsprings-sophia-database"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/ubc-collaborative-research-agreement",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:06d6aefe2db51c6b373b9619",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/ubc-collaborative-research-agreement"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/ubc-express-license-agreement-ela-guide",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:623a936fc47a9a34b5084228",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/ubc-express-license-agreement-ela-guide"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/ubc-express-spin-license-agreement-guide",
+    "discovered_by": [
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:innovation.ubc.ca:623a936fc47a9a34b5084228",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/ubc-express-license-agreement-ela-guide"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/ubc-global-access-principles",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:ee3c9e9c70e800495aea9621",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/ubc-global-access-principles"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/what-copyright",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:1ad6e452d1e5485298d909b1",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/what-copyright"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/what-national-phase-patent-application",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:f2776d3daaa9993d0260c015",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/what-national-phase-patent-application"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/what-patent-cooperation-treaty-pct-application",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:cfb98060b7d1dd421921c8fe",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/what-patent-cooperation-treaty-pct-application"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/what-patentable-invention",
+    "discovered_by": [
+      "https://innovation.ubc.ca/inventions-licensing/patenting-intellectual-property"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:87d77f56be54a3603537497f",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/what-patentable-invention"
+  },
+  {
+    "url": "https://innovation.ubc.ca/resource-hub/what-provisional-patent-application",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:30ca9e51506c3d4ebc6d46f1",
+    "resolved_url": "https://innovation.ubc.ca/resource-hub/what-provisional-patent-application"
   },
   {
     "url": "https://innovation.ubc.ca/speakers",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-27T15:08:19-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:eb40608671a3ed13ff1cc0c6",
+    "article_id": "prose:innovation.ubc.ca:eb2ea220-8a73-41e6-907d-6dd5fbf32d9e",
     "resolved_url": "https://innovation.ubc.ca/speakers"
   },
   {
     "url": "https://innovation.ubc.ca/sponsored-research",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-03T10:32:06-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:e6db882e76a4ef7dcd3e2f73",
+    "article_id": "prose:innovation.ubc.ca:e4746cbd-ee8a-4914-9a35-4efb5fd51e64",
     "resolved_url": "https://innovation.ubc.ca/sponsored-research"
   },
   {
     "url": "https://innovation.ubc.ca/sponsored-research-journey-map-managing-your-research-agreement",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-08-14T15:19:40-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:0321031201afa1d1cef71fa8",
+    "article_id": "prose:innovation.ubc.ca:9b3aaea4-88f0-44b6-ac98-e1c010ea564c",
     "resolved_url": "https://innovation.ubc.ca/sponsored-research-journey-map-managing-your-research-agreement"
+  },
+  {
+    "url": "https://innovation.ubc.ca/sponsored-research/agreement-status",
+    "discovered_by": [
+      "https://innovation.ubc.ca/resource-hub/guide-setting-your-research-agreement"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://innovation.ubc.ca/sponsored-research/agreement-status; browser escalation failed with Rendered HTTP 403: https://innovation.ubc.ca/sponsored-research/agreement-status",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://innovation.ubc.ca/sponsored-research/forms-templates",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-07-22T09:35:26-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:02204aed1e04257164bc11f8",
+    "article_id": "prose:innovation.ubc.ca:20ef69b4-c6ea-49d3-823f-447a16319c21",
     "resolved_url": "https://innovation.ubc.ca/sponsored-research/forms-templates"
   },
   {
     "url": "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-06-26T09:44:27-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:a5946b21cf13956c20d8b787",
+    "article_id": "prose:innovation.ubc.ca:17c9b365-b509-4770-931a-3e32a1bf40a7",
     "resolved_url": "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement"
   },
   {
     "url": "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement/frequently-used-agreements",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-04-30T14:19:47-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:a03f62cb4e0ee12949e3b3cf",
+    "article_id": "prose:innovation.ubc.ca:a641b4ec-5af6-4201-8cec-2954538c374e",
     "resolved_url": "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement/frequently-used-agreements"
   },
   {
     "url": "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement/sponsored-research-guides",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-16T12:46:15-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:cb530c086e36aa63cd9fc18b",
+    "article_id": "prose:innovation.ubc.ca:b69fc91e-a221-45e5-a60c-e999ac9f3597",
     "resolved_url": "https://innovation.ubc.ca/sponsored-research/managing-your-research-agreement/sponsored-research-guides"
   },
   {
     "url": "https://innovation.ubc.ca/sponsored-research/support-expertise",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-02-26T16:24:29-08:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:cbf3908d00e06d970535bac2",
+    "article_id": "prose:innovation.ubc.ca:df2c3a37-c909-4df0-958e-44ced2605f6f",
     "resolved_url": "https://innovation.ubc.ca/sponsored-research/support-expertise"
   },
   {
@@ -3128,6 +4569,17 @@
     "resolved_url": "https://innovation.ubc.ca/stories/canadian-institutions-built-worlds-largest-emergency-medicine-research-platform"
   },
   {
+    "url": "https://innovation.ubc.ca/stories/carbonyx-turning-gigatonne-waste-problem-climate-solution",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-09T14:56:47-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:bbe46714d2c04937a6662e63",
+    "resolved_url": "https://innovation.ubc.ca/stories/carbonyx-turning-gigatonne-waste-problem-climate-solution"
+  },
+  {
     "url": "https://innovation.ubc.ca/stories/change-chemistry-and-everything-changes-ubc-researchers-pioneering-new-era",
     "discovered_by": [
       "https://innovation.ubc.ca/sitemap.xml"
@@ -3170,6 +4622,18 @@
     "reason": null,
     "article_id": "prose:innovation.ubc.ca:d9c7bbde59fe3ce34c737143",
     "resolved_url": "https://innovation.ubc.ca/stories/how-ubcs-new-express-license-fast-tracking-spin-offs"
+  },
+  {
+    "url": "https://innovation.ubc.ca/stories/innovation-ubcs-2026-venture-showcase-sold-out-show-ubcs-next-wave-ventures",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": "2026-12-08T08:27:19-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:4867910b5f33209b44525a57",
+    "resolved_url": "https://innovation.ubc.ca/stories/innovation-ubcs-2026-venture-showcase-sold-out-show-ubcs-next-wave-ventures"
   },
   {
     "url": "https://innovation.ubc.ca/stories/inside-ubcs-labs-research-powering-next-wave-innovation",
@@ -3413,6 +4877,30 @@
     "resolved_url": "https://innovation.ubc.ca/stories/ubc-researcher-built-countrys-only-national-dataset-shape-canadian-road-safety"
   },
   {
+    "url": "https://innovation.ubc.ca/stories/ubc-researchers-are-developing-new-ways-bc-vineyards-survive-extreme-heat",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": "2026-12-07T14:58:04-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:7c4ccde46b2fb2285674a5ec",
+    "resolved_url": "https://innovation.ubc.ca/stories/ubc-researchers-are-developing-new-ways-bc-vineyards-survive-extreme-heat"
+  },
+  {
+    "url": "https://innovation.ubc.ca/stories/ubc-researchers-are-using-environmental-dna-recover-metals-mine-waste-create",
+    "discovered_by": [
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/"
+    ],
+    "source_modified_at": "2026-12-10T10:51:05-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:innovation.ubc.ca:f9f94cbe43e6a59296aed3a9",
+    "resolved_url": "https://innovation.ubc.ca/stories/ubc-researchers-are-using-environmental-dna-recover-metals-mine-waste-create"
+  },
+  {
     "url": "https://innovation.ubc.ca/stories/ubc-students-innovating-data-intelligence-smarter-communities",
     "discovered_by": [
       "https://innovation.ubc.ca/sitemap.xml"
@@ -3492,29 +4980,33 @@
   {
     "url": "https://innovation.ubc.ca/subscribe",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-10-21T11:55:34-07:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: Not a public UBC content endpoint: https://ubc.us7.list-manage.com/subscribe?u=6912f2b3ab92991c5324b89d1&id=fc7f643ce5",
+    "reason": "ProseFetchError: Not a public UBC content endpoint: https://ubc.us7.list-manage.com/subscribe?u=6912f2b3ab92991c5324b89d1&id=fc7f643ce5; browser escalation failed with Not a public UBC content endpoint: https://ubc.us7.list-manage.com/subscribe?u=6912f2b3ab92991c5324b89d1&id=fc7f643ce5",
     "article_id": null,
     "http_status": null
   },
   {
     "url": "https://innovation.ubc.ca/typography",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-16T11:02:55-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:bd9ea700c3008bb24e33c37a",
+    "article_id": "prose:innovation.ubc.ca:f6801c7d-cdf9-4106-aa03-32abbcb70c1e",
     "resolved_url": "https://innovation.ubc.ca/typography"
   },
   {
     "url": "https://innovation.ubc.ca/ubc-okanagan-venture-founder-foundations-1-day-workshop",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-05T09:55:16-07:00",
     "status": "excluded",
@@ -3524,23 +5016,278 @@
   {
     "url": "https://innovation.ubc.ca/venture-founder-eligibility-and-requirements",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-17T14:21:19-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:661f629c810dbefa3d929c70",
+    "article_id": "prose:innovation.ubc.ca:765d415e-53af-472f-9c6f-5cebb999ebbe",
     "resolved_url": "https://innovation.ubc.ca/venture-founder-eligibility-and-requirements"
   },
   {
     "url": "https://innovation.ubc.ca/venture-marketplace",
     "discovered_by": [
-      "https://innovation.ubc.ca/sitemap.xml"
+      "https://innovation.ubc.ca/sitemap.xml",
+      "https://innovation.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-20T10:17:37-07:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:innovation.ubc.ca:4bfaf7f2eb16083b9c2680ae",
+    "article_id": "prose:innovation.ubc.ca:e3d955a8-ea70-47dc-a848-31d2af9bb9f6",
     "resolved_url": "https://innovation.ubc.ca/venture-marketplace"
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/aima/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/aima/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/aspect-biosystems/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-year-review-note-our-managing-director"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/aspect-biosystems/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/avivo/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/avivo/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/beam-ai/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/beam-ai/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/bee-my-guest/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/bee-my-guest/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/biba-cancer-research/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/biba-cancer-research/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/cargosprout/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/cargosprout/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/emkao-foods/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/emkao-foods/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/flutter-care/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/flutter-care/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/geogen-technologies/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/geogen-technologies/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/gud/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-year-review-note-our-managing-director"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/gud/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/healthqb/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/healthqb/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/hubly/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-year-review-note-our-managing-director"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/hubly/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/immisearch/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/immisearch/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/messen-furniture/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/messen-furniture/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/pocketed/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-year-review-note-our-managing-director"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/pocketed/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/shop-4-da-culture/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/shop-4-da-culture/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/susgrainable-health-foods/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/susgrainable-health-foods/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/takachar/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/takachar/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/viridis-research/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/viridis-research/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/venture-portfolio/wicked-rose/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-venture-showcase-next-generation-entrepreneurs-taking-flight"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/venture-portfolio/wicked-rose/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/who-we-are/funders-collaborators/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-year-review-note-our-managing-director"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/who-we-are/funders-collaborators/index.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://innovation.ubc.ca/who-we-are/mentor-network/meet-mentors/index.html",
+    "discovered_by": [
+      "https://innovation.ubc.ca/news/december-12-2021/2021-year-review-note-our-managing-director"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://innovation.ubc.ca/who-we-are/mentor-network/meet-mentors/index.html",
+    "article_id": null,
+    "http_status": 404
   }
 ]

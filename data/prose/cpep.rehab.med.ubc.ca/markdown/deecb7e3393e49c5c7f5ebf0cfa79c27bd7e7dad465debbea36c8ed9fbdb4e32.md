@@ -1,0 +1,1 @@
+See publications by [JA Guenette](https://pubmed.ncbi.nlm.nih.gov/?term=%28%28Jordan+Guenette%29+OR+%28Guenette+JA%29%29+NOT+%28Choquette+L%29&amp;sort=date "JA Guenette Pubmed") on PubMed\.

@@ -1,0 +1,3 @@
+In Memoriam
+
+Ed was born September 27, 1936, in Northampton, England, and passed away April 18, 2012\. Ed emigrated with his family to Canada as a teenager and attended high school in Terrace, BC\. After graduating from high school, he attended the Faculty of Pharmacy at UBC\. For 51 years Ed practiced pharmacy in BC, mainly on Vancouver Island\. Ed was predeceased by his parents, Albert and Bella Richardson, and his brother, Tom Richardson\. Ed was a loving husband, father, grandfather and great\-grandfather and will be sadly missed by those who loved him\.

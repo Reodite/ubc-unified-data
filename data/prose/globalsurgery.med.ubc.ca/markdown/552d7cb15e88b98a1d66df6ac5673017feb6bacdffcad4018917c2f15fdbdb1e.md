@@ -1,0 +1,1 @@
+[Image](https://globalsurgery.med.ubc.ca/files/2026/01/IMG_4957-edited.jpg)

@@ -1,0 +1,1 @@
+Magee L, von Dadelszen P, Rey E, Ross S, Asztalos E, Murphy K, Menzies J, Sanchez J, Singer J, Gafni A, Gruslin A, Hutton E, Lee S, Logan A, Ganzevoort J, Welch Derriford Hosp R, Thornton J\. **The Control of Hypertension in Pregnancy Study \(CHIPS\) randomised controlled trial\.** *Arch Dis Child Fetal Neonatal Ed\.* 2014 Jun; 99\(Suppl 1\):A5–A6\. PMID: 25021266

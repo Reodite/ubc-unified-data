@@ -3,6 +3,7 @@
     "url": "https://reducingmalesuicide.ubc.ca/",
     "discovered_by": [
       "https://reducingmalesuicide.ubc.ca/sitemap.xml",
+      "https://reducingmalesuicide.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2025-10-20T09:24:52-07:00",
@@ -23,19 +24,32 @@
     "resolved_url": "https://reducingmalesuicide.ubc.ca/about"
   },
   {
+    "url": "https://reducingmalesuicide.ubc.ca/about-us",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:754a35f5921a4d2754182189",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/about/about-us"
+  },
+  {
     "url": "https://reducingmalesuicide.ubc.ca/about/about-us",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-10-04T22:30:09+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:reducingmalesuicide.ubc.ca:58964077-bcb5-44f0-b0fc-7f6a7d396394",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:754a35f5921a4d2754182189",
     "resolved_url": "https://reducingmalesuicide.ubc.ca/about/about-us"
   },
   {
     "url": "https://reducingmalesuicide.ubc.ca/about/contact-us",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-06-19T00:02:01+00:00",
@@ -43,6 +57,17 @@
     "reason": null,
     "article_id": "prose:reducingmalesuicide.ubc.ca:5c553d2d-cde7-46c7-91f0-37c145352d0a",
     "resolved_url": "https://reducingmalesuicide.ubc.ca/about/contact-us"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/announcements",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://reducingmalesuicide.ubc.ca/announcements",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://reducingmalesuicide.ubc.ca/case-and-against-doing-virtual-photovoice",
@@ -54,6 +79,28 @@
     "reason": null,
     "article_id": "prose:reducingmalesuicide.ubc.ca:a8833fd1-ee9e-43a2-a7a8-fce18b4159a9",
     "resolved_url": "https://reducingmalesuicide.ubc.ca/case-and-against-doing-virtual-photovoice"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/case-and-against-virtual-photovoice-summary",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/research/highlighted-research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:a8833fd1-ee9e-43a2-a7a8-fce18b4159a9",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/case-and-against-doing-virtual-photovoice"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/clone-current-projects",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:ae1026a9adc11b2562525aa3",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/current-projects-0"
   },
   {
     "url": "https://reducingmalesuicide.ubc.ca/current-projects",
@@ -69,12 +116,13 @@
   {
     "url": "https://reducingmalesuicide.ubc.ca/current-projects-0",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-06-18T22:40:23+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:reducingmalesuicide.ubc.ca:303db1a1-5867-4006-8675-a14b9c13fa4e",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:ae1026a9adc11b2562525aa3",
     "resolved_url": "https://reducingmalesuicide.ubc.ca/current-projects-0"
   },
   {
@@ -134,6 +182,7 @@
   {
     "url": "https://reducingmalesuicide.ubc.ca/good-company-podcast-dr-paul-sharp",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-12-18T20:34:18+00:00",
@@ -145,6 +194,7 @@
   {
     "url": "https://reducingmalesuicide.ubc.ca/media-0",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-10-11T17:56:15+00:00",
@@ -152,6 +202,17 @@
     "reason": null,
     "article_id": "prose:reducingmalesuicide.ubc.ca:1d259241-f957-4dcf-ae70-e8ac202b838c",
     "resolved_url": "https://reducingmalesuicide.ubc.ca/media-0"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/media-2022",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/media-0"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:09153f94-ed44-45bb-930f-c82e7e0b9f3c",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/media/media-2022"
   },
   {
     "url": "https://reducingmalesuicide.ubc.ca/media-2023",
@@ -233,6 +294,7 @@
   {
     "url": "https://reducingmalesuicide.ubc.ca/news",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2020-09-26T05:54:36+00:00",
@@ -240,6 +302,193 @@
     "reason": null,
     "article_id": "prose:reducingmalesuicide.ubc.ca:51a5fd5e-3c8c-43ff-899c-43e1288d6e0e",
     "resolved_url": "https://reducingmalesuicide.ubc.ca/news"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/2021-new-pub-how-save-life-vital-clues-men-who-have-attempted-suicide",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:9c7813a0031ca735c4c2b8ea",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/2021-new-pub-how-save-life-vital-clues-men-who-have-attempted-suicide"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/december-12-2023/top-10-rms-publications-2023",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:ec615cbe52a059aba52dd5e3",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/december-12-2023/top-10-rms-publications-2023"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/new-study-men-building-better-relationships-recruitment-now-closed",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:c5f4ed4da9d545909797da1c",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/new-study-men-building-better-relationships-recruitment-now-closed"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/reflections-mens-mental-health-covid-19",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:f3eb8ac95aa27e3158817516",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/reflections-mens-mental-health-covid-19"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/researcher-highlight-mhr-welcomes-jessy-dame-msn-c-rn",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:801dbf0c64078b9fc7098037",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/researcher-highlight-mhr-welcomes-jessy-dame-msn-c-rn"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/researcher-highlight-mhr-welcomes-postdoctoral-fellow-dr-sarah-mckenzie",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:67909bf1f9ced8e1312808ee",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/researcher-highlight-mhr-welcomes-postdoctoral-fellow-dr-sarah-mckenzie"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/top-20-rms-publications-2020-21",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:0b4a63df915e796fda608407",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/top-20-rms-publications-2020-21"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/virtual-panel-challenging-transitions-impacts-mens-mental-health-and-suicidality",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:15c873c58db46d85bb6a1ed3",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/virtual-panel-challenging-transitions-impacts-mens-mental-health-and-suicidality"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/virtual-panel-march-2022-masculinity-mental-health-and-mens-relationships",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:d0dc829988dd2f7ed7e63089",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/virtual-panel-march-2022-masculinity-mental-health-and-mens-relationships"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news/welcome-our-new-site",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:ec2b12ecdb0871b5e90d368d",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news/welcome-our-new-site"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:51a5fd5e-3c8c-43ff-899c-43e1288d6e0e",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:51a5fd5e-3c8c-43ff-899c-43e1288d6e0e",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/news"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/node/385",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/seminar-series-0"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://reducingmalesuicide.ubc.ca/node/385",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/node/399",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/about"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:68e83b5bad0ff9ee3ff1170d",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-2/mens-mental-health-inequities"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/node/400",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/about"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:a45f281d0ecffa13a3d2cff0",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-2/relationships-between-mens-mental-illnesses-including-depression-and-suicide-risk"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/node/401",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/about"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:cd9be6a41d18a56b54d04870",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-2/experiences-men-who-seek-and-general-practitioners-who-provide-mental-health-care"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/node/618/edit",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://reducingmalesuicide.ubc.ca/node/618/edit; browser escalation failed with Rendered HTTP 403: https://reducingmalesuicide.ubc.ca/node/618/edit",
+    "article_id": null,
+    "http_status": 403
   },
   {
     "url": "https://reducingmalesuicide.ubc.ca/past-events",
@@ -305,6 +554,7 @@
   {
     "url": "https://reducingmalesuicide.ubc.ca/publications",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-10-04T21:51:00+00:00",
@@ -325,8 +575,42 @@
     "resolved_url": "https://reducingmalesuicide.ubc.ca/publications/publications"
   },
   {
+    "url": "https://reducingmalesuicide.ubc.ca/research-2/experiences-men-who-seek-and-general-practitioners-who-provide-mental-health-care",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/research/research-themes-0"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:cd9be6a41d18a56b54d04870",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-2/experiences-men-who-seek-and-general-practitioners-who-provide-mental-health-care"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/research-2/mens-mental-health-inequities",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/research/research-themes-0"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:68e83b5bad0ff9ee3ff1170d",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-2/mens-mental-health-inequities"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/research-2/relationships-between-mens-mental-illnesses-including-depression-and-suicide-risk",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/research/research-themes-0"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:reducingmalesuicide.ubc.ca:a45f281d0ecffa13a3d2cff0",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-2/relationships-between-mens-mental-illnesses-including-depression-and-suicide-risk"
+  },
+  {
     "url": "https://reducingmalesuicide.ubc.ca/research-2/research/research/research/research",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-10-06T05:00:05+00:00",
@@ -336,8 +620,42 @@
     "resolved_url": "https://reducingmalesuicide.ubc.ca/research-2/research/research/research/research"
   },
   {
+    "url": "https://reducingmalesuicide.ubc.ca/research-projects/men-building-intimate-partner-relationships",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/current-projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:907dfac603d0b3a3a17e3fae",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-projects/men-building-intimate-partner-relationships"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/research-projects/men-mind",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/current-projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:06b7f78780a258113a3eb01d",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-projects/men-mind"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/research-projects/preventing-male-suicide-through-social-connection-and-mutual-help",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/current-projects"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:reducingmalesuicide.ubc.ca:bc9f1e4fc781c2df157293d1",
+    "resolved_url": "https://reducingmalesuicide.ubc.ca/research-projects/preventing-male-suicide-through-social-connection-and-mutual-help"
+  },
+  {
     "url": "https://reducingmalesuicide.ubc.ca/research/highlighted-research",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-03-13T02:22:26+00:00",
@@ -349,6 +667,7 @@
   {
     "url": "https://reducingmalesuicide.ubc.ca/research/research-themes-0",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-10-04T22:12:26+00:00",
@@ -360,6 +679,7 @@
   {
     "url": "https://reducingmalesuicide.ubc.ca/seminar-series-0",
     "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/",
       "https://reducingmalesuicide.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-08-06T20:50:15+00:00",
@@ -389,6 +709,17 @@
     "reason": null,
     "article_id": "prose:reducingmalesuicide.ubc.ca:8f40cab5-ee4d-4a75-977a-410fc12f5539",
     "resolved_url": "https://reducingmalesuicide.ubc.ca/test"
+  },
+  {
+    "url": "https://reducingmalesuicide.ubc.ca/young-men-and-anxiety-resisting-reckoning-re%E2%80%A6",
+    "discovered_by": [
+      "https://reducingmalesuicide.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://reducingmalesuicide.ubc.ca/young-men-and-anxiety-resisting-reckoning-re%E2%80%A6",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://reducingmalesuicide.ubc.ca/young-men-and-anxiety-resisting-reckoning-responding",

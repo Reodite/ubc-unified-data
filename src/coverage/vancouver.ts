@@ -50,7 +50,7 @@ export interface HostCoverage {
 }
 
 export interface HostExplanation {
-  reason: "defunct" | "duplicate" | "non-vancouver" | "non-ubc" | "restricted" | "no-content";
+  reason: "defunct" | "duplicate" | "non-vancouver" | "non-ubc" | "restricted" | "no-content" | "off-topic";
   evidence: string;
   canonical?: string;
   dropped?: boolean;

@@ -3,9 +3,11 @@
     "url": "https://academicintegrity.ubc.ca/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/",
+      "Declared public source root"
     ],
-    "source_modified_at": "2026-09-02T20:33:22+00:00",
+    "source_modified_at": "2026-11-06T22:44:58+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:5784",
@@ -127,7 +129,7 @@
     ],
     "source_modified_at": "2022-11-24T22:24:35+00:00",
     "status": "excluded",
-    "reason": "Okanagan-specific content outside this Vancouver corpus.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
@@ -186,7 +188,7 @@
     ],
     "source_modified_at": "2023-05-17T22:19:59+00:00",
     "status": "excluded",
-    "reason": "Okanagan-specific content outside this Vancouver corpus.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
@@ -214,45 +216,44 @@
     "resolved_url": "https://academicintegrity.ubc.ca/2024/09/19/academic-integrity-digest-september-2024/"
   },
   {
+    "url": "https://academicintegrity.ubc.ca/?page_id=5185",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/post-sitemap.xml"
+    ],
+    "source_modified_at": "2024-10-01T19:35:55+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:1534aaf6aac088f226a24596",
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/?page_id=5185"
+  },
+  {
     "url": "https://academicintegrity.ubc.ca/about-academic-integrity/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-08-13T18:49:17+00:00",
+    "source_modified_at": "2026-10-01T23:27:19+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:academic-integrity:3599",
+    "article_id": "prose:academic-integrity:13319",
     "resolved_url": "https://academicintegrity.ubc.ca/about-academic-integrity/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/about-academic-integrity/academic-integrity-at-ubc/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2023-08-03T19:38:35+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:3711",
-    "resolved_url": "https://academicintegrity.ubc.ca/about-academic-integrity/academic-integrity-at-ubc/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/about-academic-integrity/glossary/",
     "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/teaching-and-learning/contract-cheating/"
     ],
-    "source_modified_at": "2026-05-19T21:23:36+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:3697",
-    "resolved_url": "https://academicintegrity.ubc.ca/about-academic-integrity/glossary/"
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://academicintegrity.ubc.ca/about-academic-integrity/glossary/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://academicintegrity.ubc.ca/academic-integrity-hub",
     "discovered_by": [
-      "https://academicintegrity.ubc.ca/diversionary-process-updated/"
+      "https://academicintegrity.ubc.ca/diversionary-process/"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -308,12 +309,14 @@
     "url": "https://academicintegrity.ubc.ca/academic-integrity-syllabus-statement/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
     "source_modified_at": "2026-08-19T16:37:09+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:12942",
+    "resolved_url": "https://academicintegrity.ubc.ca/academic-integrity-syllabus-statement/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/academic-integrity-ubco/",
@@ -321,22 +324,21 @@
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
       "https://academicintegrity.ubc.ca/page-sitemap.xml"
     ],
-    "source_modified_at": "2025-04-09T17:48:44+00:00",
+    "source_modified_at": "2026-10-07T18:52:16+00:00",
     "status": "excluded",
-    "reason": "Okanagan-specific content outside this Vancouver corpus.",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
     "article_id": null
   },
   {
     "url": "https://academicintegrity.ubc.ca/academic-integrity-week/",
     "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/?page_id=5185"
     ],
-    "source_modified_at": "2024-10-10T17:34:59+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:9152",
-    "resolved_url": "https://academicintegrity.ubc.ca/academic-integrity-week/"
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:academic-integrity:8806",
+    "resolved_url": "https://academicintegrity.ubc.ca/2022/08/26/academic-integrity-week-2022/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/academic-integrity-working-group/",
@@ -345,20 +347,21 @@
       "https://academicintegrity.ubc.ca/page-sitemap.xml"
     ],
     "source_modified_at": "2022-02-24T05:30:08+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:4815",
+    "resolved_url": "https://academicintegrity.ubc.ca/academic-integrity-working-group/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/academic-misconduct",
     "discovered_by": [
-      "https://academicintegrity.ubc.ca/regulation-and-process-updated/"
+      "https://academicintegrity.ubc.ca/regulation-process/"
     ],
     "source_modified_at": null,
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:academic-integrity:7559",
-    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/academic-misconduct/"
+    "article_id": "prose:academic-integrity:13035",
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/regulation-process/academic-misconduct/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/aid/",
@@ -388,24 +391,25 @@
     "url": "https://academicintegrity.ubc.ca/aihub/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-06-23T17:28:20+00:00",
+    "source_modified_at": "2026-10-30T20:11:02+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:11520",
     "resolved_url": "https://academicintegrity.ubc.ca/aihub/"
   },
   {
-    "url": "https://academicintegrity.ubc.ca/aim-modules/",
+    "url": "https://academicintegrity.ubc.ca/aim-modules",
     "discovered_by": [
-      "https://academicintegrity.ubc.ca/diversionary-process/"
+      "https://academicintegrity.ubc.ca/faculty-start"
     ],
     "source_modified_at": null,
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:academic-integrity:11562",
-    "resolved_url": "https://academicintegrity.ubc.ca/modules/"
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/modules/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/author/breeonne/",
@@ -414,63 +418,32 @@
     ],
     "source_modified_at": "2022-02-23T19:30:22+00:00",
     "status": "excluded",
-    "reason": "Authentication, administration, search or taxonomy route rather than an article.",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
     "article_id": null
   },
   {
     "url": "https://academicintegrity.ubc.ca/awareness/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2025-01-29T17:40:28+00:00",
+    "source_modified_at": "2026-10-07T18:50:50+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:11548",
     "resolved_url": "https://academicintegrity.ubc.ca/awareness/"
   },
   {
-    "url": "https://academicintegrity.ubc.ca/bcai-day/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2023-10-26T21:50:42+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:10584",
-    "resolved_url": "https://academicintegrity.ubc.ca/bcai-day/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/category/community/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2022-06-03T19:22:16+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search or taxonomy route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/category/uncategorized/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/category-sitemap.xml"
-    ],
-    "source_modified_at": "2024-10-01T19:35:55+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search or taxonomy route rather than an article.",
-    "article_id": null
-  },
-  {
     "url": "https://academicintegrity.ubc.ca/chatgpt-faq/",
     "discovered_by": [
-      "https://academicintegrity.ubc.ca/2024/09/19/academic-integrity-digest-september-2024/"
+      "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/?page_id=5185"
     ],
     "source_modified_at": null,
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:academic-integrity:11516",
-    "resolved_url": "https://academicintegrity.ubc.ca/genai/"
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/genai/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/coll-0919-wip/",
@@ -491,7 +464,7 @@
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:academic-integrity:3089",
-    "resolved_url": "https://academicintegrity.ubc.ca/teaching-and-learning/collaborative-learning/"
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/teaching-and-learning/collaborative-learning/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/conch-0919-wip/",
@@ -507,9 +480,10 @@
     "url": "https://academicintegrity.ubc.ca/contact/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2023-07-20T20:30:27+00:00",
+    "source_modified_at": "2026-12-09T18:27:48+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3612",
@@ -524,7 +498,20 @@
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:academic-integrity:3428",
-    "resolved_url": "https://academicintegrity.ubc.ca/teaching-and-learning/creating-knowledge/"
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/teaching-and-learning/creating-knowledge/"
+  },
+  {
+    "url": "https://academicintegrity.ubc.ca/csai2027/",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
+    ],
+    "source_modified_at": "2026-11-27T19:22:06+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:13385",
+    "resolved_url": "https://academicintegrity.ubc.ca/csai2027/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/demonstrating-knowledge",
@@ -543,65 +530,46 @@
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
       "https://academicintegrity.ubc.ca/page-sitemap.xml"
     ],
-    "source_modified_at": "2026-09-04T21:41:47+00:00",
+    "source_modified_at": "2026-11-25T21:10:42+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:13065",
     "resolved_url": "https://academicintegrity.ubc.ca/diversionary-process-at-ubcv/"
   },
   {
-    "url": "https://academicintegrity.ubc.ca/diversionary-process-updated/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-04T21:41:04+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:13058",
-    "resolved_url": "https://academicintegrity.ubc.ca/diversionary-process-updated/"
-  },
-  {
     "url": "https://academicintegrity.ubc.ca/diversionary-process/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2025-01-29T17:49:50+00:00",
+    "source_modified_at": "2026-10-15T01:05:27+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:academic-integrity:8109",
+    "article_id": "prose:academic-integrity:13058",
     "resolved_url": "https://academicintegrity.ubc.ca/diversionary-process/"
   },
   {
-    "url": "https://academicintegrity.ubc.ca/faculty-forum/",
+    "url": "https://academicintegrity.ubc.ca/faculty-start",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2023-05-25T03:03:14+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/faculty-start/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2022-09-06T20:28:42+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
+    "source_modified_at": "2026-09-21T21:48:05+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:5697",
+    "resolved_url": "https://academicintegrity.ubc.ca/faculty-start"
   },
   {
     "url": "https://academicintegrity.ubc.ca/faq/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-07-29T18:52:17+00:00",
+    "source_modified_at": "2026-11-24T23:04:48+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3285",
@@ -611,9 +579,10 @@
     "url": "https://academicintegrity.ubc.ca/genai/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-07-29T18:54:46+00:00",
+    "source_modified_at": "2026-10-15T21:28:13+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:11516",
@@ -623,12 +592,14 @@
     "url": "https://academicintegrity.ubc.ca/generative-ai-syllabus/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
     "source_modified_at": "2026-07-29T18:55:53+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:10237",
+    "resolved_url": "https://academicintegrity.ubc.ca/generative-ai-syllabus/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/grad-students/",
@@ -636,10 +607,11 @@
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
       "https://academicintegrity.ubc.ca/page-sitemap.xml"
     ],
-    "source_modified_at": "2026-09-02T17:28:17+00:00",
-    "status": "excluded",
-    "reason": "Graduate-only topic outside the undergraduate/shared-service scope.",
-    "article_id": null
+    "source_modified_at": "2026-10-07T18:15:19+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:7896",
+    "resolved_url": "https://academicintegrity.ubc.ca/grad-students/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/home",
@@ -650,160 +622,23 @@
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:academic-integrity:5784",
-    "resolved_url": "https://academicintegrity.ubc.ca/"
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/modules/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-08-20T14:42:12+00:00",
+    "source_modified_at": "2026-11-05T16:30:05+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:11562",
     "resolved_url": "https://academicintegrity.ubc.ca/modules/"
   },
   {
-    "url": "https://academicintegrity.ubc.ca/news/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/post-sitemap.xml"
-    ],
-    "source_modified_at": "2024-10-01T19:35:55+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:5185",
-    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/news/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-and-process-updated/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-04T21:28:09+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:13031",
-    "resolved_url": "https://academicintegrity.ubc.ca/regulation-and-process-updated/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2026-07-29T18:40:54+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:3142",
-    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/academic-misconduct-updated/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-04T21:29:36+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:13035",
-    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/academic-misconduct-updated/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/academic-misconduct/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2023-08-02T22:26:16+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:7559",
-    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/academic-misconduct/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/contract-cheating",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/regulation-process/academic-misconduct/"
-    ],
-    "source_modified_at": null,
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:academic-integrity:3353",
-    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/teaching-and-learning/contract-cheating/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/faculty-updated/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-04T21:34:51+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/faculty/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-01T21:23:23+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/faculty/faculty-contacts/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2025-10-10T20:07:54+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/faculty/important-considerations/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2023-08-02T23:23:10+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/faculty/templates/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2023-02-04T00:35:56+00:00",
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
-    "article_id": null
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/information-for-students-updated/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-04T21:32:08+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:13039",
-    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/information-for-students-updated/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/resources/",
+    "url": "https://academicintegrity.ubc.ca/regulation-process-archive2026/resources/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -813,75 +648,150 @@
     "article_id": null
   },
   {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/students/",
+    "url": "https://academicintegrity.ubc.ca/regulation-process/",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
+    ],
+    "source_modified_at": "2026-10-15T00:52:16+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:13031",
+    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/"
+  },
+  {
+    "url": "https://academicintegrity.ubc.ca/regulation-process/academic-misconduct/",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
+    ],
+    "source_modified_at": "2026-10-15T01:03:40+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:13035",
+    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/academic-misconduct/"
+  },
+  {
+    "url": "https://academicintegrity.ubc.ca/regulation-process/faculty/",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
+    ],
+    "source_modified_at": "2026-10-15T03:54:52+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:13051",
+    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/faculty/"
+  },
+  {
+    "url": "https://academicintegrity.ubc.ca/regulation-process/faculty/faculty-contacts/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
       "https://academicintegrity.ubc.ca/page-sitemap.xml"
     ],
-    "source_modified_at": "2026-07-29T18:42:32+00:00",
+    "source_modified_at": "2026-11-24T23:57:10+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:academic-integrity:3554",
-    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/students/"
+    "article_id": "prose:academic-integrity:3521",
+    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/faculty/faculty-contacts/"
   },
   {
-    "url": "https://academicintegrity.ubc.ca/regulation-process/students/top-10-things",
+    "url": "https://academicintegrity.ubc.ca/regulation-process/faculty/templates/",
     "discovered_by": [
-      "https://academicintegrity.ubc.ca/regulation-process/students/"
+      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
+      "https://academicintegrity.ubc.ca/page-sitemap.xml"
     ],
-    "source_modified_at": null,
+    "source_modified_at": "2026-10-15T03:52:34+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:academic-integrity:03e54eccbaeb0131684cf7f7",
-    "resolved_url": "https://academic.ubc.ca/teaching-learning/10-things-ubc-students-should-know/academic-integrity"
+    "article_id": "prose:academic-integrity:3569",
+    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/faculty/templates/"
+  },
+  {
+    "url": "https://academicintegrity.ubc.ca/regulation-process/information-for-students/",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
+    ],
+    "source_modified_at": "2026-10-15T00:55:48+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:academic-integrity:13039",
+    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/information-for-students/"
+  },
+  {
+    "url": "https://academicintegrity.ubc.ca/regulation-process/students/",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/regulation-process/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:academic-integrity:13039",
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/regulation-process/information-for-students/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/regulation/faculty-contacts/",
     "discovered_by": [
-      "https://academicintegrity.ubc.ca/regulation-and-process-updated/"
+      "https://academicintegrity.ubc.ca/regulation-process/"
     ],
     "source_modified_at": null,
-    "status": "excluded",
-    "reason": "Faculty administration, instructor templates or syllabus-authoring material.",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:academic-integrity:3521",
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/regulation-process/faculty/faculty-contacts/"
+  },
+  {
+    "url": "https://academicintegrity.ubc.ca/regulation/faculty/templates/",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/regulation-process/faculty/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:academic-integrity:3569",
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/regulation-process/faculty/templates/"
+  },
+  {
+    "url": "https://academicintegrity.ubc.ca/regulation/resources/",
+    "discovered_by": [
+      "https://academicintegrity.ubc.ca/regulation-process/faculty/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
-    "resolved_url": "https://academicintegrity.ubc.ca/regulation-process/faculty/faculty-contacts/"
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/regulation-process/resources/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/resources/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-09-02T17:17:25+00:00",
+    "source_modified_at": "2026-10-15T16:23:48+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:4274",
     "resolved_url": "https://academicintegrity.ubc.ca/resources/"
   },
   {
-    "url": "https://academicintegrity.ubc.ca/roundup/",
-    "discovered_by": [
-      "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
-    ],
-    "source_modified_at": "2025-03-28T18:40:25+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:academic-integrity:12119",
-    "resolved_url": "https://academicintegrity.ubc.ca/roundup/"
-  },
-  {
-    "url": "https://academicintegrity.ubc.ca/student-start/",
+    "url": "https://academicintegrity.ubc.ca/student-start",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
       "https://academicintegrity.ubc.ca/page-sitemap.xml",
-      "Declared public source root"
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-08-04T18:46:22+00:00",
+    "source_modified_at": "2026-09-25T17:22:14+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:5447",
-    "resolved_url": "https://academicintegrity.ubc.ca/student-start/"
+    "resolved_url": "https://academicintegrity.ubc.ca/student-start"
   },
   {
     "url": "https://academicintegrity.ubc.ca/take-five/",
@@ -892,15 +802,16 @@
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:academic-integrity:11548",
-    "resolved_url": "https://academicintegrity.ubc.ca/awareness/"
+    "resolved_url": "https://sandbox-academic-integrity-2022.sites.olt.ubc.ca/awareness/"
   },
   {
     "url": "https://academicintegrity.ubc.ca/teaching-and-learning/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-07-29T18:39:14+00:00",
+    "source_modified_at": "2026-10-15T18:52:19+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3047",
@@ -910,7 +821,8 @@
     "url": "https://academicintegrity.ubc.ca/teaching-and-learning/collaborative-learning/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
     "source_modified_at": "2026-07-29T16:49:30+00:00",
     "status": "collected",
@@ -922,9 +834,10 @@
     "url": "https://academicintegrity.ubc.ca/teaching-and-learning/contract-cheating/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-07-29T16:50:09+00:00",
+    "source_modified_at": "2026-10-15T18:53:28+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3353",
@@ -934,9 +847,10 @@
     "url": "https://academicintegrity.ubc.ca/teaching-and-learning/creating-knowledge/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2023-08-01T20:27:23+00:00",
+    "source_modified_at": "2026-10-15T18:54:26+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3428",
@@ -946,9 +860,10 @@
     "url": "https://academicintegrity.ubc.ca/teaching-and-learning/demonstrating-knowledge/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2024-12-02T19:25:19+00:00",
+    "source_modified_at": "2026-10-15T18:56:06+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3433",
@@ -958,9 +873,10 @@
     "url": "https://academicintegrity.ubc.ca/teaching-and-learning/teaching-academic-integrity/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2026-09-02T20:01:20+00:00",
+    "source_modified_at": "2026-10-15T18:53:55+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3436",
@@ -972,7 +888,7 @@
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
       "https://academicintegrity.ubc.ca/page-sitemap.xml"
     ],
-    "source_modified_at": "2022-08-30T20:11:47+00:00",
+    "source_modified_at": "2026-10-15T19:06:24+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3932",
@@ -982,9 +898,10 @@
     "url": "https://academicintegrity.ubc.ca/teaching-and-learning/understanding-academic-integrity/",
     "discovered_by": [
       "https://academicintegrity.ubc.ca/wp-json/wp/v2/pages",
-      "https://academicintegrity.ubc.ca/page-sitemap.xml"
+      "https://academicintegrity.ubc.ca/page-sitemap.xml",
+      "https://academicintegrity.ubc.ca/"
     ],
-    "source_modified_at": "2023-07-28T21:33:24+00:00",
+    "source_modified_at": "2026-10-15T18:52:49+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:academic-integrity:3387",

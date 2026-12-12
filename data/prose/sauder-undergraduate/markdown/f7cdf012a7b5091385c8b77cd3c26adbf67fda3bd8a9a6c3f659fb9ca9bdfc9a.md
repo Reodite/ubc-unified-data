@@ -45,7 +45,7 @@ Share your orientation experience with the UBC community by tagging your posts w
 **All undergraduate students  
 **
 
-[Imagine UBC](https://students.ubc.ca/new-to-ubc/imagine-ubc) is a UBC\-wide orientation event that replaces the first day of classes for most students\. This year, Imagine UBC will be held in person on **Tuesday, September 8, 2026**\. At Imagine UBC, you will be officially welcomed to the UBC Sauder School of Business by senior faculty leaders, participate in the UBC pep rally, meet some of your future professors and other students, and learn about clubs, resources, and involvement opportunities available across the university\. You’ll receive more information about Imagine UBC later this summer, and no registration is required\.
+[Imagine UBC](https://students.ubc.ca/new-to-ubc/imagine-ubc) is a UBC\-wide orientation event that replaces the first day of classes for most students\. This year, Imagine UBC will be held in person on **Tuesday, September 7, 2027**\. At Imagine UBC, you will be officially welcomed to the UBC Sauder School of Business by senior faculty leaders, participate in the UBC pep rally, meet some of your future professors and other students, and learn about clubs, resources, and involvement opportunities available across the university\. You’ll receive more information about Imagine UBC later this summer, and no registration is required\.
 
 [Learn more about Imagine UBC](https://students.ubc.ca/new-to-ubc/orientations/imagine-ubc/)  
 
@@ -62,9 +62,9 @@ Orientation is just your first step\. Immerse yourself in university life throug
 **New\-to\-UBC Sauder students  
 **
 
-The Spark welcomes first year and transfer students to the UBC Sauder community and is a key part of the UBC Sauder experience\. With a focus on building community within your team, you can expect cheering, dancing and games\. Attending The Spark will help you make friends as you start your new journey at UBC Sauder\. Every year, the Spark has a fun theme to tie the experience together, so join in the excitement\! **The Spark 2026 will be held on September 11 and 12\. Registration for The Spark is now open\!**
+The Spark welcomes first year and transfer students to the UBC Sauder community and is a key part of the UBC Sauder experience\. With a focus on building community within your team, you can expect cheering, dancing and games\. Attending The Spark will help you make friends as you start your new journey at UBC Sauder\. Every year, the Spark has a fun theme to tie the experience together, so join in the excitement\! **The Spark 2027 will be held on Friday, Sept 10 and Saturday, Sept 11\.** 
 
-[Register for The Spark](https://www.ubcsauderspark.com/) 
+[Learn more about The Spark](https://www.ubcsauderspark.com/) 
 
 > [Image](https://mybcom.sauder.ubc.ca/sites/mybcom.sauder.ubc.ca/files/styles/panopoly_image_full/public/general/img_2918_0.jpg?itok=EYf_Ch4P)
 

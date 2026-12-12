@@ -1,0 +1,1 @@
+Moulton CA, Regehr G, Lingard L, Merritt C, MacRae H\. [Slowing down to stay out of trouble in the operating room: remaining attentive in automaticity](https://journals.lww.com/academicmedicine/fulltext/2010/10000/slowing_down_to_stay_out_of_trouble_in_the.13.aspx)\. Academic Medicine\. 2010 Oct 1;85\(10\):1571\-1577\.

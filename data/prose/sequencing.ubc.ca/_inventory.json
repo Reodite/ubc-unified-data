@@ -3,6 +3,7 @@
     "url": "https://sequencing.ubc.ca/",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-11-05T10:48:21-07:00",
@@ -15,6 +16,7 @@
     "url": "https://sequencing.ubc.ca/about-consortium",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-02-20T17:22:59+00:00",
@@ -27,6 +29,7 @@
     "url": "https://sequencing.ubc.ca/about-consortium/contact-us",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-02-20T17:24:33+00:00",
@@ -39,6 +42,7 @@
     "url": "https://sequencing.ubc.ca/about-consortium/our-partners",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-02T17:45:36+00:00",
@@ -51,6 +55,7 @@
     "url": "https://sequencing.ubc.ca/about-consortium/our-team",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-05T17:49:45+00:00",
@@ -69,6 +74,28 @@
     "reason": null,
     "article_id": "prose:sequencing.ubc.ca:ceaa4f1539e96206a49615ca",
     "resolved_url": "https://sequencing.ubc.ca/announcement/enquiry-form"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/announcement/introduction-high-performance-computing",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/news/may-05-2021/upcoming-workshops-introduction-linux-command-line-high-performance-computing"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sequencing.ubc.ca/announcement/introduction-high-performance-computing",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://sequencing.ubc.ca/announcement/introduction-linux-command-line",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/news/may-05-2021/upcoming-workshops-introduction-linux-command-line-high-performance-computing"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sequencing.ubc.ca/announcement/introduction-linux-command-line",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://sequencing.ubc.ca/announcement/sequencing-bioinformatics-consortium-launched",
@@ -207,7 +234,8 @@
   {
     "url": "https://sequencing.ubc.ca/how-work-us",
     "discovered_by": [
-      "https://sequencing.ubc.ca/sitemap.xml"
+      "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/"
     ],
     "source_modified_at": "2026-08-04T11:13:55-07:00",
     "status": "collected",
@@ -219,6 +247,7 @@
     "url": "https://sequencing.ubc.ca/how-work-us/payment-options",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-02-03T16:41:25+00:00",
@@ -282,6 +311,193 @@
     "reason": null,
     "article_id": "prose:sequencing.ubc.ca:07284921b757899515286617",
     "resolved_url": "https://sequencing.ubc.ca/news/may-05-2021/upcoming-workshops-introduction-linux-command-line-high-performance-computing"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/node/1561"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:sequencing.ubc.ca:86c69820d9bc639206cd6e6e",
+    "resolved_url": "https://sequencing.ubc.ca/node"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1399",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/how-work-us"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:a1b6512c-f4e4-4072-bb9a-673e57c9f13c",
+    "resolved_url": "https://sequencing.ubc.ca/about-consortium/contact-us"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1411",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/services-pricing"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:8e855082-3e49-483c-b49d-61dc37f9924a",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/submission-guidelines"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1419",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/about-consortium"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:249233e4-7444-43dc-b63e-1dcecdc5f42f",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1423",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/about-consortium"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:fea84886-a2b4-40ea-bd6c-653f79be3f67",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1425",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/about-consortium"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:1ce3bfd0-139e-4631-b568-5b90cbb75767",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/bioinformatics-consultation"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1429",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/about-consortium"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:a11494dc-243b-440f-945c-93b93a1db2eb",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/training-support"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1431",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/how-work-us"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:c6ad8c6d-5be0-4470-b97c-bcb2931c27df",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1443",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:6e312c3b-fba6-48f0-bbfb-d76a1afe3cda",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/instrumentation-chemistries"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1445",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/lsi-sanger-dropbox-submission"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:bca07f0e-820e-41a7-ac84-553e154f134e",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/submission-guidelines"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1447",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:b559498e-85ab-4eb3-9150-4458ab9af633",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/retrieving-data"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1449",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/about-consortium"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:a7c71231-5855-4739-a7ca-56dc34339dde",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/genotyping"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1451",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/our-services-equipment/genotyping"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:c1a660f0-eb51-472c-9743-baf70851de9f",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/genotyping/submitting-samples"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1457",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:6a27b579-5221-453e-b37a-79342c2fbeaf",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/services-pricing"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1459",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:444583a6-4926-4efb-8f87-af17b265b524",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/services-and-pricing"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1489",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/node/1568"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:e61f6a4e-7148-4a8a-a7a1-be4cb7fe43e0",
+    "resolved_url": "https://sequencing.ubc.ca/virtual-office-hours"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node/1494",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/node/1574"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:6c552312-5f59-41c5-9169-b35984b84c00",
+    "resolved_url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing/sanger-faq"
   },
   {
     "url": "https://sequencing.ubc.ca/node/1534",
@@ -363,7 +579,8 @@
   {
     "url": "https://sequencing.ubc.ca/node/1574",
     "discovered_by": [
-      "https://sequencing.ubc.ca/sitemap.xml"
+      "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/"
     ],
     "source_modified_at": "2025-04-01T19:41:20-07:00",
     "status": "collected",
@@ -372,9 +589,31 @@
     "resolved_url": "https://sequencing.ubc.ca/node/1574"
   },
   {
+    "url": "https://sequencing.ubc.ca/node?page=0",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sequencing.ubc.ca:86c69820d9bc639206cd6e6e",
+    "resolved_url": "https://sequencing.ubc.ca/node"
+  },
+  {
+    "url": "https://sequencing.ubc.ca/node?page=1",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://sequencing.ubc.ca/node?page=1",
+    "article_id": null
+  },
+  {
     "url": "https://sequencing.ubc.ca/our-services-equipment",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2024-09-06T15:41:31+00:00",
@@ -387,6 +626,7 @@
     "url": "https://sequencing.ubc.ca/our-services-equipment/bioinformatics-consultation",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-07-14T20:45:00+00:00",
@@ -399,9 +639,10 @@
     "url": "https://sequencing.ubc.ca/our-services-equipment/genotyping",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-09T18:56:15+00:00",
+    "source_modified_at": "2026-12-10T18:36:55+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:sequencing.ubc.ca:a7c71231-5855-4739-a7ca-56dc34339dde",
@@ -425,7 +666,7 @@
       "https://sequencing.ubc.ca/sitemap.xml",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2023-10-26T21:45:43+00:00",
+    "source_modified_at": "2026-12-10T18:44:38+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:sequencing.ubc.ca:c1a660f0-eb51-472c-9743-baf70851de9f",
@@ -435,6 +676,7 @@
     "url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2021-04-15T17:13:33+00:00",
@@ -459,6 +701,7 @@
     "url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/services-pricing",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-04T20:01:37+00:00",
@@ -471,6 +714,7 @@
     "url": "https://sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/submission-guidelines",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-05-14T18:36:34+00:00",
@@ -483,6 +727,7 @@
     "url": "https://sequencing.ubc.ca/our-services-equipment/sanger-sequencing",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-02-03T21:15:54+00:00",
@@ -545,7 +790,7 @@
       "https://sequencing.ubc.ca/sitemap.xml",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
-    "source_modified_at": "2026-11-17T23:34:16+00:00",
+    "source_modified_at": "2026-12-10T18:40:31+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:sequencing.ubc.ca:bca07f0e-820e-41a7-ac84-553e154f134e",
@@ -555,6 +800,7 @@
     "url": "https://sequencing.ubc.ca/our-services-equipment/training-support",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2016-11-10T16:39:33+00:00",
@@ -578,6 +824,7 @@
     "url": "https://sequencing.ubc.ca/quick-links",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2018-05-16T14:26:00+00:00",
@@ -587,9 +834,21 @@
     "resolved_url": "https://sequencing.ubc.ca/quick-links"
   },
   {
+    "url": "https://sequencing.ubc.ca/sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/services-pricing",
+    "discovered_by": [
+      "https://sequencing.ubc.ca/lsi-sanger-dropbox-submission"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sequencing.ubc.ca/sequencing.ubc.ca/our-services-equipment/next-generation-sequencing/services-pricing",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://sequencing.ubc.ca/virtual-office-hours",
     "discovered_by": [
       "https://sequencing.ubc.ca/sitemap.xml",
+      "https://sequencing.ubc.ca/",
       "https://sequencing.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-04-02T02:44:51+00:00",

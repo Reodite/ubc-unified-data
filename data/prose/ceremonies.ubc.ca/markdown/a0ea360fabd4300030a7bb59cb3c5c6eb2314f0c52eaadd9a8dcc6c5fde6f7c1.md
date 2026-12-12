@@ -1,0 +1,3 @@
+The BC, Musqueam and UBC flags \(at the North Plaza of the [Life Building\)](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790) will be lowered Tuesday, June 15, 2021 in remembrance\.
+
+[Mr\. Neil Martin](https://geraldasmith.ca/tribute/details/1025/Neil-Martin/obituary.html) passed away on May 25, 2021\. Mr\. Martin was currently working for UBC Food Services at the Point\.

@@ -3,6 +3,7 @@
     "url": "https://systemsbeingslab.ubc.ca/",
     "discovered_by": [
       "https://systemsbeingslab.ubc.ca/page-sitemap.xml",
+      "https://systemsbeingslab.ubc.ca/",
       "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -16,6 +17,7 @@
     "url": "https://systemsbeingslab.ubc.ca/2022/04/12/fusce-non-ex-nec-elit-suscipit-faucibus-ac-eget-arcu/",
     "discovered_by": [
       "https://systemsbeingslab.ubc.ca/post-sitemap.xml",
+      "https://systemsbeingslab.ubc.ca/",
       "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2022-04-13T00:03:21Z",
@@ -28,6 +30,7 @@
     "url": "https://systemsbeingslab.ubc.ca/2022/04/12/nam-vitae-bibendum-ligula-nisi-faucibus-a-porttitor-non/",
     "discovered_by": [
       "https://systemsbeingslab.ubc.ca/post-sitemap.xml",
+      "https://systemsbeingslab.ubc.ca/",
       "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2022-04-13T00:03:07Z",
@@ -50,6 +53,7 @@
     "url": "https://systemsbeingslab.ubc.ca/contact/",
     "discovered_by": [
       "https://systemsbeingslab.ubc.ca/page-sitemap.xml",
+      "https://systemsbeingslab.ubc.ca/",
       "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-04-19T03:46:37Z",
@@ -82,9 +86,21 @@
     "resolved_url": "https://systemsbeingslab.ubc.ca/home-2/"
   },
   {
+    "url": "https://systemsbeingslab.ubc.ca/news",
+    "discovered_by": [
+      "https://systemsbeingslab.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://systemsbeingslab.ubc.ca/news",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://systemsbeingslab.ubc.ca/publications/",
     "discovered_by": [
       "https://systemsbeingslab.ubc.ca/page-sitemap.xml",
+      "https://systemsbeingslab.ubc.ca/",
       "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-01-14T22:46:08Z",
@@ -97,6 +113,7 @@
     "url": "https://systemsbeingslab.ubc.ca/research/",
     "discovered_by": [
       "https://systemsbeingslab.ubc.ca/page-sitemap.xml",
+      "https://systemsbeingslab.ubc.ca/",
       "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-05-30T02:32:49Z",
@@ -121,6 +138,7 @@
     "url": "https://systemsbeingslab.ubc.ca/team/",
     "discovered_by": [
       "https://systemsbeingslab.ubc.ca/page-sitemap.xml",
+      "https://systemsbeingslab.ubc.ca/",
       "https://systemsbeingslab.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-10T21:49:36Z",

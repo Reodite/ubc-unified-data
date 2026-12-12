@@ -3,6 +3,7 @@
     "url": "https://scarp.ubc.ca/",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2026-06-26T16:16:24-07:00",
@@ -15,6 +16,7 @@
     "url": "https://scarp.ubc.ca/about",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-03T18:03:50+00:00",
@@ -26,6 +28,7 @@
   {
     "url": "https://scarp.ubc.ca/accreditation",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-04T17:23:54+00:00",
@@ -37,6 +40,7 @@
   {
     "url": "https://scarp.ubc.ca/adjunct-faculty",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-03-14T15:35:26+00:00",
@@ -82,6 +86,7 @@
     "url": "https://scarp.ubc.ca/alumni",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-20T16:56:38+00:00",
@@ -126,6 +131,7 @@
   {
     "url": "https://scarp.ubc.ca/awards",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-20T16:45:55+00:00",
@@ -193,6 +199,7 @@
   {
     "url": "https://scarp.ubc.ca/careers",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-04T19:46:38+00:00",
@@ -204,7 +211,7 @@
   {
     "url": "https://scarp.ubc.ca/careers?page=0",
     "discovered_by": [
-      "https://scarp.ubc.ca/careers?page=1"
+      "https://scarp.ubc.ca/careers"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -237,7 +244,8 @@
   {
     "url": "https://scarp.ubc.ca/contact",
     "discovered_by": [
-      "https://scarp.ubc.ca/sitemap.xml"
+      "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/"
     ],
     "source_modified_at": "2026-05-20T14:16:08-07:00",
     "status": "collected",
@@ -248,6 +256,7 @@
   {
     "url": "https://scarp.ubc.ca/courses",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-20T16:10:06+00:00",
@@ -303,6 +312,7 @@
   {
     "url": "https://scarp.ubc.ca/directory",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-09-21T18:36:56+00:00",
@@ -414,7 +424,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/cameron-wallace",
     "discovered_by": [
-      "https://scarp.ubc.ca/adjunct-faculty?page=1"
+      "https://scarp.ubc.ca/adjunct-faculty"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -454,7 +464,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/christopher-lamb",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=3"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -474,7 +484,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/claire-ye",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=7"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -494,7 +504,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/dolores-martin",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=4"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -524,7 +534,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/esther-zipori",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=7"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -534,7 +544,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/guy-patterson",
     "discovered_by": [
-      "https://scarp.ubc.ca/adjunct-faculty?page=1"
+      "https://scarp.ubc.ca/adjunct-faculty"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -638,7 +648,7 @@
     ],
     "source_modified_at": null,
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://scarp.ubc.ca/directory/juri-kim",
+    "reason": "ProseFetchError: HTTP 403: https://scarp.ubc.ca/directory/juri-kim; browser escalation failed with Rendered HTTP 403: https://scarp.ubc.ca/directory/juri-kim",
     "article_id": null,
     "http_status": 403
   },
@@ -669,7 +679,7 @@
     ],
     "source_modified_at": null,
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://scarp.ubc.ca/directory/khadija-anjum",
+    "reason": "ProseFetchError: HTTP 403: https://scarp.ubc.ca/directory/khadija-anjum; browser escalation failed with Rendered HTTP 403: https://scarp.ubc.ca/directory/khadija-anjum",
     "article_id": null,
     "http_status": 403
   },
@@ -696,7 +706,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/kyle-mallinson",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=4"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -716,7 +726,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/lu-shi",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=6"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -786,7 +796,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/maryam-mani",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=4"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -806,7 +816,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/max-cohen",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=1"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -856,7 +866,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/michael-seelig",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=6"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -886,7 +896,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/muskan-verma",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=6"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -926,7 +936,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/peta-wolmarans",
     "discovered_by": [
-      "https://scarp.ubc.ca/adjunct-faculty?page=2"
+      "https://scarp.ubc.ca/adjunct-faculty"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -976,7 +986,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/su-jan-yeo",
     "discovered_by": [
-      "https://scarp.ubc.ca/adjunct-faculty?page=2"
+      "https://scarp.ubc.ca/adjunct-faculty"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -986,7 +996,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/swathi-Janardhana",
     "discovered_by": [
-      "https://scarp.ubc.ca/directory?page=2"
+      "https://scarp.ubc.ca/directory"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -1056,7 +1066,7 @@
   {
     "url": "https://scarp.ubc.ca/directory/wayne-wallace",
     "discovered_by": [
-      "https://scarp.ubc.ca/adjunct-faculty?page=1"
+      "https://scarp.ubc.ca/adjunct-faculty"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -1207,9 +1217,10 @@
     "url": "https://scarp.ubc.ca/doctoral-citations",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-11-30T21:43:18+00:00",
+    "source_modified_at": "2026-12-07T21:37:11+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:scarp:6f45b823-02b5-43e4-8e48-395c2aa11e3f",
@@ -1230,6 +1241,7 @@
   {
     "url": "https://scarp.ubc.ca/documents",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-03T18:21:17+00:00",
@@ -1241,6 +1253,7 @@
   {
     "url": "https://scarp.ubc.ca/emeriti",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-03-14T16:32:22+00:00",
@@ -1392,26 +1405,6 @@
     "article_id": null
   },
   {
-    "url": "https://scarp.ubc.ca/events/2026/graduate-instructional-skills-workshop-virtual",
-    "discovered_by": [
-      "https://scarp.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-08-17T09:18:08-07:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null
-  },
-  {
-    "url": "https://scarp.ubc.ca/events/2026/pibc-webinar-etuaptmumk-approach-to-natural-asset-management",
-    "discovered_by": [
-      "https://scarp.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-11-23T15:32:03-07:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null
-  },
-  {
     "url": "https://scarp.ubc.ca/events/2027/care-annual-conference-2027",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml"
@@ -1422,8 +1415,29 @@
     "article_id": null
   },
   {
+    "url": "https://scarp.ubc.ca/events/2027/graduate-instructional-skills-workshop-in-person",
+    "discovered_by": [
+      "https://scarp.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-07T09:42:49-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://scarp.ubc.ca/events/2027/graduate-instructional-skills-workshop-virtual",
+    "discovered_by": [
+      "https://scarp.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-07T09:41:21-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
     "url": "https://scarp.ubc.ca/faculty",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-03-14T17:10:38+00:00",
@@ -1436,6 +1450,7 @@
     "url": "https://scarp.ubc.ca/faculty-research",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-05T16:24:54+00:00",
@@ -1469,6 +1484,7 @@
   {
     "url": "https://scarp.ubc.ca/faq",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-26T20:57:24+00:00",
@@ -1515,6 +1531,7 @@
     "url": "https://scarp.ubc.ca/icp",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-31T21:05:19+00:00",
@@ -1537,6 +1554,7 @@
   {
     "url": "https://scarp.ubc.ca/info-sessions",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-19T16:41:13+00:00",
@@ -1560,6 +1578,7 @@
     "url": "https://scarp.ubc.ca/internship",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-20T20:04:37+00:00",
@@ -1639,6 +1658,7 @@
     "url": "https://scarp.ubc.ca/mcrp",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-04T16:57:00+00:00",
@@ -1661,6 +1681,7 @@
   {
     "url": "https://scarp.ubc.ca/media",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2025-03-12T20:51:12+00:00",
@@ -1705,7 +1726,7 @@
   {
     "url": "https://scarp.ubc.ca/media?page=10",
     "discovered_by": [
-      "https://scarp.ubc.ca/media?page=6"
+      "https://scarp.ubc.ca/media"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1716,7 +1737,7 @@
   {
     "url": "https://scarp.ubc.ca/media?page=11",
     "discovered_by": [
-      "https://scarp.ubc.ca/media?page=7"
+      "https://scarp.ubc.ca/media"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1727,7 +1748,7 @@
   {
     "url": "https://scarp.ubc.ca/media?page=12",
     "discovered_by": [
-      "https://scarp.ubc.ca/media?page=8"
+      "https://scarp.ubc.ca/media"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1826,7 +1847,7 @@
   {
     "url": "https://scarp.ubc.ca/media?page=9",
     "discovered_by": [
-      "https://scarp.ubc.ca/media?page=5"
+      "https://scarp.ubc.ca/media"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -1837,6 +1858,7 @@
   {
     "url": "https://scarp.ubc.ca/mel",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-23T22:48:45+00:00",
@@ -1849,6 +1871,7 @@
     "url": "https://scarp.ubc.ca/mentorship",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-10-23T15:00:02+00:00",
@@ -1915,6 +1938,7 @@
   {
     "url": "https://scarp.ubc.ca/new-students",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-20T16:44:33+00:00",
@@ -1926,6 +1950,7 @@
   {
     "url": "https://scarp.ubc.ca/news",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-10-12T19:01:13+00:00",
@@ -1938,6 +1963,7 @@
     "url": "https://scarp.ubc.ca/news-events",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-04-04T00:27:17+00:00",
@@ -3366,6 +3392,17 @@
     "resolved_url": "https://scarp.ubc.ca/news/2026/assis-prof-u-of-nebraska-lincoln"
   },
   {
+    "url": "https://scarp.ubc.ca/news/2026/assistant-or-associate-teaching-professor-university-of-victoria",
+    "discovered_by": [
+      "https://scarp.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-07T14:51:57-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scarp:f1ebeb052d7a6f62e3a71ed1",
+    "resolved_url": "https://scarp.ubc.ca/news/2026/assistant-or-associate-teaching-professor-university-of-victoria"
+  },
+  {
     "url": "https://scarp.ubc.ca/news/2026/assistant-professor-advanced-digital-technologies-in-urban-planning-toronto-mu",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml"
@@ -3386,17 +3423,6 @@
     "reason": null,
     "article_id": "prose:scarp:0eeb2337bbd58045c7291c16",
     "resolved_url": "https://scarp.ubc.ca/news/2026/assistant-professor-planning-geography-and-environmental-studies-university-of-fraser"
-  },
-  {
-    "url": "https://scarp.ubc.ca/news/2026/assistant-professor-urban-planning-ball-state-u-indiana-usa",
-    "discovered_by": [
-      "https://scarp.ubc.ca/sitemap.xml"
-    ],
-    "source_modified_at": "2026-11-18T09:21:15-07:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:scarp:cf46f7bea12e3a7c323552db",
-    "resolved_url": "https://scarp.ubc.ca/news/2026/assistant-professor-urban-planning-ball-state-u-indiana-usa"
   },
   {
     "url": "https://scarp.ubc.ca/news/2026/canada-research-chair-tier-2-assisassoc-prof-indigenous-land-planning-unbc",
@@ -3474,6 +3500,17 @@
     "reason": null,
     "article_id": "prose:scarp:808a403ae0f0ce36db6b7b24",
     "resolved_url": "https://scarp.ubc.ca/news/2026/course-of-interest-plan-448d-indigenous-health-planning"
+  },
+  {
+    "url": "https://scarp.ubc.ca/news/2026/course-of-interest-technology-and-behaviour-in-urban-nature",
+    "discovered_by": [
+      "https://scarp.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-08T11:34:29-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scarp:26f0ad82f5523373fd554b93",
+    "resolved_url": "https://scarp.ubc.ca/news/2026/course-of-interest-technology-and-behaviour-in-urban-nature"
   },
   {
     "url": "https://scarp.ubc.ca/news/2026/institute-for-resources-environment-and-sustainability-newsletter",
@@ -3808,7 +3845,8 @@
   {
     "url": "https://scarp.ubc.ca/news/2026/scarp-postdoc-keisha-maloney-publishes-paper-about-planning-education",
     "discovered_by": [
-      "https://scarp.ubc.ca/sitemap.xml"
+      "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/"
     ],
     "source_modified_at": "2026-11-09T12:56:57-07:00",
     "status": "collected",
@@ -3907,7 +3945,8 @@
   {
     "url": "https://scarp.ubc.ca/news/2026/scarp-team-publishes-paper-equitable-healthcare",
     "discovered_by": [
-      "https://scarp.ubc.ca/sitemap.xml"
+      "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/"
     ],
     "source_modified_at": "2026-05-25T15:49:19-07:00",
     "status": "collected",
@@ -4096,7 +4135,7 @@
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-30T09:09:34-07:00",
+    "source_modified_at": "2026-12-07T09:36:21-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:scarp:3f26672a0d44bb3a2ce3c150",
@@ -4136,6 +4175,17 @@
     "resolved_url": "https://scarp.ubc.ca/news/2026/ubcs-renewed-partnership-with-un-habitat-urban-research"
   },
   {
+    "url": "https://scarp.ubc.ca/news/2026/undergrads-can-present-research-murc-2027",
+    "discovered_by": [
+      "https://scarp.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-12-07T10:04:24-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:scarp:f0153b30f284d8c5e80fe3ab",
+    "resolved_url": "https://scarp.ubc.ca/news/2026/undergrads-can-present-research-murc-2027"
+  },
+  {
     "url": "https://scarp.ubc.ca/news/2026/upcoming-scarp-ai-course-redeveloped-and-relaunched-for-winter-term-2",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml"
@@ -4171,7 +4221,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=0",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=1"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4193,7 +4243,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=10",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=9"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4204,7 +4254,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=11",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=10"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4215,7 +4265,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=12",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=11"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4226,7 +4276,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=13",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=12"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4237,7 +4287,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=14",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=13"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4248,7 +4298,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=15",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=14"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4259,7 +4309,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=16",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=15"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4270,7 +4320,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=17",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=16"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4281,7 +4331,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=18",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=17"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4292,7 +4342,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=2",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=1"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4303,7 +4353,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=3",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=2"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4314,7 +4364,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=4",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=3"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4325,7 +4375,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=5",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=4"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4336,7 +4386,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=6",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=5"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4347,7 +4397,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=7",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=6"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4358,7 +4408,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=8",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=7"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4369,7 +4419,7 @@
   {
     "url": "https://scarp.ubc.ca/news?page=9",
     "discovered_by": [
-      "https://scarp.ubc.ca/news?page=8"
+      "https://scarp.ubc.ca/news"
     ],
     "source_modified_at": null,
     "status": "duplicate",
@@ -4380,7 +4430,8 @@
   {
     "url": "https://scarp.ubc.ca/newsevents/subscribe-to-or-submit-news-webform",
     "discovered_by": [
-      "https://scarp.ubc.ca/sitemap.xml"
+      "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/"
     ],
     "source_modified_at": "2026-05-20T10:08:22-07:00",
     "status": "collected",
@@ -4406,7 +4457,7 @@
     ],
     "source_modified_at": null,
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://scarp.ubc.ca/node/1556",
+    "reason": "ProseFetchError: HTTP 403: https://scarp.ubc.ca/node/1556; browser escalation failed with Rendered HTTP 403: https://scarp.ubc.ca/node/1556",
     "article_id": null,
     "http_status": 403
   },
@@ -4522,6 +4573,7 @@
     "url": "https://scarp.ubc.ca/partnerships",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-20T17:34:34+00:00",
@@ -4544,6 +4596,7 @@
     "url": "https://scarp.ubc.ca/phd",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-30T17:07:21+00:00",
@@ -4577,6 +4630,7 @@
   {
     "url": "https://scarp.ubc.ca/phd-students",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-09-21T18:41:10+00:00",
@@ -4610,6 +4664,7 @@
   {
     "url": "https://scarp.ubc.ca/policies",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-08T20:18:01+00:00",
@@ -4621,6 +4676,7 @@
   {
     "url": "https://scarp.ubc.ca/positions-available",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-09T21:24:28+00:00",
@@ -4644,6 +4700,7 @@
     "url": "https://scarp.ubc.ca/programs",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-09-08T22:47:14+00:00",
@@ -4655,6 +4712,7 @@
   {
     "url": "https://scarp.ubc.ca/psa",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-11-20T22:07:46+00:00",
@@ -4679,6 +4737,7 @@
     "url": "https://scarp.ubc.ca/research",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-06T23:32:19+00:00",
@@ -4691,6 +4750,7 @@
     "url": "https://scarp.ubc.ca/research-masters",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-09T15:57:17+00:00",
@@ -4714,6 +4774,7 @@
     "url": "https://scarp.ubc.ca/research/scarp-international-research",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-08-07T16:17:32+00:00",
@@ -4725,6 +4786,7 @@
   {
     "url": "https://scarp.ubc.ca/resources",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-10-06T23:19:20+00:00",
@@ -4737,6 +4799,7 @@
     "url": "https://scarp.ubc.ca/roadmap-for-future-SCARP-students",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-20T16:43:03+00:00",
@@ -4771,6 +4834,7 @@
     "url": "https://scarp.ubc.ca/scarp-75",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-03T20:46:11+00:00",
@@ -4806,7 +4870,7 @@
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-11-23T09:43:01-07:00",
+    "source_modified_at": "2026-12-09T12:19:47-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:scarp:8588930583179b43dbd69f98",
@@ -4837,7 +4901,8 @@
   {
     "url": "https://scarp.ubc.ca/scarp-stories",
     "discovered_by": [
-      "https://scarp.ubc.ca/sitemap.xml"
+      "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/"
     ],
     "source_modified_at": "2026-10-06T11:48:00-07:00",
     "status": "collected",
@@ -4870,7 +4935,7 @@
   {
     "url": "https://scarp.ubc.ca/sites/default/files/2022-09/peer-daniel_scheer.m4a",
     "discovered_by": [
-      "https://scarp.ubc.ca/adjunct-faculty?page=1"
+      "https://scarp.ubc.ca/adjunct-faculty"
     ],
     "source_modified_at": null,
     "status": "excluded",
@@ -4882,6 +4947,7 @@
     "url": "https://scarp.ubc.ca/speaker-series",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-20T17:24:57+00:00",
@@ -4915,6 +4981,7 @@
   {
     "url": "https://scarp.ubc.ca/staff",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2023-09-21T18:36:53+00:00",
@@ -4948,6 +5015,7 @@
   {
     "url": "https://scarp.ubc.ca/student-life/workday-student",
     "discovered_by": [
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-20T17:07:52+00:00",
@@ -4960,6 +5028,7 @@
     "url": "https://scarp.ubc.ca/student-research",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-23T15:59:58+00:00",
@@ -4972,6 +5041,7 @@
     "url": "https://scarp.ubc.ca/students",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-20T16:42:09+00:00",
@@ -4984,6 +5054,7 @@
     "url": "https://scarp.ubc.ca/studio",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-11-03T18:28:16+00:00",
@@ -5095,9 +5166,10 @@
     "url": "https://scarp.ubc.ca/urban",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-05-20T00:51:05+00:00",
+    "source_modified_at": "2026-12-08T19:00:55+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:scarp:47331cd2-fb0a-4ae7-b0df-1931bc705a52",
@@ -5119,6 +5191,7 @@
     "url": "https://scarp.ubc.ca/videos",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-10-04T18:58:14+00:00",
@@ -5131,6 +5204,7 @@
     "url": "https://scarp.ubc.ca/vision",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-05-20T20:10:17+00:00",
@@ -5143,6 +5217,7 @@
     "url": "https://scarp.ubc.ca/vsp",
     "discovered_by": [
       "https://scarp.ubc.ca/sitemap.xml",
+      "https://scarp.ubc.ca/",
       "https://scarp.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-08T22:25:09+00:00",

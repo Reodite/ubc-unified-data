@@ -1,0 +1,1 @@
+Ventura F, Sawatzky R, Öhlén J, Karlsson P, Koinberg I\. **Challenges of evaluating a computer\-based educational programme for women diagnosed with early\-stage breast cancer: A randomised controlled trial\.** *Eur J Cancer Care\.* 2016 Jun 24 epub ahead of print\.

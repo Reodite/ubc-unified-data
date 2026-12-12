@@ -1,0 +1,1 @@
+[https://i0\.wp\.com/ingoodcompany\.menshealthresearch\.ubc\.ca/wp\-content/uploads/2024/04/Beach\.jpeg?ssl\=1](https://i0.wp.com/ingoodcompany.menshealthresearch.ubc.ca/wp-content/uploads/2024/04/Beach.jpeg?ssl=1)[Image](https://i0.wp.com/ingoodcompany.menshealthresearch.ubc.ca/wp-content/uploads/2024/04/Beach.jpeg?fit=225%2C300&amp;ssl=1)

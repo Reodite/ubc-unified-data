@@ -47,11 +47,19 @@
 -   Management \(UBCO\)
 -   Science
 
+### Course availability and restrictions
+
+[Engineering courses for exchange students](https://www.lth.se/english/study-at-lth/exchange-studies/find-exchange-courses/courses-in-engineering/)
+
 [Search for courses at this institution](https://www.lunduniversity.lu.se/international-admissions/exchange-study-abroad/exchange-studies/find-exchange-courses)
 
 ### Course equivalency Formula
 
 -   ECTS credits divided by 2 \= UBC credits
+
+### Course load Information
+
+-   Students must register in a minimum of 30 ECTS for their studies at Lund to meet Swedish Migration Authority requirements\.
 
 ### Transfer credit
 

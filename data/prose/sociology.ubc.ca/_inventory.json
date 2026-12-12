@@ -4093,6 +4093,7 @@
     "url": "https://sociology.ubc.ca/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -4101,6 +4102,28 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:11648",
     "resolved_url": "https://sociology.ubc.ca/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/2014/09/08/departmental-history-of-sociology-at-ubc/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/about/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:4822",
+    "resolved_url": "https://sociology.ubc.ca/uncategorized/departmental-history-of-sociology-at-ubc/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/2018/09/13/international-summer-school-on-aging-issa",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research/projects-initiatives/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sociology.ubc.ca/2018/09/13/international-summer-school-on-aging-issa",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://sociology.ubc.ca/2026-sessional-application-copy/",
@@ -4127,9 +4150,21 @@
     "resolved_url": "https://sociology.ubc.ca/2026s-undergrad-ta-application/"
   },
   {
+    "url": "https://sociology.ubc.ca/?p=20694",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/congratulations-to-our-sociology-undergraduate-research-conference-prize-winners/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:20694",
+    "resolved_url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+  },
+  {
     "url": "https://sociology.ubc.ca/about/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-09-14T18:42:35Z",
@@ -4142,6 +4177,7 @@
     "url": "https://sociology.ubc.ca/about/alumni/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-04-08T23:24:10Z",
@@ -4151,9 +4187,21 @@
     "resolved_url": "https://sociology.ubc.ca/about/alumni/"
   },
   {
+    "url": "https://sociology.ubc.ca/about/awards",
+    "discovered_by": [
+      "https://sociology.ubc.ca/about/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sociology.ubc.ca/about/awards",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://sociology.ubc.ca/about/community-food-garden/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-22T18:51:18Z",
@@ -4166,6 +4214,7 @@
     "url": "https://sociology.ubc.ca/about/contact/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-16T22:43:12Z",
@@ -4178,6 +4227,7 @@
     "url": "https://sociology.ubc.ca/about/donate/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-02-15T20:34:31Z",
@@ -4190,6 +4240,7 @@
     "url": "https://sociology.ubc.ca/about/health-and-wellness/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-08-22T17:55:30Z",
@@ -4202,6 +4253,7 @@
     "url": "https://sociology.ubc.ca/about/health-and-wellness/faculty-and-staff-health-and-wellness-resources/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-02-22T22:35:23Z",
@@ -4211,12 +4263,23 @@
     "resolved_url": "https://sociology.ubc.ca/about/health-and-wellness/faculty-and-staff-health-and-wellness-resources/"
   },
   {
+    "url": "https://sociology.ubc.ca/about/health-and-wellness/faculty-and-staff-health-and-wellness-resources/attachment/20089899275_7f5ffec231_k/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/about/health-and-wellness/faculty-and-staff-health-and-wellness-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2021/01/20089899275_7f5ffec231_k.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/about/health-and-wellness/pets-of-sociology/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-30T21:34:06Z",
+    "source_modified_at": "2026-12-10T23:04:53Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:17714",
@@ -4226,6 +4289,7 @@
     "url": "https://sociology.ubc.ca/about/health-and-wellness/student-health-and-wellness-resources/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-02-22T22:38:08Z",
@@ -4235,9 +4299,21 @@
     "resolved_url": "https://sociology.ubc.ca/about/health-and-wellness/student-health-and-wellness-resources/"
   },
   {
+    "url": "https://sociology.ubc.ca/about/health-and-wellness/student-health-and-wellness-resources/attachment/50666864547_ef57d76abf_k/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/about/health-and-wellness/student-health-and-wellness-resources/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2021/01/50666864547_ef57d76abf_k.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/about/indigeneity-equity-and-diversity/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-13T22:57:13Z",
@@ -4262,6 +4338,7 @@
     "url": "https://sociology.ubc.ca/about/job-opportunities/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-22T21:06:31Z",
@@ -4280,6 +4357,28 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:sociology.ubc.ca:104",
     "resolved_url": "https://sociology.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/amin_resize1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-hosts-visit-day-for-incoming-students/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/03/amin_resize1.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/amy1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-hosts-visit-day-for-incoming-students/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/03/amy1.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://sociology.ubc.ca/author/srhzhao/",
@@ -4303,6 +4402,28 @@
     "http_status": 404
   },
   {
+    "url": "https://sociology.ubc.ca/beth_resize1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-hosts-visit-day-for-incoming-students/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/03/beth_resize1-e1583858698845.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/catharine1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-hosts-visit-day-for-incoming-students/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/03/catharine1.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/community/",
     "discovered_by": [
       "https://sociology.ubc.ca/redirect_rule-sitemap.xml"
@@ -4317,6 +4438,7 @@
     "url": "https://sociology.ubc.ca/courses/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-04-08T22:49:47Z",
@@ -4324,6 +4446,61 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:12360",
     "resolved_url": "https://sociology.ubc.ca/courses/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/daniel-hwang/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ma-students-daniel-hwang-and-yifei-yu-receive-the-bpoc-graduate-excellence-award/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2024/08/Daniel-Hwang-e1726158329633.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/dsc_0800/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/about/community-food-garden/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2013/09/DSC_0800.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/dsc_0879/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/about/community-food-garden/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2013/09/DSC_0879.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/dsc_0899/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/about/community-food-garden/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2013/09/DSC_0899.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/emily1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-hosts-visit-day-for-incoming-students/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/03/emily1.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://sociology.ubc.ca/events",
@@ -4372,6 +4549,7 @@
     "discovered_by": [
       "https://sociology.ubc.ca/post-sitemap.xml",
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/posts",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -4385,6 +4563,7 @@
     "url": "https://sociology.ubc.ca/graduate/admissions/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-04T20:59:28Z",
@@ -4406,6 +4585,17 @@
     "resolved_url": "https://sociology.ubc.ca/graduate/admissions/admissions-faq-2/"
   },
   {
+    "url": "https://sociology.ubc.ca/graduate/courses",
+    "discovered_by": [
+      "https://sociology.ubc.ca/graduate/curriculum/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:12360",
+    "resolved_url": "https://sociology.ubc.ca/courses/"
+  },
+  {
     "url": "https://sociology.ubc.ca/graduate/courses/course-syllabi/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
@@ -4421,6 +4611,7 @@
     "url": "https://sociology.ubc.ca/graduate/curriculum/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-01-14T19:46:51Z",
@@ -4433,6 +4624,7 @@
     "url": "https://sociology.ubc.ca/graduate/funding/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-02-22T22:42:11Z",
@@ -4457,6 +4649,7 @@
     "url": "https://sociology.ubc.ca/graduate/masters-program/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-10T18:24:27Z",
@@ -4469,6 +4662,7 @@
     "url": "https://sociology.ubc.ca/graduate/opportunities/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-03-09T19:16:49Z",
@@ -4493,6 +4687,7 @@
     "url": "https://sociology.ubc.ca/graduate/phd-program/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-10T18:24:09Z",
@@ -4500,6 +4695,17 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:64",
     "resolved_url": "https://sociology.ubc.ca/graduate/phd-program/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/guy_resize1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-hosts-visit-day-for-incoming-students/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/03/guy_resize1.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://sociology.ubc.ca/job-opportunities/lecturer-in-family-studies-full-time/",
@@ -4529,6 +4735,7 @@
     "url": "https://sociology.ubc.ca/news-events/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-05-02T20:40:23Z",
@@ -4553,6 +4760,7 @@
     "url": "https://sociology.ubc.ca/news-events/kaspar-naegele-memorial-lecture/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-01-23T21:50:38Z",
@@ -4577,6 +4785,7 @@
     "url": "https://sociology.ubc.ca/news-events/speaker-series/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-03-14T17:41:36Z",
@@ -4590,6 +4799,7 @@
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
       "https://sociology.ubc.ca/news-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2018-11-13T07:30:36Z",
@@ -4935,6 +5145,17 @@
     "resolved_url": "https://sociology.ubc.ca/news/celebrating-our-facultys-recent-publications/"
   },
   {
+    "url": "https://sociology.ubc.ca/news/celebrating-our-facultys-recent-publications/empty%20href",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-our-facultys-recent-publications/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://sociology.ubc.ca/news/celebrating-our-facultys-recent-publications/empty%20href",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://sociology.ubc.ca/news/celebrating-prof-anne-martin-matthews-25-years-at-ubc/",
     "discovered_by": [
       "https://sociology.ubc.ca/news-sitemap2.xml",
@@ -4959,6 +5180,292 @@
     "resolved_url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
   },
   {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/04222304-78d8-432d-b440-63e15a017b4d/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/04222304-78D8-432D-B440-63E15A017B4D.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/6d47b171-e0e3-40d4-89bd-63ed9f857ce6/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/6D47B171-E0E3-40D4-89BD-63ED9F857CE6.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/6e682907-38f4-4400-bb56-bebfaa801dd0/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/6E682907-38F4-4400-BB56-BEBFAA801DD0.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/9052c857-fd43-4909-8bd2-cdd4fd11ab5a/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/9052C857-FD43-4909-8BD2-CDD4FD11AB5A-e1686866494405.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/931b3ce3-a98d-4146-9c9b-fdf73eca6d52/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/931B3CE3-A98D-4146-9C9B-FDF73ECA6D52.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/b6cf72d9-689b-4015-8b46-73a7833e8690/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/B6CF72D9-689B-4015-8B46-73A7833E8690.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki-office/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Becki-office.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross3/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross3.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross4/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross4.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross5/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross5.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross6/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross6.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross_2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross_2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross_featured/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross_featured.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross_memorial_0/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Becki_Ross_memorial_0.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross_ryan_stillwagon/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross_ryan_stillwagon.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/becki_ross_ryan_stillwagon2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/becki_ross_ryan_stillwagon2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/img_2347/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/IMG_2347.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/img_4109/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/IMG_4109.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/lamppost1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/lamppost1.png",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/olympus-digital-camera-2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/50th-birthday-Becky-Leslie-Lesley.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/picture3/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture3.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/picture4/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture4.png",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/picture7/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture7.png",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/picture8/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture8.png",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/attachment/ross-2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-prof-becki-ross-contributions-to-ubc-sociology-and-grsj/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/ross-2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/",
     "discovered_by": [
       "https://sociology.ubc.ca/news-sitemap2.xml",
@@ -4969,6 +5476,380 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:20912",
     "resolved_url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/31f48cd6-a8a0-407e-a564-56998e319fb9/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/31F48CD6-A8A0-407E-A564-56998E319FB9.jpeg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/_dsc9795/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/DSC9795.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/arlene-gill-nikki-and-others-in-hk-2016/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Arlene-Gill-Nikki-and-others-in-HK-2016-e1686863081361.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/arlene-mclaren-gill-and-nikki/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Arlene-McLaren-Gill-and-Nikki-e1686863066282.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/assoc-and-assist-deans-with-gage-averill/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Assoc-and-Assist-Deans-with-Gage-Averill.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/becki-bonnie-gil-rima/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Becki-Bonnie-Gil-Rima.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/creese-2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Creese.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/creesefoyer/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/creesefoyer.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/galliano-2006-kathy-mezei-nancy-roberts-jan-hare-nora-angeles/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/galliano-2006-kathy-mezei-nancy-roberts-jan-hare-nora-angeles.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gill-and-nikki-in-cambridge-uk-2012/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Gill-and-Nikki-in-Cambridge-UK-2012.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian-nikki-and-mary-lynn-stewart-in-victoria-c-2019/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Gillian-Nikki-and-Mary-Lynn-Stewart-in-Victoria-c-2019.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian-title/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Gillian-title.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_aryan_catherine/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_aryan_catherine.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_becki_catherine/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_becki_catherine.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_anne_martin_mathews/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_anne_martin_mathews.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_becki_ross/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_becki_ross.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_becki_ross2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_becki_ross2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_becki_ross_gifts/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_becki_ross_gifts.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_grsj/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_grsj.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_hug/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_hug.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_may_chan/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_may_chan.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_retirement_featured1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_retirement_featured1.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_creese_smile/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_creese_smile.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/gillian_speech/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/gillian_speech.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/groupshot_gillian_becki/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/groupshot_gillian_becki.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/olympus-digital-camera/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/50th-birthday-015.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/picture1-2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture1.png",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/picture10/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture10.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/picture11/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture11.png",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/picture12/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture12.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/picture2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/picture5/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture5.png",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/picture6/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture6.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/attachment/picture9/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/celebrating-professor-gillian-creeses-career-and-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/Picture9.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://sociology.ubc.ca/news/celebrating-ubc-sociology-students-kayonne-christys-and-allison-liangs-academic-accomplishments/",
@@ -5005,6 +5886,39 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:20988",
     "resolved_url": "https://sociology.ubc.ca/news/ciedar-and-ubc-health-co-present-hearing-indigenous-voices-during-the-covid-19-pandemic-dialogue-session/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ciedar-and-ubc-health-co-present-hearing-indigenous-voices-during-the-covid-19-pandemic-dialogue-session/attachment/2-2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ciedar-and-ubc-health-co-present-hearing-indigenous-voices-during-the-covid-19-pandemic-dialogue-session/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ciedar-and-ubc-health-co-present-hearing-indigenous-voices-during-the-covid-19-pandemic-dialogue-session/attachment/3-2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ciedar-and-ubc-health-co-present-hearing-indigenous-voices-during-the-covid-19-pandemic-dialogue-session/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/3.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ciedar-and-ubc-health-co-present-hearing-indigenous-voices-during-the-covid-19-pandemic-dialogue-session/attachment/4/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ciedar-and-ubc-health-co-present-hearing-indigenous-voices-during-the-covid-19-pandemic-dialogue-session/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/4.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://sociology.ubc.ca/news/clayton-childress-seminar-series-lecture-under-the-cover-the-creation-production-and-reception-of-a-novel/",
@@ -5667,6 +6581,17 @@
     "resolved_url": "https://sociology.ubc.ca/news/emma-nguyen-explores-adoption-of-english-names-in-honours-thesis/"
   },
   {
+    "url": "https://sociology.ubc.ca/news/emma-nguyen-explores-the-adoption-of-english-preferred-names-among-international-students-in-honours-thesis/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/emma-nguyen-alexander-murphy-and-emma-dierkes-win-surc-2025-awards/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:22931",
+    "resolved_url": "https://sociology.ubc.ca/news/emma-nguyen-explores-adoption-of-english-names-in-honours-thesis/"
+  },
+  {
     "url": "https://sociology.ubc.ca/news/engage-sociology-newsletter-february-events-and-opportunities/",
     "discovered_by": [
       "https://sociology.ubc.ca/news-sitemap.xml",
@@ -6241,6 +7166,28 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:20858",
     "resolved_url": "https://sociology.ubc.ca/news/introducing-our-new-student-services-advisor-adalynn-mai/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/introducing-our-new-student-services-advisor-adalynn-mai/attachment/adalynn_mai_banban/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/introducing-our-new-student-services-advisor-adalynn-mai/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/adalynn_mai_banban.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/introducing-our-new-student-services-advisor-adalynn-mai/attachment/adalynn_mai_lulu/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/introducing-our-new-student-services-advisor-adalynn-mai/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/06/adalynn_mai_lulu-e1686699446998.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://sociology.ubc.ca/news/introducing-ubc-sociologys-incoming-department-head-catherine-corrigall-brown/",
@@ -7119,6 +8066,28 @@
     "resolved_url": "https://sociology.ubc.ca/news/phd-candidate-ryan-stillwagon-receives-grant-from-ubcs-partnership-recognition-and-exploration-fund/"
   },
   {
+    "url": "https://sociology.ubc.ca/news/phd-candidate-ryan-stillwagon-receives-grant-from-ubcs-partnership-recognition-and-exploration-fund/attachment/saigephoto1_landscape/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/phd-candidate-ryan-stillwagon-receives-grant-from-ubcs-partnership-recognition-and-exploration-fund/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/01/SaigePhoto1_landscape.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/phd-candidate-ryan-stillwagon-receives-grant-from-ubcs-partnership-recognition-and-exploration-fund/attachment/saigephoto3_landscape/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/phd-candidate-ryan-stillwagon-receives-grant-from-ubcs-partnership-recognition-and-exploration-fund/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/01/Saigephoto3_landscape.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/news/phd-candidate-tori-yang-awarded-fox-international-fellowship-at-yale-university-for-2024-25/",
     "discovered_by": [
       "https://sociology.ubc.ca/news-sitemap2.xml",
@@ -7419,6 +8388,193 @@
     "resolved_url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
   },
   {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8573/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8573.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8579/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8579.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8588/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8588.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8594/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8594.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8601/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8601.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8648/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8648.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8664/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8664.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8685/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8685.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8690/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8690.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8692/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8692.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8699/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8699.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8706/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8706.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8713/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8713.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8716/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8716.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8724/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8724.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8729/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8729.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/attachment/img_8745/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/photos-from-our-2022-graduation-celebrations/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/06/IMG_8745.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/news/phyllis-johnson-was-interviewed-for-the-space-exploration-podcast-for-her-work-about-living-conditions-in-space/",
     "discovered_by": [
       "https://sociology.ubc.ca/news-sitemap.xml",
@@ -7458,6 +8614,7 @@
     "url": "https://sociology.ubc.ca/news/postdoctoral-research-fellow-recognized-for-contributions-to-work-and-family-research/",
     "discovered_by": [
       "https://sociology.ubc.ca/news-sitemap2.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-10-05T18:44:42Z",
@@ -10250,6 +11407,160 @@
     "resolved_url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
   },
   {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/amin_speech/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/amin_speech.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/catherine_speech/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/catherine_speech.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/guy_and_neil/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/guy_and_neil.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/img_7931/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/IMG_7931.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/martha_hug/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/martha_hug.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/martha_speech/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/martha_speech.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/neil_and_amin/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/neil_and_amin.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/neil_and_martha/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/neil_and_martha.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/neil_and_may/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/neil_and_may.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/neil_flowers/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/neil_flowers.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/neil_speech/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/neil_speech.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/speeches2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/speeches2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/table1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/table1.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/attachment/table2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-wishes-professor-neil-guppy-a-very-happy-retirement/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2022/05/table2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/news/ubc-students-visit-vancouver-city-hall/",
     "discovered_by": [
       "https://sociology.ubc.ca/news-sitemap.xml",
@@ -10514,6 +11825,72 @@
     "resolved_url": "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/"
   },
   {
+    "url": "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/attachment/img_1355/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/02/IMG_1355.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/attachment/img_1381/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/02/IMG_1381.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/attachment/img_1384/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/02/IMG_1384.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/attachment/img_1400/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/02/IMG_1400.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/attachment/img_1402/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/02/IMG_1402.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/attachment/img_1413/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-dr-anna-zajacova-presents-the-kaspar-naegele-honorary-lecture/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/02/IMG_1413.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/news/watch-dr-jane-sells-martha-foschi-lecture/",
     "discovered_by": [
       "https://sociology.ubc.ca/news-sitemap2.xml",
@@ -10572,6 +11949,138 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:20694",
     "resolved_url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1900/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1900.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1907/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1907.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1914/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1914.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1918/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1918.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1928/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1928.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1935/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1935.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1945/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1945.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1956/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1956.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1970/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1970.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1973/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1973.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1979/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1979.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/attachment/img_1997/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/watch-our-honours-students-present-their-research-at-our-2023-sociology-undergraduate-research-conference/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2023/05/IMG_1997.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://sociology.ubc.ca/news/watch-writing-to-be-read-an-academics-guide-to-crafting-lively-persuasive-work-contexts-senior-managing-editor-letta-page/",
@@ -10728,6 +12237,94 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:17308",
     "resolved_url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/attachment/socievent1/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/10/socievent1.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/attachment/socievent11/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/10/socievent11.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/attachment/socievent2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/10/socievent2.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/attachment/socievent3/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/10/socievent3.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/attachment/socievent4/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/10/socievent4.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/attachment/socievent7/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/10/socievent7.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/attachment/socievent8/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/10/socievent8.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/attachment/socievent9/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/welcoming-our-new-faculty-at-an-outdoor-socially-distanced-luncheon/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/10/socievent9.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://sociology.ubc.ca/news/welcoming-professor-andrew-jorgenson-to-ubc-sociology/",
@@ -11004,6 +12601,39 @@
     "resolved_url": "https://sociology.ubc.ca/research-area/environment-community/"
   },
   {
+    "url": "https://sociology.ubc.ca/research-area/environment-community/page/2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/environment-community/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/environment-community/page/2/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/environment-community/page/3/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/environment-community/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/environment-community/page/3/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/environment-community/page/4/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/environment-community/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/environment-community/page/4/"
+  },
+  {
     "url": "https://sociology.ubc.ca/research-area/family-studies/",
     "discovered_by": [
       "https://sociology.ubc.ca/research-area-sitemap.xml"
@@ -11013,6 +12643,28 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://sociology.ubc.ca/research-area/family-studies/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/family-studies/page/2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/family-studies/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/family-studies/page/2/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/family-studies/page/3/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/family-studies/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/family-studies/page/3/"
   },
   {
     "url": "https://sociology.ubc.ca/research-area/race-ethnicity-migration/",
@@ -11026,6 +12678,39 @@
     "resolved_url": "https://sociology.ubc.ca/research-area/race-ethnicity-migration/"
   },
   {
+    "url": "https://sociology.ubc.ca/research-area/race-ethnicity-migration/page/2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/race-ethnicity-migration/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/race-ethnicity-migration/page/2/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/race-ethnicity-migration/page/3/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/race-ethnicity-migration/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/race-ethnicity-migration/page/3/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/race-ethnicity-migration/page/4/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/race-ethnicity-migration/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/race-ethnicity-migration/page/4/"
+  },
+  {
     "url": "https://sociology.ubc.ca/research-area/sex-gender-sexuality/",
     "discovered_by": [
       "https://sociology.ubc.ca/research-area-sitemap.xml"
@@ -11035,6 +12720,39 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://sociology.ubc.ca/research-area/sex-gender-sexuality/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/sex-gender-sexuality/page/2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/sex-gender-sexuality/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/sex-gender-sexuality/page/2/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/sex-gender-sexuality/page/3/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/sex-gender-sexuality/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/sex-gender-sexuality/page/3/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/sex-gender-sexuality/page/4/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/sex-gender-sexuality/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/sex-gender-sexuality/page/4/"
   },
   {
     "url": "https://sociology.ubc.ca/research-area/sociological-theory/",
@@ -11057,6 +12775,28 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://sociology.ubc.ca/research-area/sociology-health/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/sociology-health/page/2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/sociology-health/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/sociology-health/page/2/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/research-area/sociology-health/page/3/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/research-area/sociology-health/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/research-area/sociology-health/page/3/"
   },
   {
     "url": "https://sociology.ubc.ca/research-area/sociology-pedagogy/",
@@ -11085,6 +12825,7 @@
     "discovered_by": [
       "https://sociology.ubc.ca/post-sitemap.xml",
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/posts",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -11098,6 +12839,7 @@
     "url": "https://sociology.ubc.ca/research/projects-initiatives/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-04-08T23:17:17Z",
@@ -11110,6 +12852,7 @@
     "url": "https://sociology.ubc.ca/research/research-streams/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-01-14T22:32:40Z",
@@ -11182,6 +12925,7 @@
     "url": "https://sociology.ubc.ca/research/sojourners/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-09-20T23:09:39Z",
@@ -11255,7 +12999,7 @@
     "status": "no_prose",
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
-    "resolved_url": "https://sociology.ubc.ca/staff-group/administrative/"
+    "resolved_url": "https://soci.cms.arts.ubc.ca/staff-group/administrative/"
   },
   {
     "url": "https://sociology.ubc.ca/tool/",
@@ -11448,6 +13192,17 @@
     "resolved_url": "https://sociology.ubc.ca/uncategorized/job-posting-student-services-advisor/"
   },
   {
+    "url": "https://sociology.ubc.ca/uncategorized/lindsey-richardsons-media/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/prof-lindsey-richardson-presents-new-research-with-bc-centre-on-substance-use-on-income-assistance-payment-schedules-and-its-effects-on-drug-use-and-related-harm/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:13782",
+    "resolved_url": "https://sociology.ubc.ca/other/lindsey-richardsons-media/"
+  },
+  {
     "url": "https://sociology.ubc.ca/uncategorized/procedures-w2017-for-faculty/",
     "discovered_by": [
       "https://sociology.ubc.ca/post-sitemap.xml",
@@ -11619,6 +13374,7 @@
     "discovered_by": [
       "https://sociology.ubc.ca/post-sitemap.xml",
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/posts",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -11632,6 +13388,7 @@
     "url": "https://sociology.ubc.ca/undergraduate/advising/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-11T19:26:57Z",
@@ -11641,9 +13398,21 @@
     "resolved_url": "https://sociology.ubc.ca/undergraduate/advising/"
   },
   {
+    "url": "https://sociology.ubc.ca/undergraduate/courses",
+    "discovered_by": [
+      "https://sociology.ubc.ca/undergraduate/sociology-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:12360",
+    "resolved_url": "https://sociology.ubc.ca/courses/"
+  },
+  {
     "url": "https://sociology.ubc.ca/undergraduate/curriculum/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-09-06T19:07:54Z",
@@ -11668,6 +13437,7 @@
     "url": "https://sociology.ubc.ca/undergraduate/family-studies/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-06-11T18:20:15Z",
@@ -11675,6 +13445,17 @@
     "reason": null,
     "article_id": "prose:sociology.ubc.ca:12824",
     "resolved_url": "https://sociology.ubc.ca/undergraduate/family-studies/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/undergraduate/family-studies/faculty/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/undergraduate/family-studies/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://sociology.ubc.ca/people/?type=faculty&research-area=&group=family-studies"
   },
   {
     "url": "https://sociology.ubc.ca/undergraduate/family-studies/family-studies-awards/",
@@ -11704,6 +13485,7 @@
     "url": "https://sociology.ubc.ca/undergraduate/funding/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-02T19:45:16Z",
@@ -11713,9 +13495,43 @@
     "resolved_url": "https://sociology.ubc.ca/undergraduate/funding/"
   },
   {
+    "url": "https://sociology.ubc.ca/undergraduate/honours",
+    "discovered_by": [
+      "https://sociology.ubc.ca/undergraduate/sociology-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:21",
+    "resolved_url": "https://sociology.ubc.ca/undergraduate/sociology-programs/honours/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/undergraduate/major",
+    "discovered_by": [
+      "https://sociology.ubc.ca/undergraduate/sociology-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:19",
+    "resolved_url": "https://sociology.ubc.ca/undergraduate/sociology-programs/major/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/undergraduate/minor",
+    "discovered_by": [
+      "https://sociology.ubc.ca/undergraduate/sociology-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:23",
+    "resolved_url": "https://sociology.ubc.ca/undergraduate/sociology-programs/minor/"
+  },
+  {
     "url": "https://sociology.ubc.ca/undergraduate/opportunities/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-26T18:15:03Z",
@@ -11776,6 +13592,7 @@
     "url": "https://sociology.ubc.ca/undergraduate/sociology-programs/",
     "discovered_by": [
       "https://sociology.ubc.ca/page-sitemap.xml",
+      "https://sociology.ubc.ca/",
       "https://sociology.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-06-14T17:47:27Z",
@@ -11821,6 +13638,28 @@
     "resolved_url": "https://sociology.ubc.ca/undergraduate/sociology-programs/minor/"
   },
   {
+    "url": "https://sociology.ubc.ca/undergraduate/sociology-programs/news/anca-bosnea-ba-sociology-minor-in-family-studies/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/undergraduate/sociology-programs/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:sociology.ubc.ca:12025",
+    "resolved_url": "https://sociology.ubc.ca/news/anca-bosnea-ba-sociology-minor-in-family-studies/"
+  },
+  {
+    "url": "https://sociology.ubc.ca/unknown_prof/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ubc-sociology-hosts-visit-day-for-incoming-students/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2020/03/unknown_prof.jpg",
+    "article_id": null,
+    "http_status": null
+  },
+  {
     "url": "https://sociology.ubc.ca/wp-admin",
     "discovered_by": [
       "https://sociology.ubc.ca/wp-json/wp/v2/news"
@@ -11829,6 +13668,17 @@
     "status": "excluded",
     "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
     "article_id": null
+  },
+  {
+    "url": "https://sociology.ubc.ca/yifei-yu-2/",
+    "discovered_by": [
+      "https://sociology.ubc.ca/news/ma-students-daniel-hwang-and-yifei-yu-receive-the-bpoc-graduate-excellence-award/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Linked binary resource, not an HTML prose article: https://soci.cms.arts.ubc.ca/wp-content/uploads/sites/3/2024/08/Yifei-Yu-e1726249468909.jpg",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://soundcloud.com/cknwnewstalk980/cknw-morning-news-with-jon-69",

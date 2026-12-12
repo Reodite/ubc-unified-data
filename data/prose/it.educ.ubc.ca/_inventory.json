@@ -3,6 +3,7 @@
     "url": "https://it.educ.ubc.ca/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://it.educ.ubc.ca/",
       "https://it.educ.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -40,6 +41,7 @@
     "url": "https://it.educ.ubc.ca/administration-communications/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://it.educ.ubc.ca/",
       "https://it.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-07-27T21:46:47Z",
@@ -121,9 +123,21 @@
     "resolved_url": "https://it.educ.ubc.ca/blt-contractors-renovation-project/"
   },
   {
+    "url": "https://it.educ.ubc.ca/book-a-computer-lab/",
+    "discovered_by": [
+      "https://it.educ.ubc.ca/computers-software-productivity-web/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:it.educ.ubc.ca:1597",
+    "resolved_url": "https://it.educ.ubc.ca/book-a-teaching-and-learning-studio/"
+  },
+  {
     "url": "https://it.educ.ubc.ca/book-a-teaching-and-learning-studio/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-post-1.xml",
+      "https://it.educ.ubc.ca/",
       "https://it.educ.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2024-08-07T18:45:27Z",
@@ -229,6 +243,28 @@
     "resolved_url": "https://it.educ.ubc.ca/computer-lab-schedule-scarfe-155/"
   },
   {
+    "url": "https://it.educ.ubc.ca/computer-lab-schedules/",
+    "discovered_by": [
+      "https://it.educ.ubc.ca/computers-software-productivity-web/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:it.educ.ubc.ca:1595",
+    "resolved_url": "https://it.educ.ubc.ca/teaching-and-learning-studio-schedules/"
+  },
+  {
+    "url": "https://it.educ.ubc.ca/computer-lab-use-policy/",
+    "discovered_by": [
+      "https://it.educ.ubc.ca/computers-software-productivity-web/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:it.educ.ubc.ca:1593",
+    "resolved_url": "https://it.educ.ubc.ca/teaching-and-learning-studio-use-policy/"
+  },
+  {
     "url": "https://it.educ.ubc.ca/computer-labs-ead-migration/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -253,9 +289,21 @@
     "resolved_url": "https://it.educ.ubc.ca/computer-labs-migrated-to-ead/"
   },
   {
+    "url": "https://it.educ.ubc.ca/computer-labs/",
+    "discovered_by": [
+      "https://it.educ.ubc.ca/computers-software-productivity-web/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:it.educ.ubc.ca:1599",
+    "resolved_url": "https://it.educ.ubc.ca/teaching-and-learning-studios/"
+  },
+  {
     "url": "https://it.educ.ubc.ca/computers-software-productivity-web/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://it.educ.ubc.ca/",
       "https://it.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2016-06-09T22:08:40Z",
@@ -268,6 +316,7 @@
     "url": "https://it.educ.ubc.ca/contact/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://it.educ.ubc.ca/",
       "https://it.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2016-01-22T22:48:03Z",
@@ -388,6 +437,7 @@
     "url": "https://it.educ.ubc.ca/faq/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://it.educ.ubc.ca/",
       "https://it.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2017-06-02T18:02:32Z",
@@ -601,6 +651,28 @@
     "resolved_url": "https://it.educ.ubc.ca/news/"
   },
   {
+    "url": "https://it.educ.ubc.ca/news/it-transition-announcement.html",
+    "discovered_by": [
+      "https://it.educ.ubc.ca/audio-visual-services-transition-update/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://it.educ.ubc.ca/news/it-transition-announcement.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://it.educ.ubc.ca/news/it-transition-update.html",
+    "discovered_by": [
+      "https://it.educ.ubc.ca/audio-visual-services-transition-update/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://it.educ.ubc.ca/news/it-transition-update.html",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://it.educ.ubc.ca/old-home-page-w-iso/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-page-1.xml",
@@ -685,6 +757,17 @@
     "resolved_url": "https://it.educ.ubc.ca/spss-license-service-change/"
   },
   {
+    "url": "https://it.educ.ubc.ca/spss-license-service-change/:https://it.ubc.ca/services/email-voice-internet/myvpn/myvpn-setup-mac-os-x%22",
+    "discovered_by": [
+      "https://it.educ.ubc.ca/spss-license-service-change/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://it.educ.ubc.ca/spss-license-service-change/:https:/it.ubc.ca/services/email-voice-internet/myvpn/myvpn-setup-mac-os-x",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://it.educ.ubc.ca/student-printing/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-post-1.xml",
@@ -736,6 +819,7 @@
     "url": "https://it.educ.ubc.ca/teaching-learning/",
     "discovered_by": [
       "https://it.educ.ubc.ca/wp-sitemap-posts-page-1.xml",
+      "https://it.educ.ubc.ca/",
       "https://it.educ.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-04-25T19:11:59Z",
@@ -875,6 +959,17 @@
     "reason": null,
     "article_id": "prose:it.educ.ubc.ca:4072",
     "resolved_url": "https://it.educ.ubc.ca/video-web-conferencing-support/"
+  },
+  {
+    "url": "https://it.educ.ubc.ca/video-web-conferencing/",
+    "discovered_by": [
+      "https://it.educ.ubc.ca/teaching-learning/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:it.educ.ubc.ca:1584",
+    "resolved_url": "https://it.educ.ubc.ca/room-bookings/"
   },
   {
     "url": "https://it.educ.ubc.ca/web-request-form/",

@@ -1,0 +1,2 @@
+  
+Effective November 1, 2020 all orders will be charged via Workday and require pre\-approval authorization\. Please submit a signed [pre\-approval form \(Internal Sales Delivery Form\)](https://research.ubc.ca/sites/default/files/documents/ACS%20Internal%20Sales%20Delivery%20Authorization%20Form.pdf) for each Primary/Driver Worktag you wish to have set up for billing purposes with ACS\. Statements will continue to be emailed monthly\. For more information see [Orders, Deliveries, and Transfers](https://research.ubc.ca/node/689)\.

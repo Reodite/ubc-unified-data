@@ -1,0 +1,1 @@
+Song MJ, Nikoo M, Choi F, Schütz CG, Jang K, Krausz RM\. **Childhood trauma and lifetime traumatic brain injury among individuals who are homeless\.** *J Head Trauma Rehabil\.* 2017 May 17 epub ahead of print\.

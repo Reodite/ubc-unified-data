@@ -1,0 +1,1 @@
+Elliott AM, Souich du C, Adam S, Dragojlovic N, van Karnebeek C, Nelson TN, Lehman A, CAUSES Study, Lynd LD, Friedman JM\. **The Genomic Consultation Service: A clinical service designed to improve patient selection for genome\-wide sequencing in British Columbia\.** *Mol Genet Genomic Med*\. 2018 May 30 epub ahead of print\.

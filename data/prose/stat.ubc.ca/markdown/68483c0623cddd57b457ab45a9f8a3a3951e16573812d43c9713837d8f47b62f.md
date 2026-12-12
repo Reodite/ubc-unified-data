@@ -1,0 +1,1 @@
+Malay Ghosh, James V\. Zidek, Tapabrata Maiti and Rick White: "Weighted Likelihoods for the NEF\-QVF Family with Application", 2003\.

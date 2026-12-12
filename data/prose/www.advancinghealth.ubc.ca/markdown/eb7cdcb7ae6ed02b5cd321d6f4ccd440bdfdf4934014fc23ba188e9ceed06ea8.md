@@ -1,0 +1,1 @@
+Nikolova S, Harrison M, Sutton M\. **The Impact of Waiting Time on Health Gains from Surgery: Evidence from a National Patient\-reported Outcome Dataset**\. *Health Econ*\. 2016 Aug;25\(8\):955\-68\. doi:10\.1002/hec\.3195\. Epub 2015 May 26\.

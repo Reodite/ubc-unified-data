@@ -1,0 +1,3 @@
+[Embedded object \(view source\)](https://inclusive-campus.osot.ubc.ca/files/2021/03/Pidgeon_2008_indigenous_theorizing_of_success_and_retention23640.pdf)
+
+[Download "Pidgeon \(2008\) Indigenous Theorizing of Success and Retention"](https://inclusive-campus.osot.ubc.ca/files/2021/03/Pidgeon_2008_indigenous_theorizing_of_success_and_retention23640.pdf "Pidgeon (2008) Indigenous Theorizing of Success and Retention")

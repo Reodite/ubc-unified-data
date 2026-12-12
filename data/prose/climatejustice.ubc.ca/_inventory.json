@@ -34,6 +34,7 @@
     "url": "https://climatejustice.ubc.ca/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -59,10 +60,11 @@
     "discovered_by": [
       "https://climatejustice.ubc.ca/post-sitemap.xml",
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/posts",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-09T18:45:15Z",
+    "source_modified_at": "2026-12-08T21:33:52Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:climatejustice.ubc.ca:13966",
@@ -72,6 +74,7 @@
     "url": "https://climatejustice.ubc.ca/about/ccj-strategic-plan/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-02-08T00:34:28Z",
@@ -81,9 +84,32 @@
     "resolved_url": "https://climatejustice.ubc.ca/about/ccj-strategic-plan/"
   },
   {
+    "url": "https://climatejustice.ubc.ca/about/contact",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:climatejustice.ubc.ca:14049",
+    "resolved_url": "https://climatejustice.ubc.ca/work-with-us/contact/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/about/faculty-affiliation/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/work-with-us/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatejustice.ubc.ca:15110",
+    "resolved_url": "https://climatejustice.ubc.ca/work-with-us/faculty-affiliation/"
+  },
+  {
     "url": "https://climatejustice.ubc.ca/about/guiding-principles/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-12-13T01:00:10Z",
@@ -93,9 +119,21 @@
     "resolved_url": "https://climatejustice.ubc.ca/about/guiding-principles/"
   },
   {
+    "url": "https://climatejustice.ubc.ca/about/job-opportunities/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/work-with-us/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatejustice.ubc.ca:14045",
+    "resolved_url": "https://climatejustice.ubc.ca/work-with-us/job-opportunities/"
+  },
+  {
     "url": "https://climatejustice.ubc.ca/about/mission-and-mandate/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/posts",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
@@ -114,7 +152,18 @@
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:climatejustice.ubc.ca:15293",
-    "resolved_url": "https://climatejustice.ubc.ca/about/mission-and-mandate/"
+    "resolved_url": "https://cfcj.cms.arts.ubc.ca/about/mission-and-mandate/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/about/mission-and-principles/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/work-with-us/graduate-students/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/about/mission-and-principles/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/",
@@ -128,15 +177,80 @@
     "resolved_url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/"
   },
   {
+    "url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/2/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/affiliate-groups/faculty/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/2/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/3/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/3/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/4/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/3/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/4/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/5/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/6/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/5/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/6/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/7/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/6/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/7/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/affiliate-groups/faculty/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/affiliate-groups/faculty/page/7/"
+  },
+  {
     "url": "https://climatejustice.ubc.ca/affiliate-groups/postdoctoral-fellows/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/affiliate-groups-sitemap.xml"
     ],
     "source_modified_at": "2026-09-25T16:45:17+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://climatejustice.ubc.ca/affiliate-groups/postdoctoral-fellows/"
+    "status": "unavailable",
+    "reason": "TimeoutError: The operation was aborted due to timeout",
+    "article_id": null
   },
   {
     "url": "https://climatejustice.ubc.ca/affiliate-groups/steering-committee/",
@@ -156,9 +270,9 @@
     ],
     "source_modified_at": "2019-04-03T20:39:39+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/alumni/",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/about/alumni/",
     "article_id": null,
-    "http_status": 403
+    "http_status": 404
   },
   {
     "url": "https://climatejustice.ubc.ca/author/ematve01/",
@@ -187,9 +301,9 @@
     ],
     "source_modified_at": "2019-04-03T20:39:05+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/awards/",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/about/awards/",
     "article_id": null,
-    "http_status": 403
+    "http_status": 404
   },
   {
     "url": "https://climatejustice.ubc.ca/community/",
@@ -198,14 +312,15 @@
     ],
     "source_modified_at": "2019-04-03T20:40:21+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/community/",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/undergraduate/opportunities/",
     "article_id": null,
-    "http_status": 403
+    "http_status": 404
   },
   {
     "url": "https://climatejustice.ubc.ca/donate/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-05-05T21:22:42Z",
@@ -258,21 +373,33 @@
     "article_id": null
   },
   {
+    "url": "https://climatejustice.ubc.ca/events/event/ubc-post-cop-observers-webinar/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/post-sitemap.xml",
+      "https://climatejustice.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-11-19T20:59:37Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
     "url": "https://climatejustice.ubc.ca/graduate-program/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2019-04-03T20:43:17+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/graduate-program/",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/graduate/",
     "article_id": null,
-    "http_status": 403
+    "http_status": 404
   },
   {
     "url": "https://climatejustice.ubc.ca/news",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
       "https://climatejustice.ubc.ca/news-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-08-16T09:20:45Z",
@@ -285,6 +412,7 @@
     "url": "https://climatejustice.ubc.ca/news-events/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-02-15T00:40:57Z",
@@ -297,6 +425,7 @@
     "url": "https://climatejustice.ubc.ca/news-events/in-the-media/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-10-08T23:37:35Z",
@@ -464,6 +593,7 @@
     "url": "https://climatejustice.ubc.ca/news/compromise-or-corporate-boon/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/news-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-11-19T20:22:41Z",
@@ -574,6 +704,7 @@
     "url": "https://climatejustice.ubc.ca/news/naomi-klein-mcf-award/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/news-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-09-25T22:52:47Z",
@@ -1102,6 +1233,7 @@
     "url": "https://climatejustice.ubc.ca/newsletter/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-01T21:52:26Z",
@@ -1331,6 +1463,28 @@
     "resolved_url": "https://climatejustice.ubc.ca/research-area/climate-just-housing-transport-energy-and-infrastructure/"
   },
   {
+    "url": "https://climatejustice.ubc.ca/research-area/climate-just-housing-transport-energy-and-infrastructure/page/2/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/climate-just-housing-transport-energy-and-infrastructure/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/climate-just-housing-transport-energy-and-infrastructure/page/2/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/climate-just-housing-transport-energy-and-infrastructure/page/3/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/climate-just-housing-transport-energy-and-infrastructure/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/climate-just-housing-transport-energy-and-infrastructure/page/3/"
+  },
+  {
     "url": "https://climatejustice.ubc.ca/research-area/conspiracy-culture-authoritarianism-and-ecofascism/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/research-area-sitemap.xml"
@@ -1340,6 +1494,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://climatejustice.ubc.ca/research-area/conspiracy-culture-authoritarianism-and-ecofascism/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/conspiracy-culture-authoritarianism-and-ecofascism/page/2/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/conspiracy-culture-authoritarianism-and-ecofascism/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/conspiracy-culture-authoritarianism-and-ecofascism/page/2/"
   },
   {
     "url": "https://climatejustice.ubc.ca/research-area/indigenous-climate-research-and-action/",
@@ -1353,6 +1518,28 @@
     "resolved_url": "https://climatejustice.ubc.ca/research-area/indigenous-climate-research-and-action/"
   },
   {
+    "url": "https://climatejustice.ubc.ca/research-area/indigenous-climate-research-and-action/page/2/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/indigenous-climate-research-and-action/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/indigenous-climate-research-and-action/page/2/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/indigenous-climate-research-and-action/page/3/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/indigenous-climate-research-and-action/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/indigenous-climate-research-and-action/page/3/"
+  },
+  {
     "url": "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/research-area-sitemap.xml"
@@ -1364,6 +1551,39 @@
     "resolved_url": "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/"
   },
   {
+    "url": "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/page/2/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/page/2/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/page/3/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/page/3/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/page/4/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/reparative-green-economies-democracies-and-solidarity/page/4/"
+  },
+  {
     "url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/research-area-sitemap.xml"
@@ -1373,6 +1593,50 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/2/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/2/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/3/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/2/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/3/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/4/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/5/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/4/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/5/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://climatejustice.ubc.ca/research-area/social-and-institutional-drivers-of-ecological-crisis/page/5/"
   },
   {
     "url": "https://climatejustice.ubc.ca/research-resources/",
@@ -1389,6 +1653,7 @@
     "url": "https://climatejustice.ubc.ca/research/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-23T22:55:25Z",
@@ -1401,6 +1666,7 @@
     "url": "https://climatejustice.ubc.ca/research/research-streams/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-23T23:23:22Z",
@@ -1427,10 +1693,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:56:06+00:00",
-    "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/climate-just-housing-transport-and-infrastructure/",
-    "article_id": null,
-    "http_status": 403
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatejustice.ubc.ca:14027",
+    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/climate-just-housing-transport-energy-and-infrastructure/",
@@ -1462,10 +1728,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:50:56+00:00",
-    "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/debt-and-reparations/",
-    "article_id": null,
-    "http_status": 403
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatejustice.ubc.ca:14027",
+    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/emergent-climate-response-research/",
@@ -1473,10 +1739,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:47:57+00:00",
-    "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/emergent-climate-response-research/",
-    "article_id": null,
-    "http_status": 403
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatejustice.ubc.ca:14027",
+    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/indigenous-climate-research-and-action/",
@@ -1497,9 +1763,9 @@
     ],
     "source_modified_at": "2025-04-15T19:45:25+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/indigenous-led-c%E2%80%A6ion-and-planning/",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/research/research-streams/indigenous-led-c%E2%80%A6ion-and-planning/",
     "article_id": null,
-    "http_status": 403
+    "http_status": 404
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/labour-of-climate-adaptation-and-mitigation/",
@@ -1507,10 +1773,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:49:50+00:00",
-    "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/labour-of-climate-adaptation-and-mitigation/",
-    "article_id": null,
-    "http_status": 403
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatejustice.ubc.ca:14027",
+    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/narratives-visions-and-vocabularies-of-climate-justice/",
@@ -1518,10 +1784,10 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:58:23+00:00",
-    "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/narratives-visions-and-vocabularies-of-climate-justice/",
-    "article_id": null,
-    "http_status": 403
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatejustice.ubc.ca:14027",
+    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
   },
   {
     "url": "https://climatejustice.ubc.ca/research/research-streams/reparative-green-economies-democracies-and-solidarity/",
@@ -1553,15 +1819,16 @@
       "https://climatejustice.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2025-04-15T19:59:50+00:00",
-    "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/research/research-streams/transforming-institutions-and-governance-for-climate-justice/",
-    "article_id": null,
-    "http_status": 403
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:climatejustice.ubc.ca:14027",
+    "resolved_url": "https://climatejustice.ubc.ca/research/research-streams/"
   },
   {
     "url": "https://climatejustice.ubc.ca/resources/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-26T19:32:03Z",
@@ -1702,6 +1969,7 @@
     "url": "https://climatejustice.ubc.ca/uncategorized/climate-justice-holiday-reading-list/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/post-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-12-02T21:48:38Z",
@@ -1717,9 +1985,9 @@
     ],
     "source_modified_at": "2019-04-03T20:44:02+00:00",
     "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 403: https://climatejustice.ubc.ca/undergraduate-program/",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/undergraduate/",
     "article_id": null,
-    "http_status": 403
+    "http_status": 404
   },
   {
     "url": "https://climatejustice.ubc.ca/urban-climate-justice-from-below/",
@@ -1737,6 +2005,7 @@
     "url": "https://climatejustice.ubc.ca/work-with-us/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-23T22:42:18Z",
@@ -1749,6 +2018,7 @@
     "url": "https://climatejustice.ubc.ca/work-with-us/climate-justice-student-collective/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-03T23:41:18Z",
@@ -1761,11 +2031,12 @@
     "url": "https://climatejustice.ubc.ca/work-with-us/contact/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-07-29T19:17:03Z",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:climatejustice.ubc.ca:14049",
     "resolved_url": "https://climatejustice.ubc.ca/work-with-us/contact/"
   },
@@ -1773,6 +2044,7 @@
     "url": "https://climatejustice.ubc.ca/work-with-us/faculty-affiliation/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-05-14T22:24:21Z",
@@ -1785,6 +2057,7 @@
     "url": "https://climatejustice.ubc.ca/work-with-us/graduate-students/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-12-22T20:46:09Z",
@@ -1797,6 +2070,7 @@
     "url": "https://climatejustice.ubc.ca/work-with-us/job-opportunities/",
     "discovered_by": [
       "https://climatejustice.ubc.ca/page-sitemap.xml",
+      "https://climatejustice.ubc.ca/",
       "https://climatejustice.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-09T19:26:53Z",
@@ -1804,6 +2078,39 @@
     "reason": null,
     "article_id": "prose:climatejustice.ubc.ca:14045",
     "resolved_url": "https://climatejustice.ubc.ca/work-with-us/job-opportunities/"
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/work-with-us/job-opportunities/hiring-call-program-engagement-manager/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/news/now-hiring-program-engagement-manager/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/work-with-us/job-opportunities/hiring-call-program-engagement-manager/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/work-with-us/job-opportunities/hiring-call-research-contract/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/news/now-hiring-research-contract-to-support-bc-first-nations-climate-strategy/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/work-with-us/job-opportunities/hiring-call-research-contract/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://climatejustice.ubc.ca/work-with-us/job-opportunities/hiring-call-wl-w23/",
+    "discovered_by": [
+      "https://climatejustice.ubc.ca/news/now-hiring-program-engagement-manager-copy/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://climatejustice.ubc.ca/work-with-us/job-opportunities/hiring-call-wl-w23/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://geog.ubc.ca/news/students-from-the-climate-studies-action-certificate-host-youth-climate-corps-town-hall/",
@@ -1851,16 +2158,6 @@
       "https://climatejustice.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-09-18T23:22:22Z",
-    "status": "excluded",
-    "reason": "Different source host; not traversed from this inventory.",
-    "article_id": null
-  },
-  {
-    "url": "https://www.youtube.com/watch?v=3Z2ejD0NgqE",
-    "discovered_by": [
-      "https://climatejustice.ubc.ca/wp-json/wp/v2/posts"
-    ],
-    "source_modified_at": "2026-12-04T19:45:29Z",
     "status": "excluded",
     "reason": "Different source host; not traversed from this inventory.",
     "article_id": null

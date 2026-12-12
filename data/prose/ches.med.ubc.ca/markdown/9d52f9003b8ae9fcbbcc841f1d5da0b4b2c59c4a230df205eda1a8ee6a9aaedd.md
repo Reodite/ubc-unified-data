@@ -1,0 +1,1 @@
+Towle A, Godolphin W\. [Patients as educators: interprofessional learning for patient\-centred care](https://www.tandfonline.com/doi/abs/10.3109/0142159X.2012.737966)\. Medical Teacher\. 2013 Mar 1;35\(3\):219\-225\.

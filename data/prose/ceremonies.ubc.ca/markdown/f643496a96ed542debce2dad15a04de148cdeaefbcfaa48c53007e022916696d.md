@@ -1,0 +1,3 @@
+The BC Flag \(Main Mall and Agronomy Road\) will be lowered on **Friday,** **June 6**, in memory of **Johnna Fisher**, who passed away on June 1, 2014\.
+
+Dr\. Fisher graduated from [UBC Department of Philosophy](http://philosophy.ubc.ca/johnna-fisher-1964-2014/) in 2001, and has been teaching there since 2004 as a continuing sessional\.  Johnna was actively involved in organizing undergraduate activities in the Department\.

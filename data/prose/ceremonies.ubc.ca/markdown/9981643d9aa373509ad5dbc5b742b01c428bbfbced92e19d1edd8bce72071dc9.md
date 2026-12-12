@@ -1,0 +1,3 @@
+The BC, Musqueam and UBC flags \(at the North Plaza of the [Life Building](http://maps.ubc.ca/PROD/index_detail.php?show=y,n,n,n,n,y&amp;bldg2Search=&amp;locat1=790)\) will be lowered Monday, February 28, 2022 in remembrance\.
+
+[Professor Emeritus Johannes Barnard](https://phas.ubc.ca/johannes-hannes-barnard-1929-2022) passed away on February 5, 2022\. Prof\. Barnard taught in the Department of Physics &amp; Astronomy from 1959 until 1994, when he retired after 35 years of service to the university\.

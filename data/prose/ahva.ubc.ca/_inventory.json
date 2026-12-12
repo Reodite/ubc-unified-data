@@ -473,6 +473,7 @@
     "url": "https://ahva.ubc.ca/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -483,9 +484,43 @@
     "resolved_url": "https://ahva.ubc.ca/"
   },
   {
+    "url": "https://ahva.ubc.ca/76__hx_invite-2/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/shawn-hunt/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:e7590c86c21f08dab87e1205",
+    "resolved_url": "https://ahva.ubc.ca/76__hx_invite-2/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/?p=36309",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/jasleen-kaur-ahva-distinguished-visiting-artist-2026/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:4476453742d0dda932adc84c",
+    "resolved_url": "https://ahva.ubc.ca/?p=36309"
+  },
+  {
+    "url": "https://ahva.ubc.ca/?p=36312",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/jasleen-kaur-ahva-distinguished-visiting-artist-2026/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:2b7d381981ed12474efe726c",
+    "resolved_url": "https://ahva.ubc.ca/?p=36312"
+  },
+  {
     "url": "https://ahva.ubc.ca/about/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-20T16:18:58Z",
@@ -498,6 +533,7 @@
     "url": "https://ahva.ubc.ca/about/alumni/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-20T18:28:27Z",
@@ -563,14 +599,26 @@
     "resolved_url": "https://ahva.ubc.ca/about/facilities/"
   },
   {
+    "url": "https://ahva.ubc.ca/about/contact",
+    "discovered_by": [
+      "https://ahva.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:14049",
+    "resolved_url": "https://ahva.ubc.ca/about/contact-us/"
+  },
+  {
     "url": "https://ahva.ubc.ca/about/contact-us/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-06-20T17:31:19Z",
-    "status": "collected",
-    "reason": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ahva.ubc.ca:14049",
     "resolved_url": "https://ahva.ubc.ca/about/contact-us/"
   },
@@ -589,6 +637,7 @@
     "url": "https://ahva.ubc.ca/about/donate/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-04-07T22:56:21Z",
@@ -612,6 +661,7 @@
     "url": "https://ahva.ubc.ca/about/facilities/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-28T20:24:37Z",
@@ -709,6 +759,7 @@
     "url": "https://ahva.ubc.ca/about/job-opportunities/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-08-13T23:54:33Z",
@@ -1136,6 +1187,7 @@
     "url": "https://ahva.ubc.ca/courses/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-09T23:42:57Z",
@@ -1150,9 +1202,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2021-09-02T00:06:48+00:00",
-    "status": "unavailable",
-    "reason": "TimeoutError: The operation was aborted due to timeout",
-    "article_id": null
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:ahva.ubc.ca:30685",
+    "resolved_url": "https://ahva.ubc.ca/courses/"
   },
   {
     "url": "https://ahva.ubc.ca/courses/ccst-courses/",
@@ -1186,6 +1239,17 @@
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:ahva.ubc.ca:30685",
     "resolved_url": "https://ahva.ubc.ca/courses/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/department-statement-regarding-wetsuweten-land-defenders/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/wetsuweten-solidarity-statement/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:35cba0837e38325992df7741",
+    "resolved_url": "https://ahva.ubc.ca/department-statement-regarding-wetsuweten-land-defenders/"
   },
   {
     "url": "https://ahva.ubc.ca/events",
@@ -1284,6 +1348,17 @@
     "resolved_url": "https://ahva.ubc.ca/newsletter-2020/farewell/"
   },
   {
+    "url": "https://ahva.ubc.ca/funding/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/graduate/phd-program/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:14ebf902ee76d480caeaea2c",
+    "resolved_url": "https://ahva.ubc.ca/funding/"
+  },
+  {
     "url": "https://ahva.ubc.ca/graduate-degree/ma-art-history/",
     "discovered_by": [
       "https://ahva.ubc.ca/graduate-degree-sitemap.xml"
@@ -1293,6 +1368,17 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ahva.ubc.ca/graduate-degree/ma-art-history/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/graduate-degree/ma-art-history/page/2/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/graduate-degree/ma-art-history/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:9d2f719c9e14a2cd5cf713a8",
+    "resolved_url": "https://ahva.ubc.ca/graduate-degree/ma-art-history/page/2/"
   },
   {
     "url": "https://ahva.ubc.ca/graduate-degree/ma-critical-and-curatorial-studies/",
@@ -1317,6 +1403,17 @@
     "resolved_url": "https://ahva.ubc.ca/graduate-degree/mfa-visual-art/"
   },
   {
+    "url": "https://ahva.ubc.ca/graduate-degree/mfa-visual-art/page/2/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/graduate-degree/mfa-visual-art/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:1b832a3950da3d699de62fea",
+    "resolved_url": "https://ahva.ubc.ca/graduate-degree/mfa-visual-art/page/2/"
+  },
+  {
     "url": "https://ahva.ubc.ca/graduate-degree/phd-art-history/",
     "discovered_by": [
       "https://ahva.ubc.ca/graduate-degree-sitemap.xml"
@@ -1326,6 +1423,28 @@
     "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
     "resolved_url": "https://ahva.ubc.ca/graduate-degree/phd-art-history/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/graduate-degree/phd-art-history/page/2/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/graduate-degree/phd-art-history/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:025009a732bac13e4a0219fa",
+    "resolved_url": "https://ahva.ubc.ca/graduate-degree/phd-art-history/page/2/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/graduate-degree/phd-art-history/page/3/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/graduate-degree/phd-art-history/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:5f165c150bc483a748ac5632",
+    "resolved_url": "https://ahva.ubc.ca/graduate-degree/phd-art-history/page/3/"
   },
   {
     "url": "https://ahva.ubc.ca/graduate-program/",
@@ -1342,6 +1461,7 @@
     "url": "https://ahva.ubc.ca/graduate/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-23T22:53:37Z",
@@ -1354,6 +1474,7 @@
     "url": "https://ahva.ubc.ca/graduate/admissions/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T17:56:09Z",
@@ -1366,6 +1487,7 @@
     "url": "https://ahva.ubc.ca/graduate/advising/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-07T20:50:01Z",
@@ -1400,6 +1522,7 @@
     "url": "https://ahva.ubc.ca/graduate/funding/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-10-12T22:18:11Z",
@@ -1522,6 +1645,7 @@
     "url": "https://ahva.ubc.ca/graduate/masters-program/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-28T18:17:44Z",
@@ -1625,6 +1749,7 @@
     "url": "https://ahva.ubc.ca/graduate/opportunities/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-08-12T18:30:30Z",
@@ -1649,6 +1774,7 @@
     "url": "https://ahva.ubc.ca/graduate/opportunities/wreck-journal/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-10T22:24:23Z",
@@ -1705,6 +1831,7 @@
     "url": "https://ahva.ubc.ca/graduate/phd-program/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-12-08T23:07:29Z",
@@ -1741,10 +1868,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2021-09-02T00:08:06+00:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/people/?type=faculty&research-area=&group=emeriti&faculty-group=emeriti&research-area="
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:40c468248c33f969ebfab92f",
+    "resolved_url": "https://ahva.ubc.ca/group/emeritus/"
   },
   {
     "url": "https://ahva.ubc.ca/group/full-time-faculty/",
@@ -1752,10 +1879,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2021-09-02T00:15:54+00:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/people/?type=faculty&research-area=&group=full-time-faculty&faculty-group=full-time-faculty&research-area="
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:04f21427805e24a7f27aa0e3",
+    "resolved_url": "https://ahva.ubc.ca/group/full-time-faculty/"
   },
   {
     "url": "https://ahva.ubc.ca/group/phd/",
@@ -1763,10 +1890,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2021-09-02T00:16:02+00:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/people/?type=graduate_student&graduate-degree=phd-art-history"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:ce6dfc1d1e29aca5fcec3431",
+    "resolved_url": "https://ahva.ubc.ca/group/phd/"
   },
   {
     "url": "https://ahva.ubc.ca/group/sessional-faculty/",
@@ -1774,10 +1901,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2021-09-02T00:07:50+00:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/people/?type=faculty&research-area=&group=sessional-faculty&faculty-group=sessional-faculty&research-area="
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:d3fad07f0ca2faecc05c375e",
+    "resolved_url": "https://ahva.ubc.ca/group/sessional-faculty/"
   },
   {
     "url": "https://ahva.ubc.ca/group/staff/",
@@ -1785,10 +1912,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2021-09-02T00:07:43+00:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/people/?type=staff"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:60b2887f85dc578585567d4a",
+    "resolved_url": "https://ahva.ubc.ca/group/staff/"
   },
   {
     "url": "https://ahva.ubc.ca/group/visual-art-faculty/",
@@ -1796,10 +1923,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2021-09-02T00:07:34+00:00",
-    "status": "excluded",
-    "reason": "Individual profile or event record rather than a prose article.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/people/?type=faculty&research-area=visual-art&group=&faculty-group=&research-area=visual-art"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:84ecf5d89bc0e90b7219a650",
+    "resolved_url": "https://ahva.ubc.ca/group/visual-art-faculty/"
   },
   {
     "url": "https://ahva.ubc.ca/head-notes/",
@@ -1809,8 +1936,30 @@
     "source_modified_at": "2023-06-02T23:09:19+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:ahva.ubc.ca:31312",
-    "resolved_url": "https://ahva.ubc.ca/newsletter-2020/head-notes/"
+    "article_id": "prose:ahva.ubc.ca:81d43c4f19ee802c8a9172ce",
+    "resolved_url": "https://ahva.ubc.ca/head-notes/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/image1-2-2/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/shawn-hunt/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:2d53bcd74a81d459272780bd",
+    "resolved_url": "https://ahva.ubc.ca/image1-2-2/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/image7-2/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/shawn-hunt/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:9f7a62d6eebc11dbdddfbb1a",
+    "resolved_url": "https://ahva.ubc.ca/image7-2/"
   },
   {
     "url": "https://ahva.ubc.ca/job-opportunities/print-media-technician-leave-replacement-2026/",
@@ -1867,10 +2016,32 @@
       "https://ahva.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2021-10-22T16:10:37Z",
-    "status": "unavailable",
-    "reason": "ProseFetchError: HTTP 404: https://ahva.ubc.ca/job-opportunities/seeking-research-assistants-for-red-on-red-on-the-workshop-floor-indigeneity-and-the-labour-theory-of-value-or-the-value-of-labour-for-indigeneity/",
-    "article_id": null,
-    "http_status": 404
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:31719",
+    "resolved_url": "https://ahva.ubc.ca/job-opportunities/seeking-research-assistants-for-red-on-red-on-the-workshop-floor-indigeneity-and-the-labour-theory-of-value-or-the-value-of-labour-for-indigeneity/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/ken-lum-1-dossier-lowres-3/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/ken-lum/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:8e1c614a7453f105fbfa59e3",
+    "resolved_url": "https://ahva.ubc.ca/ken-lum-1-dossier-lowres-3/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/ken-lum/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/dana-claxton-and-kenneth-lum-honoured-with-major-art-awards/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:21bd4b9b89ee4d1c787e4c0c",
+    "resolved_url": "https://ahva.ubc.ca/ken-lum/"
   },
   {
     "url": "https://ahva.ubc.ca/koerner-artist-in-residence/",
@@ -1880,8 +2051,8 @@
     "source_modified_at": "2023-06-02T23:10:50+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:ahva.ubc.ca:31351",
-    "resolved_url": "https://ahva.ubc.ca/newsletter-2020/koerner-artist-in-residence/"
+    "article_id": "prose:ahva.ubc.ca:a6ef35dbd444b4e141eed34a",
+    "resolved_url": "https://ahva.ubc.ca/koerner-artist-in-residence/"
   },
   {
     "url": "https://ahva.ubc.ca/location/",
@@ -1889,9 +2060,9 @@
       "https://ahva.ubc.ca/location-sitemap.xml"
     ],
     "source_modified_at": "2025-07-29T20:09:02+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:dbd95890d344663a18431a64",
     "resolved_url": "https://ahva.ubc.ca/location/"
   },
   {
@@ -2154,26 +2325,28 @@
     "source_modified_at": "2023-06-02T23:12:39+00:00",
     "status": "collected",
     "reason": null,
-    "article_id": "prose:ahva.ubc.ca:31385",
-    "resolved_url": "https://ahva.ubc.ca/newsletter-2020/music-art-and-architecture-library/"
+    "article_id": "prose:ahva.ubc.ca:2859ec88cd49f267fa24c0f1",
+    "resolved_url": "https://ahva.ubc.ca/music-art-and-architecture-library/"
   },
   {
     "url": "https://ahva.ubc.ca/news",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
       "https://ahva.ubc.ca/news-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-10T23:28:14Z",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/news/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:13949",
+    "resolved_url": "https://ahva.ubc.ca/news"
   },
   {
     "url": "https://ahva.ubc.ca/news-events/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-03-02T23:41:15Z",
@@ -2186,6 +2359,7 @@
     "url": "https://ahva.ubc.ca/news-events/exhibitions/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-04-12T21:58:29Z",
@@ -2399,6 +2573,17 @@
     "resolved_url": "https://ahva.ubc.ca/news/48th-ubc-ahva-graduate-symposium-call-for-papers/"
   },
   {
+    "url": "https://ahva.ubc.ca/news/48th-ubc-ahva-graduate-symposium-call-for-papers/attachment/2025-ahva-ubc-graduate-symposium-poster_final/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/48th-ubc-ahva-graduate-symposium-call-for-papers/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:84af06e5b1f6a7a818ffa11f",
+    "resolved_url": "https://ahva.ubc.ca/news/48th-ubc-ahva-graduate-symposium-call-for-papers/attachment/2025-ahva-ubc-graduate-symposium-poster_final/"
+  },
+  {
     "url": "https://ahva.ubc.ca/news/a-thousand-kinds-of-wind-unveiled-at-gordon-neighbourhood-house/",
     "discovered_by": [
       "https://ahva.ubc.ca/news-sitemap.xml",
@@ -2469,6 +2654,17 @@
     "reason": null,
     "article_id": "prose:ahva.ubc.ca:35294",
     "resolved_url": "https://ahva.ubc.ca/news/ahva-alumna-adrienne-fast-and-faculty-camille-usher-appointed-as-vancouver-art-gallery-curators/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/news/ahva-alumna-adrienne-fast-and-faculty-camille-usher-appointed-as-vancouver-art-gallery-curators/attachment/dr-adrienne-fast-and-dr-camille-georgeson-usher-photo-vancouver-art-gallery/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/ahva-alumna-adrienne-fast-and-faculty-camille-usher-appointed-as-vancouver-art-gallery-curators/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:65fd6c77aaf5b430e58ef59b",
+    "resolved_url": "https://ahva.ubc.ca/news/ahva-alumna-adrienne-fast-and-faculty-camille-usher-appointed-as-vancouver-art-gallery-curators/attachment/dr-adrienne-fast-and-dr-camille-georgeson-usher-photo-vancouver-art-gallery/"
   },
   {
     "url": "https://ahva.ubc.ca/news/ahva-alumna-jayne-wilkinson-is-editor-in-chief-of-canadian-art/",
@@ -2546,6 +2742,7 @@
     "url": "https://ahva.ubc.ca/news/ahva-alumni-shortlisted-for-the-2026-lind-prize/",
     "discovered_by": [
       "https://ahva.ubc.ca/news-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-11-10T22:20:27Z",
@@ -2685,6 +2882,28 @@
     "reason": null,
     "article_id": "prose:ahva.ubc.ca:35110",
     "resolved_url": "https://ahva.ubc.ca/news/ahva-members-recipients-of-rac-awards/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/news/ahva-members-recipients-of-rac-awards/attachment/facebook_x_1/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/ahva-members-recipients-of-rac-awards/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:06407a6a9348669ce84fce2c",
+    "resolved_url": "https://ahva.ubc.ca/news/ahva-members-recipients-of-rac-awards/attachment/facebook_x_1/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/news/ahva-members-recipients-of-rac-awards/attachment/screenshot2021-03-17at4-19-58pm/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/ahva-members-recipients-of-rac-awards/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:c3d2efe13a0a0b075e0366b4",
+    "resolved_url": "https://ahva.ubc.ca/news/ahva-members-recipients-of-rac-awards/attachment/screenshot2021-03-17at4-19-58pm/"
   },
   {
     "url": "https://ahva.ubc.ca/news/ahva-mfa-alumni-jay-pahre-featured-in-the-winter-issue-of-canadian-art/",
@@ -3371,6 +3590,17 @@
     "resolved_url": "https://ahva.ubc.ca/news/congratulations-to-euan-woznow-cansbridge-fellow/"
   },
   {
+    "url": "https://ahva.ubc.ca/news/congratulations-to-euan-woznow-cansbridge-fellow/attachment/euan-woznow-in-mountains-ahva-news/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/congratulations-to-euan-woznow-cansbridge-fellow/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:3bad764353e69a1da6110070",
+    "resolved_url": "https://ahva.ubc.ca/news/congratulations-to-euan-woznow-cansbridge-fellow/attachment/euan-woznow-in-mountains-ahva-news/"
+  },
+  {
     "url": "https://ahva.ubc.ca/news/congratulations-to-greg-gibson-dean-of-arts-award-for-staff-excellence-winner/",
     "discovered_by": [
       "https://ahva.ubc.ca/news-sitemap.xml",
@@ -3806,6 +4036,7 @@
     "url": "https://ahva.ubc.ca/news/jasleen-kaur-ahva-distinguished-visiting-artist-2026/",
     "discovered_by": [
       "https://ahva.ubc.ca/news-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/news"
     ],
     "source_modified_at": "2026-11-10T22:21:19Z",
@@ -4457,8 +4688,8 @@
       "https://ahva.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2021-09-09T21:18:37Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "status": "collected",
+    "reason": null,
     "article_id": "prose:ahva.ubc.ca:31312",
     "resolved_url": "https://ahva.ubc.ca/newsletter-2020/head-notes/"
   },
@@ -4469,8 +4700,8 @@
       "https://ahva.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2021-09-10T17:57:43Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "status": "collected",
+    "reason": null,
     "article_id": "prose:ahva.ubc.ca:31351",
     "resolved_url": "https://ahva.ubc.ca/newsletter-2020/koerner-artist-in-residence/"
   },
@@ -4481,8 +4712,8 @@
       "https://ahva.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2021-09-10T19:02:22Z",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "status": "collected",
+    "reason": null,
     "article_id": "prose:ahva.ubc.ca:31385",
     "resolved_url": "https://ahva.ubc.ca/newsletter-2020/music-art-and-architecture-library/"
   },
@@ -4692,15 +4923,136 @@
     "article_id": null
   },
   {
+    "url": "https://ahva.ubc.ca/persons/catherine-soussloff/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/catherine-m-soussloff-foucault-on-painting-forthcoming-in-november-2017-from-university-of-minnesota-press/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:e3374bc626390ab0a11c066a",
+    "resolved_url": "https://ahva.ubc.ca/persons/catherine-soussloff/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/dana-claxton/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/dana-claxton-and-kenneth-lum-honoured-with-major-art-awards/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:5db105814cd2083f27e8bcca",
+    "resolved_url": "https://ahva.ubc.ca/persons/dana-claxton/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/dustin-brons/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/dustin-brons-selected-as-winner-of-2021-new-generation-photography-award/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:a3b7379c72bab8a836db699d",
+    "resolved_url": "https://ahva.ubc.ca/persons/dustin-brons/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/erin-silver/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/arth-230-art-and-feminisms/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:f3fc9825b8618aac9bd5e4b4",
+    "resolved_url": "https://ahva.ubc.ca/persons/erin-silver/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/georgios-makris/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/arth-311-art-in-the-early-medieval-west/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:89ba739e354cf7b3d008efb9",
+    "resolved_url": "https://ahva.ubc.ca/persons/georgios-makris/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/ignacio-adriasola/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/arth-253-asian-architecture/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:53e31245d772638d5c9b7d36",
+    "resolved_url": "https://ahva.ubc.ca/persons/ignacio-adriasola/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/jaleh-mansoor/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/first-book-by-professor-jaleh-mansoor-marshall-plan-modernism/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:49d876a2972166ad73681a55",
+    "resolved_url": "https://ahva.ubc.ca/persons/jaleh-mansoor/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/jeneen-frei-njootli/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/ahva-faculty-and-alumni-involved-in-vancouver-special-disorientations-and-echo-at-the-vancouver-art-gallery/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:7c0ab56e7edddaebf18d2579",
+    "resolved_url": "https://ahva.ubc.ca/persons/jeneen-frei-njootli/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/joseph-monteyne/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/arth-323-heaven-and-earth-renaissance-art-and-culture-in-northern-europe/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:e8077a58ed6714435334a394",
+    "resolved_url": "https://ahva.ubc.ca/persons/joseph-monteyne/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/maureen-ryan/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/newsletter-2020/farewell/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:f2826f7f3bdcce8c2f965096",
+    "resolved_url": "https://ahva.ubc.ca/persons/maureen-ryan/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/persons/xiong-gu/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/visual-art-professor-gu-xiongs-exhibition-galleries-west-stories/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:d1ed6668e8b174729a64182b",
+    "resolved_url": "https://ahva.ubc.ca/persons/xiong-gu/"
+  },
+  {
     "url": "https://ahva.ubc.ca/professor-catherine-soussloff-continuation-of-michel-foucault-and-current-work/",
     "discovered_by": [
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2023-06-02T23:11:43+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:ahva.ubc.ca:31365",
-    "resolved_url": "https://ahva.ubc.ca/newsletter-2020/professor-catherine-soussloff-continuation-of-michel-foucault-and-current-work/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:8c971e239b3025eb3b8d5f43",
+    "resolved_url": "https://ahva.ubc.ca/professor-catherine-soussloff-continuation-of-michel-foucault-and-current-work/"
   },
   {
     "url": "https://ahva.ubc.ca/professor-emeritus-john-obrian-new-publications/",
@@ -4708,10 +5060,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2023-06-02T23:12:57+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:ahva.ubc.ca:31389",
-    "resolved_url": "https://ahva.ubc.ca/newsletter-2020/professor-emeritus-john-obrian-new-publications/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:af16ac3f1368140dfb396340",
+    "resolved_url": "https://ahva.ubc.ca/professor-emeritus-john-obrian-new-publications/"
   },
   {
     "url": "https://ahva.ubc.ca/professor-georgios-makris-recent-talks-and-mtap-research/",
@@ -4719,10 +5071,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2023-06-02T23:11:29+00:00",
-    "status": "duplicate",
-    "reason": "Same canonical URL or publisher record identifier as another article.",
-    "article_id": "prose:ahva.ubc.ca:31362",
-    "resolved_url": "https://ahva.ubc.ca/newsletter-2020/professor-georgios-makris-recent-talks-and-mtap-research/"
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:0d557879eb0346fcf8e1d5d8",
+    "resolved_url": "https://ahva.ubc.ca/professor-georgios-makris-recent-talks-and-mtap-research/"
   },
   {
     "url": "https://ahva.ubc.ca/profile/adrian-deveau/",
@@ -5526,61 +5878,6 @@
     "status": "excluded",
     "reason": "Individual profile or event record rather than a prose article.",
     "article_id": null
-  },
-  {
-    "url": "https://ahva.ubc.ca/profile_type/alumni/",
-    "discovered_by": [
-      "https://ahva.ubc.ca/profile_type-sitemap.xml"
-    ],
-    "source_modified_at": "2026-06-09T19:11:49+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/profile_type/alumni/"
-  },
-  {
-    "url": "https://ahva.ubc.ca/profile_type/emeriti/",
-    "discovered_by": [
-      "https://ahva.ubc.ca/profile_type-sitemap.xml"
-    ],
-    "source_modified_at": "2026-09-19T22:18:56+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/profile_type/emeriti/"
-  },
-  {
-    "url": "https://ahva.ubc.ca/profile_type/faculty/",
-    "discovered_by": [
-      "https://ahva.ubc.ca/profile_type-sitemap.xml"
-    ],
-    "source_modified_at": "2026-11-20T22:52:05+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/profile_type/faculty/"
-  },
-  {
-    "url": "https://ahva.ubc.ca/profile_type/graduate_student/",
-    "discovered_by": [
-      "https://ahva.ubc.ca/profile_type-sitemap.xml"
-    ],
-    "source_modified_at": "2026-06-10T22:31:10+00:00",
-    "status": "no_prose",
-    "reason": "No article text remains after removing executable/interactive content.",
-    "article_id": null,
-    "resolved_url": "https://ahva.ubc.ca/profile_type/graduate_student/"
-  },
-  {
-    "url": "https://ahva.ubc.ca/profile_type/staff/",
-    "discovered_by": [
-      "https://ahva.ubc.ca/profile_type-sitemap.xml"
-    ],
-    "source_modified_at": "2026-11-20T22:52:05+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:ahva.ubc.ca:df8634b5f75f7d4140be2025",
-    "resolved_url": "https://ahva.ubc.ca/profile_type/staff/"
   },
   {
     "url": "https://ahva.ubc.ca/publications/adriasola-fragment/",
@@ -6420,6 +6717,17 @@
     "article_id": null
   },
   {
+    "url": "https://ahva.ubc.ca/redhead-2/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/shawn-hunt/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:4cf38d7182a731cf8a13bb73",
+    "resolved_url": "https://ahva.ubc.ca/redhead-2/"
+  },
+  {
     "url": "https://ahva.ubc.ca/research-area/art-history/",
     "discovered_by": [
       "https://ahva.ubc.ca/research-area-sitemap.xml"
@@ -6590,10 +6898,10 @@
       "https://ahva.ubc.ca/redirect_rule-sitemap.xml"
     ],
     "source_modified_at": "2021-09-02T00:09:38+00:00",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:ahva.ubc.ca:1e8460fefe4b604574fd042b",
-    "resolved_url": "https://ahva.ubc.ca/research-resources/visa-handbook-2/"
+    "status": "excluded",
+    "reason": "ProseFetchError: Listed in the CWL sign-in blacklist (https://ahva.ubc.ca/research-resources/visa-handbook-2/)",
+    "article_id": null,
+    "http_status": null
   },
   {
     "url": "https://ahva.ubc.ca/research-resources/visa-handbook-2/codes-of-practice/",
@@ -6654,6 +6962,7 @@
     "url": "https://ahva.ubc.ca/research/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-11-12T23:26:55Z",
@@ -6666,6 +6975,7 @@
     "url": "https://ahva.ubc.ca/research/exhibitions/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-02T03:42:52Z",
@@ -6678,6 +6988,7 @@
     "url": "https://ahva.ubc.ca/research/publications/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-02T03:47:19Z",
@@ -6687,9 +6998,21 @@
     "resolved_url": "https://ahva.ubc.ca/research/publications/"
   },
   {
+    "url": "https://ahva.ubc.ca/research/theses-collection/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/research/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:58f9e713e8bf500a97131e60",
+    "resolved_url": "https://ahva.ubc.ca/research/theses-collection/"
+  },
+  {
     "url": "https://ahva.ubc.ca/research/theses-dissertations/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-02T03:45:19Z",
@@ -6708,6 +7031,17 @@
     "reason": null,
     "article_id": "prose:ahva.ubc.ca:69c3563c6a91538186c3c60f",
     "resolved_url": "https://ahva.ubc.ca/section/arth-577a-2021s-941/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/stan-douglas-ahva-koerner-artist-in-residence-2019-2020/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/germaine-koh-ahva-koerner-artist-in-residence-2021/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:7c2c3d12c2c22492b2676cbd",
+    "resolved_url": "https://ahva.ubc.ca/stan-douglas-ahva-koerner-artist-in-residence-2019-2020/"
   },
   {
     "url": "https://ahva.ubc.ca/the-artists-self-and-selfies-at-the-vancouver-art-gallery/",
@@ -6855,6 +7189,7 @@
     "url": "https://ahva.ubc.ca/undergraduate/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-02T06:20:28Z",
@@ -6867,6 +7202,7 @@
     "url": "https://ahva.ubc.ca/undergraduate/admissions/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-13T18:49:41Z",
@@ -6879,6 +7215,7 @@
     "url": "https://ahva.ubc.ca/undergraduate/advising/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-09-24T19:29:53Z",
@@ -6946,6 +7283,7 @@
     "url": "https://ahva.ubc.ca/undergraduate/art-history/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-07-24T22:10:15Z",
@@ -7013,9 +7351,32 @@
     "resolved_url": "https://ahva.ubc.ca/undergraduate/contact-information/"
   },
   {
+    "url": "https://ahva.ubc.ca/undergraduate/courses/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/undergraduate/art-history/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:d2dd80bf595034a0cef2980a",
+    "resolved_url": "https://ahva.ubc.ca/undergraduate/courses/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/undergraduate/diploma/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/undergraduate/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:c69b79585046038c44b4f764",
+    "resolved_url": "https://ahva.ubc.ca/undergraduate/diploma/"
+  },
+  {
     "url": "https://ahva.ubc.ca/undergraduate/diplomas/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2024-02-13T19:56:26Z",
@@ -7039,6 +7400,7 @@
     "url": "https://ahva.ubc.ca/undergraduate/funding/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-10-12T19:18:36Z",
@@ -7051,6 +7413,7 @@
     "url": "https://ahva.ubc.ca/undergraduate/opportunities/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-23T22:52:44Z",
@@ -7087,6 +7450,7 @@
     "url": "https://ahva.ubc.ca/undergraduate/registration/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-06-26T23:04:56Z",
@@ -7116,6 +7480,17 @@
     "reason": null,
     "article_id": "prose:ahva.ubc.ca:57d9cad5768b61fc8ee33566",
     "resolved_url": "https://ahva.ubc.ca/undergraduate/undergraduate-faqs/art-history-faqs/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/undergraduate/undergraduate-faqs/greg.gibson@ubc.ca",
+    "discovered_by": [
+      "https://ahva.ubc.ca/undergraduate/admissions/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:9add536dc5eecaa0ff6707c1",
+    "resolved_url": "https://ahva.ubc.ca/undergraduate/undergraduate-faqs/greg.gibson@ubc.ca"
   },
   {
     "url": "https://ahva.ubc.ca/undergraduate/undergraduate-faqs/visual-art-faqs/",
@@ -7233,6 +7608,7 @@
     "url": "https://ahva.ubc.ca/undergraduate/visual-art/",
     "discovered_by": [
       "https://ahva.ubc.ca/page-sitemap.xml",
+      "https://ahva.ubc.ca/",
       "https://ahva.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-02T22:24:44Z",
@@ -7288,6 +7664,39 @@
     "reason": null,
     "article_id": "prose:ahva.ubc.ca:14114",
     "resolved_url": "https://ahva.ubc.ca/undergraduate/visual-art/bfa-major/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/untitled_language_painting-001/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/ken-lum/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:17a70f0220823a5989d848ea",
+    "resolved_url": "https://ahva.ubc.ca/untitled_language_painting-001/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/vancouver-especially/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/ken-lum/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:a446121f9f000c07935346cd",
+    "resolved_url": "https://ahva.ubc.ca/vancouver-especially/"
+  },
+  {
+    "url": "https://ahva.ubc.ca/vancouver-public-art-1-1024x683/",
+    "discovered_by": [
+      "https://ahva.ubc.ca/news/ken-lum/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:ahva.ubc.ca:8d5799766b814ce81299897d",
+    "resolved_url": "https://ahva.ubc.ca/vancouver-public-art-1-1024x683/"
   },
   {
     "url": "https://ahva.ubc.ca/visual-resources-centre/",

@@ -3,6 +3,7 @@
     "url": "https://cbr.ubc.ca/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
@@ -688,6 +689,7 @@
     "url": "https://cbr.ubc.ca/about/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-10-13T22:31:29Z",
@@ -700,6 +702,7 @@
     "url": "https://cbr.ubc.ca/about/facilities/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-02-20T21:33:56Z",
@@ -748,6 +751,7 @@
     "url": "https://cbr.ubc.ca/about/governance/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-03-24T16:26:27Z",
@@ -760,6 +764,7 @@
     "url": "https://cbr.ubc.ca/about/history/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-02-20T14:54:54Z",
@@ -772,6 +777,7 @@
     "url": "https://cbr.ubc.ca/about/partners/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-01-05T21:00:09Z",
@@ -784,6 +790,7 @@
     "url": "https://cbr.ubc.ca/about/research-areas/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-01-31T21:45:48Z",
@@ -791,6 +798,17 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:369",
     "resolved_url": "https://cbr.ubc.ca/about/research-areas/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/about/summer-studentship-program/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/research-and-training/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cbr.ubc.ca:3505",
+    "resolved_url": "https://med-fom-cbr.sites.olt.ubc.ca/research-and-training/summer-studentship-program/"
   },
   {
     "url": "https://cbr.ubc.ca/accordion-test/",
@@ -820,6 +838,7 @@
     "url": "https://cbr.ubc.ca/advancing-hematology-for-patients-with-complex-blood-disorders-a-conversation-with-dr-hayley-merkeley/",
     "discovered_by": [
       "https://cbr.ubc.ca/post-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-10T22:42:58Z",
@@ -880,6 +899,7 @@
     "url": "https://cbr.ubc.ca/alumni/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-03-12T18:52:14Z",
@@ -2273,6 +2293,7 @@
     "url": "https://cbr.ubc.ca/cbr-magazine-november-2026/",
     "discovered_by": [
       "https://cbr.ubc.ca/post-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-11-17T18:29:21Z",
@@ -2381,6 +2402,7 @@
     "url": "https://cbr.ubc.ca/cbr-newsletter/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-25T21:29:30Z",
@@ -3603,6 +3625,7 @@
     "url": "https://cbr.ubc.ca/contact-us/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-10-20T19:39:56Z",
@@ -3610,6 +3633,17 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:9",
     "resolved_url": "https://cbr.ubc.ca/contact-us/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/contact-us/admin-staff/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/newsletter-q1-2012/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/contact-us/admin-staff/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cbr.ubc.ca/cote-lab-going-viral-videos/",
@@ -4342,6 +4376,17 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:26308",
     "resolved_url": "https://cbr.ubc.ca/drugging-the-undruggable-scientists-achieve-million-fold-leap-in-targeting-elusive-cancer-proteins/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/drugging-the-undruggable-scientists-achieve-million-fold-leap-in-targeting-elusive-cancer-proteins/_wp_link_placeholder",
+    "discovered_by": [
+      "https://cbr.ubc.ca/drugging-the-undruggable-scientists-achieve-million-fold-leap-in-targeting-elusive-cancer-proteins/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/drugging-the-undruggable-scientists-achieve-million-fold-leap-in-targeting-elusive-cancer-proteins/_wp_link_placeholder",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cbr.ubc.ca/earl-davie-symposium-2010/",
@@ -5270,6 +5315,17 @@
     "resolved_url": "https://cbr.ubc.ca/host-defense-peptides/"
   },
   {
+    "url": "https://cbr.ubc.ca/host-defense-peptides/%20",
+    "discovered_by": [
+      "https://cbr.ubc.ca/innate-defence-regulator-peptides-an-anti-inflammatory-therapy/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cbr.ubc.ca:7510",
+    "resolved_url": "https://cbr.ubc.ca/host-defense-peptides/"
+  },
+  {
     "url": "https://cbr.ubc.ca/host-tissue-factor-on-the-virus-envelope-a-new-antiviral-target/",
     "discovered_by": [
       "https://cbr.ubc.ca/post-sitemap.xml",
@@ -5580,6 +5636,39 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:21619",
     "resolved_url": "https://cbr.ubc.ca/investigating-the-impact-of-age-and-diabetic-status-on-blood-product-characteristics/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/investigators-research/investigators/christian-kastrup/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/grand-challenges-canada-grant-awarded-to-dr-christian-kastrup/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/investigators-research/investigators/christian-kastrup/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cbr.ubc.ca/investigators-research/investigators/helene-cote/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/helene-cote-and-colleagues-lead-the-way-to-safety-in-hiv-therapy-with-major-cihr-grant/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/investigators-research/investigators/helene-cote/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cbr.ubc.ca/investigators-research/research-areas/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/research-and-training/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:cbr.ubc.ca:369",
+    "resolved_url": "https://cbr.ubc.ca/about/research-areas/"
   },
   {
     "url": "https://cbr.ubc.ca/iron-chelation-therapy-a-clinical-front-in-the-treatment-of-mds-patients/",
@@ -6353,6 +6442,7 @@
     "url": "https://cbr.ubc.ca/media-coverage/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2023-01-04T00:31:29Z",
@@ -6480,6 +6570,18 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:10452",
     "resolved_url": "https://cbr.ubc.ca/meet-the-researcher-dr-edward-m-conway/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/meet-the-researcher-dr-emily-boyd/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/post-sitemap.xml",
+      "https://cbr.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-08T20:23:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:cbr.ubc.ca:26967",
+    "resolved_url": "https://cbr.ubc.ca/meet-the-researcher-dr-emily-boyd/"
   },
   {
     "url": "https://cbr.ubc.ca/meet-the-researcher-dr-hayley-merkeley/",
@@ -6797,6 +6899,7 @@
     "url": "https://cbr.ubc.ca/naiman-vickars-hematology-endowment/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-07-20T18:23:40Z",
@@ -6809,6 +6912,7 @@
     "url": "https://cbr.ubc.ca/naiman-vickars-hematology-endowment/shelly-naiman-and-linda-vickars/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-11-25T21:35:55Z",
@@ -6821,6 +6925,7 @@
     "url": "https://cbr.ubc.ca/naiman-vickars-hematology-endowment/stories-from-the-cbr/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-02-19T05:12:03Z",
@@ -6833,6 +6938,7 @@
     "url": "https://cbr.ubc.ca/naiman-vickars-hematology-endowment/supported-cbr-programs/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-02-19T05:05:19Z",
@@ -7232,15 +7338,16 @@
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-04-09T01:39:10Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:cbr.ubc.ca:18554",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
     "resolved_url": "https://cbr.ubc.ca/news-research/"
   },
   {
     "url": "https://cbr.ubc.ca/news-research/recent-publications/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-25T20:03:37Z",
@@ -7589,6 +7696,7 @@
     "url": "https://cbr.ubc.ca/our-people/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T22:25:34Z",
@@ -7598,9 +7706,21 @@
     "resolved_url": "https://cbr.ubc.ca/our-people/"
   },
   {
+    "url": "https://cbr.ubc.ca/our-people/graduate-students-2/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/innovative-coating-for-blood-vessels-reduces-rejection-of-transplanted-organs/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/our-people/graduate-students-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://cbr.ubc.ca/our-people/investigators/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-08-18T16:53:16Z",
@@ -7644,6 +7764,17 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:715",
     "resolved_url": "https://cbr.ubc.ca/our-people/investigators/aly-karsan/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/our-people/investigators/andrew-shih/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/dr-andrew-shih-pursues-an-innovative-convalescent-plasma-process-mapping-and-distribution-project-for-covid-19-with-funding-from-the-canadian-blood-services/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/our-people/investigators/andrew-shih/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cbr.ubc.ca/our-people/investigators/bob-hancock/",
@@ -7764,6 +7895,17 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:685",
     "resolved_url": "https://cbr.ubc.ca/our-people/investigators/don-brooks/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/our-people/investigators/ed-conway-director/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/meet-the-researcher-dr-edward-m-conway/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/our-people/investigators/ed-conway-director/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cbr.ubc.ca/our-people/investigators/ed-conway/",
@@ -8081,6 +8223,7 @@
     "url": "https://cbr.ubc.ca/our-people/postdoctoral-fellows/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T21:45:40Z",
@@ -8093,6 +8236,7 @@
     "url": "https://cbr.ubc.ca/our-people/research-associates/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-09-29T21:44:08Z",
@@ -8393,6 +8537,7 @@
     "url": "https://cbr.ubc.ca/pryzdial-lab-takes-on-paris/",
     "discovered_by": [
       "https://cbr.ubc.ca/post-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-12-02T20:56:23Z",
@@ -8645,6 +8790,7 @@
     "url": "https://cbr.ubc.ca/research-and-training/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2019-02-14T22:14:18Z",
@@ -8657,6 +8803,7 @@
     "url": "https://cbr.ubc.ca/research-and-training/grad-pdf-training/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-12-01T19:06:40Z",
@@ -8683,7 +8830,7 @@
       "https://cbr.ubc.ca/page-sitemap.xml",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2025-03-12T18:01:12Z",
+    "source_modified_at": "2026-12-09T17:01:40Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:17699",
@@ -8695,7 +8842,7 @@
       "https://cbr.ubc.ca/page-sitemap.xml",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2025-03-12T18:08:32Z",
+    "source_modified_at": "2026-12-09T17:04:36Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:17724",
@@ -8707,7 +8854,7 @@
       "https://cbr.ubc.ca/page-sitemap.xml",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2025-03-12T17:57:14Z",
+    "source_modified_at": "2026-12-09T17:06:18Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:17671",
@@ -8750,9 +8897,21 @@
     "resolved_url": "https://cbr.ubc.ca/research-and-training/grad-pdf-training/neil-mackenzie-mentorship-excellence-award/"
   },
   {
+    "url": "https://cbr.ubc.ca/research-and-training/graduate-students/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/prospects-in-academia-we-shall-fight-on-the-benches-we-shall-fight-in-the-labs-we-shall-never-surrender/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/research-and-training/graduate-students/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://cbr.ubc.ca/research-and-training/mental-health-resources/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2026-06-18T17:01:54Z",
@@ -8762,9 +8921,32 @@
     "resolved_url": "https://cbr.ubc.ca/research-and-training/mental-health-resources/"
   },
   {
+    "url": "https://cbr.ubc.ca/research-and-training/postdoctoral-fellows-program/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/conference-reports-keystone-symposia-meeting-on-hybrid-methods-in-structural-biology/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/research-and-training/postdoctoral-fellows-program/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cbr.ubc.ca/research-and-training/postdoctoral-fellows-program/june-career-night-2015-flyer-2/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/research-and-training/professional-development/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/research-and-training/postdoctoral-fellows-program/june-career-night-2015-flyer-2/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
     "url": "https://cbr.ubc.ca/research-and-training/professional-development/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2022-12-07T22:25:22Z",
@@ -8774,12 +8956,35 @@
     "resolved_url": "https://cbr.ubc.ca/research-and-training/professional-development/"
   },
   {
+    "url": "https://cbr.ubc.ca/research-and-training/resources/mental-health-resources/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/mental-health-survey-results-and-opportunities/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/research-and-training/resources/mental-health-resources/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://cbr.ubc.ca/research-and-training/summer-seminar-series/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/7259-2/"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://cbr.ubc.ca/events/seminars/summer-seminar-series/"
+  },
+  {
     "url": "https://cbr.ubc.ca/research-and-training/summer-studentship-program/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
-    "source_modified_at": "2026-11-24T19:59:54Z",
+    "source_modified_at": "2026-12-08T18:45:14Z",
     "status": "collected",
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:3505",
@@ -8801,6 +9006,7 @@
     "url": "https://cbr.ubc.ca/research-and-training/trainee-resources/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2021-01-06T21:42:25Z",
@@ -9440,9 +9646,9 @@
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2020-01-02T23:21:12Z",
-    "status": "collected",
-    "reason": null,
-    "article_id": "prose:cbr.ubc.ca:13279",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
     "resolved_url": "https://cbr.ubc.ca/summer-studentship-program-testimonials/"
   },
   {
@@ -9485,6 +9691,7 @@
     "url": "https://cbr.ubc.ca/support-us/",
     "discovered_by": [
       "https://cbr.ubc.ca/page-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/pages"
     ],
     "source_modified_at": "2025-03-12T18:20:28Z",
@@ -9492,6 +9699,17 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:364",
     "resolved_url": "https://cbr.ubc.ca/support-us/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/support-us/donation-info/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/sheldon-naiman-linda-vickars-honoured-for-dedicated-service-to-medical-care-research-and-education/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/support-us/donation-info/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cbr.ubc.ca/surviving-the-holidays/",
@@ -9516,596 +9734,6 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:8490",
     "resolved_url": "https://cbr.ubc.ca/swimming-with-sharks-predatory-open-access-publishers/"
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/academia/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-04-23T21:20:05+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/aly-karsan/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:13:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/blood-substitute/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:50+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/blood-transfusion/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:50+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/brown-lab/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-11-04T03:18:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/carcinogenesis/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:13:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cassie-and-friends/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-11-04T03:18:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cbr-alumni/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-12-21T18:49:02+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cbr-director-notes/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-11-16T19:27:52+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cbr-graduate-award-program/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2021-08-19T16:06:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cbr-health-and-wellness/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2026-04-17T16:46:03+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cbr-knowledge-translation-committee/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2022-08-04T19:20:53+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cbr-magazine/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-12-03T17:05:24+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cbr-scilitweek/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2022-09-28T20:22:16+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cbr/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2026-10-28T22:21:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/centre-for-blood-research/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:50+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/christian-kastrup/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-12-16T18:39:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/contemporary-issues/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-06-22T19:07:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/cote-lab/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2021-03-30T20:33:28+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/counterflow/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-12-16T18:39:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/dana-devine/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/earl-w-davie-symposium/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2022-06-02T21:13:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/erika-siren/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:13:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/event-recap/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2022-06-02T21:16:15+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/events/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2022-06-02T21:13:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/girls-and-steam/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2021-01-11T23:37:08+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/hancock-lab/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-11-12T17:28:38+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/heather-leitch/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-09-10T16:13:04+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/high-throughput/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-06-22T19:07:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/isth/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2026-10-28T22:21:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/jerrold-levy/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2026-10-28T22:21:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/kastrup-lab/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-12-16T18:39:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/kizhakkedathu-lab/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-12-03T00:20:28+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/lancer-dishwasher-pipette-rack-water-saving-giada-marino-environmental-impact-environment-green-initiatives-research-labs-initiatives-reinhild-kappelhoff/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-06-11T18:12:38+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/mass-spectrometry/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-06-22T19:07:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/mcnagny-lab/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2021-01-11T19:16:58+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/meet-the-researcher/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-09-10T16:13:04+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/michael-smith-laboratories/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-12-16T18:39:06+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/nichollas-scott/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-06-22T19:07:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/norman-bethune-symposium/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2022-06-02T21:17:40+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/notch-signaling/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:13:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/opinion/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-10-08T16:00:16+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/opinions/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-11-25T23:02:18+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/pathogen-inactivation-technology/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/perfluorocarbon/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:50+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/platelet-apoptosis/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/platelets/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/publications/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-11-12T17:28:38+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/rbpj/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:13:42+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/research/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-11-12T17:28:38+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/sarah-bowers/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2020-11-04T03:18:10+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/science-communication/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2021-03-30T20:33:28+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/scientific-and-standardization-committee/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2026-10-28T22:21:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/solmaz-sobhanifar/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:50+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/storage-lesion/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/symposia/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2022-06-02T21:13:54+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/ubc/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2026-10-28T22:21:41+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/video/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2021-03-30T20:33:28+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
-  },
-  {
-    "url": "https://cbr.ubc.ca/tag/zhongming-chen/",
-    "discovered_by": [
-      "https://cbr.ubc.ca/post_tag-sitemap.xml"
-    ],
-    "source_modified_at": "2015-03-12T17:14:23+00:00",
-    "status": "excluded",
-    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
-    "article_id": null
   },
   {
     "url": "https://cbr.ubc.ca/talecris-supports-cbr-education/",
@@ -10579,6 +10207,7 @@
     "url": "https://cbr.ubc.ca/the-right-ingredients-spotlight-on-ssc-chair-jerrold-levy/",
     "discovered_by": [
       "https://cbr.ubc.ca/post-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-10-28T22:21:41Z",
@@ -10771,6 +10400,7 @@
     "url": "https://cbr.ubc.ca/three-msl-postdoctoral-fellows-receive-2026-pathway-to-independence-award/",
     "discovered_by": [
       "https://cbr.ubc.ca/post-sitemap.xml",
+      "https://cbr.ubc.ca/",
       "https://cbr.ubc.ca/wp-json/wp/v2/posts"
     ],
     "source_modified_at": "2026-09-03T18:28:13Z",
@@ -11114,6 +10744,17 @@
     "reason": null,
     "article_id": "prose:cbr.ubc.ca:10150",
     "resolved_url": "https://cbr.ubc.ca/using-human-kidney-organoids-to-model-disease/"
+  },
+  {
+    "url": "https://cbr.ubc.ca/videos-nbs2013/",
+    "discovered_by": [
+      "https://cbr.ubc.ca/2nd-annual-normal-bethune-symposium-april-2013/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://cbr.ubc.ca/videos-nbs2013/",
+    "article_id": null,
+    "http_status": 404
   },
   {
     "url": "https://cbr.ubc.ca/virtual-nbs-2020/",

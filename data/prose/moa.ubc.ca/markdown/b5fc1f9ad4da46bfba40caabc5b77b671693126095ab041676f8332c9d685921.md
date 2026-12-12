@@ -1,0 +1,3 @@
+Available in English and Spanish, and published for the 2012 MOA exhibition *Luminescence: the Silver of Peru*, this volume illuminates the long history of silverwork and the fascination with the metal’s divine and luminescent qualities\. Showcased works range from pre\-Columbian times, through the Spanish conquest, to contemporary artists, and include national treasures seldom seen outside of Peru\.
+
+[Buy online at the MOA shop](https://shop.moa.ubc.ca/collections/moa-publications/products/luminescence)

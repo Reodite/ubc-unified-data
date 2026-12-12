@@ -3,9 +3,10 @@
     "url": "https://pcigr.ubc.ca/",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "Declared public source root"
     ],
-    "source_modified_at": "2026-07-28T15:18:36-07:00",
+    "source_modified_at": "2026-12-07T10:35:13-07:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:pcigr.ubc.ca:94516c665833e2ef4ec02238",
@@ -15,9 +16,10 @@
     "url": "https://pcigr.ubc.ca/about-us",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
-    "source_modified_at": "2026-08-11T17:56:14+00:00",
+    "source_modified_at": "2026-12-09T18:37:54+00:00",
     "status": "collected",
     "reason": null,
     "article_id": "prose:pcigr.ubc.ca:bdd36792-16f0-4b85-ac8b-eb48c7485eeb",
@@ -27,6 +29,7 @@
     "url": "https://pcigr.ubc.ca/contact-us",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-28T23:05:07+00:00",
@@ -39,6 +42,7 @@
     "url": "https://pcigr.ubc.ca/fees",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-31T23:25:58+00:00",
@@ -51,6 +55,7 @@
     "url": "https://pcigr.ubc.ca/instrumentation",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-28T22:25:07+00:00",
@@ -63,6 +68,7 @@
     "url": "https://pcigr.ubc.ca/instrumentation/icp-ms-multicollector",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-01T23:03:00+00:00",
@@ -72,9 +78,21 @@
     "resolved_url": "https://pcigr.ubc.ca/instrumentation/icp-ms-multicollector"
   },
   {
+    "url": "https://pcigr.ubc.ca/instrumentation/icp-ms-quadrupole-and-high-resolution",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/news-and-blogs/blogs/august-08-2015/pb-isotopes-ocean"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:5e5aa607-1f66-4bcb-b068-d2045299ad68",
+    "resolved_url": "https://pcigr.ubc.ca/instrumentation/icp-ms-quadrupole-and-sector-field"
+  },
+  {
     "url": "https://pcigr.ubc.ca/instrumentation/icp-ms-quadrupole-and-sector-field",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-04T17:39:44+00:00",
@@ -87,6 +105,7 @@
     "url": "https://pcigr.ubc.ca/instrumentation/irms",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-01T23:13:50+00:00",
@@ -99,6 +118,7 @@
     "url": "https://pcigr.ubc.ca/instrumentation/laser-ablation",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-04T17:53:58+00:00",
@@ -108,9 +128,32 @@
     "resolved_url": "https://pcigr.ubc.ca/instrumentation/laser-ablation"
   },
   {
+    "url": "https://pcigr.ubc.ca/instrumentation/laser-ablation-and-micromill",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/instrumentation/icp-ms-quadrupole-and-sector-field"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:44325940-a0f3-4b55-956e-83ace7994f21",
+    "resolved_url": "https://pcigr.ubc.ca/instrumentation/laser-ablation"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/instrumentation/laserspot",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/instrumentation"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://pcigr.ubc.ca/instrumentation/laserspot; browser escalation failed with Rendered HTTP 403: https://pcigr.ubc.ca/instrumentation/laserspot",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
     "url": "https://pcigr.ubc.ca/instrumentation/tims",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-09-01T23:06:28+00:00",
@@ -120,9 +163,43 @@
     "resolved_url": "https://pcigr.ubc.ca/instrumentation/tims"
   },
   {
+    "url": "https://pcigr.ubc.ca/media/7",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/instrumentation/icp-ms-multicollector"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://pcigr.ubc.ca/media/7",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://pcigr.ubc.ca/media/document/app-notetimsti11high-precision-u-pb-geochronology-nu-tims-using-all-faraday",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/news-and-blogs/news/july-07-2026/pcigr-upgrades-tims-improved-high-precision-u-pb-geochronology"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://pcigr.ubc.ca/media/document/app-notetimsti11high-precision-u-pb-geochronology-nu-tims-using-all-faraday",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://pcigr.ubc.ca/media/file/pcigr-sample-submission-form",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/contact-us"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://pcigr.ubc.ca/media/file/pcigr-sample-submission-form",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
     "url": "https://pcigr.ubc.ca/news",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-05-11T15:39:41+00:00",
@@ -603,6 +680,61 @@
     "reason": null,
     "article_id": "prose:pcigr.ubc.ca:a860e3939d7daa33c55428d1",
     "resolved_url": "https://pcigr.ubc.ca/news-and-blogs/research-spotlight-blog/may-05-2017/pb-sr-nd-hf-isotopic-and-trace-element"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/news?page=0",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:6104b923-b4bb-43b1-a456-534a9b6c8c22",
+    "resolved_url": "https://pcigr.ubc.ca/news"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/news?page=1",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:6104b923-b4bb-43b1-a456-534a9b6c8c22",
+    "resolved_url": "https://pcigr.ubc.ca/news"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/news?page=2",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:6104b923-b4bb-43b1-a456-534a9b6c8c22",
+    "resolved_url": "https://pcigr.ubc.ca/news"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/news?page=3",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:6104b923-b4bb-43b1-a456-534a9b6c8c22",
+    "resolved_url": "https://pcigr.ubc.ca/news"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node/1985"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
   },
   {
     "url": "https://pcigr.ubc.ca/node/1985",
@@ -2083,16 +2215,270 @@
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml"
     ],
-    "source_modified_at": "2026-07-28T15:18:36-07:00",
+    "source_modified_at": "2026-12-07T10:35:13-07:00",
     "status": "duplicate",
     "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:pcigr.ubc.ca:94516c665833e2ef4ec02238",
     "resolved_url": "https://pcigr.ubc.ca/node/2120"
   },
   {
+    "url": "https://pcigr.ubc.ca/node/2126",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/research-and-development"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:750dee72-d4ca-4a39-94ee-0d36e91d1a34",
+    "resolved_url": "https://pcigr.ubc.ca/instrumentation/icp-ms-multicollector"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node/2134",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/instrumentation/laser-ablation"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:48900c51-0b6e-442a-ba07-b9fc8d67e725",
+    "resolved_url": "https://pcigr.ubc.ca/our-services/trace-element-analysis-services"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=0",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=1",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=10",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=11",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=12",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=13",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=14",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=15",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=16",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=17",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=18",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=19",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=2",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=20",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=3",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=4",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=5",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=6",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=7",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=8",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/node?page=9",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/node"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:4d58cae781a10b35f8cde9ee",
+    "resolved_url": "https://pcigr.ubc.ca/node"
+  },
+  {
     "url": "https://pcigr.ubc.ca/our-services",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-09-03T23:32:27+00:00",
@@ -2105,6 +2491,7 @@
     "url": "https://pcigr.ubc.ca/our-services/geochronology-services",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-04T18:42:01+00:00",
@@ -2117,6 +2504,7 @@
     "url": "https://pcigr.ubc.ca/our-services/insitu-analytical-services",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-18T18:36:09+00:00",
@@ -2129,6 +2517,7 @@
     "url": "https://pcigr.ubc.ca/our-services/isotopic-analysis-services",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-31T20:24:47+00:00",
@@ -2141,6 +2530,7 @@
     "url": "https://pcigr.ubc.ca/our-services/request-services",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-28T22:55:11+00:00",
@@ -2153,6 +2543,7 @@
     "url": "https://pcigr.ubc.ca/our-services/sample-preparation-services",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-28T22:42:44+00:00",
@@ -2165,6 +2556,7 @@
     "url": "https://pcigr.ubc.ca/our-services/trace-element-analysis-services",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-08-18T18:34:48+00:00",
@@ -4792,9 +5184,32 @@
     "resolved_url": "https://pcigr.ubc.ca/publications/zn-isotope-study-atmospheric-emissions-and-dry-depositions-within-5-km-zone-around-pb"
   },
   {
+    "url": "https://pcigr.ubc.ca/research-applications/methodology-research-and-database-development",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/instrumentation"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:84f09ec0-3d60-4eb3-8235-5bf93c485786",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/research-and-development"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-applications/research-and-development",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/news-and-blogs/blogs/august-08-2015/pb-isotopes-ocean"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:84f09ec0-3d60-4eb3-8235-5bf93c485786",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/research-and-development"
+  },
+  {
     "url": "https://pcigr.ubc.ca/research-snapshots",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2026-07-29T16:06:22+00:00",
@@ -4807,6 +5222,7 @@
     "url": "https://pcigr.ubc.ca/research-snapshots/biogeochemical-cycles-and-climate",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-29T16:06:36+00:00",
@@ -4819,6 +5235,7 @@
     "url": "https://pcigr.ubc.ca/research-snapshots/environmental-monitoring",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-29T16:06:44+00:00",
@@ -4831,6 +5248,7 @@
     "url": "https://pcigr.ubc.ca/research-snapshots/geochemical-tracers",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-29T16:06:51+00:00",
@@ -4843,6 +5261,7 @@
     "url": "https://pcigr.ubc.ca/research-snapshots/geochronology-timescales-and-rates",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-29T16:07:05+00:00",
@@ -4855,6 +5274,7 @@
     "url": "https://pcigr.ubc.ca/research-snapshots/metals-earth",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-29T16:06:59+00:00",
@@ -4867,6 +5287,7 @@
     "url": "https://pcigr.ubc.ca/research-snapshots/publications",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-29T16:07:19+00:00",
@@ -4876,9 +5297,428 @@
     "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
   },
   {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=0",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=1",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=10",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=11",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=12",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=13",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=14",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=15",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=16",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=17",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=18",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=19",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=2",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=20",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=21",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=22",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=23",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=24",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=25",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=26",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=27",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=28",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=29",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=3",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=30",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=31",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=32",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=33",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=34",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=35",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=36",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=37",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=4",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=5",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=6",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=7",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=8",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
+    "url": "https://pcigr.ubc.ca/research-snapshots/publications?page=9",
+    "discovered_by": [
+      "https://pcigr.ubc.ca/research-snapshots/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:pcigr.ubc.ca:e7d147ff-60d4-4ba4-8088-8bbfe491c56f",
+    "resolved_url": "https://pcigr.ubc.ca/research-snapshots/publications"
+  },
+  {
     "url": "https://pcigr.ubc.ca/research-snapshots/research-and-development",
     "discovered_by": [
       "https://pcigr.ubc.ca/sitemap.xml",
+      "https://pcigr.ubc.ca/",
       "https://pcigr.ubc.ca/jsonapi/node/ubc_page"
     ],
     "source_modified_at": "2026-07-29T16:07:12+00:00",

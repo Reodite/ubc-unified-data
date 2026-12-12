@@ -1,0 +1,1 @@
+Ventura F, Koinberg I Sawatzky R, Karlsson P, Ohlen J\. **Exploring the person\-centredness of an innovative e\-supportive system aimed at person\-centred care: Prototype evaluation of the care expert\.** *Comput Inform Nurs\.* Epub ahead of print 2016 Feb 23\. PMID: 26909537\.

@@ -1,0 +1,2 @@
+[https://med\-fom\-biochem\.sites\.olt\.ubc\.ca/files/2012/11/vanpel\.jpg](https://med-fom-biochem.sites.olt.ubc.ca/files/2012/11/vanpel.jpg)[vanpel](https://med-fom-biochem.sites.olt.ubc.ca/files/2012/11/vanpel.jpg)November 15, 2012 at 3:00 pm in Michael Smith Labs Room 102, 2183 East Mall  
+Dr\. Derk van Pel, Biochemistry and Molecular Biology discusses: “Evolutionary conserved synthetic lethal interaction networks reveal targets for anticancer therapeutic development\.”

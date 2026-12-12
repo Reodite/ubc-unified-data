@@ -1,0 +1,13 @@
+[Melissa McHale](https://forestry-2022.sites.olt.ubc.ca/files/2025/08/Melissa-McHale-web.jpg)
+
+UBC Faculty of Forestry &amp; Environmental Stewardship \(FES\) Assoc\. Prof\. **[Melissa McHale](https://forestry.ubc.ca/faculty-profile/melissa-mchale/)** has been awarded a $1\-million Wall Fellowship, UBC’s highest\-value internal research award, for her project, “Rising heat, roaring flames and waning waters: Building a climate\-resilient research hub for British Columbia\.” This work — growing from strong partnerships with the City of Kelowna and community collaborators — is designed to help cities facing the intersecting challenges of rising heat, wildfire risk and water scarcity make decisions that recognize trade\-offs and feedbacks across complex social and ecological systems\.
+
+*“This fellowship is about doing science differently, starting with diverse stories and perspectives, and asking how our research questions change when we learn from Indigenous knowledge and community priorities\.”*
+
+— Melissa McHale
+
+A key focus of the fellowship will be steering the work of the research hub in collaboration with local Indigenous students and emerging scholars, shaping how questions are asked, how data are interpreted and how research can support more resilient futures for both communities and ecosystems\. The project also builds the groundwork for a first\-of\-its\-kind\-in\-Canada, long\-term social\-ecological research platform built on deep relationships, historical awareness and a commitment to reconciliation\.
+
+Seven other FES faculty and students were recognized this year with Wall Research Awards\. A Team Faculty Award honoured a joint study led by Asst\. Prof\. **William Nikolakis**, Asst\. Prof\. **Tara Atleo** and Prof\. and UBC Chair in Forest Management **Nicholas Coops**: “How deep learning can be harnessed by Indigenous fire \(qwen\) stewardship: A pilot with Yunesit’in\.” Graduate Student Awards recognized the work of FES PhD students **Jennifer Magel, Michael Stefanuk** and **Kaitlyn Zinn** \(BSc\(Natural Resources Conservation\)’18\) and Master of Science in Forestry student **Brandon Weigand\.**
+
+“These eight Peter Wall Legacy Awards are a real testament to the amazing talent and scholarship that we have in our Faculty,” says Prof\. and Dean Rob Kozak\. “Their award\-winning work and collaborations with communities are leading to lasting, meaningful impacts\.”

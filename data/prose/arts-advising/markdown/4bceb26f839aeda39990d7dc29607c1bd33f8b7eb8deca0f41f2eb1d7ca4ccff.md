@@ -161,7 +161,7 @@ Follow any interest that sparks your curiosity, no matter how small\. If you eve
 
 **What student leadership opportunity had the most impact on you during your time at UBC?**
 
-Being elected as the honours representative for the [UBC English Students Association \(ESA\)](https://www.ubcenglish.com/) made the biggest impact on my self\-confidence during my degree\. While I was used to taking on minor leadership roles in my Nation, I had never taken on a leadership role at UBC\. Getting elected by the ESA gave me that confidence\. It encouraged me to take on a 4\-year committee role as a Youth Representative for the Housing Advisory Committee \(HAC\) in my Nation, and also made me more confident in my work as policy intern, propelling me to request to do more writing and intergovernmental work\. The ESA elected position therefore gave me the needed boost to give back to my communities of both UBC and Tsawwassen First Nation \(TFN\) by taking on more leadership roles\. Within those leadership roles, my aim is to encourage future leaders, by promoting education, passion and reciprocity\.
+Being elected as the honours representative for the [UBC English Students Association \(ESA\)](https://www.instagram.com/ubc_esa/) made the biggest impact on my self\-confidence during my degree\. While I was used to taking on minor leadership roles in my Nation, I had never taken on a leadership role at UBC\. Getting elected by the ESA gave me that confidence\. It encouraged me to take on a 4\-year committee role as a Youth Representative for the Housing Advisory Committee \(HAC\) in my Nation, and also made me more confident in my work as policy intern, propelling me to request to do more writing and intergovernmental work\. The ESA elected position therefore gave me the needed boost to give back to my communities of both UBC and Tsawwassen First Nation \(TFN\) by taking on more leadership roles\. Within those leadership roles, my aim is to encourage future leaders, by promoting education, passion and reciprocity\.
 
 ---
 
@@ -493,7 +493,7 @@ Volunteering with [Go Global](http://goglobal.ubc.ca/) as a [Global Ambassador](
 
 **What student leadership opportunity had the most impact on you during your time at UBC?**
 
-My role as VP Academic for the [Political Science Students’ Association \(PSSA\)](https://www.ubcpssa.ca/) has been one of the most rewarding and personally meaningful positions I’ve had the pleasure of fulfilling at UBC\. Beyond becoming involved with the Political Science Department to represent student perspectives, I’ve had the opportunity to oversee the PSSA’s student development\-oriented initiatives\. It has been incredible to see how well the team has succeeded in delivering exciting and meaningful initiatives to the student body\.
+My role as VP Academic for the Political Science Students’ Association \(PSSA\) has been one of the most rewarding and personally meaningful positions I’ve had the pleasure of fulfilling at UBC\. Beyond becoming involved with the Political Science Department to represent student perspectives, I’ve had the opportunity to oversee the PSSA’s student development\-oriented initiatives\. It has been incredible to see how well the team has succeeded in delivering exciting and meaningful initiatives to the student body\.
 
 ---
 

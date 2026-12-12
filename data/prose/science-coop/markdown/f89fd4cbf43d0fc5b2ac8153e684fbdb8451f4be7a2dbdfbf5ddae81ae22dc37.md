@@ -28,6 +28,8 @@ Health Insurance plans and fees \- $60/month for the Standard Lite plan OR $100 
 
 \*Fees are subject to change by Cultural Vistas
 
+**Check if your host company is eligible using** [**Talent Navigator**](https://talentnavigator.app/) \(new\*\!\)
+
 ### Germany
 
 **Visa Type**: Youth Mobility Visa \(before arrival\), Residence Permit \(after arrival\)

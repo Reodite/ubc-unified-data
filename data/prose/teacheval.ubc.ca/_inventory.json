@@ -2,12 +2,386 @@
   {
     "url": "https://teacheval.ubc.ca/",
     "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages",
       "Declared public source root"
     ],
+    "source_modified_at": "2019-09-11T23:18:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:3",
+    "resolved_url": "https://teacheval.ubc.ca/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/2014/04/01/thank-you/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2014-04-01T22:54:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:437",
+    "resolved_url": "https://teacheval.ubc.ca/2014/04/01/thank-you/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/2019/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/2019/09/11/student-evaluations-of-teaching-working-group-introduction-and-work-done-so-far/"
+    ],
     "source_modified_at": null,
-    "status": "unavailable",
-    "reason": "ProseFetchError: Disallowed by robots.txt: https://teacheval.ubc.ca/",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
     "article_id": null,
-    "http_status": null
+    "resolved_url": "https://teacheval.ubc.ca/2019/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/2019/09/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/2019/09/11/student-evaluations-of-teaching-working-group-introduction-and-work-done-so-far/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://teacheval.ubc.ca/2019/09/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/2019/09/11/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/2019/09/11/student-evaluations-of-teaching-working-group-introduction-and-work-done-so-far/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://teacheval.ubc.ca/2019/09/11/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/2019/09/11/student-evaluation-of-teaching-working-group-terms-of-reference/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2019-09-11T17:42:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:704",
+    "resolved_url": "https://teacheval.ubc.ca/2019/09/11/student-evaluation-of-teaching-working-group-terms-of-reference/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/2019/09/11/student-evaluations-of-teaching-working-group-introduction-and-work-done-so-far/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2019-11-21T17:51:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:706",
+    "resolved_url": "https://teacheval.ubc.ca/2019/09/11/student-evaluations-of-teaching-working-group-introduction-and-work-done-so-far/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/2020/11/19/seot-working-group-report-to-vancouver-and-okanagan-senates-may-2020/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2020-11-19T22:05:08Z",
+    "status": "excluded",
+    "reason": "UBC Okanagan content is outside Vancouver scope.",
+    "article_id": null
+  },
+  {
+    "url": "https://teacheval.ubc.ca/evaluations/accessing-blue-via-canvas/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-01-11T21:24:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:641",
+    "resolved_url": "https://teacheval.ubc.ca/evaluations/accessing-blue-via-canvas/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/frequently-asked-questions/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-04-01T00:17:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:77",
+    "resolved_url": "https://teacheval.ubc.ca/frequently-asked-questions/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/introduction-application-and-goals/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/senate-policy/background/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teacheval.ubc.ca:94",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/introduction-application-and-goals/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/introduction/contact/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-12-01T22:33:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:205",
+    "resolved_url": "https://teacheval.ubc.ca/introduction/contact/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/introduction/university-questions/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2009-05-08T19:14:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:202",
+    "resolved_url": "https://teacheval.ubc.ca/introduction/university-questions/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/mid-term-evaluations/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2013-10-01T20:19:01Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:381",
+    "resolved_url": "https://teacheval.ubc.ca/mid-term-evaluations/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/mid-term-evaluations/form-builder-resources/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2013-10-01T20:19:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:396",
+    "resolved_url": "https://teacheval.ubc.ca/mid-term-evaluations/form-builder-resources/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/resources/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-05-02T18:03:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:61",
+    "resolved_url": "https://teacheval.ubc.ca/resources/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/resources/for-faculty-department-administrators/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-05-28T20:48:34Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:599",
+    "resolved_url": "https://teacheval.ubc.ca/resources/for-faculty-department-administrators/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/resources/for-faculty-department-administrators/updating-instructor-or-ta-information/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2021-02-10T17:31:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:835",
+    "resolved_url": "https://teacheval.ubc.ca/resources/for-faculty-department-administrators/updating-instructor-or-ta-information/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/resources/for-faculty-members/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-12-05T16:44:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:41",
+    "resolved_url": "https://teacheval.ubc.ca/resources/for-faculty-members/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/resources/for-students/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-12-02T00:12:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:35",
+    "resolved_url": "https://teacheval.ubc.ca/resources/for-students/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/senate-policy/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2015-01-22T21:04:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:5",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/senate-policy/access-to-results-of-student-evaluations-of-teaching/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-12-02T00:33:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:100",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/access-to-results-of-student-evaluations-of-teaching/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/senate-policy/assignment-of-responsibilites/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-12-02T00:36:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:104",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/assignment-of-responsibilites/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/senate-policy/background/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2014-12-17T16:41:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:92",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/background/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/senate-policy/dissemination-of-student-evaluations-of-teaching/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2016-12-16T23:04:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:102",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/dissemination-of-student-evaluations-of-teaching/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/senate-policy/guiding-principles-for-student-evaluation-of-teaching/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2014-12-17T16:42:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:96",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/guiding-principles-for-student-evaluation-of-teaching/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/senate-policy/implementation/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2014-12-17T16:43:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:98",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/implementation/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/senate-policy/introduction-application-and-goals/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2014-12-17T16:42:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:94",
+    "resolved_url": "https://teacheval.ubc.ca/senate-policy/introduction-application-and-goals/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/seot-working-group/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-11-19T21:59:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:778",
+    "resolved_url": "https://teacheval.ubc.ca/seot-working-group/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/seot-working-group/2019/09/11/student-evaluations-of-teaching-working-group-introduction-and-work-done-so-far/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/seot-working-group/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teacheval.ubc.ca:706",
+    "resolved_url": "https://teacheval.ubc.ca/2019/09/11/student-evaluations-of-teaching-working-group-introduction-and-work-done-so-far/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/seot-working-group/seot-working-group-updates/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/",
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2019-11-25T19:19:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:786",
+    "resolved_url": "https://teacheval.ubc.ca/seot-working-group/seot-working-group-updates/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/seot-working-group/seot-working-group/seot-working-group-updates/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/seot-working-group/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:teacheval.ubc.ca:786",
+    "resolved_url": "https://teacheval.ubc.ca/seot-working-group/seot-working-group-updates/"
+  },
+  {
+    "url": "https://teacheval.ubc.ca/teaching-evaluations/",
+    "discovered_by": [
+      "https://teacheval.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-03-26T19:02:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:teacheval.ubc.ca:757",
+    "resolved_url": "https://teacheval.ubc.ca/teaching-evaluations/"
   }
 ]

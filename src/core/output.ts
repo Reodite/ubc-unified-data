@@ -1,8 +1,18 @@
-import { mkdir, readdir, rm, rmdir, stat, writeFile } from "node:fs/promises";
+import { mkdir, readdir, rename, rm, rmdir, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { ChunkFile } from "./chunked-json.ts";
 import { csvScalar, stringifyCsv, stringifyJson, stringifyJsonItems } from "./serialization.ts";
+
+/**
+ * Write beside the target and rename, so a concurrent reader never sees a half-written file.
+ * Separate runs share the prose indexes, so an in-place write can truncate one mid-read.
+ */
+async function writeAtomicJson(target: string, content: string): Promise<void> {
+  const temporary = `${target}.${process.pid}.tmp`;
+  await writeFile(temporary, content, "utf8");
+  await rename(temporary, target);
+}
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const DATA_DIR = path.join(ROOT, "data");
@@ -80,7 +90,7 @@ export class Output {
       opts.itemsPerLine && Array.isArray(payload)
         ? stringifyJsonItems(payload)
         : stringifyJson(payload, opts.indent ?? (Array.isArray(payload) && payload.length > PRETTY_LIMIT ? null : 2));
-    await writeFile(target, content, "utf8");
+    await writeAtomicJson(target, content);
     await this._track(target, Array.isArray(payload) ? payload.length : null, opts.source);
     return relPath(this.root, target);
   }
@@ -90,7 +100,7 @@ export class Output {
     for (const file of files) {
       const target = await this._target(file.path);
       const indent = Array.isArray(file.payload) && file.payload.length > PRETTY_LIMIT ? null : 2;
-      await writeFile(target, stringifyJson(file.payload, indent), "utf8");
+      await writeAtomicJson(target, stringifyJson(file.payload, indent));
       await this._track(target, Array.isArray(file.payload) ? file.payload.length : null, opts.source);
     }
   }
@@ -127,10 +137,16 @@ export class Output {
     opts: { source?: string | null } = {},
   ): Promise<string> {
     const target = await this._target(relpath);
-    await writeFile(
-      target,
-      typeof content === "string" ? content : new Uint8Array(content as ArrayBuffer | Uint8Array),
-    );
+    const data = typeof content === "string" ? content : new Uint8Array(content as ArrayBuffer | Uint8Array);
+    // Write beside the target and rename, so a stopped run never leaves a truncated file behind.
+    const temporary = `${target}.${process.pid}.tmp`;
+    try {
+      await writeFile(temporary, data);
+      await rename(temporary, target);
+    } catch (error) {
+      await rm(temporary, { force: true });
+      throw error;
+    }
     await this._track(target, null, opts.source);
     return relPath(this.root, target);
   }

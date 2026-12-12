@@ -1,0 +1,1 @@
+Andrew received his Master's degree in 2004, co\-supervised by Karon MacLean and Joanna McGrenere, and went on to work at HSBC\.

@@ -1,0 +1,3 @@
+## **Research Assistant/Technician**
+
+Faezeh Vahdatihassani completed her Pharm\.D\. and Ph\.D in Toxicology and Pharmacology at Mashad University of Medical Sciences, Iran\. She performed in vivo and in vitro experiments to assess the protective and therapeutic effects of natural compounds and toxicity of chemicals\. She also received a MSc in Biomedical Sciences from University of Montreal using computational studies and cell and molecular biology assays to assess the role of miRNAs in atrial fibrillation\.

@@ -1,0 +1,1 @@
+Dou A, Du J, Zhang J, Ladak AM, Ingledew PA\. [Application of a Systematic Approach to Curriculum Development Within Oncology Education: The Oncology National Course for Advocacy, Research, and Education](https://www.sciencedirect.com/science/article/abs/pii/S1053429626000056)\. InSeminars in Radiation Oncology 2026 Apr 1 \(Vol\. 37, p\. 151003\)\. WB Saunders\.

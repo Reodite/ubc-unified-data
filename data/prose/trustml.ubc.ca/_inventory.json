@@ -3,6 +3,7 @@
     "url": "https://trustml.ubc.ca/",
     "discovered_by": [
       "https://trustml.ubc.ca/sitemap.xml",
+      "https://trustml.ubc.ca/",
       "Declared public source root"
     ],
     "source_modified_at": "2024-01-19T10:38:40-08:00",
@@ -80,6 +81,7 @@
   {
     "url": "https://trustml.ubc.ca/contact-us",
     "discovered_by": [
+      "https://trustml.ubc.ca/",
       "https://trustml.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2024-02-16T05:44:42+00:00",
@@ -91,6 +93,7 @@
   {
     "url": "https://trustml.ubc.ca/contact-us/join-cluster",
     "discovered_by": [
+      "https://trustml.ubc.ca/",
       "https://trustml.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-05-11T20:28:20+00:00",
@@ -102,6 +105,7 @@
   {
     "url": "https://trustml.ubc.ca/contact-us/send-us-message",
     "discovered_by": [
+      "https://trustml.ubc.ca/",
       "https://trustml.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-05-11T20:26:52+00:00",
@@ -244,11 +248,23 @@
   {
     "url": "https://trustml.ubc.ca/news",
     "discovered_by": [
+      "https://trustml.ubc.ca/",
       "https://trustml.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-05-07T06:42:52+00:00",
     "status": "collected",
     "reason": null,
+    "article_id": "prose:trustml.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
+    "resolved_url": "https://trustml.ubc.ca/news"
+  },
+  {
+    "url": "https://trustml.ubc.ca/news-events",
+    "discovered_by": [
+      "https://trustml.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
     "article_id": "prose:trustml.ubc.ca:02f719d2-dd7b-46c2-8f69-ab12e623270d",
     "resolved_url": "https://trustml.ubc.ca/news"
   },
@@ -272,6 +288,28 @@
     "reason": null,
     "article_id": "prose:trustml.ubc.ca:9bc42b24-0006-4e5b-b95a-bf2d318b7bb6",
     "resolved_url": "https://trustml.ubc.ca/news-events/stories"
+  },
+  {
+    "url": "https://trustml.ubc.ca/news/february-02-2023/talk-may-3th-2023-330-500pm-ethical-issues-surrounding-gpt-3",
+    "discovered_by": [
+      "https://trustml.ubc.ca/news"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "prose:trustml.ubc.ca:9183ad1427a8af5181d13ebd",
+    "resolved_url": "https://trustml.ubc.ca/news/february-02-2023/talk-may-3th-2023-330-500pm-ethical-issues-surrounding-gpt-3"
+  },
+  {
+    "url": "https://trustml.ubc.ca/node/99",
+    "discovered_by": [
+      "https://trustml.ubc.ca/working-groups"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "prose:trustml.ubc.ca:9caf5dd1-58da-4e50-a04c-ec7a9a2f27d4",
+    "resolved_url": "https://trustml.ubc.ca/policies-and-regulations"
   },
   {
     "url": "https://trustml.ubc.ca/pandas-and-gibbons-malware-detection-attacking-and-defending-real-world-uses-machine-learning",
@@ -470,6 +508,7 @@
   {
     "url": "https://trustml.ubc.ca/working-groups",
     "discovered_by": [
+      "https://trustml.ubc.ca/",
       "https://trustml.ubc.ca/jsonapi/node/ubc_landing_page"
     ],
     "source_modified_at": "2023-12-20T07:03:58+00:00",
