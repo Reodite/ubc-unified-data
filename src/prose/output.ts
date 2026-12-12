@@ -371,7 +371,9 @@ async function writeProseManifest(manifest: ProseManifest, root: string): Promis
     format: manifest.format,
     campus_scope: manifest.campus_scope,
   };
-  const groups = splitManifest(header, Object.entries(manifest.subcategories));
+  const entries = Object.entries(manifest.subcategories);
+  // An index with no collected source still writes one empty chunk, so readers never see a gap.
+  const groups = entries.length ? splitManifest(header, entries) : [[]];
   const out = new Output("prose", root);
   const written = new Set<string>();
   for (const [index, entries] of groups.entries()) {
@@ -482,12 +484,15 @@ export async function writeProseIndex(
   updated: Map<string, ProseCategorySummary>,
   root = DATA_DIR,
 ): Promise<void> {
+  // A source without coverage has no result to index: dead and off-topic hosts stay in the host
+  // tier index, which records why they are not crawled, instead of an empty prose folder here.
+  const indexed = sources.filter((source) => updated.has(source.key));
   let previous: Record<string, unknown> = {};
   try {
     previous = (await readProseManifest(root)).subcategories;
   } catch {}
   const subcategories = Object.fromEntries(
-    sources.map((source) => {
+    indexed.map((source) => {
       const prior = object(previous[source.key] ?? {});
       const base = Object.keys(prior).length
         ? prior
@@ -518,7 +523,7 @@ export async function writeProseIndex(
     generated_at: at,
     how_to_read:
       "All prose lives below prose/<subcategory>/. Read articles.json (array) and the Markdown body each row's markdown_id names under markdown/. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
-    tables: sources.map((source) => {
+    tables: indexed.map((source) => {
       const summary = object(subcategories[source.key]);
       return {
         subcategory: source.key,
@@ -531,6 +536,6 @@ export async function writeProseIndex(
       };
     }),
   });
-  await writeProseFailures(sources, root);
-  await writeSignInBlacklist(sources, root);
+  await writeProseFailures(indexed, root);
+  await writeSignInBlacklist(indexed, root);
 }

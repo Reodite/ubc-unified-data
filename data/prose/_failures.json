@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-12T18:58:50Z",
+  "generated_at": "2026-12-12T19:10:38Z",
   "campus_scope": "UBC Vancouver and shared UBC-wide sources",
   "how_to_read": "One row per source with discovered URLs that could not be scraped. `blocked` marks rate limits, access interstitials, robots restrictions and timeouts; `reasons` groups failures by HTTP status and message. `sample_urls` lists the first affected URLs.",
   "hosts": [
@@ -3369,40 +3369,6 @@
       ]
     },
     {
-      "subcategory": "biomems.ece.ubc.ca",
-      "host": "biomems.ece.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 118,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Not a public UBC content endpoint:",
-          "http_status": null,
-          "count": 117
-        },
-        {
-          "reason": "TimeoutError: The operation was aborted due to timeout",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://biomems.ece.ubc.ca/",
-        "https://biomems.ece.ubc.ca/2016/07/07/new-publication-investigation-of-the-hydrodynamic-response-of-cells-in-drop-on-demand-piezoelectric-inkjet-nozzles/",
-        "https://biomems.ece.ubc.ca/2016/07/07/new-publication-modeling-and-simulation-of-molecular-communication-systems-with-a-reversible-adsorption-receiver/",
-        "https://biomems.ece.ubc.ca/2016/07/07/new-publication-rheological-manipulation-for-improved-reliability-in-inkjet-printing-of-living-cells/",
-        "https://biomems.ece.ubc.ca/2016/07/07/new-publication-sub-wavelength-grating-for-enhanced-ring-resonator-biosensor/",
-        "https://biomems.ece.ubc.ca/2016/07/28/microtas-2016/",
-        "https://biomems.ece.ubc.ca/2016/07/28/on-chip-clearing-of-arrays-of-3-d-cell-cultures-and-micro-tissues/",
-        "https://biomems.ece.ubc.ca/2017/02/28/soroush-and-samantha-tony-b-academic-travel-award-winners/",
-        "https://biomems.ece.ubc.ca/2017/03/28/slas-2017/",
-        "https://biomems.ece.ubc.ca/2017/07/25/microtas-2017/"
-      ]
-    },
-    {
       "subcategory": "biomet.landfood.ubc.ca",
       "host": "biomet.landfood.ubc.ca",
       "status": "complete_with_unavailable",
@@ -3993,26 +3959,6 @@
       "sample_urls": [
         "https://capacityresearch.ubc.ca/2025/01/14/emerging-insights-from-a-novel-2slgbtqia-liaison-nurse-role/_wp_link_placeholder",
         "https://capacityresearch.ubc.ca/research/women-affected-by-violence/"
-      ]
-    },
-    {
-      "subcategory": "capico.ubc.ca",
-      "host": "capico.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://capico.ubc.ca/"
       ]
     },
     {
@@ -4887,26 +4833,6 @@
       ]
     },
     {
-      "subcategory": "cirs.conference.sustain.ubc.ca",
-      "host": "cirs.conference.sustain.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://cirs.conference.sustain.ubc.ca/"
-      ]
-    },
-    {
       "subcategory": "cirtl.ubc.ca",
       "host": "cirtl.ubc.ca",
       "status": "complete_with_unavailable",
@@ -5114,26 +5040,6 @@
         "https://clinicaled.audiospeech.ubc.ca/000314-2/",
         "https://clinicaled.audiospeech.ubc.ca/000317-2/",
         "https://clinicaled.audiospeech.ubc.ca/000318-2/"
-      ]
-    },
-    {
-      "subcategory": "clp.ubc.ca",
-      "host": "clp.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://clp.ubc.ca/"
       ]
     },
     {
@@ -5570,26 +5476,6 @@
       ]
     },
     {
-      "subcategory": "cshc.ubc.ca",
-      "host": "cshc.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://cshc.ubc.ca/associates/Michael_Cromer_Memorial_Fund.php"
-      ]
-    },
-    {
       "subcategory": "css.ubc.ca",
       "host": "css.ubc.ca",
       "status": "complete_with_unavailable",
@@ -5727,26 +5613,6 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://daslab.psych.ubc.ca/publications/lBuVsnxBBYaJ2qiHJjEjot8I9jE_6Vm5XQIDYno2lc1Mqdz3irtn1YuZe5zwxII0m6_93pc1zU_QFynrdErOv5vu_OMHiG4IKDuA5V6i7RQZKHS6gPIxh9ij_g76n1kxxmHpoOgJxLo1lsVXrPh_uYout_iI79zx96P3Y8Vai0Ol1VriegezrzFmUfWB8eZ"
-      ]
-    },
-    {
-      "subcategory": "datacom.ece.ubc.ca",
-      "host": "datacom.ece.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://datacom.ece.ubc.ca/(http:/207.6.221.116/"
       ]
     },
     {
@@ -6626,26 +6492,6 @@
       ]
     },
     {
-      "subcategory": "einsights.ogpr.educ.ubc.ca",
-      "host": "einsights.ogpr.educ.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://einsights.ogpr.educ.ubc.ca/"
-      ]
-    },
-    {
       "subcategory": "electron.med.ubc.ca",
       "host": "electron.med.ubc.ca",
       "status": "complete_with_unavailable",
@@ -7161,26 +7007,6 @@
       ]
     },
     {
-      "subcategory": "facet.ubc.ca",
-      "host": "facet.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 403: https://facet.ubc.ca/imunify-bot-check; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://facet.ubc.ca/imunify-bot-check"
-      ]
-    },
-    {
       "subcategory": "facilities.lsi.ubc.ca",
       "host": "facilities.lsi.ubc.ca",
       "status": "complete_with_unavailable",
@@ -7619,26 +7445,6 @@
       ]
     },
     {
-      "subcategory": "ghon.ubc.ca",
-      "host": "ghon.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://ghon.ubc.ca/"
-      ]
-    },
-    {
       "subcategory": "gif.eos.ubc.ca",
       "host": "gif.eos.ubc.ca",
       "status": "complete_with_unavailable",
@@ -7825,26 +7631,6 @@
         "https://globalsurgery.med.ubc.ca/global-surgery-lab/home/",
         "https://globalsurgery.med.ubc.ca/graduate-feature-kristi-lange/_wp_link_placeholder",
         "https://globalsurgery.med.ubc.ca/thank-you-dr-dan-poenaru-and-dr-peter-obrien/_wp_link_placeholder"
-      ]
-    },
-    {
-      "subcategory": "goal.kin.educ.ubc.ca",
-      "host": "goal.kin.educ.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://goal.kin.educ.ubc.ca/"
       ]
     },
     {
@@ -8546,26 +8332,6 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://heet.nursing.ubc.ca/projects/just-be-yourself/jby-resources/"
-      ]
-    },
-    {
-      "subcategory": "heiltsuk.arts.ubc.ca",
-      "host": "heiltsuk.arts.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://heiltsuk.arts.ubc.ca/dictionary/"
       ]
     },
     {
@@ -9642,27 +9408,6 @@
         "https://intsci.ubc.ca/media/33",
         "https://intsci.ubc.ca/media/35",
         "https://intsci.ubc.ca/sites/default/files/2026-10/2026-10-01_-_isci_workshop_slides_1.pdfHere"
-      ]
-    },
-    {
-      "subcategory": "ipl.ece.ubc.ca",
-      "host": "ipl.ece.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 2,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 2
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://ipl.ece.ubc.ca/publications/Vancouver",
-        "https://ipl.ece.ubc.ca/publications/pp.%C2%A0271%E2%80%91279,%20containing%20the%20best%20of%20medical%20informatic%20articles%20of%2040%20related%20societies."
       ]
     },
     {
@@ -10856,26 +10601,6 @@
       ]
     },
     {
-      "subcategory": "matdev.ece.ubc.ca",
-      "host": "matdev.ece.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://matdev.ece.ubc.ca/contact.html"
-      ]
-    },
-    {
       "subcategory": "matrixncluster.ubc.ca",
       "host": "matrixncluster.ubc.ca",
       "status": "complete_with_unavailable",
@@ -11732,35 +11457,6 @@
       ]
     },
     {
-      "subcategory": "mosquitolab.zoology.ubc.ca",
-      "host": "mosquitolab.zoology.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 63,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Not a public UBC content endpoint:",
-          "http_status": null,
-          "count": 63
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://mosquitolab.zoology.ubc.ca/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/Aedes-togoi-Insect-Science/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/Aedes-togoi-bioRxiv/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/BCSRIF/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/CAN2024/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/CBC-en-francais/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/CIHR/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/Congrats-Dan/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/HFSP/",
-        "https://mosquitolab.zoology.ubc.ca/lab/news/Leisl-4YF/"
-      ]
-    },
-    {
       "subcategory": "mp.ubc.ca",
       "host": "mp.ubc.ca",
       "status": "complete_with_unavailable",
@@ -11952,26 +11648,6 @@
         "https://musiccycles.arts.ubc.ca/person/john-roeder/",
         "https://musiccycles.arts.ubc.ca/person/oscar-smith/",
         "https://musiccycles.arts.ubc.ca/representations-of-cycles/diagrams-of-cycles/"
-      ]
-    },
-    {
-      "subcategory": "nano.ece.ubc.ca",
-      "host": "nano.ece.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 401:",
-          "http_status": 401,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://nano.ece.ubc.ca/priv/internal.htm"
       ]
     },
     {
@@ -13329,74 +13005,6 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://physsoc.phas.ubc.ca/elections/"
-      ]
-    },
-    {
-      "subcategory": "phytoplankton.eoas.ubc.ca",
-      "host": "phytoplankton.eoas.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 9,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/ciliates/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://phytoplankton.eoas.ubc.ca/research/",
-        "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/",
-        "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/ciliates/",
-        "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/centric/",
-        "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/diatoms/pennate/",
-        "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dichotomous_key/key.html",
-        "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/dinoflagellates/",
-        "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/flagellates/",
-        "https://phytoplankton.eoas.ubc.ca/research/phytoplankton/silicoflagellates/"
       ]
     },
     {
@@ -14980,28 +14588,6 @@
       ]
     },
     {
-      "subcategory": "sar.ece.ubc.ca",
-      "host": "sar.ece.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 3,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 3
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://sar.ece.ubc.ca/group.html",
-        "https://sar.ece.ubc.ca/papers/LOWRESDEM/ershtml.html",
-        "https://sar.ece.ubc.ca/papers/MFT_SANTORINI/s5"
-      ]
-    },
-    {
       "subcategory": "sba.ubc.ca",
       "host": "sba.ubc.ca",
       "status": "complete_with_unavailable",
@@ -15103,26 +14689,6 @@
         "https://sba.ubc.ca/blog/what-you-should-know-about-cannabis-legalization-bc-consumers-and-education",
         "https://sba.ubc.ca/blog/what-you-should-know-about-cannabis-legalization-bc-private-retailers",
         "https://sba.ubc.ca/blog/what-you-should-know-about-cannabis-legalization-bc-profit-production"
-      ]
-    },
-    {
-      "subcategory": "sbsp.ubc.ca",
-      "host": "sbsp.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://sbsp.ubc.ca/"
       ]
     },
     {
@@ -16867,26 +16433,6 @@
       ]
     },
     {
-      "subcategory": "ubcsuppliers.ubc.ca",
-      "host": "ubcsuppliers.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://ubcsuppliers.ubc.ca/"
-      ]
-    },
-    {
       "subcategory": "ubctoday.ubc.ca",
       "host": "ubctoday.ubc.ca",
       "status": "complete_with_unavailable",
@@ -17006,30 +16552,6 @@
       ]
     },
     {
-      "subcategory": "urbanstudio.sala.ubc.ca",
-      "host": "urbanstudio.sala.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 5,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 5
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://urbanstudio.sala.ubc.ca/2005/3_resources/gvrd_mosaic/gvrd_mosaic.htm",
-        "https://urbanstudio.sala.ubc.ca/2010/assignments.htm",
-        "https://urbanstudio.sala.ubc.ca/fresh_eyes_on_gibson_2000/index_web_course_2.htm",
-        "https://urbanstudio.sala.ubc.ca/scenes_on_hastings_2001/Index.htm",
-        "https://urbanstudio.sala.ubc.ca/squamish2004/more%20info/squamish%20river%20watershed_from%20Georgia%20Basin%20steelhead%20recovery%20plan.bmp"
-      ]
-    },
-    {
       "subcategory": "urology.med.ubc.ca",
       "host": "urology.med.ubc.ca",
       "status": "complete_with_unavailable",
@@ -17056,26 +16578,6 @@
         "https://urology.med.ubc.ca/?p=4073",
         "https://urology.med.ubc.ca/?p=4075",
         "https://urology.med.ubc.ca/?p=4077"
-      ]
-    },
-    {
-      "subcategory": "vancouver2014.ubc.ca",
-      "host": "vancouver2014.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://vancouver2014.ubc.ca/"
       ]
     },
     {
@@ -17106,26 +16608,6 @@
         "https://vancouversummerprogram.ubc.ca/blog/post-vsp-2022-program-highlights-what-now/",
         "https://vancouversummerprogram.ubc.ca/course-packages/architecture-landscape-architecture-2/",
         "https://vancouversummerprogram.ubc.ca/course-packages/community-and-regional-planning-3/"
-      ]
-    },
-    {
-      "subcategory": "vanvr.med.ubc.ca",
-      "host": "vanvr.med.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://vanvr.med.ubc.ca/"
       ]
     },
     {
@@ -17837,26 +17319,6 @@
       ]
     },
     {
-      "subcategory": "www.cshc.ubc.ca",
-      "host": "www.cshc.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": false,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://www.cshc.ubc.ca/associates/Michael_Cromer_Memorial_Fund.php"
-      ]
-    },
-    {
       "subcategory": "www.earlylearning.ubc.ca",
       "host": "www.earlylearning.ubc.ca",
       "status": "complete_with_unavailable",
@@ -18066,26 +17528,6 @@
         "https://www.ecps.educ.ubc.ca/internal/policies-procedures/med-graduating-seminar-and-portfolio/",
         "https://www.ecps.educ.ubc.ca/person/jennifer-shapka/",
         "https://www.ecps.educ.ubc.ca/person/kenneth-miller/"
-      ]
-    },
-    {
-      "subcategory": "www.egesta.ubc.ca",
-      "host": "www.egesta.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 1,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: Disallowed by robots.txt:",
-          "http_status": null,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://www.egesta.ubc.ca/"
       ]
     },
     {
@@ -21234,68 +20676,6 @@
       "sample_urls": [
         "https://www.strategicplan.ubc.ca/ongoing-priorities-and-plans/Flynn%20O'ConnorHe,%20Him,%20His%20Senior%20Web%20Developer%20Digital%20Solutions%20|%20Brand%20and%20Marketing",
         "https://www.strategicplan.ubc.ca/strategic-directions/Flynn%20O'ConnorHe,%20Him,%20His%20Senior%20Web%20Developer%20Digital%20Solutions%20|%20Brand%20and%20Marketing"
-      ]
-    },
-    {
-      "subcategory": "www.stratogem.ubc.ca",
-      "host": "www.stratogem.ubc.ca",
-      "status": "complete_with_unavailable",
-      "articles": 0,
-      "failed": 0,
-      "unavailable": 8,
-      "blocked": true,
-      "reasons": [
-        {
-          "reason": "ProseFetchError: HTTP 403: https://www.stratogem.ubc.ca/BCFerry/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://www.stratogem.ubc.ca/ctd/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 404:",
-          "http_status": 404,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://www.stratogem.ubc.ca/gps/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 401:",
-          "http_status": 401,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://www.stratogem.ubc.ca/log/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://www.stratogem.ubc.ca/opc/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        },
-        {
-          "reason": "ProseFetchError: HTTP 403: https://www.stratogem.ubc.ca/satellite/; browser escalation failed with Rendered HTTP 403:",
-          "http_status": 403,
-          "count": 1
-        }
-      ],
-      "discovery_errors": [],
-      "sample_urls": [
-        "https://www.stratogem.ubc.ca/BCFerry",
-        "https://www.stratogem.ubc.ca/ctd",
-        "https://www.stratogem.ubc.ca/ctd/02-01/5_bin/SG0201001.cnv",
-        "https://www.stratogem.ubc.ca/gps",
-        "https://www.stratogem.ubc.ca/internal/data_internal.html",
-        "https://www.stratogem.ubc.ca/log",
-        "https://www.stratogem.ubc.ca/opc",
-        "https://www.stratogem.ubc.ca/satellite"
       ]
     },
     {

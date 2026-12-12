@@ -2,12 +2,10 @@ import path from "node:path";
 import { DATA_DIR } from "../core/output.ts";
 import { Stealthpanda } from "../core/stealthpanda.ts";
 import { registeredHostnames } from "../host-crawl/registry.ts";
-import { normalizeHost } from "../host-crawl/urls.ts";
 import { sourceBudgetFromEnv } from "../prose/budget.ts";
 import { proseSources } from "../prose/catalog.ts";
 import { ProseClient } from "../prose/client.ts";
 import { assertHostTiers, readHostTierIndex, sourcesForTier } from "../prose/host-tiers.ts";
-import { recordSkippedSource } from "../prose/output.ts";
 import {
   narrowToHosts,
   pendingProseSources,
@@ -45,11 +43,6 @@ export async function main(): Promise<number> {
   const requested = narrowToHosts(reachableSources, named);
   const selected = named.length ? requested : await pendingProseSources(requested);
   const dead = sources.length - reachable.size;
-  const deadReasons = new Map(tiers.dead.map((record) => [normalizeHost(record.host), record.reason]));
-  for (const source of sources) {
-    const reason = deadReasons.get(normalizeHost(source.host));
-    if (reason) await recordSkippedSource(source, reason);
-  }
   if (!selected.length) {
     console.log("No scrape hosts are registered.");
     return 0;
