@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-12T19:21:53Z",
+  "generated_at": "2026-12-12T19:56:13Z",
   "campus_scope": "UBC Vancouver and shared UBC-wide sources",
   "how_to_read": "One row per source with discovered URLs that could not be scraped. `blocked` marks rate limits, access interstitials, robots restrictions and timeouts; `reasons` groups failures by HTTP status and message. `sample_urls` lists the first affected URLs.",
   "hosts": [
@@ -5361,6 +5361,26 @@
         "https://crclle.lled.educ.ubc.ca/AAAL_2010.html",
         "https://crclle.lled.educ.ubc.ca/AAAL_2012.html",
         "https://crclle.lled.educ.ubc.ca/CRCLLE_opening.html"
+      ]
+    },
+    {
+      "subcategory": "creativitylaw.allard.ubc.ca",
+      "host": "creativitylaw.allard.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 170,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://creativitylaw.allard.ubc.ca/draft-course-outline/%20https://www.dartmouth.edu/~milton/reading_room/areopagitica/text.shtml"
       ]
     },
     {
@@ -17737,6 +17757,27 @@
       ]
     },
     {
+      "subcategory": "www.ghrp.ubc.ca",
+      "host": "www.ghrp.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 109,
+      "failed": 0,
+      "unavailable": 2,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 2
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://www.ghrp.ubc.ca/research/current-research-projects/certificate-program/certificate-programme-graduation/",
+        "https://www.ghrp.ubc.ca/research/current-research-projects/certificate-program/module-3-group-projects-presentation-and-tb-screening/"
+      ]
+    },
+    {
       "subcategory": "www.global-fc.ubc.ca",
       "host": "www.global-fc.ubc.ca",
       "status": "complete_with_unavailable",
@@ -20980,6 +21021,26 @@
       "discovery_errors": [],
       "sample_urls": [
         "https://xwi7xwa.library.ubc.ca/2017/02/21/family-circle-by-chester-lawson/"
+      ]
+    },
+    {
+      "subcategory": "zero-waste-market.ubc.ca",
+      "host": "zero-waste-market.ubc.ca",
+      "status": "complete_with_unavailable",
+      "articles": 6,
+      "failed": 0,
+      "unavailable": 1,
+      "blocked": false,
+      "reasons": [
+        {
+          "reason": "ProseFetchError: HTTP 404:",
+          "http_status": 404,
+          "count": 1
+        }
+      ],
+      "discovery_errors": [],
+      "sample_urls": [
+        "https://zero-waste-market.ubc.ca/zerowastemarket"
       ]
     },
     {

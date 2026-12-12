@@ -1,6 +1,6 @@
 {
   "category": "prose",
-  "generated_at": "2026-12-12T19:21:52Z",
+  "generated_at": "2026-12-12T19:56:11Z",
   "how_to_read": "All prose lives below prose/<subcategory>/. Read articles.json (array) and the Markdown body each row's markdown_id names under markdown/. Structured source tables use separate groups. Check _coverage.json and _inventory.json before claiming completeness.",
   "tables": [
     {
@@ -1345,6 +1345,15 @@
       "coverage": "prose/arthritis.rehab.med.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "arts.med.ubc.ca",
+      "title": "Arts in Medicine",
+      "status": "complete",
+      "records": 157,
+      "json": "prose/arts.med.ubc.ca/articles.json",
+      "inventory": "prose/arts.med.ubc.ca/_inventory.json",
+      "coverage": "prose/arts.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "artscoop.ubc.ca",
       "title": "Arts Co-op Program",
       "status": "complete_with_unavailable",
@@ -2425,6 +2434,15 @@
       "coverage": "prose/cedarlab.med.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "cegss.civil.ubc.ca",
+      "title": "Civil Engineering Graduate Student Society",
+      "status": "complete",
+      "records": 471,
+      "json": "prose/cegss.civil.ubc.ca/articles.json",
+      "inventory": "prose/cegss.civil.ubc.ca/_inventory.json",
+      "coverage": "prose/cegss.civil.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "cel.mech.ubc.ca",
       "title": "Control Engineering Laboratory",
       "status": "complete",
@@ -3136,6 +3154,15 @@
       "coverage": "prose/collabphd.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "collection-online.moa.ubc.ca",
+      "title": "Collection Online",
+      "status": "bounded",
+      "records": 129,
+      "json": "prose/collection-online.moa.ubc.ca/articles.json",
+      "inventory": "prose/collection-online.moa.ubc.ca/_inventory.json",
+      "coverage": "prose/collection-online.moa.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "collections.library.ubc.ca",
       "title": "Library Collections",
       "status": "complete_with_unavailable",
@@ -3197,6 +3224,15 @@
       "json": "prose/communications.vpfo.ubc.ca/articles.json",
       "inventory": "prose/communications.vpfo.ubc.ca/_inventory.json",
       "coverage": "prose/communications.vpfo.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "community.grad.ubc.ca",
+      "title": "Graduate Student Community",
+      "status": "complete",
+      "records": 3,
+      "json": "prose/community.grad.ubc.ca/articles.json",
+      "inventory": "prose/community.grad.ubc.ca/_inventory.json",
+      "coverage": "prose/community.grad.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "communityengagement.ubc.ca",
@@ -3440,6 +3476,15 @@
       "json": "prose/crclle.lled.educ.ubc.ca/articles.json",
       "inventory": "prose/crclle.lled.educ.ubc.ca/_inventory.json",
       "coverage": "prose/crclle.lled.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "creativitylaw.allard.ubc.ca",
+      "title": "Legal Constraints on (Digital) Creativity",
+      "status": "complete_with_unavailable",
+      "records": 170,
+      "json": "prose/creativitylaw.allard.ubc.ca/articles.json",
+      "inventory": "prose/creativitylaw.allard.ubc.ca/_inventory.json",
+      "coverage": "prose/creativitylaw.allard.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "crg.lsi.ubc.ca",
@@ -4711,6 +4756,15 @@
       "coverage": "prose/fpel.landfood.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "francophonie.ubc.ca",
+      "title": "Centre de la Francophonie de UBC",
+      "status": "complete",
+      "records": 51,
+      "json": "prose/francophonie.ubc.ca/articles.json",
+      "inventory": "prose/francophonie.ubc.ca/_inventory.json",
+      "coverage": "prose/francophonie.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "frc.engineering.ubc.ca",
       "title": "frc.engineering.ubc.ca",
       "status": "complete",
@@ -4871,6 +4925,15 @@
       "json": "prose/gero.nursing.ubc.ca/articles.json",
       "inventory": "prose/gero.nursing.ubc.ca/_inventory.json",
       "coverage": "prose/gero.nursing.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "gic.geog.ubc.ca",
+      "title": "Geographic Information Centre",
+      "status": "complete",
+      "records": 80,
+      "json": "prose/gic.geog.ubc.ca/articles.json",
+      "inventory": "prose/gic.geog.ubc.ca/_inventory.json",
+      "coverage": "prose/gic.geog.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "gif.eos.ubc.ca",
@@ -7112,6 +7175,15 @@
       "json": "prose/medgen.med.ubc.ca/articles.json",
       "inventory": "prose/medgen.med.ubc.ca/_inventory.json",
       "coverage": "prose/medgen.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "medialaw.journalism.ubc.ca",
+      "title": "Journalism Media Law",
+      "status": "complete",
+      "records": 27,
+      "json": "prose/medialaw.journalism.ubc.ca/articles.json",
+      "inventory": "prose/medialaw.journalism.ubc.ca/_inventory.json",
+      "coverage": "prose/medialaw.journalism.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "mediamakers.sites.olt.ubc.ca",
@@ -9463,6 +9535,15 @@
       "coverage": "prose/rits.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "robsonsquare.ubc.ca",
+      "title": "UBC Robson Square",
+      "status": "complete",
+      "records": 27,
+      "json": "prose/robsonsquare.ubc.ca/articles.json",
+      "inventory": "prose/robsonsquare.ubc.ca/_inventory.json",
+      "coverage": "prose/robsonsquare.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "rojas.chbe.ubc.ca",
       "title": "Biobased Colloids and Materials (BiCMat)",
       "status": "complete_with_unavailable",
@@ -9785,6 +9866,15 @@
       "json": "prose/self-regulationinschool.research.educ.ubc.ca/articles.json",
       "inventory": "prose/self-regulationinschool.research.educ.ubc.ca/_inventory.json",
       "coverage": "prose/self-regulationinschool.research.educ.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "seminars.econ.ubc.ca",
+      "title": "Vancouver School of Economics",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/seminars.econ.ubc.ca/articles.json",
+      "inventory": "prose/seminars.econ.ubc.ca/_inventory.json",
+      "coverage": "prose/seminars.econ.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "semor.core.ubc.ca",
@@ -10145,6 +10235,15 @@
       "json": "prose/sps3.med.ubc.ca/articles.json",
       "inventory": "prose/sps3.med.ubc.ca/_inventory.json",
       "coverage": "prose/sps3.med.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "spsa.ecps.educ.ubc.ca",
+      "title": "School Psychology Student Association",
+      "status": "complete",
+      "records": 13,
+      "json": "prose/spsa.ecps.educ.ubc.ca/articles.json",
+      "inventory": "prose/spsa.ecps.educ.ubc.ca/_inventory.json",
+      "coverage": "prose/spsa.ecps.educ.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "srs.ubc.ca",
@@ -10660,6 +10759,15 @@
       "coverage": "prose/thrivingkids.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "thunderbirdarena.ubc.ca",
+      "title": "thunderbirdarena.ubc.ca",
+      "status": "complete",
+      "records": 397,
+      "json": "prose/thunderbirdarena.ubc.ca/articles.json",
+      "inventory": "prose/thunderbirdarena.ubc.ca/_inventory.json",
+      "coverage": "prose/thunderbirdarena.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "thunderbirds.ubc.ca",
       "title": "UBC Athletics & Recreation",
       "status": "complete",
@@ -10858,6 +10966,15 @@
       "coverage": "prose/ubcstudios.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "ubcsurgicalclub.mus.med.ubc.ca",
+      "title": "UBC Surgical Club",
+      "status": "complete",
+      "records": 26,
+      "json": "prose/ubcsurgicalclub.mus.med.ubc.ca/articles.json",
+      "inventory": "prose/ubcsurgicalclub.mus.med.ubc.ca/_inventory.json",
+      "coverage": "prose/ubcsurgicalclub.mus.med.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "ubctoday.ubc.ca",
       "title": "UBC Today",
       "status": "complete_with_unavailable",
@@ -10912,6 +11029,15 @@
       "coverage": "prose/ultrai.med.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "unclaimedtuitioncredit.ubc.ca",
+      "title": "Unclaimed Tuition Credit",
+      "status": "complete",
+      "records": 3,
+      "json": "prose/unclaimedtuitioncredit.ubc.ca/articles.json",
+      "inventory": "prose/unclaimedtuitioncredit.ubc.ca/_inventory.json",
+      "coverage": "prose/unclaimedtuitioncredit.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "undergrad.familypractice.ubc.ca",
       "title": "Department of Family Practice",
       "status": "complete",
@@ -10919,6 +11045,15 @@
       "json": "prose/undergrad.familypractice.ubc.ca/articles.json",
       "inventory": "prose/undergrad.familypractice.ubc.ca/_inventory.json",
       "coverage": "prose/undergrad.familypractice.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "undergraduatescholarships.ubc.ca",
+      "title": "undergraduatescholarships.ubc.ca",
+      "status": "complete",
+      "records": 1,
+      "json": "prose/undergraduatescholarships.ubc.ca/articles.json",
+      "inventory": "prose/undergraduatescholarships.ubc.ca/_inventory.json",
+      "coverage": "prose/undergraduatescholarships.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "upham.chbe.ubc.ca",
@@ -11488,6 +11623,15 @@
       "coverage": "prose/www.childcare.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.chinalinks.ubc.ca",
+      "title": "China Links",
+      "status": "complete",
+      "records": 27,
+      "json": "prose/www.chinalinks.ubc.ca/articles.json",
+      "inventory": "prose/www.chinalinks.ubc.ca/_inventory.json",
+      "coverage": "prose/www.chinalinks.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.chspr.ubc.ca",
       "title": "UBC Centre for Health Services and Policy Research",
       "status": "complete_with_unavailable",
@@ -11648,6 +11792,15 @@
       "json": "prose/www.geog.ubc.ca/articles.json",
       "inventory": "prose/www.geog.ubc.ca/_inventory.json",
       "coverage": "prose/www.geog.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "www.ghrp.ubc.ca",
+      "title": "Global Health Research Program",
+      "status": "complete_with_unavailable",
+      "records": 109,
+      "json": "prose/www.ghrp.ubc.ca/articles.json",
+      "inventory": "prose/www.ghrp.ubc.ca/_inventory.json",
+      "coverage": "prose/www.ghrp.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "www.global-fc.ubc.ca",
@@ -12046,6 +12199,15 @@
       "coverage": "prose/www.strategicplan.ubc.ca/_coverage.json"
     },
     {
+      "subcategory": "www.summerinstitute.iar.ubc.ca",
+      "title": "SUMMER INSTITUTE CHINA PROGRAM",
+      "status": "complete",
+      "records": 17,
+      "json": "prose/www.summerinstitute.iar.ubc.ca/articles.json",
+      "inventory": "prose/www.summerinstitute.iar.ubc.ca/_inventory.json",
+      "coverage": "prose/www.summerinstitute.iar.ubc.ca/_coverage.json"
+    },
+    {
       "subcategory": "www.sustain.ubc.ca",
       "title": "sustain.ubc.ca",
       "status": "complete_with_unavailable",
@@ -12152,6 +12314,15 @@
       "json": "prose/zanotti.civil.ubc.ca/articles.json",
       "inventory": "prose/zanotti.civil.ubc.ca/_inventory.json",
       "coverage": "prose/zanotti.civil.ubc.ca/_coverage.json"
+    },
+    {
+      "subcategory": "zero-waste-market.ubc.ca",
+      "title": "UBC Zero Waste Market",
+      "status": "complete_with_unavailable",
+      "records": 6,
+      "json": "prose/zero-waste-market.ubc.ca/articles.json",
+      "inventory": "prose/zero-waste-market.ubc.ca/_inventory.json",
+      "coverage": "prose/zero-waste-market.ubc.ca/_coverage.json"
     },
     {
       "subcategory": "zhaolab.psych.ubc.ca",
