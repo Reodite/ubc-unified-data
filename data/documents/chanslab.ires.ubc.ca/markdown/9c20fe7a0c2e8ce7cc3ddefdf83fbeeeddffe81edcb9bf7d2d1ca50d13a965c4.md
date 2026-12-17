@@ -1,0 +1,1 @@
+Levine, J\., K\. M\. A\. Chan and T\. Satterfield \(2015\)\. “[From rational actor to efficient complexity manager: Exorcising the ghost of Homo economicus with a unified synthesis of cognition research](http://www.sciencedirect.com/science/article/pii/S0921800915000956)\.” Ecological Economics 114\(0\): 22\-32\.

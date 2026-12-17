@@ -1,1 +1,0 @@
-Song Cai, James V Zidek, Nathaniel K Newlands: "Predicting Sequences of Progressive Events Times with Time\-Dependent Covariates", Sep 2010\.

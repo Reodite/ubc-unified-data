@@ -1,1 +1,0 @@
-Fourier\-transform infrared for compounds analysis

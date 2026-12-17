@@ -1,1 +1,0 @@
-Any idea what is going on with the lab today?

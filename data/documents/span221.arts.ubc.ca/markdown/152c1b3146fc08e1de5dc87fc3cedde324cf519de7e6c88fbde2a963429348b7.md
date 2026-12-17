@@ -1,0 +1,5 @@
+## [“El momento más grave de la vida” y “Yuntas”](https://miguel577094172.wordpress.com/2021/01/20/el-momento-mas-grave-de-la-vida-y-yuntas/)
+
+En ambos poemas escritos por César Vallejo se puede ver la constante repetición de palabras que hace que el poema tenga más importancia en su significado\. En el poema “El momento mas grave de la vida” el autor utiliza diferentes oraciones dichas por diferentes hombres que comienzan con las mismas palabras que también son el[Sigue leyendo ““El momento más grave de la vida” y “Yuntas””](https://miguel577094172.wordpress.com/2021/01/20/el-momento-mas-grave-de-la-vida-y-yuntas/)
+
+Posted in [Blogs](https://span221.arts.ubc.ca/category/blogs/), [Vallejo](https://span221.arts.ubc.ca/category/autores/vallejo/) \| Tagged with [César](https://span221.arts.ubc.ca/tag/cesar/), [el](https://span221.arts.ubc.ca/tag/el/), [momento](https://span221.arts.ubc.ca/tag/momento/), [Sin categoría](https://span221.arts.ubc.ca/tag/sin-categoria/)

@@ -1,0 +1,27 @@
+{
+  "host": "celebrateresearch.ubc.ca",
+  "status": "complete",
+  "mode": "archive",
+  "pipeline": "document-archive-v1",
+  "format": "markdown",
+  "site_name": null,
+  "inventory_urls": 4,
+  "articles": 4,
+  "dispositions": {
+    "collected": 4,
+    "excluded": 0,
+    "unavailable": 0,
+    "failed": 0,
+    "duplicate": 0,
+    "no_prose": 0,
+    "deferred": 0
+  },
+  "discovery_errors": [],
+  "discovery_notes": [
+    "Official-only documents preserved from the former category archive."
+  ],
+  "definitions": {
+    "complete": "All documents from the former category archive are present in this host folder; the host has not yet been crawled by the combined scrape.",
+    "mirror": "Coverage refers to the existing archived article inventory, with its original timestamps."
+  }
+}

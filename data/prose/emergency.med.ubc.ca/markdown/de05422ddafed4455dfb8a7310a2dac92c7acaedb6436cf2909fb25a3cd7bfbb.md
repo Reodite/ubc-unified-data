@@ -1,1 +1,0 @@
-[Image](https://emergency.med.ubc.ca/files/2026/04/EMRD-2026_webpost-banner.png)

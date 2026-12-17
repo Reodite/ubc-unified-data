@@ -2,7 +2,7 @@ import { parseArgs } from "node:util";
 import { coverageSummary } from "../core/summary.ts";
 import { loadVancouverCoverage } from "../coverage/load.ts";
 import { coverageReport } from "../coverage/vancouver.ts";
-import { HOST_ZERO_EXPLANATIONS } from "../prose/host-zeroes.ts";
+import { HOST_ZERO_EXPLANATIONS } from "../scrape/host-notes.ts";
 
 try {
   const { values } = parseArgs({

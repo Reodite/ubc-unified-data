@@ -1,1 +1,0 @@
--   [Next](https://chenlab.psych.ubc.ca/2013/03/04/hello-world-slider/)

@@ -1,0 +1,3 @@
+[Image](https://ece-lersse.sites.olt.ubc.ca/files/2022/01/Artemij_graduation-0-1-150x150.jpg)
+
+Congratulations to Dr\. Artemij Voskobojnikov on his successful defense\. At LERSSE, he investigated the human factors of blockchains and distributed ledger technologies\. His dissertation is available here: [“Towards Understanding and Improving the Crypto\-Asset User Experience”\.](http://lersse-dl.ece.ubc.ca/record/345)

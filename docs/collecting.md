@@ -2,9 +2,9 @@
 
 Use Node 24+ and `npm ci`. See [consumer contracts](querying.md) and the
 [host workflow](hosts.md). Find sources in the [collector registry](../src/collectors/index.ts),
-[prose sources](../src/prose/sources.ts) and [mirrors](../src/prose/mirrors.ts);
-find published tables/articles in the [structured](../data/catalog.json) and
-[prose](../data/prose/_catalog.json) catalogs.
+[host sources](../src/scrape/hosts.ts) and [mirrors](../src/scrape/mirrors.ts);
+find published tables in the [structured catalog](../data/manifest.json) and host
+documents under [`data/documents/`](../data/documents/).
 
 ## Structured refresh
 
@@ -15,7 +15,7 @@ npm run update -- courses events
 npm run update -- --skip people
 npm run update -- housing libraries support policies --workers 3 --min-interval 300
 npm run update -- bookings
-npm run validate:undergrad
+npm run validate:facts
 ```
 
 Defaults: `--workers 8`, `--timeout 60` seconds, `--min-interval 0` milliseconds.
@@ -25,7 +25,7 @@ unwritten files. Housing, libraries, support and policies fetch before writing.
 Each run rebuilds `data/catalog.json` and `data/manifest.json`. Either index is
 split into numbered chunks with a pointer file once it would exceed 10 MB.
 The manual [sync workflow](../.github/workflows/sync.yml) runs structured refreshes;
-it has no schedule and excludes prose/host collection.
+it has no schedule and excludes document scraping.
 
 ### Campus selection
 
@@ -41,7 +41,7 @@ Keep unlabelled records rather than guessing their campus.
 - Events have no campus field. People, services and reports use source-site scope.
 
 Apply undergraduate audience rules below. Review host campus scope and exceptions
-under [admission and scope](hosts.md#admission-and-scope).
+under [source rules](hosts.md#source-rules).
 
 ## Source quirks
 
@@ -106,161 +106,83 @@ NODE_EXTRA_CA_CERTS="$work/issuer.pem" \
 
 Do not disable certificate checks.
 
-## Prose collection
+## Document scraping
+
+All scraped Markdown lives under `data/documents/<host>/`: `articles.json`,
+`_inventory.json`, `_coverage.json` and `markdown/<sha256>.md`. Every folder under
+`data/documents/` is a hostname. `articles.json` and `_inventory.json` split into
+numbered chunks when they would exceed 10 MB. `data/documents-index.json` is the
+compact root index of hosts, counts, status, sizes and paths. See
+[hosts](hosts.md) for the layout, id rule and source rules.
 
 ```sh
-npm run list:prose
+npm run scrape -- --list
 npm run stealthpanda:up
 npm run scrape
 npm run stealthpanda:down
-npm run validate:prose
-npm run validate:prose -- workday learning-technology
+npm run scrape -- workday.students.ubc.ca
+npm run check:documents
+npm run check:documents -- --summary
+npm run check:documents -- workday.students.ubc.ca
+npm run check:documents -- --changed
 ```
 
-Every known host is classified in the probed
-[`data/prose/_host-tiers.json`](../data/prose/_host-tiers.json): `http` hosts answer
-ordinary requests, `browser` hosts need rendering, and `dead` hosts record why they
-cannot be crawled. `npm run probe:hosts` re-probes every host with an ordinary request
-first and renders only hosts that answer with a bot wall, a rate limit, a timeout or a
-JavaScript-only page; hosts that still fail are recorded as dead with the reason, and
-owner-rejected hosts are excluded by policy. A host whose crawl produced no articles is
-recorded dead by that crawl, and later probes keep that reason instead of reclassifying
-the host from transport alone. `npm run scrape` reads that index and crawls the http
-and browser tiers in one pass: every page is requested over plain HTTP first, and a
-page is retried through [Stealthpanda](https://github.com/ChakornK/stealthpanda), a
-Chrome-spoofing fork of the upstream browser engine, when the request fails or the
-response carries no server-rendered text. A run with no reachable browser keeps plain
-HTTP and records the failures. Discovery (sitemaps and CMS APIs) still uses ordinary
-requests; `robots.txt` supplies a capped crawl delay and advertised sitemaps, and its
-disallow rules are not enforced. Every source seeds discovery from its declared roots
-and homepage, then follows the links on each fetched page, so a missing or partial
-sitemap does not bound the inventory. The scrape names its hosts on the command line
-(`npm run scrape -- english.ubc.ca`) or covers every live host when given none; a dead
-host is an error. `list:prose` prints every source with its tier. Start the browser with
-`npm run stealthpanda:up` (loopback `127.0.0.1:9222`); `UBC_STEALTHPANDA_ENDPOINT`
-points the scraper at another endpoint. A full pass is large: the inventories hold
-hundreds of thousands of URLs across both categories, so plan for long runs and a warm
-response cache.
+With no hosts, `scrape` selects sources whose coverage does not yet carry the
+settled `combined-links-v1` pipeline. Named hosts run even when they already carry
+that record. Rejected, inactive and retired hosts are skipped; a named host outside
+the active sources is an error. Curated overrides and mirrors live in
+[`src/scrape/hosts.ts`](../src/scrape/hosts.ts) and
+[`src/scrape/mirrors.ts`](../src/scrape/mirrors.ts); registered hostnames,
+rejections and inactive hosts live in
+[`src/scrape/host-list.json`](../src/scrape/host-list.json). Uncurated registered
+hosts use the shared `auto` strategy and public page scope.
 
-The pinned image's own CMD is exactly
-`serve --host 0.0.0.0 --port 9222 --log-level info`, which the compose file relies
-on instead of overriding it, and Chrome fingerprint spoofing is built in, so there
-is no `--stealth` flag. The published amd64 binary is compiled
-for x86-64-v3 (AVX2) and exits with `SIGILL` on older CPUs; check with
-`grep -m1 avx2 /proc/cpuinfo`. Confirm readiness with
-`curl -fsS http://127.0.0.1:9222/json/version` before starting a browser scrape.
+Every page is requested over plain HTTP first. Failed requests and pages without
+server-rendered text can be retried through
+[Stealthpanda](https://github.com/ChakornK/stealthpanda) when it is reachable;
+otherwise the failure is recorded in the host inventory. Discovery uses declared
+roots, sitemaps, CMS endpoints and in-page links. `robots.txt` supplies a capped
+crawl delay and advertised sitemaps; disallow rules are not enforced.
 
-`scrape` runs three source workers. It uses a 30-second request timeout, a 500 ms minimum
-interval per origin, raised to the robots crawl delay, which is capped at eight
-seconds. A disallow rule is ignored. An advertised sitemap seeds discovery, but the
-usual `sitemap.xml` and `wp-sitemap.xml` roots are still tried because a robots file
-need not list every sitemap. Allow ten seconds for
-myBCom; do not run simultaneous crawlers against one host. Limits: 25 MB per
-response, ten visited URLs per redirect chain. Violations fail.
+Keep response caches outside the repository at
+`$UBC_TMP_ROOT/ubc-unified-data/state/scrape/cache/`. Use an absolute external
+parent without symlinks; the default parent is `$HOME/Projects/ubc-tmp`. Cached
+responses preserve retrieval timestamps. Missing mirrored bodies can be filled
+from public pages; structured tables and snapshot dates remain unchanged.
 
-Curated sources cover student and shared-service hosts from their declared
-WordPress, Drupal or sitemap inventories. Every host in
-`data/official-hosts.json` also contributes one derived source, so collecting a
-faculty host publishes its prose without another source definition. Derived
-sources use the `auto` strategy: they exhaust sitemap, WordPress and Drupal
-discovery and record absent optional CMS APIs as notes rather than failures. Every
-source also seeds discovery with the links on its landing pages, and the crawl keeps
-following links from each page it fetches, so a sitemap or CMS API that omits a page
-does not hide it. Set `followLinks: false` to keep a source to its declared roots.
-
-`publicProseScope` in `src/prose/scope.ts` is the only content policy: it excludes
+The shared page scope in [`src/scrape/scope.ts`](../src/scrape/scope.ts) excludes
 attachments, authentication/administration/search/taxonomy routes, individual
-profile and event records, and navigation interstitials. Do not add per-host path
-rules; when a route category is wrong for every host, change the scope.
-
-Keep private caches at `$UBC_TMP_ROOT/ubc-unified-data/state/source-prose/cache/`.
-Use an absolute external parent without symlinks; the default parent is
-`$HOME/Projects/ubc-tmp`. Reuse lasts 24 hours and retains retrieval timestamps;
-`--refresh` requests new observations. See [workspace rules](hosts.md#private-acquisition-and-replay).
-Missing mirror bodies can use public pages unless `--no-fill-missing`; preserve
-structured tables and original snapshot dates.
-
-Retain public article prose across campuses. Exclude profiles, student records,
-auth endpoints and binaries. `data/prose/_failures.json` records discovered URLs
-that could not be scraped, grouped by host and reason. Its `blocked` flag marks
-rate limits, access interstitials, robots restrictions and timeouts; check it
-before rerunning a host. Pages that redirect to the UBC CWL single sign-on are
-not failures: `data/prose/_signin-blacklist.json` lists them per host with the
-sign-in target, and a crawl skips each listed page without a request. Retain source dates; apply no article-count or date
-cutoff. Audience is declared per source: curated student sources publish
-`undergraduate_and_shared`, derived faculty sources publish
-`public_institutional`. Campus stays `null` unless the source declares it.
-
-Validate WordPress totals, JSON:API cursors/identities and sitemaps. Prose Drupal
-pagination follows advancing cursors through short/empty permission-filtered
-batches without fetching omitted records. Arts theme-prefixed REST output requires
-a complete trailing JSON array matching header totals.
+profile and event records, and navigation interstitials. Curated sources can add
+path scope, selectors or source strategies; change the shared scope when a rule
+applies to many hosts.
 
 Resolve relative and unambiguous bare-host/email links. Sanitize executable markup,
 event attributes, forms and unsafe URLs; validate Markdown tokens/destinations.
-Retain collapsed panels, Drupal landing sections, myBCom panes and admissions
-page-builder sections. Follow the [article contract](querying.md#prose-article-contract).
-
-Commit a sweep as one change. When the uncommitted work is collected host data and
-the tip commit is the collect commit that the data extends, amend that tip commit
-with `git commit --amend` and fold its census and zero-explanation edits into the
-same commit. Do not add a second collect commit and do not follow a collect commit
-with a separate `docs:` commit for the same sweep. Amend only a collect commit;
-when the tip carries unrelated work, make a new signed collect commit instead.
+Follow the [document contract](querying.md#document-contract).
 
 ## Add a collector or host
 
 ### Structured collector
 
-Implement a `CollectorDescriptor` class in `src/collectors/`, call `register` from
-`src/core/registry.ts`, and import the module once in `src/collectors/index.ts`.
-Use `collect(http, out)` with `Http` and `Output` from `src/core/`.
-Import shared mechanics from `src/core/`, CMS/DOM helpers from `src/scraping/`,
-and document shaping from `src/documents/source.ts`; importing another collector
-can register unrelated sources. Use `scraping/javascript.ts` for inline datasets
-without executing publisher scripts.
+Add or update a collector under [`src/collectors/`](../src/collectors/) and
+register it in [`src/collectors/index.ts`](../src/collectors/index.ts). Confirm
+its published columns, grain, provenance and source limits in
+[`src/documents/public-facts.ts`](../src/documents/public-facts.ts) when it
+feeds undergraduate facts.
 
-Write through `Output.table`, `.json`, `.csv` or `.raw` for manifest accounting.
-Call `out.describe(stem, { grain, columns, joins })` with the table's stem for both
-exports. Preserve source fields beside derivations; require evidence for joins.
+### Host source
 
-### Declared host scrapers
-
-Use `src/host-scrapers/declarations/generic-hosts.json` for hosts without special extraction;
-keep it sorted and unique. For distinct boundaries, normalization or evidence,
-add an entry to `src/host-scrapers/declarations/hosts.json`. The registry builds it from the
-declared `engine` (`wordpress` or `drupal-faq`). Shared normalizers live in
-`src/host-scrapers/normalizers/`; shared extractors live in
-`src/host-scrapers/engines/`.
-
-Shared engines use `defineWordpressHost` and `defineHtmlHost` from
-`src/host-crawl/hosts/scraper.ts`. A declaration selects an engine and supplies the
-host's selectors, scope and branding. Extend a shared engine or normalizer when a
-group of hosts needs new behavior; do not add a module for one host.
-Preserve claims/links under the [text contract](hosts.md#text-and-provenance).
-Use `pageUrlPolicy`/`urlExclusion` from `src/host-crawl/urls.ts`; `excludeUrl` returns
-`null` or `{ code, reason }`. Branch on stable codes, not diagnostic text.
-
-1. Add the host to `src/host-scrapers/declarations/hosts.json` for a specialized declaration, or
-   to `generic-hosts.json` for generic extraction. The registry loads both lists;
-   do not edit the registry or duplicate it in the batch publisher.
-2. Review official identity, public article scope, campus restrictions, rejections
-   and access controls. Save authority, rationale and source evidence in
-   `src/host-scrapers/routing/<prefix>/`. Registration grants no admission; missing policy
-   blocks publication. Keep source discovery/exclusion evidence in
-   `src/host-scrapers/policies/`.
-3. Test content boundaries, homepage evidence, exclusions and transformations.
-   Generic registration alone needs no bespoke module/fixture.
-4. Acquire, replay without network fallback, validate complete output and
-   [publish through the host workflow](hosts.md#publication-and-verification).
-   `BatchPublisher` owns reviewed Git targets, staging, commits and push receipts;
-   keep publication separate from collection and admission.
+Usually no code change is needed: add a hostname to
+[`src/scrape/host-list.json`](../src/scrape/host-list.json), or add a curated
+entry in [`src/scrape/hosts.ts`](../src/scrape/hosts.ts) when the site needs a
+special strategy, roots, selectors, scope or mirror definition. Retired,
+off-topic and inactive hosts are skipped by `scrape`.
 
 ## Verification
 
-Portable Linux prerequisites: Node 24+, Poppler (`pdftotext`) and util-linux
-(`prlimit`). Use a private external workspace without symlinks. Freeze source and
-package inputs during producer-sensitive tests; disable runtime/transpiler caches.
+Portable Linux prerequisites: Node 24+ and Poppler (`pdftotext`). Use a private
+external workspace without symlinks. Freeze source and package inputs during
+producer-sensitive tests; disable runtime/transpiler caches.
 
 ```sh
 UBC_TMP_ROOT=$(mktemp -d "$HOME/ubc-check.XXXXXX") || exit 1
@@ -269,48 +191,32 @@ export TMPDIR="$UBC_TMP_ROOT/tmp"
 install -d -m 700 "$TMPDIR"
 export TSX_DISABLE_CACHE=1 NODE_DISABLE_COMPILE_CACHE=1
 npm ci
-npm run test:inventory
-npm run test:portable -- --no-file-parallelism --maxWorkers=1
+npm test -- --no-file-parallelism --maxWorkers=1
 npx tsc --noEmit
 npm run lint
 npm run format:check
-npm run validate:hosts -- --require-categories
-npm run validate:prose
-npm run validate:undergrad
+npm run check:documents
+npm run validate:facts
 npm run validate:coverage
 ```
 
 Add `--summary` to a validator to print a Markdown summary instead of JSON. GitHub
 CI appends that output to the workflow run summary.
 
-Validate citations, hashes, joins, export equality, counts/sizes, safe Markdown,
-body equality, inventory accounting and complete categorized host roots/article
-quality. Do not format data or canonical routing policies to satisfy style checks.
+`check:documents` validates folder layout, hostnames, row fields, URL-based ids,
+safe Markdown bodies, hashes, links, source references, alternate URLs, global URL
+uniqueness, inventory field types and accounting, coverage metadata and counts,
+and the root documents index. `--changed` checks hosts with uncommitted changes
+under `data/documents/`.
 
-`validate:coverage` reads the Vancouver calendar, every prose article envelope and
-`src/prose/host-zeroes.ts`. It requires a crawled calendar program or a mapped prose
-source for each faculty and school, crawled references for each department, body
-content for each program, content for every study level it declares, and a crawled
-article for every program linked from the graduate degree directory. Every registered
-host must have articles or an evidence-backed disposition; a dropped host must be
-absent from the registry, and a duplicate's canonical host must have articles. It
-exits non-zero when any of those is missing or when an Okanagan host is admitted. See
+`validate:coverage` reads the Vancouver calendar, every host article index and
+[`src/scrape/host-notes.ts`](../src/scrape/host-notes.ts). It requires a crawled
+calendar program or a mapped host source for each faculty and school, crawled
+references for each department, body content for each program, content for every
+study level it declares, and a crawled article for every program linked from the
+graduate degree directory. Every registered host must have articles or an
+evidence-backed disposition; a dropped host must be absent from the registry, a
+stored host folder must be registered or a documented dropped source, and a
+duplicate's canonical host must have articles. It exits non-zero when any of those
+is missing or when an Okanagan host is admitted. See
 [the coverage census](coverage-census.md#verification).
-
-### Native qualification
-
-`npm test -- --no-file-parallelism --maxWorkers=1` runs both lanes.
-`test:inventory` checks their disjoint, complete selection; it executes no tests.
-GitHub CI runs `test:portable`, excluding `*.native.test.ts`.
-
-Run `npm run test:native -- --no-file-parallelism --maxWorkers=1` on a dedicated
-Linux x86-64 host with Python 3 and the portable prerequisites. Native tests bind
-to the host's Node build, ELF libraries and namespace permissions, so record those
-in the qualification report. Missing permissions/libraries/namespaces are failures,
-not skips. Do not weaken ownership, loader, filesystem or process checks.
-Synthetic test handles cannot authorize the public native runtime.
-
-Report the release commit/tree, command, result, counts, dependency hashes and
-toolchain; distinguish local execution from GitHub. Portable success does not
-qualify native execution. Article-only collection does not invoke the native
-Markdown runtime.

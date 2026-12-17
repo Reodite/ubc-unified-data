@@ -1,0 +1,1 @@
+Kahlke R\. [The qualitative quality conversation](https://onlinelibrary.wiley.com/doi/abs/10.1111/medu.13224)\. Medical Education\. 2017 Jan;51\(1\):5\-7\.

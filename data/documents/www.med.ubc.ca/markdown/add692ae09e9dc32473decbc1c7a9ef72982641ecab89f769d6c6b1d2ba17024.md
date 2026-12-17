@@ -1,0 +1,18 @@
+Twelve members of the Faculty of Medicine have [received](https://www.msfhr.org/2018-scholar-award-recipients) Michael Smith Foundation Health Research \(MSFHR\) Scholar Awards\.
+
+The MSFHR Scholar Program is designed to support early career health researchers who are building leading\-edge health research programs, training junior scientists and expanding their potential to make significant contributions to their field\.
+
+The 2018 recipients and their project titles are:
+
+-   **Andrea Krüsi**, School of Population and Public Health, “[A Program of Research on Criminalization of Sexuality , HIV and Incarceration Among Marginalized Women](https://www.msfhr.org/program-research-criminalization-sexuality-hiv-and-incarceration-among-marginalized-women)”
+-   **Anne Gadermann**, School of Population and Public Health, “[Mental Health Trajectories of Immigrant and Refugee Children: An Ecological Population\-Based Approach](https://www.msfhr.org/mental-health-trajectories-immigrant-and-refugee-children-ecological-population-based-approach)”
+-   **Babak Shadgan**, Department of Orthopaedics, “[Development of a Novel Biophotonics Method to Improve Treatment and Neurological Outcomes in Acute Spinal Cord Injury](https://www.msfhr.org/development-novel-biophotonics-method-improve-treatment-and-neurological-outcomes-acute-spinal-cord)”
+-   **Brodie Sakakibara**, Chronic Disease Prevention Program, Southern Medical Program, “[Innovation Uses of Technology to Prevent Secondary Events After Stroke](https://www.msfhr.org/innovative-uses-technology-prevent-secondary-events-after-stroke)”
+-   **Gillian Hanley**, Department of Obstetrics and Gynaecology, “[Population\-Based ‘Big\-Data’ Research to Improve Women’s Health](https://www.msfhr.org/population-based-big-data-research-improve-womens-health)”
+-   **Ma’en Obeidat**, Centre for Heart Lung Innovation, “[Integrative Genomics to Identify Novel Therapeutics and Biomarkers for COPD](https://www.msfhr.org/integrative-genomics-identify-novel-therapeutics-and-biomarkers-copd)”
+-   **Manish Sadarangani**, Department of Pediatrics, “[Prevention of Severe Bacterial Infections in Children by Optimizing Protection through Vaccination](https://www.msfhr.org/prevention-severe-bacterial-infections-children-optimizing-protection-through-vaccination)”
+-   **M Eugenia Socias**, Division of AIDS, “[Optimizing Care for Opioid Disorder in British Columbia](https://www.msfhr.org/optimizing-care-opioid-use-disorder-british-columbia)”
+-   **Mohammad Karim**, School of Population and Public Health, “[A Casual Inference Framework for Analyzing Large Administrative Healthcare Databases with a Focus on Multiple Sclerosis](https://www.msfhr.org/causal-inference-framework-analyzing-large-administrative-healthcare-databases-focus-multiple)”
+-   **Rachel Murphy**, School of Population and Public Health, “[Studying the Role of Modifiable Risk Factors: Nutrition and Body Weight for the Prevention of Cancer](https://www.msfhr.org/studying-role-modifiable-risk-factors-nutrition-and-body-weight-prevention-cancer)”
+-   **Shannon Kolind**, Division of Neurology, “[Imaging Repair: Developing and Applying Unconventional Neuroimaging Methods for Quantitative Assessment of Tissue Health](https://www.msfhr.org/imaging-repair-developing-and-applying-unconventional-neuroimaging-methods-quantitative-assessment)”
+-   **Skye Barbic**, Department of Occupational Science and Occupational Therapy, “[Improving Youth Mental Health and Substance Use Outcomes Through Primary\-Care Based Health Services](https://www.msfhr.org/improving-youth-mental-health-and-substance-use-outcomes-through-primary-care-based-health-services)”

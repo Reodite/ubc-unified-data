@@ -1,0 +1,3 @@
+The UBC School of Social Work, the School of Public Policy and Global Affairs, and the United Nations Association of Greater Vancouver and the Canadian Centre for Policy Alternatives \(CCPA\) BC Office co\-hosted the Splane Lecture in Social Policy on March 15, 2018\.
+
+View the lecture [here](https://www.youtube.com/watch?v=gbViEpXGqxE&amp;list=PLBgVPhrmD0TEVyl5BdlkfqlkhuPyEUkIC&amp;t=405s&amp;index=2)\.

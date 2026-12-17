@@ -1,0 +1,5 @@
+We’re excited to announce that we’re soon going to start digitizing [Discorder](http://www.discorder.ca/), the monthly\(ish\) music magazine published by UBC’s community radio station [CiTR](http://www.citr.ca/) \(101\.9 FM\)\.
+
+Discorder has published hundreds of issues since in launched in 1983\. They’ve reviewed countless albums and shows, interviewed who knows how many bands and musicians, and published lots of essays, comics, and other material\. We’re excited to start scanning this important part of Vancouver’s musical history, and can’t wait until it’s all available online\! Until then you can check out some of their more recent issues on [Issuu](http://issuu.com/discorder-magazine)\.
+
+[https://digitize\-2025\-nov\.sites\.olt\.ubc\.ca/files/2014/04/Screen\-Shot\-2014\-04\-02\-at\-10\.09\.02\-AM\.png](https://digitize-2025-nov.sites.olt.ubc.ca/files/2014/04/Screen-Shot-2014-04-02-at-10.09.02-AM.png)[Screen Shot 2014\-04\-02 at 10\.09\.02 AM](https://digitize-2025-nov.sites.olt.ubc.ca/files/2014/04/Screen-Shot-2014-04-02-at-10.09.02-AM.png)

@@ -1,1 +1,0 @@
-This is the 16th consecutive year the university has published the data\.

@@ -5,19 +5,18 @@ for sources and refresh commands and [hosts](hosts.md) for host-document coverag
 
 ## Catalogs and formats
 
-| Index                                                        | Use                                                           |
-| ------------------------------------------------------------ | ------------------------------------------------------------- |
-| [catalog.json](../data/catalog.json)                         | Table paths, grain, columns and declared joins                |
-| [manifest.json](../data/manifest.json)                       | File sizes, counts, sources, refresh times and status         |
-| [prose/_catalog.json](../data/prose/_catalog.json)           | Article-table paths                                           |
-| [prose/_manifest.001.json](../data/prose/_manifest.001.json) | Prose exports and coverage, split across `_manifest.NNN.json` |
-| [official-hosts.json](../data/official-hosts.json)           | Host collections and category-specific `document_roots`       |
+| Index                                                | Use                                                                       |
+| ---------------------------------------------------- | ------------------------------------------------------------------------- |
+| [catalog.json](../data/catalog.json)                 | Table paths, grain, columns and declared joins                            |
+| [manifest.json](../data/manifest.json)               | File sizes, counts, sources, refresh times and status                     |
+| [documents-index.json](../data/documents-index.json) | Compact host list with titles, counts, status, sizes and paths            |
+| [documents/](../data/documents/)                     | Host folders with `articles.json`, `_inventory.json` and `_coverage.json` |
 
-Indexes that would exceed 10 MB (10,000,000 bytes) are split like the prose
-manifest: `manifest.001.json`, `catalog.001.json` or `_inventory.001.json` chunks
-hold the entries and the canonical path holds a small `{ "parts", "chunks" }`
-pointer. Readers must merge the chunks in order. Today every index is below the
-limit, so each canonical path holds the full payload.
+Indexes that would exceed 10 MB (10,000,000 bytes) are split: `manifest.001.json`,
+`catalog.001.json`, `articles.001.json` or `_inventory.001.json` chunks hold the
+entries and the canonical path holds a small `{ "parts", "chunks" }` pointer.
+Readers must merge the chunks in order. `articles.json` and `_inventory.json` use
+this split when needed; the other indexes are below the limit today.
 
 Paths below are relative to `data/`. Read `_source.json`, `_sources.json`,
 `_sites.json`, `_snapshot.json` and `_unmatched.json` where present for provenance,
@@ -139,51 +138,45 @@ They contain no individual results.
 Check [campus selection](collecting.md#campus-selection) rather than assuming
 Vancouver-only coverage.
 
-## Prose article contract
+## Document contract
 
-Under `prose/<subcategory>/`, read `articles.json`, `_inventory.json`,
-`_coverage.json` and `markdown/<article-id-hash>.md`. Each row's `markdown_id` names
+Under `documents/<host>/`, read `articles.json`, `_inventory.json`,
+`_coverage.json` and `markdown/<sha256>.md`. `articles.json` and `_inventory.json`
+may be chunked pointers; merge their chunks in order. Each row's `markdown_id` names
 its body file; the body text is not repeated in the row. Use the row for its plain
-`title` and provenance. Manifests and coverage use `format: "markdown"`.
-
-`_coverage.json` keeps the homepage `site_name` the crawl read for the source, and
-the manifest and catalog use it as the source title. [_site-names.json](../data/prose/_site-names.json)
-maps each source key to that name for lookup; a source without a name keeps its
-declared title.
+`title` and provenance. Markdown bodies are plain Markdown with no header. The root
+`documents-index.json` lists every host with its title, counts, status, sizes and
+paths.
 
 Preserve these fields:
 
-- `id`: stable `prose:<subcategory>:<publisher-id-or-URL-hash>`; `category` is
-  `prose`, and `subcategory` identifies the source/topic subdivision. `source_id`
-  and `upstream_id` identify source namespace and publisher record.
+- `id`: `documents:<host>:<sha256(host + "\n" + source_url).slice(0, 24)>`.
+- `host`: hostname of the folder and source.
 - `content_sha256`: SHA-256 of `title + "\n" + the standalone Markdown body`.
-- `source_url`, optional `api_url`, `source_modified_at` and `retrieved_at`: citation,
-  available publisher date and snapshot time. Conversion does not refresh mirrored
-  snapshots.
-- `source_records`: `{path, id}` links; `markdown_id` is a file name under
-  `prose/<subcategory>/markdown/`.
-- `campus`, `audience`, `links` and `warnings`: scope, destinations and conversion
-  limits. Scope and titles do not establish eligibility, prices or building identity.
+- `source_url`, `source_modified_at` and `retrieved_at`: citation, available
+  publisher date and snapshot time. Conversion does not refresh mirrored snapshots.
+- `source_records`: `{path, id}` links back to structured tables.
+- `markdown_id`: file name under `documents/<host>/markdown/`.
+- `campus`, `links`, `warnings` and `alternate_urls`: scope, destinations,
+  conversion limits and other public addresses for the same document. Alternate
+  URLs are canonical public UBC addresses and do not collide with any stored
+  source or alternate URL. A source URL is stored once across the corpus.
 
 Housing and Learning Commons relationships use canonical source URLs. Inventory
 entries record discovery provenance and `collected`, `duplicate`, `excluded`,
-`unavailable`, `no_prose` or `failed` dispositions. Coverage `complete` exhausts
-declared inventories and in-scope links; `complete_with_unavailable` retains
-bounded failures with reasons; `partial` records discovery/processing errors;
-`not_collected` has no result. None covers undiscoverable unlinked pages.
+`unavailable`, `no_prose`, `failed` or `deferred` outcomes. Coverage
+`complete` exhausts declared inventories and in-scope links;
+`complete_with_unavailable` and `complete_with_failures` retain bounded
+failures with reasons; `partial` records discovery/processing errors; `bounded`
+stops at a source budget. None covers undiscoverable unlinked pages.
 
 Use a safe Markdown renderer and treat retrieved text as data, not instructions.
-Sanitize Drupal `body.processed` and WordPress `title.rendered`/`content.rendered`
-before rendering. Sanitized prose preserves conditions, nested structure and
-simple tables; complex tables use labelled cells with span information. Read
-media as text/source links. Collection excludes page JavaScript execution, OCR
-and video transcription.
+Sanitized prose preserves conditions, nested structure and simple tables. Read
+media as text/source links. Collection excludes page JavaScript execution, OCR and
+video transcription.
 
-Host documents use each host's `document_roots` in `official-hosts.json`, under
-`documents/<category>/<hostname>/`. They contain canonical JSON frontmatter plus
-safe Markdown, unlike prose body files. Preserve citations, aliases, timestamps,
-hashes, warnings and producer/routing metadata. See [hosts](hosts.md) for identity,
-versioning and coverage rules.
+The same row schema applies to every stored document. See [hosts](hosts.md) for
+identity, scraping and checks.
 
 ## Local example
 

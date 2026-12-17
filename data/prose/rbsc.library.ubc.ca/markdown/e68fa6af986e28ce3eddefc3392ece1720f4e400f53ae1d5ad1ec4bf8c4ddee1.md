@@ -1,1 +1,0 @@
-[Image](https://rbsc.library.ubc.ca/files/2022/08/View-of-Pacific-Great-Eastern-back-scaled.jpg)

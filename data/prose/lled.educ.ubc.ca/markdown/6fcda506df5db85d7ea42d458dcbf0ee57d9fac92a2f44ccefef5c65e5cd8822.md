@@ -1,1 +1,0 @@
-[Embedded content: LLED Scholarship Stories 2025: Dr Kristiina Kumpulainen](https://www.youtube.com/embed/iABYePLziSY?feature=oembed)

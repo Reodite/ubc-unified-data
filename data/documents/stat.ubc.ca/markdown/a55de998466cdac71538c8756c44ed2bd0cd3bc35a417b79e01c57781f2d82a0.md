@@ -1,0 +1,1 @@
+The Michael Smith Health Research BC Scholar Program is designed to support early\-career researchers in establishing their independent careers, building research teams, and developing innovative programs that drive cutting\-edge health solutions\.

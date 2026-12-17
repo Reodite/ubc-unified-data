@@ -1,11 +1,11 @@
-import { readFile } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { readChunkedArray } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
-import { registeredHostnames } from "../host-crawl/registry.ts";
-import { proseSources } from "../prose/catalog.ts";
+import { registeredHostnames } from "../scrape/hosts.ts";
 import { PGME_AFC_PROGRAMS, PGME_PROGRAMS } from "./pgme.ts";
 import type {
+  ArticleRef,
   CoverageInputs,
   CoverageRecord,
   CoverageTerm,
@@ -13,7 +13,6 @@ import type {
   GraduateProgramCoverage,
   HostCoverage,
   PgmeProgramCoverage,
-  ProseArticleRef,
   ProseCoverage,
 } from "./vancouver.ts";
 
@@ -21,15 +20,6 @@ async function readRows<T>(file: string): Promise<T[]> {
   const payload: unknown = JSON.parse(await readFile(file, "utf8"));
   if (!Array.isArray(payload)) throw new Error(`Expected a row array: ${file}`);
   return payload as T[];
-}
-
-function hostOf(value: unknown): string {
-  if (typeof value !== "string") return "";
-  try {
-    return new URL(value).hostname.toLowerCase();
-  } catch {
-    return "";
-  }
 }
 
 const GRADUATE_DIRECTORY = "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs";
@@ -86,8 +76,8 @@ function graduateProgramLinks(articles: readonly { source_url: string; links: Ar
 
 /**
  * Load the crawled inputs the coverage report needs from a data directory.
- * Reads the Vancouver calendar tables and every prose article envelope so a
- * source host reflects the pages actually admitted, not its catalog key.
+ * Reads the Vancouver calendar tables and every host's article index so a
+ * host reflects the pages actually admitted, not a catalog key.
  */
 export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageInputs> {
   const calendar = path.join(root, "academic-calendar", "vancouver");
@@ -101,34 +91,32 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     readRows<CoverageRecord>(path.join(calendar, "subjects.json")),
   ]);
 
-  const catalogFile = path.join(root, "prose", "_catalog.json");
-  const catalog: unknown = JSON.parse(await readFile(catalogFile, "utf8"));
-  const tables = (catalog as { tables?: unknown }).tables;
-  if (!Array.isArray(tables)) throw new Error(`Prose catalog has no table array: ${catalogFile}`);
-
+  const documents = path.join(root, "documents");
+  const hostsFound = (await readdir(documents, { withFileTypes: true }))
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .sort();
   const prose: ProseCoverage[] = [];
-  const articleRefs: ProseArticleRef[] = [];
+  const articleRefs: ArticleRef[] = [];
   const articlesByKey = new Map<string, number>();
   const articleKeys = new Set<string>();
   let graduateArticles: Array<{ source_url: string; links: Array<{ url: string }>; markdown_id?: string }> = [];
-  for (const raw of tables) {
-    const key = (raw as { subcategory?: unknown }).subcategory;
-    if (typeof key !== "string" || !key) throw new Error(`Prose catalog table has no subcategory: ${catalogFile}`);
-    const articleFile = path.join(root, "prose", key, "articles.json");
-    const articles = await readRows<{
+  for (const key of hostsFound) {
+    const articles = (await readChunkedArray(root, `documents/${key}/articles.json`).catch(
+      (error: NodeJS.ErrnoException) => {
+        if (error.code === "ENOENT") return [];
+        throw error;
+      },
+    )) as Array<{
       source_url?: unknown;
       title?: unknown;
       campus?: unknown;
       links?: Array<{ url: string }>;
       markdown_id?: string;
-    }>(articleFile).catch((error: NodeJS.ErrnoException) => {
-      if (error.code === "ENOENT") return [];
-      throw error;
-    });
-    const host = articles.length ? hostOf(articles[0]?.source_url) : /^[a-z0-9.-]+$/i.test(key) ? key : "";
+    }>;
     // A page fetched under its canonical URL is in the corpus at that URL, not at the alias that
     // served it, so coverage counts the inventoried URL as well as the stored canonical one.
-    const inventory = await readChunkedArray(root, `prose/${key}/_inventory.json`).catch(
+    const inventory = await readChunkedArray(root, `documents/${key}/_inventory.json`).catch(
       (error: NodeJS.ErrnoException) => {
         if (error.code === "ENOENT") return [];
         throw error;
@@ -153,9 +141,9 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
           campus: typeof article.campus === "string" ? article.campus : null,
         });
       }
-    prose.push({ key, host, articles: articles.length });
+    prose.push({ host: key, articles: articles.length });
     articlesByKey.set(key, articles.length);
-    if (key === "graduate-studies")
+    if (key === "www.grad.ubc.ca")
       graduateArticles = articles.flatMap((article) =>
         typeof article.source_url === "string"
           ? [{ source_url: article.source_url, links: article.links ?? [], markdown_id: article.markdown_id }]
@@ -164,12 +152,12 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
   }
 
   const registry = new Set(registeredHostnames());
-  const hostTotals = new Map<string, { registered: boolean; articles: number }>();
-  for (const host of registry) hostTotals.set(host, { registered: true, articles: 0 });
-  for (const source of proseSources([], [...registry])) {
-    const host = source.host.toLowerCase();
-    const row = hostTotals.get(host) ?? { registered: registry.has(host), articles: 0 };
-    row.articles += articlesByKey.get(source.key) ?? 0;
+  const stored = new Set(hostsFound);
+  const hostTotals = new Map<string, { registered: boolean; stored: boolean; articles: number }>();
+  for (const host of registry) hostTotals.set(host, { registered: true, stored: stored.has(host), articles: 0 });
+  for (const host of articlesByKey.keys()) {
+    const row = hostTotals.get(host) ?? { registered: registry.has(host), stored: true, articles: 0 };
+    row.articles += articlesByKey.get(host) ?? 0;
     hostTotals.set(host, row);
   }
   const hosts: HostCoverage[] = [...hostTotals]
@@ -180,7 +168,7 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
     graduateArticles.map((article) => [trimmedPath(new URL(article.source_url).pathname), article]),
   );
   const directoryLinks = graduateProgramLinks(graduateArticles);
-  const inventory = (await readChunkedArray(root, "prose/graduate-studies/_inventory.json").catch(
+  const inventory = (await readChunkedArray(root, "documents/www.grad.ubc.ca/_inventory.json").catch(
     (error: NodeJS.ErrnoException) => {
       if (error.code === "ENOENT") return [];
       throw error;

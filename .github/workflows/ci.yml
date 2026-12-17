@@ -46,26 +46,17 @@ jobs:
       - name: Typecheck
         run: npx tsc --noEmit
 
-      - name: Test inventory
-        run: npm run test:inventory
-
-      - name: Validate hosts
+      - name: Check documents
         shell: bash
         run: |
           set -o pipefail
-          npm run validate:hosts -- --require-categories --summary | tee -a "$GITHUB_STEP_SUMMARY"
+          npm run check:documents -- --summary | tee -a "$GITHUB_STEP_SUMMARY"
 
-      - name: Validate prose
+      - name: Validate facts
         shell: bash
         run: |
           set -o pipefail
-          npm run validate:prose -- --summary | tee -a "$GITHUB_STEP_SUMMARY"
-
-      - name: Validate undergraduate data
-        shell: bash
-        run: |
-          set -o pipefail
-          npm run validate:undergrad -- --summary | tee -a "$GITHUB_STEP_SUMMARY"
+          npm run validate:facts -- --summary | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Validate coverage
         shell: bash
@@ -73,6 +64,5 @@ jobs:
           set -o pipefail
           npm run validate:coverage -- --summary | tee -a "$GITHUB_STEP_SUMMARY"
 
-      # Native tests are qualified separately; see docs/collecting.md#native-qualification.
       - name: Tests
-        run: npm run test:portable -- --no-file-parallelism --maxWorkers=1
+        run: npm test -- --no-file-parallelism --maxWorkers=1

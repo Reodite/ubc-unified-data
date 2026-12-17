@@ -1,0 +1,3 @@
+February is an opportunity for a focused, intentional and elevated reflection and recognition of Black history and achievement – and the many historical and contemporary contributions of Black Canadians, Black British Columbians and Black students, faculty and staff at UBC\.
+
+Many events are being held during this month\. Check out them from [UBC Events](https://events.ubc.ca/black-history-month/)\.

@@ -1,0 +1,15 @@
+[Image](https://apsc-mtrl.sites.olt.ubc.ca/files/2026/02/Sheida-Nikkhah-940x496.jpg)
+
+Sheida Nikkhah graduated in 2023 with a MASc in Materials Engineering and currently serves as a Method Engineer at Highland Foundry Ltd in Coquitlam, BC\. In this role, she leverages Solid Cast software to simulate and predict casting defects, such as shrinkage and hot tears, and utilizes SolidWorks to design efficient feeding systems\. Beyond design, Sheida oversees quality assurance and performs critical repairs to ensure defect\-free production\. She also collaborates closely with the materials, molding, and inspection teams to maintain a seamless and integrated manufacturing process\. 
+
+Her graduate studies at UBC were instrumental in honing her expertise in metallurgical processes, mechanical testing, and advanced characterization techniques such as SEM, XRD, and EBSD – all of which are vital to her daily responsibilities\. Reflecting on her transition to industry, Sheida noted, “My master’s research project, which investigated aluminum alloys in collaboration with Ford, provided invaluable experience in practical problem\-solving\. This background prepared me for the cross\-functional teamwork and technical rigor required in my current role\.” 
+
+**Learn more about Sheida’s journey and why she chose to pursue Materials Engineering at UBC [here](https://www.grad.ubc.ca/alumni/profile/sheida-nikkhah?_gl=1*1gfdyh*_gcl_au*MTQyODY2Mjc2MC4xNzY5MTAzODg5LjE4NjQ5NTUxNjAuMTc3MDQwMzgzOC4xNzcwNDA1MDUz*_ga*MjAzOTA0Mzk3Mi4xNzY5MTAyNjU3*_ga_4HEE092K89*czE3NzA0MDk1MzQkbzE4JGcxJHQxNzcwNDExNzI3JGozMSRsMCRoMA..)\.** 
+
+[Image](https://apsc-mtrl.sites.olt.ubc.ca/files/2026/02/Toni-Tang-940x496.jpg)
+
+Toni Tang earned her PhD in Materials Engineering in 2018 and is currently an Assistant Professor at the University of Virginia\. In her role, she leads a robust research program in biomechanics, where she manages experimental labs, secures research grants, and mentors the next generation of graduate students\. Her work focuses on the structure\-mechanics relationships of biological tissues, such as bone, cartilage, and tendons, to address complex musculoskeletal challenges\. 
+
+Her doctoral studies at UBC provided the vital foundation for her academic career, honing her expertise in the mechanical behavior of biological tissues and advanced characterization techniques like electron microscopy\. A defining moment of her graduate journey was receiving the Friedman Scholarship, which allowed her to conduct transformative research at the Max Planck Institute\. Reflecting on her experience, Toni noted, “UBC provided access to cutting\-edge research facilities and interdisciplinary collaboration opportunities, which were essential for my growth\. These core skills form the foundation of my current work, allowing me to lead research initiatives and advance biomechanics research effectively\.” 
+
+**Learn more about Toni’s journey and her advice for prospective students [here](https://www.grad.ubc.ca/alumni/profile/toni-tang)\.**

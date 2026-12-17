@@ -1,0 +1,3 @@
+While China’s presence in Cambodia is nothing new, the latest agreements between the two nations signify drastic changes for Cambodia amidst a proliferation of Chinese operated\-businesses, construction, and tourists, all at the cost of local businesses\. MPPGA student Darren Touch delves into policies Cambodia must adapt to become an active partner with China and to maximize the benefits of foreign development\.
+
+[https://www\.pubpoli\.com/posts/2018/2/4/what\-does\-chinese\-investment\-mean\-for\-cambodia](https://www.pubpoli.com/posts/2018/2/4/what-does-chinese-investment-mean-for-cambodia)

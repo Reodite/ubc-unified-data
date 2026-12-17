@@ -1,2 +1,0 @@
-[American Academy of Family Physicians \(AAFP\) National Conference of Family Medicine Residents and Medical Students](http://www.aafp.org/events/national-conference.html)  
-Event dates: July 28\-30, 2016

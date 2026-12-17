@@ -1,1 +1,0 @@
-[Portrait photo of Evelyn Maan](https://obgyn.ubc.ca/files/2022/12/blank-profile-211.png)

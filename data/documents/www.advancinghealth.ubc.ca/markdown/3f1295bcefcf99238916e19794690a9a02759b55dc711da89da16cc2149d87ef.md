@@ -1,0 +1,1 @@
+Tu AW, Watts AW, Chanoine J\-P, Panagiotopoulos C, Geller J, Brant R, Barr SI, Masse L\. **Does parental and adolescent participation in an e\-health lifestyle modification intervention improves weight outcomes?** *BMC Public Health*\. 2017 Apr 24;17\(1\):352\.

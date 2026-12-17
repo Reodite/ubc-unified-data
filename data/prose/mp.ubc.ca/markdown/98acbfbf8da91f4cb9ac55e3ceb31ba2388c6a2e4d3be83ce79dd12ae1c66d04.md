@@ -1,1 +1,0 @@
-[Read more](https://www.sshrc-crsh.gc.ca/funding-financement/nfrf-fnfr/exploration/2020/award_recipients-beneficiaires_du_financement-eng.aspx)

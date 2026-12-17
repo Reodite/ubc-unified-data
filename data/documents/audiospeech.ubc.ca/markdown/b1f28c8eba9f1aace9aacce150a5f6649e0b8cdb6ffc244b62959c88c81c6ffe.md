@@ -1,0 +1,1 @@
+Prof\. Emeritus John Gilbert will receive the 2017 Pioneer Award from the National \(US\) Centre for Interprofessional Practice &amp; Education\. The award will be presented to John at the Center’s 2017 Summit meeting that will take place in Minneapolis in August 2017\.”

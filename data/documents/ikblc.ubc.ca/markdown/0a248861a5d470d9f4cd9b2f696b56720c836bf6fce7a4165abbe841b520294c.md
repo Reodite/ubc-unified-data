@@ -1,0 +1,3 @@
+[Embedded iframe \(view source\)](https://www.youtube.com/embed/J8PLXnqhuNc?feature=oembed)
+
+Webcast sponsored by the Irving K\. Barber Learning Centre\. [Dr\. Michael Souza](http://www.psych.ubc.ca/faculty/profile/index.psy?fullname=Souza,%20Michael&amp;area=Learning%20Enhancement&amp;designation=core) is a psychology professor at the University of British Columbia\. In this lecture, he will review reward and addiction from a behavioral, cognitive and neurobiological standpoint\. Souza also examines the social psychology behind gambling behavior, casino structuring and casino marketing\.

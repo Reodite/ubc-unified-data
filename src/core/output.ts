@@ -152,8 +152,9 @@ export class Output {
   }
 
   /** Delete unwritten files and prune empty directories deepest-first.
-   * Call only after collection succeeds to preserve previous data on failure. */
-  async prune(): Promise<string[]> {
+   * Call only after collection succeeds to preserve previous data on failure.
+   * Top-level directories named in `skip` are left untouched, so sibling writers keep their files. */
+  async prune(options: { skip?: readonly string[] } = {}): Promise<string[]> {
     let baseIsDir = false;
     try {
       baseIsDir = (await stat(this.base)).isDirectory();
@@ -169,6 +170,7 @@ export class Output {
     const walk = async (dir: string, depth: number): Promise<void> => {
       const entries = await readdir(dir, { withFileTypes: true });
       for (const entry of entries) {
+        if (depth === 0 && entry.isDirectory() && options.skip?.includes(entry.name)) continue;
         const full = path.join(dir, entry.name);
         all.push({ full, depth });
         if (entry.isDirectory()) await walk(full, depth + 1);

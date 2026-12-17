@@ -1,0 +1,410 @@
+[
+  {
+    "url": "https://news.ok.ubc.ca/2012/05/07/ubc-research-expedition-reaches-everest-prepares-for-experiments/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-01-31T23:46:47Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/sitemap-misc.xml",
+      "https://travelfieldsafety.ubc.ca/",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2025-06-17T18:05:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:a4b522a1751591fc05cb9bec",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/#",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2018-01-31T23:48:10Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:travelfieldsafety.ubc.ca:a4b522a1751591fc05cb9bec",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/#"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/about/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-05-26T20:29:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:742107b5b9bcff0b5eb5917c",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/about/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/canvas/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-05-26T20:29:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:9eda0a5d85996770ce512731",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/canvas/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/consent/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2020-02-07T18:36:23Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:23daa87c840ea8fe1e302d5f",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/consent/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/corm-clone/approvals/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/home/"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://travelfieldsafety.ubc.ca/corm-clone/approvals/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/emergency-assistance/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2023-09-19T18:33:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:30b2e1b47de827a4cda71bf7",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/emergency-assistance/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/emergencymanagement/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-05-26T20:30:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:cde88cf17c1c4198a4340efe",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/emergencymanagement/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/equipment/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-26T15:31:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:3047ff857e7de429adacd170",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/equipment/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/field-research/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-26T15:19:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:870ee67e46a59ba9481f9f5c",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/field-research/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/firstaid/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-05-26T20:30:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:5645e808fde056752a5771c5",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/firstaid/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/health/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-05-26T20:30:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:7784e23ee916d35f92d07ddd",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/health/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/health/info/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-05-26T20:30:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:824975636e8fd0a36a08d790",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/health/info/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/home/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-04-26T16:10:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:b000e9b1bd7f4150ae9e8c72",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/home/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/responsibilities/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-02-01T00:35:47Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:0d316f73bb6b179ade0c0cc9",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/responsibilities/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/safetyorientation/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-02-01T00:37:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:2cf20ded64a753e9fc1603d6",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/safetyorientation/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/sitemap.html",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/sitemap-misc.xml"
+    ],
+    "source_modified_at": "2025-06-17T18:05:06+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://travelfieldsafety.ubc.ca/sitemap/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-11-21T19:11:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:b14121171ee62bc439b65538",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/equipment/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-22T21:09:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:6121fc6daf8df2791c56e44e",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/equipment/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/field-work/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-25T21:40:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:972257956cc70c33961098d9",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/field-work/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/first-aid-injury/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-25T21:54:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:b60b75478e458396de7839bf",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/first-aid-injury/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/general-safety/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-25T21:33:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:85f2e5dd9e907b74e77be64b",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/general-safety/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/transportation-mobility/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-22T21:19:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:18ed55dd3bd5c772e3cc57f3",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/transportation-mobility/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/weather-wildfires/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-25T18:49:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:d6d638e82c6529cbc50e6a0f",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/weather-wildfires/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/wilderness-wildlife-weather/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-22T21:58:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:43ec96aa141e9a931215c044",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/wilderness-wildlife-weather/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/working-with-communities-at-risk/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-08-22T22:17:19Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:5c3437aeb8ff1f4c3669df56",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/topic-specific-resources-for-field-safety-planning/working-with-communities-at-risk/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/trip-planning/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2022-03-18T17:28:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:36ce416fe47219abba7218b3",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/trip-planning/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/vehicle-travel/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2017-07-24T17:46:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:5707734b0ec29ca31a117850",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/vehicle-travel/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/vehicle-travel/forest-road/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-02-01T17:11:14Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:21a84c170e2dd60bb85b498c",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/vehicle-travel/forest-road/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/vehicle-travel/forest-road/driving/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-02-01T17:12:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:2f66e00d7b7611ebc03d3ff7",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/vehicle-travel/forest-road/driving/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/vehicle-travel/forest-road/radio/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-02-01T17:12:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:275a7b315f5be758c41bdfe0",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/vehicle-travel/forest-road/radio/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo.html",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:travelfieldsafety.ubc.ca:7581b0d44e57b8abf68e6019",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo/"
+  },
+  {
+    "url": "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo/",
+    "discovered_by": [
+      "https://travelfieldsafety.ubc.ca/page-sitemap.xml",
+      "https://travelfieldsafety.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2018-02-01T17:07:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:travelfieldsafety.ubc.ca:7581b0d44e57b8abf68e6019",
+    "resolved_url": "https://travelfieldsafety.ubc.ca/vehicle-travel/tireinfo/"
+  }
+]

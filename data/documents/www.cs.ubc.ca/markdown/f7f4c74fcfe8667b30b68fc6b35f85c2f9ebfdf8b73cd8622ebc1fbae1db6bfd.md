@@ -1,0 +1,5 @@
+UBC CS won best Canadian dissertation awards in both HCI and Computer Graphics\. 
+
+Stelian Coros, supervised by Michiel van de Panne, won the [Alain Fournier Dissertation Award](https://www.iro.umontreal.ca/~poulin/fournier/memorial.fund.html "Alain Fournier Dissertation Award")\.  The award is given annually to the best doctoral dissertation completed at a Canadian university in the field of Computer Graphics\.
+
+Garth Shoemaker, supervised by Kelly Booth, is the co\-winner of the [Bill Buxton Dissertation Award](https://www.cs.ubc.ca/~ksbooth/gi/archive/HCIaward.html "Bill Buxton Dissertation Award")\.  Daniel Vogel from University of Toronto share the award with Garth\. The award is given to the best doctoral dissertation completed at a Canadian university in the field of Human\-Computer Interaction\.

@@ -1,0 +1,1 @@
+Depending on their eligibility, international graduate students have several work options including on\-campus, off\-campus, co\-op, post\-graduation, and work authorization for their spouse/common\-law partners\. To learn more, please see International Student Development’s [Working in Canada](https://students.ubc.ca/career/working-canada) page\.

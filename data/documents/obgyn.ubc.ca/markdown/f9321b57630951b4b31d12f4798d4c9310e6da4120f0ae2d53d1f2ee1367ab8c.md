@@ -1,0 +1,7 @@
+[Dr\. Sarka Lisonkova](https://www.msfhr.org/sites/default/files/pictures/RP_Lisonkova_Sarka.jpg)
+
+[Dr\. Sarka Lisonkova](https://www.msfhr.org/sarka-lisonkova), Associate Professor in the Department of Obstetrics &amp; Gynaecology, is leading her research team in the study of “[All\-Cause and Cause\-Specific Mortality and Acute Morbidity Attributable to COVID\-19 and Medical History Associated with Severe COVID\-19 Infection in BC](https://www.msfhr.org/all-cause-and-cause-specific-mortality-and-acute-morbidity-attributable-covid-19-and-medical-history)“\.
+
+As one of the first 10 successful research teams that have been awarded the [COVID\-19 Research Response Fund](https://www.msfhr.org/news/features/msfhr-launches-covid-19-research-response-fund-first-call-proposals) from the [Michael Smith Foundation for Health Research \(MSFHR\)](https://www.msfhr.org/), Dr\. Lisonkova and her team at the [Children’s &amp; Women’s Health Centre of BC \(C&amp;W\)](http://www.cwhn.ca/en/node/15828) will examine the overall impact of the pandemic in BC to find out who is the most impacted by the virus, both directly and indirectly\. They will also investigate the link between past medical history and severity of symptoms in individuals affected by Covid\-19, and results are expected to help inform public health responses and provide guidance for the planning of future preventive efforts\.
+
+Big congratulations to Dr\. Lisonkova and her team on being awarded this funding to help tackle important public health questions in Covid\-19 research\!

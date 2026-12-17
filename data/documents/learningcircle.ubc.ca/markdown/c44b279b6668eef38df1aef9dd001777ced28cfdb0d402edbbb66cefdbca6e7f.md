@@ -1,0 +1,7 @@
+You are browsing the site archives by date\.
+
+[November 4th, 2020 – Indigenous Public Health Training at the Centre for Excellence in Indigenous Health](https://learningcircle.ubc.ca/2020/10/27/november-4th-2020-indigenous-public-health-training-at-the-centre-for-excellence-in-indigenous-health/ "November 4th, 2020 – Indigenous Public Health Training at the Centre for Excellence in Indigenous Health")[November 4th, 2020 – Indigenous Public Health Training at the Centre for Excellence in Indigenous Health](https://learningcircle.ubc.ca/files/2020/10/banner-6-360x203.jpg)
+
+## [November 4th, 2020 – Indigenous Public Health Training at the Centre for Excellence in Indigenous Health](https://learningcircle.ubc.ca/2020/10/27/november-4th-2020-indigenous-public-health-training-at-the-centre-for-excellence-in-indigenous-health/)
+
+Join a panel of students and graduates of the Indigenous Public Health Training Institutes to explore Canada’s only Indigenous Public Health professional development program at UBC’s Faculty of Medicine\.  The Indigenous Public Health Training Institutes equip Indigenous community members and scholars to address public health issues in Indigenous communities\.  The Certificate consists of 8 core \[…\]

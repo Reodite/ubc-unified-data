@@ -1,1 +1,0 @@
-[Image](https://docubc.sites.olt.ubc.ca/files/2018/11/registration.jpg)

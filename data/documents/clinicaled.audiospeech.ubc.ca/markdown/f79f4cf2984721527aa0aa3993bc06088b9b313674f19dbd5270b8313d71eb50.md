@@ -1,0 +1,2 @@
+We are pleased to announce that the latest issue of our newsletter is out\. Click on the link to read about what’s new with UBC SASS\.  
+[https://mailchi\.mp/5d0098548559/news\-for\-sass\-clinical\-educators](https://mailchi.mp/5d0098548559/news-for-sass-clinical-educators)

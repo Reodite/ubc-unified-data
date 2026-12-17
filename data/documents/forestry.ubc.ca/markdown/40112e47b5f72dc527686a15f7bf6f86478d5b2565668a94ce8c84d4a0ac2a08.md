@@ -1,0 +1,5 @@
+Fortec Consulting Ltd\. is a well\-established resource consulting firm located in Terrace BC, servicing clients throughout British Columbia\. Their goals are to provide superior service by retaining superior people, provide a safe enjoyable work environment where you are a valuable team member\. They hire individuals that seek a challenging career, are interested in working in multiple industries and are willing to learn, share knowledge and grow with them\.
+
+Please see attached document for more information on the position and how to apply\.
+
+[Embedded object \(view source\)](https://forestry.ubc.ca/files/2023/10/Forestry-Jobs-Fortec-Consulting-Intermediate-Forest-Technologist-16.10.23.pdf)[Forestry\-Jobs\-Fortec\-Consulting\-Intermediate\-Forest\-Technologist\-16\.10\.23](https://forestry.ubc.ca/files/2023/10/Forestry-Jobs-Fortec-Consulting-Intermediate-Forest-Technologist-16.10.23.pdf)[Download](https://forestry.ubc.ca/files/2023/10/Forestry-Jobs-Fortec-Consulting-Intermediate-Forest-Technologist-16.10.23.pdf)

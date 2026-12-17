@@ -1,1 +1,0 @@
-[Image](https://bioimaging-2018.sites.olt.ubc.ca/files/2026/10/2026-10-28_FOSI.png)

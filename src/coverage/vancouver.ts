@@ -31,12 +31,11 @@ export interface CoverageRecord {
 }
 
 export interface ProseCoverage {
-  key: string;
   host: string;
   articles: number;
 }
 
-export interface ProseArticleRef {
+export interface ArticleRef {
   source: string;
   url: string;
   title?: string | null;
@@ -46,6 +45,7 @@ export interface ProseArticleRef {
 export interface HostCoverage {
   host: string;
   registered: boolean;
+  stored: boolean;
   articles: number;
 }
 
@@ -89,7 +89,7 @@ export interface CoverageInputs {
   graduateDirectoryPages: readonly GraduateDirectoryPage[];
   pgmePrograms: readonly PgmeProgramCoverage[];
   pgmeAfcPrograms: readonly PgmeProgramCoverage[];
-  articleRefs: readonly ProseArticleRef[];
+  articleRefs: readonly ArticleRef[];
 }
 
 export interface UnitCoverage {
@@ -129,16 +129,16 @@ const UNIT_SLUG_ALIASES: Record<string, string> = {
 
 /** Units with no calendar program pages; their public content comes from these sources. */
 const PROSE_ONLY_UNITS: Record<string, readonly string[]> = {
-  "Peter A. Allard School of Law": ["law"],
-  "Vantage College": ["vantage-college"],
+  "Peter A. Allard School of Law": ["allard.ubc.ca"],
+  "Vantage College": ["vantagecollege.ubc.ca"],
 };
 
 /** Study levels proven by prose sources rather than calendar program pages. */
 const LEVEL_SOURCES: Record<string, readonly string[]> = {
   postdoctoral: ["postdocs.ubc.ca"],
-  continuing: ["extended-learning", "workplace-learning", "professional-learning"],
+  continuing: ["extendedlearning.ubc.ca", "wpl.ubc.ca", "opl.educ.ubc.ca"],
   residency: ["postgrad.med.ubc.ca", "emresidency.med.ubc.ca"],
-  exchange: ["go-global"],
+  exchange: ["goglobal.ubc.ca"],
 };
 
 const CALENDAR_LEVELS = new Set(["undergraduate", "masters", "doctoral", "certificate"]);
@@ -166,7 +166,7 @@ export function isOfficialUbcHost(hostname: string): boolean {
  * Name why a crawled article belongs outside Vancouver coverage. Hosts, paths and titles are
  * checked so a UBC-wide feed cannot reintroduce Okanagan material through a Vancouver URL.
  */
-export function nonVancouverReason(article: ProseArticleRef): string | null {
+export function nonVancouverReason(article: ArticleRef): string | null {
   let url: URL;
   try {
     url = new URL(article.url);
@@ -242,7 +242,7 @@ function programSlug(record: CoverageRecord): string {
 /** Compare crawled calendar and prose data against the required coverage surface. */
 export function coverageReport(inputs: CoverageInputs): CoverageReport {
   const gaps: string[] = [];
-  const proseArticles = new Map(inputs.prose.map((source) => [source.key, source.articles]));
+  const proseArticles = new Map(inputs.prose.map((source) => [source.host, source.articles]));
   const programs = inputs.programs.filter((program) => hasContent(program));
 
   const unitNames = new Map<string, string>();
@@ -319,8 +319,12 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
   let hostsExplained = 0;
   const hostsByReason: Record<string, number> = {};
   for (const row of inputs.hosts) {
-    if (!row.registered) continue;
     const host = row.host.toLowerCase();
+    if (!row.registered) {
+      if (row.stored && !inputs.hostExplanations[host]?.dropped)
+        gaps.push(`Stored host folder is not a known source: ${host}`);
+      continue;
+    }
     if (isOkanaganHost(host)) gaps.push(`Okanagan registered host admitted: ${host}`);
     else if (!isOfficialUbcHost(host)) gaps.push(`Non-UBC registered host admitted: ${host}`);
     if (row.articles > 0) {
@@ -408,32 +412,39 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
     {
       level: "undergraduate",
       records: levelRecords((program) => program.level === "undergraduate"),
-      sources: ["admissions"],
+      sources: ["you.ubc.ca"],
     },
     {
       level: "graduate",
       records: levelRecords((program) => program.level === "masters" || program.level === "doctoral"),
-      sources: ["graduate-studies"],
+      sources: ["www.grad.ubc.ca"],
     },
     {
       level: "professional",
       records: levelRecords((program) => PROFESSIONAL_DEGREE.test(program.title ?? "")),
-      sources: ["sauder", "law", "medicine", "dentistry", "workplace-learning", "professional-learning"],
+      sources: [
+        "www.sauder.ubc.ca",
+        "allard.ubc.ca",
+        "www.med.ubc.ca",
+        "www.dentistry.ubc.ca",
+        "wpl.ubc.ca",
+        "opl.educ.ubc.ca",
+      ],
     },
     {
       level: "diploma",
       records: levelRecords((program) => DIPLOMA_DEGREE.test(program.title ?? "")),
-      sources: ["education"],
+      sources: ["educ.ubc.ca"],
     },
     {
       level: "certificate",
       records: levelRecords((program) => program.level === "certificate" || /certificate/i.test(program.title ?? "")),
-      sources: ["extended-learning"],
+      sources: ["extendedlearning.ubc.ca"],
     },
     {
       level: "co-op",
       records: levelRecords((program) => program.kind === "coop"),
-      sources: ["coop.ubc.ca", "science-coop", "applied-science-coop"],
+      sources: ["coop.ubc.ca", "sciencecoop.ubc.ca", "coop.apsc.ubc.ca"],
     },
   ];
   for (const [level, sources] of Object.entries(LEVEL_SOURCES)) {

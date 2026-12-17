@@ -1,0 +1,3 @@
+[https://allard\-law422\-001\-2020\.sites\.olt\.ubc\.ca/files/2026/10/IPLawFall26\_13\-NX\.pptx](https://allard-law422-001-2020.sites.olt.ubc.ca/files/2026/10/IPLawFall26_13-NX.pptx)[Image](https://allard-law422-001-2020.sites.olt.ubc.ca/files/2026/10/Screenshot-2026-10-20-at-3.25.22-PM-940x529.png)
+
+[https://ubc\.ca\.panopto\.com/Panopto/Pages/Viewer\.aspx?id\=8efabff4\-8225\-469e\-a0c4\-b4bb01786125](https://ubc.ca.panopto.com/Panopto/Pages/Viewer.aspx?id=8efabff4-8225-469e-a0c4-b4bb01786125)[Image](https://allard-law422-001-2020.sites.olt.ubc.ca/files/2026/10/Screenshot-2026-10-26-at-11.22.35-PM-940x670.png)

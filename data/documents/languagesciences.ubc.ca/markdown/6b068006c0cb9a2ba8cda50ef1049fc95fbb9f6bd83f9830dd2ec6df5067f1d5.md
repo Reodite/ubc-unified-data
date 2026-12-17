@@ -1,0 +1,1 @@
+That’s right: we have entered the Twitterverse\! Follow us at [@UBCLangScis](https://twitter.com/UBCLangScis) – youll be glad you did\!

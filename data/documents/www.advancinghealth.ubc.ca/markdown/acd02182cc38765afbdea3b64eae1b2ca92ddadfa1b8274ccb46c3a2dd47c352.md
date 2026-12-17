@@ -1,0 +1,1 @@
+Marra CA, Grubisic M, Cibere J, Grindrod KA, Woolcott JC, Gastonguay L, Esdaile JM\. **Cost\-utility analysis of a multidisciplinary strategy to manage osteoarthritis of the knee: Economic evaluation of** **a cluster randomized controlled trial** **study**\. *Arthritis Care Res \(Hoboken\)*\. 2014 Jun;66\(6\):810\-6\. doi: 10\.1002/acr\.22232\. Epub 2013 Nov 18\. PMID: 24249680\.

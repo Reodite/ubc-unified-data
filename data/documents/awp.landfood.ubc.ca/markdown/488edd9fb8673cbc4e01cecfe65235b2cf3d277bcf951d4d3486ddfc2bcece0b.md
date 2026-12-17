@@ -1,0 +1,7 @@
+The IFAWF is aimed at those in the early stages of their career seeking a career in farmed animal welfare in mainland China\. It will provide the unique opportunity to engage with field\-leading experts, explore animal welfare issues and strategies in a Chinese context, and learn how academic concepts can be applied to improve animal welfare on a systems scale\. 
+
+The fellowship is expected to take place in London in January/February 2021—exact dates to be confirmed, based on the COVID\-19 situation and relevant travel restrictions\. Fellow expenses are covered by the program\.
+
+Apply now at [ifawf\.org](https://l.facebook.com/l.php?u=http%3A%2F%2Fifawf.org%2F%3Ffbclid%3DIwAR0CJBngUHC04reBcvQvS8Nrdx9s9BsSwzBJXwuunRC3vlkhVbwJZDPqytU&amp;h=AT1-fgBxucUSRo38GToM-lXjALqY0avj1PW46VS0HuwrveFqSYHNxdcSJ2WKDQq2c3lsxbXGluP1pWdJ2El9QKc5Ebch0UHyiWiGLQAEUww--3eMa4eUFGPizW9CFCTVrGN7QeU&amp;__tn__=-UK-R&amp;c%5b0%5d=AT3Pu-bxqh6kC5_7Z8RF7N_heEIwHPt6R-8BaDpB4geOgDyrCHEECIx7OR3VYYTEZtqHlqGMPU4R_b6vuhj1xi2-TWN93XVOLIsNdQ70y_KsaHaJul3FcCpSStJQgver9O4kCOf-NP2M1eQHary4xw), and please share with your networks and anyone who may be interested\!
+
+[Image](https://lfs-awp-2019.sites.olt.ubc.ca/files/2020/06/Recruitment-Graphic-IFAWF-636x960.jpg)

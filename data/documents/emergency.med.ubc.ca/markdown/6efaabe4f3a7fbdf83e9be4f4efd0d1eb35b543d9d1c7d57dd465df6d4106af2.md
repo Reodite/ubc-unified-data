@@ -1,0 +1,1 @@
+[Image](https://emergency.med.ubc.ca/files/2015/04/2_2_shake-reduction.jpg)

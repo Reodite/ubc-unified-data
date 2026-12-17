@@ -1,1 +1,0 @@
-[Image](https://thunderbirdarena.ubc.ca/wp-content/uploads/2023/05/Static_Venue-Website_1170x487_JanelleMonae_2023_Regional_UBCDOUGMITCHELLTHUNDERBIRDSPORTSCENTRE_0831.jpg)

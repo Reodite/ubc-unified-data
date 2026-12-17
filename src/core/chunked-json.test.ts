@@ -82,11 +82,11 @@ describe("chunked JSON indexes", () => {
       url: `https://example.ubc.ca/${index}`,
       reason: "x".repeat(50),
     }));
-    const relpath = "prose/example/_inventory.json";
+    const relpath = "documents/example.ubc.ca/_inventory.json";
     const files = planChunkedArray(relpath, items, { chunkBytes: 900 });
     expect(files.length).toBeGreaterThan(2);
     await writeChunkedFiles(root, relpath, files);
-    const folder = path.join(root, "prose/example");
+    const folder = path.join(root, "documents/example.ubc.ca");
     for (const name of (await readdir(folder)).filter((entry) => entry !== "_inventory.json"))
       expect((await stat(path.join(folder, name))).size).toBeLessThanOrEqual(900);
     expect(await readChunkedArray(root, relpath)).toEqual(items);
@@ -102,7 +102,7 @@ describe("chunked JSON indexes", () => {
       url: `https://example.ubc.ca/${index}`,
       reason: "x".repeat(50),
     }));
-    const relpath = "prose/example/_inventory.json";
+    const relpath = "documents/example.ubc.ca/_inventory.json";
     const files = planChunkedArray(relpath, items, { chunkBytes: 900 });
     await writeChunkedFiles(root, relpath, files);
     const pointerPath = path.join(root, relpath);
@@ -115,7 +115,7 @@ describe("chunked JSON indexes", () => {
   it("reads through a mismatch that a parallel rewrite repairs", async () => {
     const root = await temporaryRoot();
     const items = Array.from({ length: 6 }, (_, index) => ({ url: `https://example.ubc.ca/${index}` }));
-    const relpath = "prose/example/_inventory.json";
+    const relpath = "documents/example.ubc.ca/_inventory.json";
     await writeChunkedFiles(root, relpath, planChunkedArray(relpath, items.slice(0, 4), { chunkBytes: 120 }));
     const pointerPath = path.join(root, relpath);
     const pointer = JSON.parse(await readFile(pointerPath, "utf8")) as { items: number };
@@ -135,7 +135,7 @@ describe("chunked JSON indexes", () => {
   it("still reports a mismatch that no rewrite repairs", async () => {
     const root = await temporaryRoot();
     const items = Array.from({ length: 6 }, (_, index) => ({ url: `https://example.ubc.ca/${index}` }));
-    const relpath = "prose/example/_inventory.json";
+    const relpath = "documents/example.ubc.ca/_inventory.json";
     await writeChunkedFiles(root, relpath, planChunkedArray(relpath, items.slice(0, 4), { chunkBytes: 160 }));
     const pointerPath = path.join(root, relpath);
     const pointer = JSON.parse(await readFile(pointerPath, "utf8")) as { items: number };

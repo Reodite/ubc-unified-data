@@ -1,1 +1,0 @@
-[Image](https://www.ppc.ubc.ca/files/2017/10/Figure22.jpg)

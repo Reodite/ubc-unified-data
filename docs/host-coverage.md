@@ -2,14 +2,14 @@
 
 Use this map to find the public source for a UBC Vancouver faculty, school,
 program or study level. Every host below is registered in
-[`generic-hosts.json`](../src/host-scrapers/declarations/generic-hosts.json) with
-a reviewed policy in [`routing/`](../src/host-scrapers/routing/). Hosts with
-collected host documents also appear in
-[`official-hosts.json`](../data/official-hosts.json).
+[`src/scrape/host-list.json`](../src/scrape/host-list.json) or a curated source.
+Hosts with crawled documents also appear in
+[`data/documents/`](../data/documents/) and
+[`data/documents-index.json`](../data/documents-index.json).
 
 Discovery starts from the official
 [UBC Vancouver A-Z directory](https://www.ubc.ca/our-campuses/vancouver/directories/a-to-z.html).
-Admission rules are in [Host collection](hosts.md#admission-and-scope).
+Host rules and folder layout are in [Host documents](hosts.md).
 
 This catalog is for UBC Vancouver only: Vancouver sources plus UBC-wide sources
 shared with Vancouver. Campus-specific sources from other UBC campuses,
@@ -17,83 +17,81 @@ including UBC Okanagan, are out of scope.
 
 ## Data routes
 
-- `prose:<key>` is a curated public article source in
-  `data/prose/<key>/`, registered in
-  [`prose/sources.ts`](../src/prose/sources.ts). Its `_coverage.json` records the
-  declared inventory, exclusions, unavailable URLs and discovery notes.
-- `host policy` means the host is admitted and has a reviewed category policy,
-  but its HTML is not a separate prose source. Unit facts can still be present in
-  the structured datasets below.
+- `data/documents/<host>/` holds the host's `articles.json`, `_inventory.json`,
+  `_coverage.json` and `markdown/` bodies. `_coverage.json` records the declared
+  inventory, exclusions, unavailable URLs and discovery notes.
+- `structured datasets` hold unit facts for hosts without crawled documents.
 - `academic-calendar`, `courses`, `admissions`, `libraries`, `housing`,
   `finances` and `student-support` are structured datasets under `data/`.
 
-Article counts below come from each source's `_coverage.json`.
+Article counts below come from each host's `_coverage.json` as recorded at the
+last audit; current counts live in the same file.
 
 ## Vancouver faculties, schools and programs
 
-| Unit                                       | Official host                                  | Public data                                                                                                                          |
-| ------------------------------------------ | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Applied Science                            | `apsc.ubc.ca`                                  | `prose:applied-science` (1,564); `prose:applied-science-coop` (100); `engineering.ubc.ca` has a host policy                          |
-| Architecture and Landscape Architecture    | `sala.ubc.ca`                                  | `prose:sala` (474)                                                                                                                   |
-| Arts                                       | `www.arts.ubc.ca`                              | `prose:arts-advising` (1,070)                                                                                                        |
-| Audiology and Speech Sciences              | `audiospeech.ubc.ca`                           | `prose:audiology-speech` (80)                                                                                                        |
-| Biomedical Engineering                     | `bme.ubc.ca`                                   | `prose:biomedical-engineering` (405)                                                                                                 |
-| Business                                   | `www.sauder.ubc.ca`                            | `prose:sauder` (628); `prose:sauder-undergraduate` (560)                                                                             |
-| Community and Regional Planning            | `planning.ubc.ca`, `scarp.ubc.ca`              | `prose:planning` (149); `prose:scarp` (294)                                                                                          |
-| Data Science                               | `datascience.ubc.ca`                           | `prose:data-science` (25)                                                                                                            |
-| Dentistry                                  | `www.dentistry.ubc.ca`                         | `prose:dentistry` (1,131)                                                                                                            |
-| Education                                  | `educ.ubc.ca`                                  | `prose:education` (1,696); `prose:professional-learning` (372) on `opl.educ.ubc.ca`                                                  |
-| Extended Learning                          | `extendedlearning.ubc.ca`                      | `prose:extended-learning` (250); offerings also appear in `academic-calendar`                                                        |
-| Forestry and Environmental Stewardship     | `forestry.ubc.ca`                              | `prose:forestry` (1,543)                                                                                                             |
-| Graduate and Postdoctoral Studies          | `www.grad.ubc.ca`                              | `prose:graduate-studies` (3); `academic-calendar`                                                                                    |
-| Health Leadership and Policy               | `apscpp.ubc.ca`                                | `prose:health-leadership` (7)                                                                                                        |
-| Information                                | `ischool.ubc.ca`                               | `prose:information-school` (34)                                                                                                      |
-| Interdisciplinary Studies Graduate Program | `isgp.ubc.ca`                                  | `prose:interdisciplinary-graduate` (27)                                                                                              |
-| Journalism, Writing and Media              | `jwam.ubc.ca`                                  | `prose:journalism` (96)                                                                                                              |
-| Kinesiology                                | `kin.educ.ubc.ca`                              | `prose:kinesiology` (135)                                                                                                            |
-| Land and Food Systems                      | `www.landfood.ubc.ca`                          | `prose:land-food-systems` (1,029)                                                                                                    |
-| Law                                        | `allard.ubc.ca`                                | `prose:law` (248)                                                                                                                    |
-| Library                                    | `www.library.ubc.ca`, `answers.library.ubc.ca` | `prose:library` (45); `libraries`; the main site's prose host returns an anti-bot block page (see [Blocked source](#blocked-source)) |
-| Medicine                                   | `www.med.ubc.ca`                               | `prose:medicine` (3,304)                                                                                                             |
-| Music                                      | `music.ubc.ca`                                 | `prose:music` (80)                                                                                                                   |
-| Nursing                                    | `macisaacnursing.ubc.ca`                       | `prose:nursing` (81)                                                                                                                 |
-| Pharmaceutical Sciences                    | `pharmsci.ubc.ca`                              | `prose:pharmaceutical-sciences` (481)                                                                                                |
-| Population and Public Health               | `spph.ubc.ca`                                  | `prose:public-health` (193)                                                                                                          |
-| Public Policy and Global Affairs           | `sppga.ubc.ca`                                 | `prose:public-policy` (1,210)                                                                                                        |
-| Social Work                                | `socialwork.ubc.ca`                            | `prose:social-work` (390)                                                                                                            |
-| Vantage College                            | `vantagecollege.ubc.ca`                        | `prose:vantage-college` (94)                                                                                                         |
+| Unit                                       | Official host                                  | Public data                                                                                                                                      |
+| ------------------------------------------ | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Applied Science                            | `apsc.ubc.ca`                                  | `data/documents/apsc.ubc.ca/` (1,564); `data/documents/coop.apsc.ubc.ca/` (100); `engineering.ubc.ca` has structured data only                   |
+| Architecture and Landscape Architecture    | `sala.ubc.ca`                                  | `data/documents/sala.ubc.ca/` (474)                                                                                                              |
+| Arts                                       | `www.arts.ubc.ca`                              | `data/documents/www.arts.ubc.ca/` (1,070)                                                                                                        |
+| Audiology and Speech Sciences              | `audiospeech.ubc.ca`                           | `data/documents/audiospeech.ubc.ca/` (80)                                                                                                        |
+| Biomedical Engineering                     | `bme.ubc.ca`                                   | `data/documents/bme.ubc.ca/` (405)                                                                                                               |
+| Business                                   | `www.sauder.ubc.ca`                            | `data/documents/www.sauder.ubc.ca/` (628); `data/documents/mybcom.sauder.ubc.ca/` (560)                                                          |
+| Community and Regional Planning            | `planning.ubc.ca`, `scarp.ubc.ca`              | `data/documents/planning.ubc.ca/` (149); `data/documents/scarp.ubc.ca/` (294)                                                                    |
+| Data Science                               | `datascience.ubc.ca`                           | `data/documents/datascience.ubc.ca/` (25)                                                                                                        |
+| Dentistry                                  | `www.dentistry.ubc.ca`                         | `data/documents/www.dentistry.ubc.ca/` (1,131)                                                                                                   |
+| Education                                  | `educ.ubc.ca`                                  | `data/documents/educ.ubc.ca/` (1,696); `data/documents/opl.educ.ubc.ca/` (372) on `opl.educ.ubc.ca`                                              |
+| Extended Learning                          | `extendedlearning.ubc.ca`                      | `data/documents/extendedlearning.ubc.ca/` (250); offerings also appear in `academic-calendar`                                                    |
+| Forestry and Environmental Stewardship     | `forestry.ubc.ca`                              | `data/documents/forestry.ubc.ca/` (1,543)                                                                                                        |
+| Graduate and Postdoctoral Studies          | `www.grad.ubc.ca`                              | `data/documents/www.grad.ubc.ca/` (3); `academic-calendar`                                                                                       |
+| Health Leadership and Policy               | `apscpp.ubc.ca`                                | `data/documents/apscpp.ubc.ca/` (7)                                                                                                              |
+| Information                                | `ischool.ubc.ca`                               | `data/documents/ischool.ubc.ca/` (34)                                                                                                            |
+| Interdisciplinary Studies Graduate Program | `isgp.ubc.ca`                                  | `data/documents/isgp.ubc.ca/` (27)                                                                                                               |
+| Journalism, Writing and Media              | `jwam.ubc.ca`                                  | `data/documents/jwam.ubc.ca/` (96)                                                                                                               |
+| Kinesiology                                | `kin.educ.ubc.ca`                              | `data/documents/kin.educ.ubc.ca/` (135)                                                                                                          |
+| Land and Food Systems                      | `www.landfood.ubc.ca`                          | `data/documents/www.landfood.ubc.ca/` (1,029)                                                                                                    |
+| Law                                        | `allard.ubc.ca`                                | `data/documents/allard.ubc.ca/` (248)                                                                                                            |
+| Library                                    | `www.library.ubc.ca`, `answers.library.ubc.ca` | `data/documents/answers.library.ubc.ca/` (45); `libraries`; the main site returns an anti-bot block page (see [Blocked source](#blocked-source)) |
+| Medicine                                   | `www.med.ubc.ca`                               | `data/documents/www.med.ubc.ca/` (3,304)                                                                                                         |
+| Music                                      | `music.ubc.ca`                                 | `data/documents/music.ubc.ca/` (80)                                                                                                              |
+| Nursing                                    | `macisaacnursing.ubc.ca`                       | `data/documents/macisaacnursing.ubc.ca/` (81)                                                                                                    |
+| Pharmaceutical Sciences                    | `pharmsci.ubc.ca`                              | `data/documents/pharmsci.ubc.ca/` (481)                                                                                                          |
+| Population and Public Health               | `spph.ubc.ca`                                  | `data/documents/spph.ubc.ca/` (193)                                                                                                              |
+| Public Policy and Global Affairs           | `sppga.ubc.ca`                                 | `data/documents/sppga.ubc.ca/` (1,210)                                                                                                           |
+| Social Work                                | `socialwork.ubc.ca`                            | `data/documents/socialwork.ubc.ca/` (390)                                                                                                        |
+| Vantage College                            | `vantagecollege.ubc.ca`                        | `data/documents/vantagecollege.ubc.ca/` (94)                                                                                                     |
 
 ## Study levels
 
-| Study level                                 | Official sources                                                                           | Public data                                                                                                                                      |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Undergraduate admission and programs        | `you.ubc.ca`, `calendar.ubc.ca`, `undergraduatescholarships.ubc.ca`                        | `admissions`, `academic-calendar`, `courses`                                                                                                     |
-| Undergraduate student services              | `students.ubc.ca`                                                                          | `prose:student-services` (464), `student-support`                                                                                                |
-| Graduate and postdoctoral                   | `www.grad.ubc.ca`, `isgp.ubc.ca`                                                           | `prose:graduate-studies` (3), `prose:interdisciplinary-graduate` (27), `academic-calendar`                                                       |
-| Professional and continuing studies         | `extendedlearning.ubc.ca`, `apscpp.ubc.ca`, `wpl.ubc.ca`, `opl.educ.ubc.ca`, faculty hosts | `prose:extended-learning`, `prose:workplace-learning` (283), `prose:professional-learning` (372), `prose:health-leadership`, `academic-calendar` |
-| Co-operative education                      | `coop.ubc.ca`, `coop.apsc.ubc.ca`, `sciencecoop.ubc.ca`                                    | `prose:coop.ubc.ca`, `prose:applied-science-coop` (100), `prose:science-coop`                                                                    |
-| Writing and dialogue centres                | `writing.library.ubc.ca`, `irshdc.ubc.ca`                                                  | `prose:writing-centre` (46), `prose:irshdc` (152)                                                                                                |
-| Academic calendar, courses and requirements | `calendar.ubc.ca`                                                                          | `academic-calendar`, `courses`, `derived`                                                                                                        |
-| Enrolment, tuition and awards               | `enrolmentservices.ubc.ca`, `you.ubc.ca`, `undergraduatescholarships.ubc.ca`               | `admissions`, `finances`                                                                                                                         |
-| Convocation and graduation                  | `graduation.ubc.ca`, `ceremonies.ubc.ca`                                                   | `prose:graduation` (113)                                                                                                                         |
-| Alumni features and magazine                | `magazine.alumni.ubc.ca`, `www.alumni.ubc.ca`                                              | `prose:alumni-magazine` (1,534), `prose:www.alumni.ubc.ca` (220)                                                                                 |
+| Study level                                 | Official sources                                                                           | Public data                                                                                                                                                                  |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Undergraduate admission and programs        | `you.ubc.ca`, `calendar.ubc.ca`, `undergraduatescholarships.ubc.ca`                        | `admissions`, `academic-calendar`, `courses`                                                                                                                                 |
+| Undergraduate student services              | `students.ubc.ca`                                                                          | `data/documents/students.ubc.ca/` (464), `student-support`                                                                                                                   |
+| Graduate and postdoctoral                   | `www.grad.ubc.ca`, `isgp.ubc.ca`                                                           | `data/documents/www.grad.ubc.ca/` (3), `data/documents/isgp.ubc.ca/` (27), `academic-calendar`                                                                               |
+| Professional and continuing studies         | `extendedlearning.ubc.ca`, `apscpp.ubc.ca`, `wpl.ubc.ca`, `opl.educ.ubc.ca`, faculty hosts | `data/documents/extendedlearning.ubc.ca/`, `data/documents/wpl.ubc.ca/` (283), `data/documents/opl.educ.ubc.ca/` (372), `data/documents/apscpp.ubc.ca/`, `academic-calendar` |
+| Co-operative education                      | `coop.ubc.ca`, `coop.apsc.ubc.ca`, `sciencecoop.ubc.ca`                                    | `data/documents/coop.ubc.ca/`, `data/documents/coop.apsc.ubc.ca/` (100), `data/documents/sciencecoop.ubc.ca/`                                                                |
+| Writing and dialogue centres                | `writing.library.ubc.ca`, `irshdc.ubc.ca`                                                  | `data/documents/writing.library.ubc.ca/` (46), `data/documents/irshdc.ubc.ca/` (152)                                                                                         |
+| Academic calendar, courses and requirements | `calendar.ubc.ca`                                                                          | `academic-calendar`, `courses`, `derived`                                                                                                                                    |
+| Enrolment, tuition and awards               | `enrolmentservices.ubc.ca`, `you.ubc.ca`, `undergraduatescholarships.ubc.ca`               | `admissions`, `finances`                                                                                                                                                     |
+| Convocation and graduation                  | `graduation.ubc.ca`, `ceremonies.ubc.ca`                                                   | `data/documents/graduation.ubc.ca/` (113)                                                                                                                                    |
+| Alumni features and magazine                | `magazine.alumni.ubc.ca`, `www.alumni.ubc.ca`                                              | `data/documents/magazine.alumni.ubc.ca/` (1,534), `data/documents/www.alumni.ubc.ca/` (220)                                                                                  |
 
 ## Blocked source
 
-| Host                 | Observed request                       | Refusal                                                                                                                                                                         |
-| -------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `www.library.ubc.ca` | `https://www.library.ubc.ca/services/` | HTTP 200 anti-bot page with "Your request was blocked because our system detected unusual activity." The request used browser-identical headers. The unit uses `prose:library`. |
+| Host                 | Observed request                       | Refusal                                                                                                                                                                                                  |
+| -------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `www.library.ubc.ca` | `https://www.library.ubc.ca/services/` | HTTP 200 anti-bot page with "Your request was blocked because our system detected unusual activity." The request used browser-identical headers. The unit uses `data/documents/answers.library.ubc.ca/`. |
 
 `www.sauder.ubc.ca` returns its public pages to browser-identical request
-headers; `prose:sauder` collected the scoped program and student sections.
+headers; `data/documents/www.sauder.ubc.ca/` collected the scoped program and student sections.
 
 ## Limits
 
-`prose` completion covers each declared source inventory and the eligible links
+Document coverage covers each declared host inventory and the eligible links
 discovered from it. It does not prove that an unlinked page, an authenticated
 application or a dynamic search result was captured. Check each source's
 `_coverage.json` before treating its article count as exhaustive.
 
 Some units publish program requirements in the structured `academic-calendar`
-and `courses` datasets rather than in prose. Those datasets remain the
+and `courses` datasets rather than in host documents. Those datasets remain the
 authoritative route for calendar and course requirements.

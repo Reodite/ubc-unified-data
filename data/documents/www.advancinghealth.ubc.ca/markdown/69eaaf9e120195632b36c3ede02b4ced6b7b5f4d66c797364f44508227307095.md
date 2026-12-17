@@ -1,0 +1,1 @@
+Kanters S, Ford N, Druyts E, Thorlund K, Mills EJ, Bansback N\. **Use of network meta\-analysis in clinical guidelines\.** *Bull World Health Organ*\. 2016 Oct 1;94\(10\):782\-4\. doi:10\.2471/BLT\.16\.174326\. Epub 2016 Aug 30\.

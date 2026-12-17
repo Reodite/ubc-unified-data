@@ -1,1 +1,0 @@
-[Image](https://alumni.med.ubc.ca/files/2024/08/Jessie-Chai-3-rotated-e1722966165722.jpg)
