@@ -1,4 +1,4 @@
-import { mkdtemp, readFile, rm, unlink, writeFile } from "node:fs/promises";
+import { mkdtemp, readFile, rm, stat, unlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
@@ -120,6 +120,36 @@ describe("document checker", () => {
     await expect(checkDocuments(root)).resolves.toMatchObject({ hosts: 1, documents: 1 });
   });
 
+  it("accepts a zero-article host without a markdown folder", async () => {
+    const root = await temporaryRoot();
+    await writeHost(
+      hostSource(),
+      {
+        source: "example.ubc.ca",
+        site_name: "Department of Examples",
+        articles: [],
+        discoveryErrors: [],
+        discoveryNotes: [],
+        inventory: [
+          {
+            url: "https://example.ubc.ca/empty",
+            discovered_by: ["https://example.ubc.ca/sitemap.xml"],
+            source_modified_at: null,
+            status: "no_prose",
+            article_id: null,
+            reason: "No explanatory body.",
+          },
+        ],
+      },
+      root,
+    );
+    await expect(stat(path.join(root, "documents/example.ubc.ca/markdown"))).rejects.toMatchObject({
+      code: "ENOENT",
+    });
+    await writeDocumentsIndex(root);
+    await expect(checkDocuments(root)).resolves.toMatchObject({ hosts: 1, documents: 0 });
+  });
+
   it("accepts chunked articles indexes", async () => {
     const root = await temporaryRoot();
     const first = makeArticle("example.ubc.ca");
@@ -189,6 +219,11 @@ describe("document checker", () => {
     {
       const { root, article } = await validRoot();
       await unlink(path.join(root, "documents/example.ubc.ca/markdown", article.markdown_id));
+      await expectFailure(root, "Missing standalone Markdown");
+    }
+    {
+      const { root } = await validRoot();
+      await rm(path.join(root, "documents/example.ubc.ca/markdown"), { recursive: true });
       await expectFailure(root, "Missing standalone Markdown");
     }
     {

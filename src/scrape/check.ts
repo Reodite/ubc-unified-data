@@ -15,7 +15,7 @@ import { publicUbcUrl } from "./fetch.ts";
 import { hostSources, normalizeHost } from "./hosts.ts";
 import { markdownLinks } from "./markdown.ts";
 import { contentHash, documentId, HOST_CAMPUSES, markdownId, type InventoryStatus } from "./model.ts";
-import { INVENTORY_STATUSES } from "./write.ts";
+import { INVENTORY_STATUSES, readHostMarkdownEntries } from "./write.ts";
 
 const COVERAGE_PIPELINES = new Set(["combined-links-v1", "document-archive-v1"]);
 const COVERAGE_MODES = new Set(["wordpress", "drupal", "sitemap", "links", "mirror", "auto", "archive"]);
@@ -68,7 +68,7 @@ async function checkHost(
   }
   const markdownPrefix = `${prefix}/markdown`;
   const markdownFolder = path.join(root, markdownPrefix);
-  const markdownEntries = await readdir(markdownFolder, { withFileTypes: true });
+  const markdownEntries = await readHostMarkdownEntries(folder);
   for (const entry of markdownEntries)
     check(entry.isFile() && entry.name.endsWith(".md"), `Unexpected file in markdown folder: ${key}/${entry.name}`);
   const markdownFiles = new Set(markdownEntries.map((entry) => entry.name));

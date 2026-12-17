@@ -1,4 +1,5 @@
-import { readFile } from "node:fs/promises";
+import type { Dirent } from "node:fs";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { planChunkedArray, readChunkedArray } from "../core/chunked-json.ts";
 import { DATA_DIR, Output, PRETTY_LIMIT, type DatasetInfo } from "../core/output.ts";
@@ -45,6 +46,16 @@ async function markdownBody(root: string, host: string, article: Article): Promi
   if (typeof article.content_markdown === "string" && article.content_markdown.trim()) return article.content_markdown;
   if (!article.markdown_id) throw new Error(`Article has no standalone Markdown: ${article.id}`);
   return readFile(path.join(root, "documents", host, "markdown", article.markdown_id), "utf8");
+}
+
+/** List the entries in a host's Markdown folder; a host with no articles can lack that folder. */
+export async function readHostMarkdownEntries(hostFolder: string): Promise<Dirent[]> {
+  try {
+    return await readdir(path.join(hostFolder, "markdown"), { withFileTypes: true });
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw error;
+  }
 }
 
 const REFERENCE_TABLES: Record<string, string[]> = {

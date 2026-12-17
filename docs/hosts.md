@@ -14,7 +14,8 @@ data/documents/<host>/
 
 Every folder directly under `data/documents/` is a hostname. `articles.json` and
 `_inventory.json` split into numbered chunks when they would exceed 10 MB; the
-canonical path then holds a small pointer.
+canonical path then holds a small pointer. A host with no stored articles can
+lack a `markdown/` folder; Git does not track empty directories.
 
 ## Identity and rows
 

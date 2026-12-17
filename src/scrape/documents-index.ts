@@ -4,6 +4,7 @@ import { DATA_DIR } from "../core/output.ts";
 import { stringifyJson } from "../core/serialization.ts";
 import { object, string } from "../documents/source.ts";
 import { hostSources } from "./hosts.ts";
+import { readHostMarkdownEntries } from "./write.ts";
 
 export const DOCUMENTS_INDEX_FILE = "documents-index.json";
 export const DOCUMENTS_INDEX_FORMAT = "documents-index-v1";
@@ -121,7 +122,7 @@ export async function buildDocumentsIndex(root = DATA_DIR): Promise<DocumentsInd
     const folder = path.join(documentsRoot, host);
     const coverage = object(JSON.parse(await readFile(path.join(folder, "_coverage.json"), "utf8")));
     const entries = await readdir(folder, { withFileTypes: true });
-    const markdownEntries = await readdir(path.join(folder, "markdown"), { withFileTypes: true });
+    const markdownEntries = await readHostMarkdownEntries(folder);
     const articlesFiles = entries
       .filter((entry) => entry.isFile() && /^articles(?:\.\d{3})?\.json$/.test(entry.name))
       .map((entry) => entry.name);
