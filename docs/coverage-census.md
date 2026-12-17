@@ -30,8 +30,8 @@ Three independent censuses are cross-referenced:
   links 353 distinct `ubc.ca` hostnames. The registry has 1,742 hostnames:
   `src/scrape/host-list.json` holds 1,739 hostnames plus three curated hosts
   absent from the list; the file also holds 24 rejected and 119 inactive hostnames.
-- **Collected documents**: 1,393 host folders holding 269,578 Markdown documents
-  and 440,363 inventory rows, each folder with its own `articles.json`,
+- **Collected documents**: 1,393 host folders holding 269,851 Markdown documents
+  and 445,563 inventory rows, each folder with its own `articles.json`,
   `_inventory.json`, `_coverage.json` and `markdown/` bodies. Hosts without
   articles keep a recorded, evidence-backed disposition in
   [`src/scrape/host-notes.ts`](../src/scrape/host-notes.ts).

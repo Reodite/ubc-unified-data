@@ -287,6 +287,8 @@ describe("public prose scope", () => {
       publicPageScope("https://www.cs.ubc.ca/~tmm/courses/journ16/labs/lab2/Assignment2_Superstore.twb"),
     ).toContain("attachment");
     expect(publicPageScope("https://www.eoas.ubc.ca/courses/data/wrfout_vapor.nc")).toContain("attachment");
+    expect(publicPageScope("https://www.cs.ubc.ca/~hutter/research/mpe/instances/grid.tar")).toContain("attachment");
+    expect(publicPageScope("https://www.cs.ubc.ca/~fwood/teaching/W4240/Lectures/em.pencast")).toContain("attachment");
     expect(publicPageScope("https://science.ubc.ca/guide/", "Page not found")).toContain("interstitial");
     expect(publicPageScope("https://www.med.ubc.ca/news/cardiac-arrest\u200b/")).toContain("invisible");
     expect(publicPageScope("https://news.ok.ubc.ca/2021/01/27/ubco-launches-new-program/")).toContain("Okanagan");
@@ -294,6 +296,8 @@ describe("public prose scope", () => {
     expect(publicPageScope("https://lddi.educ.ubc.ca/calendar/category/workshops/")).toContain("calendar");
     expect(publicPageScope("https://lddi.educ.ubc.ca/calendar/2022-01-01/")).toContain("calendar");
     expect(publicPageScope("https://lddi.educ.ubc.ca/innovation/")).toBeNull();
+    expect(publicPageScope("https://www.cs.ubc.ca/news-events/calendar/week/202740/")).toContain("calendar");
+    expect(publicPageScope("https://www.cs.ubc.ca/news-events/")).toBeNull();
   });
 
   it("keeps a section-scoped source inside its declared top-level sections", () => {
