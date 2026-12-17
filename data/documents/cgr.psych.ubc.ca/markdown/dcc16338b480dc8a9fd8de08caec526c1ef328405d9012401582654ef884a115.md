@@ -1,0 +1,1 @@
+We’re happy to welcome Kyle Turner on joining CGR\! He’ll be working as a lab assistant under the co\-supervision of Dr\. Luke Clark and Dr\. Catharine Winstanley on the psychophysics projects\.

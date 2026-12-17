@@ -1,1 +1,0 @@
-[Image](https://chinese.arts.ubc.ca/files/2019/01/IMG_0471-scaled.jpg)

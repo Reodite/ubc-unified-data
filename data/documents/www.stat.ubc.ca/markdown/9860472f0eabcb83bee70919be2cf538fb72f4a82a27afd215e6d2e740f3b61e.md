@@ -1,0 +1,1 @@
+First of all, please consult the UBC Calendar, and make sure that the course IS truly required\. If it is, please review the section above titled "Waitlists: 400\-level courses**"\.**

@@ -1,0 +1,1 @@
+Congratulations to Jessica Moe and Corinne Hohl, and their research team, Eric Grafstein, Brian Holroyd, Michael Schull, K\. Dong, K\. McGrail and M\. McGregor\. They recently received a $70,000 CIHR Operating Grant for their project “Identifying Risk and Transitions Among Frequent Emergency Department Users: Whose Needs Can Safely Be Met Elsewhere?”\.

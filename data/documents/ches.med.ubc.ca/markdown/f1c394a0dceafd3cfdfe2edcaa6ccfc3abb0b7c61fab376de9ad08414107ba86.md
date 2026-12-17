@@ -1,0 +1,1 @@
+Frank JR, Karpinski J, Sherbino J, Snell LS, Atkinson A, Oswald A, Hall AK, Cooke L, Dojeiji S, Richardson D, Cheung WJ\. [Competence By Design: a transformational national model of time\-variable competency\-based postgraduate medical education](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10959143/)\. Perspectives on Medical Education\. 2024;13\(1\):201\.

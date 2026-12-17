@@ -1,0 +1,5 @@
+Welcome to WRDS 150A, WRDS 150B and WRDS 350\. We look forward to having you in one of our classes this year\!
+
+On May 11\[th\] UBC announced that the majority of classes for the fall \(Winter Term 1; September\-December\) will move online to support the health and safety of the campus community\. The full announcement can be found here [https://broadcastemail\.ubc\.ca/2020/05/11/covid\-19\-ubcs\-approach\-for\-the\-fall\-term/](https://broadcastemail.ubc.ca/2020/05/11/covid-19-ubcs-approach-for-the-fall-term/)\.
+
+All WRDS 150A, WRDS 150B and WRDS 350 classes will be offered online in the fall semester\. Classes will include a combination of synchronous \(live\) and asynchronous activities \(such as watching recorded lectures, posting to discussion boards, or completing quizzes\)\.  By the start of term, instructors will provide their students with more information on what to expect in their individual sections\.

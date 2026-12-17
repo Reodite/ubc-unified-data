@@ -1,0 +1,897 @@
+[
+  {
+    "url": "https://goglobal.ubc.ca/news/september-09-2024/growth-and-transformation-reflecting-semester-national-university-singapore",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-11T20:34:10Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://idst.cms.arts.ubc.ca/program/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-04-05T18:19:38Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://idst.cms.arts.ubc.ca/program/admissions/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2024-04-05T18:19:23Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2026-09-22T16:05:44+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:a9ac2e2c17ea8d6ad50d6295",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/about/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-09-22T16:03:04+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:3d787eabcca496b723192805",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/about/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/about/alumni/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2024-05-02T20:39:34+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:83b937e0b11ac47ba1c54199",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/about/contact",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-03-20T16:05:42+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:abd572a333e6005aca681f5b",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/about/contact/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/about/funding/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2025-09-12T18:10:46+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:fc360023eb97f727dfa39431",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/about/funding/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/alumni/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:39+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:83b937e0b11ac47ba1c54199",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/author/chuangca/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2021-01-29T00:15:47+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/author/jizmael/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2023-05-04T17:57:15+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/awards/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:05+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://interdisciplinary.arts.ubc.ca/about/awards/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/beyond-the-major-exploring-interdisciplinary-research-registration-form/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-10-28T18:23:36+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:cf354776ae408da467dc48b2",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/beyond-the-major-exploring-interdisciplinary-research-registration-form/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/building-better-communities-interdisciplinary-approaches-to-change-registration-form/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2026-11-03T17:35:42+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:031b780ad081fb44f96e47d8",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/building-better-communities-interdisciplinary-approaches-to-change-registration-form/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/coffee-chat-with-an-interdisciplinary-scholar-registration-form/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-15T23:13:02+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:e22bba7cd561557abc93a5eb",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/coffee-chat-with-an-interdisciplinary-scholar-registration-form/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/community/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:21+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://interdisciplinary.arts.ubc.ca/undergraduate/opportunities/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2023-05-18T23:47:42+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/focus-group-sign-up-information/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-01-24T23:53:30+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:94ccc1928e8e3af7cdaf4464",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/focus-group-sign-up-information/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/graduate-program/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:43:17+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://interdisciplinary.arts.ubc.ca/graduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/idst-career-workshop-feedback-form/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-01-23T22:43:59+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:5a182b7c3eeb517f5f260975",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/idst-career-workshop-feedback-form/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/idst-career-workshop/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-15T23:15:39+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:aa2e0b9842f75c07d5c4ac06",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/idst-career-workshop/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/idst-end-of-term-gathering/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2026-03-30T17:31:17+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:82d672d00f769f1604dfc358",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/idst-end-of-term-gathering/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/idst-information-session/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2026-05-01T17:44:16+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:3c876a2c66d84950f7abcee8",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/idst-information-session/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/idst-journeys-alumni-career-panel-registration-form/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-23T20:20:51+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:efeaa1d04134bff87118f5fb",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/idst-journeys-alumni-career-panel-registration-form/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/idst-student-orientation/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2026-08-26T22:55:42+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:2504118834e2313be3ff3f43",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/idst-student-orientation/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/interdisciplinary-scholars/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-10-13T19:59:28+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:849605626cc130fc7177bb4e",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/interdisciplinary-scholars/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/interdisciplinary-studies-program-feedback-survey/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-30T01:42:47+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:f8d41ac22b73af3b852fd27c",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/interdisciplinary-studies-program-feedback-survey/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/make-a-connection/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-10-03T16:45:59+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:7dc4a730530ab12040d4e9a8",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/make-a-connection/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news-events/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2025-12-15T22:05:07+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:583d1ca4fe352037aab5d8d8",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/",
+      "document-archive"
+    ],
+    "source_modified_at": "2026-11-16T17:53:32+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:988904397827c972496985bc"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/alumni-interview-with-eden-colley/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-11T20:16:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:46e168ccdd226966a0b3b0c3",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/alumni-interview-with-eden-colley/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/alumni-interview-with-sofia-glavas/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-11T20:43:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:f3c61d94aa2cc5f0d20ef88f",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/alumni-interview-with-sofia-glavas/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/engaging-with-climate-issues-and-climate-justice-an-interview-with-idst-student-charlotte-taylor/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-11T20:11:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:9ac17d3d3c66e58714dfdb4e",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/engaging-with-climate-issues-and-climate-justice-an-interview-with-idst-student-charlotte-taylor/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/exploring-life-after-undergrad-alumni-career-panel-offers-insights-and-inspiration/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-04-14T21:23:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:a35c52cac6a31245732e58d7",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/exploring-life-after-undergrad-alumni-career-panel-offers-insights-and-inspiration/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/get-to-know-dr-clayton-ashton-part-1/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-11T20:36:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:e7fce4034a2c19f6fa83503e",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/get-to-know-dr-clayton-ashton-part-1/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/get-to-know-dr-clayton-ashton-part-2/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-02-23T23:26:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:05576d1b26426e19806c12df",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/get-to-know-dr-clayton-ashton-part-2/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/learning-beyond-the-classroom-idst-students-share-their-co-op-experiences/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-08-28T18:06:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:19fa3d0601680c8b4f31f74c",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/learning-beyond-the-classroom-idst-students-share-their-co-op-experiences/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/meet-your-2025-26-idst-student-association/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-03-27T22:04:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:8180701ec0c5c946d660e5bc",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/meet-your-2025-26-idst-student-association/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/meet-your-2026-27-idst-student-association/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-11-16T17:53:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:981cd1082f8e007c69e173fb",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/meet-your-2026-27-idst-student-association/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/taking-idst-abroad-sasha-shares-her-exchange-experience/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-10-29T19:34:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:a52d8d799e22a4bbc40d73a6",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/taking-idst-abroad-sasha-shares-her-exchange-experience/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/ubc-interdisciplinary-studies-class-of-2025/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-05T17:55:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:0901fe74e6e9727c820c377c",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/ubc-interdisciplinary-studies-class-of-2025/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/ubc-interdisciplinary-studies-class-of-2026/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-06-17T18:49:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:84628deb95a25be0ba5bc762",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/ubc-interdisciplinary-studies-class-of-2026/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/news/what-can-you-do-in-astu-401/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/news-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-06-09T18:54:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:5caf87f403aaaeb375be02fb",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/news/what-can-you-do-in-astu-401/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/people/faculty/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:42:38+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/program/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-09-22T16:07:38+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:639fc9f9569e421ca3c4dcd3",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/program/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/program/admissions/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/",
+      "document-archive"
+    ],
+    "source_modified_at": "2026-12-03T16:40:44+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:0993b811981e4561d6dce223",
+    "resolved_url": "https://idst.cms.arts.ubc.ca/program/admissions/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/program/advising/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-02-13T20:09:05+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:fc6cf271d8eafaec557d8db1",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/program/advising/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/program/idst-and-the-wok-breadth-requirements/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-04-24T21:15:32+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:f49495041d960fe4bb7ab2a6",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/program/idst-and-the-wok-breadth-requirements/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/program/overview",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-07-13T16:00:00+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:4214a68168bd7a5deb7cc5b4",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/program/overview/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/program/research-courses/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-06-09T18:54:24+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:d7a347c6af99233cf3aa784c",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/program/research-courses/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/program/revision/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/"
+    ],
+    "source_modified_at": "2026-03-20T20:53:11+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:d3a75ab1e67e2bd553a3eee6",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/program/revision/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/request-access-to-the-gateway-space-2026-summer-session/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2026-04-01T21:43:53+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:f8c669a47e7278c71a7b4ff9",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/request-access-to-the-gateway-space-2026-summer-session/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/research-area/sample-research-area-topic-1/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2023-12-12T19:37:59+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/research-area/sample-research-area-topic-1/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/research-area/sample-research-area-topic-2/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2023-12-12T20:06:29+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/research-area/sample-research-area-topic-2/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/research-resources/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:40:55+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://interdisciplinary.arts.ubc.ca/research/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/uncategorized/sample-academic-job-posting-delete-before-launch/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/post-sitemap.xml",
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-12-12T18:50:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:246bdf28c3dc479f905e0b7f",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/uncategorized/sample-academic-job-posting-delete-before-launch/"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/undergraduate-program/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:44:02+00:00",
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://interdisciplinary.arts.ubc.ca/undergraduate/",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/volunteer-sign-up-arts-faculty-fair-and-orientation/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/page-sitemap.xml"
+    ],
+    "source_modified_at": "2025-08-19T18:38:20+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:b0aeb6cedf7821cf2d6c93f7",
+    "resolved_url": "https://interdisciplinary.arts.ubc.ca/volunteer-sign-up-arts-faculty-fair-and-orientation/"
+  },
+  {
+    "url": "https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2023-12-12T18:50:44Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/alumni-profile/barrett-nash/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-11T20:47:29Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/alumni-profile/shaun-olafson/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-12-11T20:29:42Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://www.arts.ubc.ca/events/event/design-your-major-interdisciplinary-studies-information-session-2024/",
+    "discovered_by": [
+      "https://interdisciplinary.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2024-12-20T22:54:20Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/profile/noah-brown/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2023-12-12T19:33:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:bd5f7dfdb672ba2256dfbdb7"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/category/uncategorized/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:898d25ef49df84eb3d1dd7f9"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/profile/olivia-tremblay/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2023-12-12T19:32:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:cc228d5471e19fdfa5c5007e"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/academic-progress-degree-navigator-reports/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2024-05-16T22:51:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:ddd59c9f8b9425cb4f0f1533"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/profile/jane-doe/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2023-12-12T19:37:59Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:7f987afbf8d0a98bc2caa580"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/idst-career-workshop-series-with-robyn-stalkie-copy/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-02-12T18:20:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:82212b9cbc32d081b95e911c"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/idst-career-workshop-series-with-robyn-stalkie-copy-2/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-02-13T23:38:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:97125198809fc3303989c7b8"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/beyond-the-major-exploring-interdisciplinary-research/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2025-11-06T20:21:41Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:084da0e47a310ac157d5f4ce"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/idst-career-workshop-series-with-robyn-stalkie-part-two/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-02-20T23:29:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:7ac090b0ab3a44b4ca8fe6a8"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/interdisciplinary-studies-information-session-2/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-02-19T17:28:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:db20673f33e36e77774e1ad9"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/idst-career-workshop-series-with-robyn-stalkie/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-01-23T19:14:06Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:931cd27ec9c9f9bbdf055857"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/design-your-program-interdisciplinary-studies-information-session-copy/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-05-01T17:38:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:90d971f155a962157d457245"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/design-your-program-interdisciplinary-studies-information-session/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2025-05-21T22:23:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:951d13053edcbba86f3ab14b"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:3068a641b7d2229de2d04b59"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/interdisciplinary-studies-information-session/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2025-02-20T17:02:04Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:d746c65f3d730733f015a376"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/idst-journeys-alumni-career-panel/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-02-26T17:44:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:5f80eebb566ca2afb7521618"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/coffee-chat-with-an-interdisciplinary-scholar/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-01-07T18:15:16Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:721e469b6b728f3e7452fd83"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/interdisciplinary-studies-information-session-copy/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-02-05T18:53:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:d2c6d3b824c7515f4b216b0a"
+  },
+  {
+    "url": "https://interdisciplinary.arts.ubc.ca/events/event/design-your-program-interdisciplinary-studies-information-session-2/",
+    "discovered_by": [
+      "document-archive"
+    ],
+    "source_modified_at": "2026-05-01T17:45:43Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:interdisciplinary.arts.ubc.ca:014cab76358ffc97f4368a2c"
+  }
+]

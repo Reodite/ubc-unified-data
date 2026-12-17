@@ -1,0 +1,1 @@
+We are delighted to share the [2022 Year End Newsletter](https://med-fom-surgery.sites.olt.ubc.ca/files/2022/12/Surgery-Year-End-2022.pdf) in recognition of the accomplishments and successes of the UBC Department of Surgery\.

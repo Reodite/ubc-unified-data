@@ -1,0 +1,1 @@
+Viana MC, Kazdin AE, Harris MG, Stein DJ, Vigo DV, Hwang I, Manoukian SM, Sampson NA, Alonso J, Andrade LH, Borges G, Bunting B, Caldas\-de\-Almeida JM, Girolamo G de, Jonge P de, Gureje O, Haro JM, Karam EG, Kovess\-Masfety V, Moskalewicz J, Navarro\-Mateu F, Nishi D, Piazza M, Posada\-Villa J, collaborators WMHS\.

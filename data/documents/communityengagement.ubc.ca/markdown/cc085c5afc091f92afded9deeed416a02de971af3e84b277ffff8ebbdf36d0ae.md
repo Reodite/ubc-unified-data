@@ -1,0 +1,1 @@
+The Centre for Excellence in Indigenous Health is a single coordinating point for Indigenous health initiatives within UBC and acts as a contact for communities and organizations external to UBC\. The Centre is dedicated to advancing Indigenous people’s health through education, innovative thinking, research, and traditional practice\.

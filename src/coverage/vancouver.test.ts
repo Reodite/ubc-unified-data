@@ -73,25 +73,25 @@ function inputs(overrides: Partial<CoverageInputs> = {}): CoverageInputs {
     courses: [],
     subjects: [],
     prose: [
-      { key: "law", host: "allard.ubc.ca", articles: 5 },
-      { key: "postdocs.ubc.ca", host: "postdocs.ubc.ca", articles: 1 },
-      { key: "extended-learning", host: "extendedlearning.ubc.ca", articles: 3 },
-      { key: "admissions", host: "you.ubc.ca", articles: 12 },
-      { key: "graduate-studies", host: "www.grad.ubc.ca", articles: 20 },
-      { key: "postgrad.med.ubc.ca", host: "postgrad.med.ubc.ca", articles: 5 },
-      { key: "emresidency.med.ubc.ca", host: "emresidency.med.ubc.ca", articles: 2 },
-      { key: "go-global", host: "goglobal.ubc.ca", articles: 5 },
-      { key: "sauder", host: "sauder.ubc.ca", articles: 4 },
-      { key: "medicine", host: "medicine.med.ubc.ca", articles: 4 },
-      { key: "dentistry", host: "dentistry.ubc.ca", articles: 4 },
-      { key: "education", host: "educ.ubc.ca", articles: 4 },
-      { key: "coop.ubc.ca", host: "coop.ubc.ca", articles: 4 },
-      { key: "science-coop", host: "sciencecoop.ubc.ca", articles: 4 },
-      { key: "workplace-learning", host: "wpl.ubc.ca", articles: 4 },
-      { key: "professional-learning", host: "opl.educ.ubc.ca", articles: 4 },
-      { key: "applied-science-coop", host: "coop.apsc.ubc.ca", articles: 4 },
-      { key: "irshdc", host: "irshdc.ubc.ca", articles: 4 },
-      { key: "writing-centre", host: "writing.library.ubc.ca", articles: 4 },
+      { host: "allard.ubc.ca", articles: 5 },
+      { host: "postdocs.ubc.ca", articles: 1 },
+      { host: "extendedlearning.ubc.ca", articles: 3 },
+      { host: "you.ubc.ca", articles: 12 },
+      { host: "www.grad.ubc.ca", articles: 20 },
+      { host: "postgrad.med.ubc.ca", articles: 5 },
+      { host: "emresidency.med.ubc.ca", articles: 2 },
+      { host: "goglobal.ubc.ca", articles: 5 },
+      { host: "www.sauder.ubc.ca", articles: 4 },
+      { host: "www.med.ubc.ca", articles: 4 },
+      { host: "www.dentistry.ubc.ca", articles: 4 },
+      { host: "educ.ubc.ca", articles: 4 },
+      { host: "coop.ubc.ca", articles: 4 },
+      { host: "sciencecoop.ubc.ca", articles: 4 },
+      { host: "wpl.ubc.ca", articles: 4 },
+      { host: "opl.educ.ubc.ca", articles: 4 },
+      { host: "coop.apsc.ubc.ca", articles: 4 },
+      { host: "irshdc.ubc.ca", articles: 4 },
+      { host: "writing.library.ubc.ca", articles: 4 },
     ],
     hosts: [],
     hostExplanations: {},
@@ -157,7 +157,7 @@ describe("Vancouver coverage report", () => {
         faculties: [...inputs().faculties, term("Vantage College", "/faculty/vantage-college")],
       }),
     );
-    expect(report.gaps).toContain("Unit Vantage College names a missing prose source: vantage-college");
+    expect(report.gaps).toContain("Unit Vantage College names a missing prose source: vantagecollege.ubc.ca");
     expect(report.gaps).toContain("Unit Vantage College has no crawled content");
   });
 
@@ -165,7 +165,7 @@ describe("Vancouver coverage report", () => {
     const base = inputs();
     const report = coverageReport({
       ...base,
-      prose: base.prose.map((source) => (source.key === "law" ? { ...source, articles: 0 } : source)),
+      prose: base.prose.map((source) => (source.host === "allard.ubc.ca" ? { ...source, articles: 0 } : source)),
     });
     expect(report.gaps).toContain("Unit Peter A. Allard School of Law has no crawled content");
   });
@@ -251,14 +251,14 @@ describe("Vancouver coverage report", () => {
     const base = inputs();
     const report = coverageReport({
       ...base,
-      prose: base.prose.map((source) => (source.key === "admissions" ? { ...source, articles: 0 } : source)),
+      prose: base.prose.map((source) => (source.host === "you.ubc.ca" ? { ...source, articles: 0 } : source)),
     });
-    expect(report.gaps).toContain("Study level undergraduate source has no articles: admissions");
+    expect(report.gaps).toContain("Study level undergraduate source has no articles: you.ubc.ca");
   });
 
   it("reports a study level that names a missing source", () => {
     const base = inputs();
-    const report = coverageReport({ ...base, prose: base.prose.filter((source) => source.key !== "postdocs.ubc.ca") });
+    const report = coverageReport({ ...base, prose: base.prose.filter((source) => source.host !== "postdocs.ubc.ca") });
     expect(report.gaps).toContain("Study level postdoctoral names a missing prose source: postdocs.ubc.ca");
     expect(report.gaps).toContain("Study level postdoctoral has no crawled content");
   });
@@ -267,7 +267,7 @@ describe("Vancouver coverage report", () => {
     const base = inputs();
     const report = coverageReport({
       ...base,
-      prose: [...base.prose, { key: "some-source", host: "ihlcdp.ok.ubc.ca", articles: 4 }],
+      prose: [...base.prose, { host: "ihlcdp.ok.ubc.ca", articles: 4 }],
     });
     expect(report.gaps).toContain("Okanagan prose source admitted: ihlcdp.ok.ubc.ca");
     expect(report.okanaganUrls).toEqual(["ihlcdp.ok.ubc.ca"]);
@@ -319,7 +319,7 @@ describe("Vancouver coverage report", () => {
     const base = inputs();
     const report = coverageReport({
       ...base,
-      prose: [...base.prose, { key: "external", host: "example.com", articles: 2 }],
+      prose: [...base.prose, { host: "example.com", articles: 2 }],
     });
     expect(report.gaps).toContain("Non-UBC prose source admitted: example.com");
   });

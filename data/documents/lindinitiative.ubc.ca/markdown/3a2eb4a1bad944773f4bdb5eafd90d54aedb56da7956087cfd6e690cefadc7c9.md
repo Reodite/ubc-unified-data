@@ -1,0 +1,9 @@
+February 8, 2021
+
+[Facebook](https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Flindinitiative.ubc.ca%2Fevents%2Fthe-ubc-phil-lind-initiative-presents-michael-sandel%2F&amp;linkname=The%20UBC%20Phil%20Lind%20Initiative%20Presents%3A%20Michael%20Sandel "Facebook")[Twitter](https://www.addtoany.com/add_to/twitter?linkurl=https%3A%2F%2Flindinitiative.ubc.ca%2Fevents%2Fthe-ubc-phil-lind-initiative-presents-michael-sandel%2F&amp;linkname=The%20UBC%20Phil%20Lind%20Initiative%20Presents%3A%20Michael%20Sandel "Twitter")[LinkedIn](https://www.addtoany.com/add_to/linkedin?linkurl=https%3A%2F%2Flindinitiative.ubc.ca%2Fevents%2Fthe-ubc-phil-lind-initiative-presents-michael-sandel%2F&amp;linkname=The%20UBC%20Phil%20Lind%20Initiative%20Presents%3A%20Michael%20Sandel "LinkedIn")[Email](https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Flindinitiative.ubc.ca%2Fevents%2Fthe-ubc-phil-lind-initiative-presents-michael-sandel%2F&amp;linkname=The%20UBC%20Phil%20Lind%20Initiative%20Presents%3A%20Michael%20Sandel "Email")[https://www\.addtoany\.com/share](https://www.addtoany.com/share)
+
+Watch a clip from the discussion with [Michael Sandel](https://lindinitiative.ubc.ca/speakers/michael-sandel/), political philosopher and Professor, Harvard University, as part of our 2021 Phil Lind Initiative series on *The Anti\-Democratic Turn*\. Professor Sandel discussed the renewal of the dignity of work, the reign of technocratic merit in current society, as well as what it takes to build a culture of public trust\.
+
+This event was hosted by the School of Public Policy and Global Affairs at the University of British Columbia on January 21, 2021\. This event was moderated by Sylvia Berryman, Professor, Department of Philosophy, UBC\.
+
+[Embedded content: YouTube video player](https://www.youtube.com/embed/FrW6ao_SEQI)

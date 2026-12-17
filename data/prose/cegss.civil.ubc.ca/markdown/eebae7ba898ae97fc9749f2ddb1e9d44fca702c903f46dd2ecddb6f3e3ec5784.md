@@ -1,1 +1,0 @@
-[Image](https://cegss.civil.ubc.ca/files/2019/10/20190912_173915.jpg)

@@ -1,0 +1,1 @@
+Ginsburg S, Gingerich A, Kogan JR, Watling CJ, Eva KW\. [Idiosyncrasy in assessment comments: do faculty have distinct writing styles when completing in\-training evaluation reports?](https://journals.lww.com/academicmedicine/Fulltext/2020/11001/Idiosyncrasy_in_Assessment_Comments__Do_Faculty.17.aspx) Academic Medicine\. 2020 Nov 1;95\(11S\):S81\-88\.

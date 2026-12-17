@@ -1,0 +1,1 @@
+Pelletier R, Lavoie KL, Bacon SL, Thanassoulis G, Khan NA, Pilote L, Karp I, Dasgupta K, Daskalopoulou S, Eisenberg M, Engert J, Ghali W, Humphries KH, Norris C, Rabi D, So D, Stark K, Tagalakis V\. **Depression and disease severity in patients with premature acute coronary syndrome\.** *Am J Med*\. 2014 Jan; 127\(1\): 87–93\.e2\. Epub 2013 Oct 16\. PMID: 24384103\.

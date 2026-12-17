@@ -1,0 +1,560 @@
+[
+  {
+    "url": "https://preventamr.ubc.ca/",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml",
+      "https://preventamr.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2025-11-04T10:20:40-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:433bdfbedb7651b1203329cf",
+    "resolved_url": "https://preventamr.ubc.ca/node/1"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/about-us",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml",
+      "https://preventamr.ubc.ca/",
+      "https://preventamr.ubc.ca/jsonapi/node/ubc_landing_page"
+    ],
+    "source_modified_at": "2025-11-03T23:48:26+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:122a437ba9ccd3c4719e71da",
+    "resolved_url": "https://preventamr.ubc.ca/about-us"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/contact-us",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml",
+      "https://preventamr.ubc.ca/",
+      "https://preventamr.ubc.ca/jsonapi/node/ubc_landing_page"
+    ],
+    "source_modified_at": "2025-11-05T16:16:07+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:589542e5fee5580afe294377",
+    "resolved_url": "https://preventamr.ubc.ca/contact-us"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/events-opportunities",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml",
+      "https://preventamr.ubc.ca/",
+      "https://preventamr.ubc.ca/jsonapi/node/ubc_landing_page"
+    ],
+    "source_modified_at": "2026-08-27T15:45:31+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:b97df0a041e5c614164f6c95",
+    "resolved_url": "https://preventamr.ubc.ca/events-opportunities"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/events/prevent-amr-symposium",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-05-06T17:02:34-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/events/stop-superbugs-event",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-20T11:50:51-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/events/test",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-09-23T12:03:44-07:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/media/file/prevent-amr-symposium-report",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/events-opportunities"
+    ],
+    "source_modified_at": null,
+    "status": "excluded",
+    "reason": "ProseFetchError: Non-HTML binary response: https://preventamr.ubc.ca/media/file/prevent-amr-symposium-report",
+    "article_id": null,
+    "http_status": 200
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml",
+      "https://preventamr.ubc.ca/",
+      "https://preventamr.ubc.ca/jsonapi/node/ubc_landing_page"
+    ],
+    "source_modified_at": "2025-11-03T23:49:17+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:4468fe37f1f6af48a8f122de",
+    "resolved_url": "https://preventamr.ubc.ca/members"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/amy-lee",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:18:17-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/amy-lee",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/david-patrick",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:18:36-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/david-patrick",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/erin-fraser",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:16:19-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/erin-fraser",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/hannah-lishman",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-03T16:09:09-07:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/hannah-lishman",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/kaitlin-winter",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:19:20-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/kaitlin-winter",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/kayla-king",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:17:41-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/kayla-king",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/kristine-russell",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:18:59-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/kristine-russell",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/manish-sadarangani",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T11:37:28-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/manish-sadarangani",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/mark-ansermino",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T11:16:32-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/mark-ansermino",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/michelle-coombe",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:15:52-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/michelle-coombe",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/mohsen-sadatsafavi",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-10-03T16:28:06-07:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/mohsen-sadatsafavi",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/natalie-prystajecky",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-12T16:19:42-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/natalie-prystajecky",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/paneet-gill",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:16:30-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/paneet-gill",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/sean-crowe",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:16:07-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/sean-crowe",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/members/theresa-burns",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-12-16T15:15:11-08:00",
+    "status": "excluded",
+    "reason": "NonArticleError: Publisher identifies a profile, student listing, event or sandbox rather than a prose article: https://preventamr.ubc.ca/members/theresa-burns",
+    "article_id": null
+  },
+  {
+    "url": "https://preventamr.ubc.ca/news/september-09-2025/test",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-09-23T13:28:23-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:15fb3548ceaca75e7dc509e8",
+    "resolved_url": "https://preventamr.ubc.ca/news/september-09-2025/test"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/node/1",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-11-04T10:20:40-08:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:preventamr.ubc.ca:433bdfbedb7651b1203329cf",
+    "resolved_url": "https://preventamr.ubc.ca/node/1"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/node/7",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/about-us"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 403: https://preventamr.ubc.ca/node/7; browser escalation failed with Rendered HTTP 403: https://preventamr.ubc.ca/node/7",
+    "article_id": null,
+    "http_status": 403
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/antimicrobial-resistance-and-vaccines-enterobacteriaceae-including-extraintestinal",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-21T14:42:18-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:39fd2acf9630d0ebf58311cb",
+    "resolved_url": "https://preventamr.ubc.ca/publications/antimicrobial-resistance-and-vaccines-enterobacteriaceae-including-extraintestinal"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/appropriateness-and-determinants-outpatient-antibiotic-use-among-migrants-british",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-23T11:42:24-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:f065e7b64f418babb5d7aabf",
+    "resolved_url": "https://preventamr.ubc.ca/publications/appropriateness-and-determinants-outpatient-antibiotic-use-among-migrants-british"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/appropriateness-antibiotic-use-individuals-65-years-age-population-wide-analysis",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-23T11:39:49-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:1895dfbe005139e6a2396607",
+    "resolved_url": "https://preventamr.ubc.ca/publications/appropriateness-antibiotic-use-individuals-65-years-age-population-wide-analysis"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/current-applications-and-immunological-considerations-salmonella-enterica-serovar",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-21T17:16:23-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:087370bdc270f002bb7f7047",
+    "resolved_url": "https://preventamr.ubc.ca/publications/current-applications-and-immunological-considerations-salmonella-enterica-serovar"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/effect-pneumococcal-conjugate-vaccine-booster-dose-prevention-invasive-pneumococcal",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-21T15:09:57-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:a6cdc009205b205729d568e1",
+    "resolved_url": "https://preventamr.ubc.ca/publications/effect-pneumococcal-conjugate-vaccine-booster-dose-prevention-invasive-pneumococcal"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/efficacy-and-safety-evaluation-artificial-intelligence-identified-antimicrobial",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-21T17:01:38-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:107747473e076c2ac6b72579",
+    "resolved_url": "https://preventamr.ubc.ca/publications/efficacy-and-safety-evaluation-artificial-intelligence-identified-antimicrobial"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/enhancing-surveillance-antimicrobial-resistant-organisms-british-columbia-through",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-21T15:14:56-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:36555759e25ffc11dfce758a",
+    "resolved_url": "https://preventamr.ubc.ca/publications/enhancing-surveillance-antimicrobial-resistant-organisms-british-columbia-through"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/future-immunisation-strategies-prevent-streptococcus-pneumoniae-infections-children",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-21T15:08:21-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:8b1fd7581951f0e6455c146e",
+    "resolved_url": "https://preventamr.ubc.ca/publications/future-immunisation-strategies-prevent-streptococcus-pneumoniae-infections-children"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/invasive-pneumococcal-disease-epidemiology-and-conjugate-vaccines-canada-2000-2019",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-21T17:13:37-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:cdfc85dbeba5b9faa978e92c",
+    "resolved_url": "https://preventamr.ubc.ca/publications/invasive-pneumococcal-disease-epidemiology-and-conjugate-vaccines-canada-2000-2019"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/mpox-contextual-data-specification-package-data-curation-toolkit-support-collaborative",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-21T17:20:19-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:122d012e9149e363e23727c6",
+    "resolved_url": "https://preventamr.ubc.ca/publications/mpox-contextual-data-specification-package-data-curation-toolkit-support-collaborative"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/pragmatic-randomised-trial-assessing-impact-peer-comparison-and-therapeutic",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-21T15:02:12-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:db5bb92c0df7576e001324aa",
+    "resolved_url": "https://preventamr.ubc.ca/publications/pragmatic-randomised-trial-assessing-impact-peer-comparison-and-therapeutic"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/rapid-adaptation-accelerates-competitive-suppression-parasite-community",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-21T16:53:19-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:62de8a2d8a46705a7e4ada64",
+    "resolved_url": "https://preventamr.ubc.ca/publications/rapid-adaptation-accelerates-competitive-suppression-parasite-community"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/safety-and-immunogenicity-25-valent-pneumococcal-conjugate-vaccine-pneumococcal",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-23T11:24:56-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:dcaaf5c28c81b3696e939a65",
+    "resolved_url": "https://preventamr.ubc.ca/publications/safety-and-immunogenicity-25-valent-pneumococcal-conjugate-vaccine-pneumococcal"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/safety-and-immunogenicity-pneumococcal-conjugate-vaccine-when-administered",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-22T09:49:28-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:7699650887efc6bdc7f4820c",
+    "resolved_url": "https://preventamr.ubc.ca/publications/safety-and-immunogenicity-pneumococcal-conjugate-vaccine-when-administered"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/series-2-development-multiplex-amplicon-next-generation-sequencing-assay-rapid",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-21T15:05:41-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:dc9b14ee06dae272d2aeb8e6",
+    "resolved_url": "https://preventamr.ubc.ca/publications/series-2-development-multiplex-amplicon-next-generation-sequencing-assay-rapid"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/serotype-specific-pneumococcal-conjugate-vaccine-effectiveness-canadian-children",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-07-21T17:08:16-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:0d1b5b3386784681ae74f2c6",
+    "resolved_url": "https://preventamr.ubc.ca/publications/serotype-specific-pneumococcal-conjugate-vaccine-effectiveness-canadian-children"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/transfer-anti-klebsiella-pneumoniae-immunity-following-infection-mice-protective",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-21T15:13:30-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:adb26eb6e1380a15bbfc76e8",
+    "resolved_url": "https://preventamr.ubc.ca/publications/transfer-anti-klebsiella-pneumoniae-immunity-following-infection-mice-protective"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/publications/using-microbiota-study-connectivity-human-animal-interfaces",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2026-01-21T15:07:29-08:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:56a81250d6d004f83edac0a7",
+    "resolved_url": "https://preventamr.ubc.ca/publications/using-microbiota-study-connectivity-human-animal-interfaces"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/research",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml",
+      "https://preventamr.ubc.ca/",
+      "https://preventamr.ubc.ca/jsonapi/node/ubc_landing_page"
+    ],
+    "source_modified_at": "2025-11-03T23:48:46+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:ffa240df61054948e051c1af",
+    "resolved_url": "https://preventamr.ubc.ca/research"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/research-projects/test",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml"
+    ],
+    "source_modified_at": "2025-09-30T12:00:00-07:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:b6e67c457622debd4d24c064",
+    "resolved_url": "https://preventamr.ubc.ca/research-projects/test"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/research/publications",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml",
+      "https://preventamr.ubc.ca/",
+      "https://preventamr.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2026-01-22T17:54:55+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:85ff0cabd70209d9f1bd6c4f",
+    "resolved_url": "https://preventamr.ubc.ca/research/publications"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/research/publications?page=0",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/research/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:preventamr.ubc.ca:85ff0cabd70209d9f1bd6c4f",
+    "resolved_url": "https://preventamr.ubc.ca/research/publications"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/research/publications?page=1",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/research/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:preventamr.ubc.ca:85ff0cabd70209d9f1bd6c4f",
+    "resolved_url": "https://preventamr.ubc.ca/research/publications"
+  },
+  {
+    "url": "https://preventamr.ubc.ca/typography",
+    "discovered_by": [
+      "https://preventamr.ubc.ca/sitemap.xml",
+      "https://preventamr.ubc.ca/jsonapi/node/ubc_page"
+    ],
+    "source_modified_at": "2025-09-22T22:11:22+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:preventamr.ubc.ca:1b799d5a313c4443981cf54c",
+    "resolved_url": "https://preventamr.ubc.ca/typography"
+  }
+]

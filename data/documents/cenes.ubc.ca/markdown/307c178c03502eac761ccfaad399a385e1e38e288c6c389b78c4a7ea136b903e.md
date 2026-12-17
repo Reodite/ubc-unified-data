@@ -1,0 +1,1 @@
+Science Fiction in Russia and Eastern Europe \(in English\)\. [UBC Calendar link](https://courses.students.ubc.ca/cs/main?pname=subjarea&amp;tname=subjareas&amp;req=3&amp;dept=RUSS&amp;course=323A)\.

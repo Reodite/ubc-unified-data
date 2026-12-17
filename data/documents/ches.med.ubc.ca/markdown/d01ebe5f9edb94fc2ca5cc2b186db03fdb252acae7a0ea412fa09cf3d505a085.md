@@ -1,0 +1,1 @@
+Darras KE, Forster BB, Spouge R, de Bruin AB, Arnold A, Nicolaou S, Hu J, Hatala R, van Merriënboer J\. [Virtual dissection with clinical radiology cases provides educational value to first year medical students](https://www.sciencedirect.com/science/article/pii/S1076633219304970)\. Academic Radiology\. 2020 Nov 1;27\(11\):1633\-1640\.

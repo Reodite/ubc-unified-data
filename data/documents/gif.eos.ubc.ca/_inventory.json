@@ -1,0 +1,816 @@
+[
+  {
+    "url": "https://gif.eos.ubc.ca/",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/",
+      "Declared public source root"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:d056d4cd4b9bed17cbf9ff81",
+    "resolved_url": "https://gif.eos.ubc.ca/about"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/IAG",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/program"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:809ddc3c30ff4f12f06b8a05",
+    "resolved_url": "https://gif.eos.ubc.ca/IAG"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/IAG/IAG_excercises",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/IAG"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://gif.eos.ubc.ca/IAG/IAG_excercises",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/about",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:gif.eos.ubc.ca:d056d4cd4b9bed17cbf9ff81",
+    "resolved_url": "https://gif.eos.ubc.ca/about"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/contact",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:b786426df5d685ceaf818818",
+    "resolved_url": "https://gif.eos.ubc.ca/contact"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/employment",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:61f5e4bc091d5177792aa8e0",
+    "resolved_url": "https://gif.eos.ubc.ca/employment"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/form/academic-license-form",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/licenses_academic"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://gif.eos.ubc.ca/form/academic-license-form"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/geosci",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/program"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:84d1421893efc435368a265c",
+    "resolved_url": "https://gif.eos.ubc.ca/geosci"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/image-captcha-refresh/webform_submission_academic_license_form_add_form",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/form/academic-license-form"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "NoProseError: No recognized prose container at https://gif.eos.ubc.ca/image-captcha-refresh/webform_submission_academic_license_form_add_form",
+    "article_id": null
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:d4d6d00e50a9e7d1006440ea",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/about"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/IAG",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:e623a8471ba8040f691cea29",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/IAG"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/about",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:gif.eos.ubc.ca:d4d6d00e50a9e7d1006440ea",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/about"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/contact",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:7a534096c5a48cb5ce174a35",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/contact"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/employment",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:6e5154ce1f42fdef2b78c57e",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/employment"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/geosci",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:7b2769ab46de874e62e50468",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/geosci"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/program",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:258b655a17689240d7d37496",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/program"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/publications",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:47da0c3906be4c352de13785",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/publications"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/research",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:b7e2d41af04e7582d601f11a",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/research"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/resources",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:eb4f2ea645344c4526524d50",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/resources"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/software",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:dc5cce7fce8bd81350f77ab1",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/software"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2Ephp/software/utility_programs",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/geosci"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:8bcbe5006b59a602774764be",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2Ephp/software/utility_programs"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:c779077fb43083eea563f062",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/about"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/about",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:gif.eos.ubc.ca:c779077fb43083eea563f062",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/about"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/contact",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:6fc7129e8dc03c8ac56b7e53",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/contact"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/employment",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:a276884d4057830805bc4933",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/employment"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/program",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:e3ac1cc8dddfd42bb8e580eb",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/program"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/publications",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:b27b25041d44d8990a6aee47",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/publications"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/research",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:2038723a11a00d86e82f9d0f",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/research"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/research/current",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:71aa16bcd3640d5350c71644",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/research/current"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/research/history",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:82cad955c7669e78f7b607ff",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/research/history"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/resources",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:6c6fa269f8f1e1bb06c35709",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/resources"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/software",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:52f724272dba71927197daf3",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/software"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index%2ephp/software/utility_programs",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/research"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:4789175c9b1eb6225007e26a",
+    "resolved_url": "https://gif.eos.ubc.ca/index%2ephp/software/utility_programs"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:0777c8db69eeeb096d9e9abe",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/about"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/IAG",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:284e560e0f66757491728d54",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/IAG"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/about",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:gif.eos.ubc.ca:0777c8db69eeeb096d9e9abe",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/about"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/contact",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:c90fb003d41a98c87919e2fc",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/contact"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/employment",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:c9b3af47b816dcb39b4564f1",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/employment"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/geosci",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/resources"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:3836f7f9287cba4ba52af828",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/geosci"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/program",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:48432f318a6b78b930cae9ab",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/program"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/publications",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:22de8e7ebf6deb7b155d0131",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/publications"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/publications/journal",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:03b743c3823d2ff204ab4b0b",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/publications/journal"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/publications/proceedings",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:7426c4ccfb71c483c2304a3e",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/publications/proceedings"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/publications/thesis",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:fed9de61e95d865834c63179",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/publications/thesis"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/research",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:324919d116dc74d5a2216a5c",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/research"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/research/current",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/index%2ephp/research/current"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:a54bd1f28f2d203a9f7f2e74",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/research/current"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/research/history",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/index%2ephp/research/current"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:181199a0624c9b42267ba6dc",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/research/history"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/resources",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:70f4c15bc645d9c838269534",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/resources"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/resources/case_histories",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:7863de5c7db155aa9352f2d7",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/resources/case_histories"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/software",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:481495792d2ea063b66dabd7",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/software"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/software/FAQ",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/license_agreement"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:ad50f71202a1792585220e6b",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/software/FAQ"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/software/license_agreement",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/license_agreement"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:a58c6c166310917b12904285",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/software/license_agreement"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/software/licenses_academic",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/license_agreement"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:cc9718a3d63b870695e9e2b5",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/software/licenses_academic"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/software/licenses_commercial",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/license_agreement"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:d9998aa938818367e462f1e8",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/software/licenses_commercial"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/index.php/software/utility_programs",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:959e484bc22dec5c92965311",
+    "resolved_url": "https://gif.eos.ubc.ca/index.php/software/utility_programs"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/program",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:276982402e33fc3f172a629f",
+    "resolved_url": "https://gif.eos.ubc.ca/program"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/publications",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:871cd78890e4e835632a5254",
+    "resolved_url": "https://gif.eos.ubc.ca/publications"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/publications/journal",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:845e7a6eab37723b22113e68",
+    "resolved_url": "https://gif.eos.ubc.ca/publications/journal"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/publications/proceedings",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:21971e853f4711ba630d3772",
+    "resolved_url": "https://gif.eos.ubc.ca/publications/proceedings"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/publications/thesis",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:9361a6a08ef434bab2dc7e19",
+    "resolved_url": "https://gif.eos.ubc.ca/publications/thesis"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/pubs",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/FAQ"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://gif.eos.ubc.ca/pubs",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/research",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:ab11ee80baf17da63b4b985d",
+    "resolved_url": "https://gif.eos.ubc.ca/research"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/resources",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:56e85f816ef76f8834a8a5bf",
+    "resolved_url": "https://gif.eos.ubc.ca/resources"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/resources/case_histories",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/publications/journal"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:6444eafeb09c90750389af21",
+    "resolved_url": "https://gif.eos.ubc.ca/resources/case_histories"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/resources/tutorials",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/FAQ"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://gif.eos.ubc.ca/resources/tutorials",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:5754d5a4373917042a7be75d",
+    "resolved_url": "https://gif.eos.ubc.ca/software"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software/FAQ",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:db342420aef3a799fbc4dd53",
+    "resolved_url": "https://gif.eos.ubc.ca/software/FAQ"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software/faq",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/utility_programs"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:gif.eos.ubc.ca:db342420aef3a799fbc4dd53",
+    "resolved_url": "https://gif.eos.ubc.ca/software/FAQ"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software/license_agreement",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:7e054050320d4b50bfc46082",
+    "resolved_url": "https://gif.eos.ubc.ca/software/license_agreement"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software/licenses",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/utility_programs"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://gif.eos.ubc.ca/software/licenses",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software/licenses_academic",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/contact"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:e50ee0def13be92838c49258",
+    "resolved_url": "https://gif.eos.ubc.ca/software/licenses_academic"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software/licenses_commercial",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:5665117c040834645e098f19",
+    "resolved_url": "https://gif.eos.ubc.ca/software/licenses_commercial"
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software/main_programs",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/software/utility_programs"
+    ],
+    "source_modified_at": null,
+    "status": "unavailable",
+    "reason": "ProseFetchError: HTTP 404: https://gif.eos.ubc.ca/software/main_programs",
+    "article_id": null,
+    "http_status": 404
+  },
+  {
+    "url": "https://gif.eos.ubc.ca/software/utility_programs",
+    "discovered_by": [
+      "https://gif.eos.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:gif.eos.ubc.ca:8caeacb2b290481ff56644ef",
+    "resolved_url": "https://gif.eos.ubc.ca/software/utility_programs"
+  }
+]

@@ -1,0 +1,1946 @@
+[
+  {
+    "url": "https://cis.air.arts.ubc.ca/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2024-11-26T19:55:26Z",
+    "status": "excluded",
+    "reason": "Different source host; not traversed from this inventory.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages",
+      "Declared public source root"
+    ],
+    "source_modified_at": "2026-12-02T23:43:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:170f35e8f435d465c859eabb",
+    "resolved_url": "https://cis.arts.ubc.ca/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/about/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T23:03:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:dc61be2720f548b0774b395f",
+    "resolved_url": "https://cis.arts.ubc.ca/about/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/about/alumni/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T23:04:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:0235eb8d59dcb81001f99f36",
+    "resolved_url": "https://cis.arts.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/about/contact",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/"
+    ],
+    "source_modified_at": null,
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:cc5eaef67b7bc317bb84d3e8",
+    "resolved_url": "https://cis.arts.ubc.ca/about/contact-us/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/about/contact-us/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T23:11:03Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:cc5eaef67b7bc317bb84d3e8",
+    "resolved_url": "https://cis.arts.ubc.ca/about/contact-us/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/about/donate/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T23:09:56Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:acd14cc4d712198969984eda",
+    "resolved_url": "https://cis.arts.ubc.ca/about/donate/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/about/job-opportunities/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-05T18:09:21Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:aa7981e872335152bc791bf9",
+    "resolved_url": "https://cis.arts.ubc.ca/about/job-opportunities/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/about/room-equipment-booking/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T23:08:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:32836fc7eb4f101c7477e2be",
+    "resolved_url": "https://cis.arts.ubc.ca/about/room-equipment-booking/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/alumni-2/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:40:24+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:0235eb8d59dcb81001f99f36",
+    "resolved_url": "https://cis.arts.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/alumni/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:39:39+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:0235eb8d59dcb81001f99f36",
+    "resolved_url": "https://cis.arts.ubc.ca/about/alumni/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/author/reiza21g/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/author-sitemap.xml"
+    ],
+    "source_modified_at": "2024-06-25T23:11:00+00:00",
+    "status": "excluded",
+    "reason": "Authentication, administration, search, taxonomy or feed route rather than an article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/community/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T22:51:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:6a5f12d2502723529bd0b0f7",
+    "resolved_url": "https://cis.arts.ubc.ca/community/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/community/cis-community-listserv-sign-up/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:40:34+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:dd72360018036e477337da46",
+    "resolved_url": "https://cis.arts.ubc.ca/news-events/community-mailing-list/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/community/first-nations-unicode-font/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/post-sitemap.xml",
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/posts",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T22:44:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:6242a352bbbcaa00a68edf1a",
+    "resolved_url": "https://cis.arts.ubc.ca/community/first-nations-unicode-font/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/community/indigenous-language-organizations/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T22:47:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:7973ccd6c761fb47c885d6a4",
+    "resolved_url": "https://cis.arts.ubc.ca/community/indigenous-language-organizations/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/community/musqueam-language-and-culture/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-02-07T22:08:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:554516e6bdc488d8997769c3",
+    "resolved_url": "https://cis.arts.ubc.ca/community/musqueam-language-and-culture/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/community/our-partners/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T22:42:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:7962660bc15c12967b616c04",
+    "resolved_url": "https://cis.arts.ubc.ca/community/our-partners/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/community/spal-the-raven-cis-annual-magazine/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:20:36+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:fe0674c62013812e82c0ce75",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/news-events/annual-magazine/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/community/wellness-resources/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T20:51:11Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:ad566df8ca98856531dec511",
+    "resolved_url": "https://cis.arts.ubc.ca/community/wellness-resources/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/courses/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-06-12T16:00:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:74469f2b712d57dabe407b0e",
+    "resolved_url": "https://cis.arts.ubc.ca/courses/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/courses/programs/first-nations-and-endangered-languages/musqueam-language-program/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/courses/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:c417dab3b400cf32033d6418",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/musqueam-language-program/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/events",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:52:35+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/events/event",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T22:58:20Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/fnel/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:20:30+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:bae425f389b06e6f891a5135",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/fnis/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:20:24+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:e380386947dd240275454260",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/institute-welcome/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:20:10+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:dc61be2720f548b0774b395f",
+    "resolved_url": "https://cis.arts.ubc.ca/about/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/institute-welcome/jobopportunities/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:20:05+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:aa7981e872335152bc791bf9",
+    "resolved_url": "https://cis.arts.ubc.ca/about/job-opportunities/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/leadership-and-staff/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:20:00+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null,
+    "resolved_url": "https://cis.arts.ubc.ca/people/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/map-demo/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-12T22:03:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:bd57debcf575f78935d82e9a",
+    "resolved_url": "https://cis.arts.ubc.ca/map-demo/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T22:56:47Z",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://cis.arts.ubc.ca/news/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news-events-2/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:19:49+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:496e2d3d620c0b55d426c77e",
+    "resolved_url": "https://cis.arts.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news-events/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T22:49:27Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:496e2d3d620c0b55d426c77e",
+    "resolved_url": "https://cis.arts.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news-events/annual-magazine/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-12-08T17:43:40Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:fe0674c62013812e82c0ce75",
+    "resolved_url": "https://cis.arts.ubc.ca/news-events/annual-magazine/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news-events/community-mailing-list/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-04-09T17:37:25Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:dd72360018036e477337da46",
+    "resolved_url": "https://cis.arts.ubc.ca/news-events/community-mailing-list/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news-events/newsletter/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-08-11T23:25:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:580452856ca792d8c69611c7",
+    "resolved_url": "https://cis.arts.ubc.ca/news-events/newsletter/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news-statements/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:19:31+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:496e2d3d620c0b55d426c77e",
+    "resolved_url": "https://cis.arts.ubc.ca/news-events/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news-statements/newsletter/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:14:24+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:580452856ca792d8c69611c7",
+    "resolved_url": "https://cis.arts.ubc.ca/news-events/newsletter/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/ai-reflections-faculty-spotlight-on-daisy-rosenblum/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-10-19T22:28:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:b84489ad554986073cb950fa",
+    "resolved_url": "https://cis.arts.ubc.ca/news/ai-reflections-faculty-spotlight-on-daisy-rosenblum/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/ai-reflections-faculty-spotlight-on-tricia-logan/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-10-19T21:03:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:8f942c2e3434bd102659af7e",
+    "resolved_url": "https://cis.arts.ubc.ca/news/ai-reflections-faculty-spotlight-on-tricia-logan/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/alumni-profile-andrea-reid-2013/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T23:51:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:a818ed39c9f39e10d35bdfa3",
+    "resolved_url": "https://cis.arts.ubc.ca/news/alumni-profile-andrea-reid-2013/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/alumni-profile-caitlin-farquharson-2015/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T23:51:53Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:5ffaa8aee15e26059bbe623c",
+    "resolved_url": "https://cis.arts.ubc.ca/news/alumni-profile-caitlin-farquharson-2015/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/alumni-profile-elle-maija-apiniskim-tailfeathers-2011/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T23:50:44Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:80a94c0c1e3798c02ed5e25e",
+    "resolved_url": "https://cis.arts.ubc.ca/news/alumni-profile-elle-maija-apiniskim-tailfeathers-2011/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/alumni-profile-erica-gibbons-2011/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T23:51:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:edb75adc76b5450627c17c0f",
+    "resolved_url": "https://cis.arts.ubc.ca/news/alumni-profile-erica-gibbons-2011/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/alumni-profile-matthew-ward-2015/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T23:51:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:60d3af6a3b07cc9c465d3f34",
+    "resolved_url": "https://cis.arts.ubc.ca/news/alumni-profile-matthew-ward-2015/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/alumni-profile-samantha-nock-2014/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T23:51:49Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:936e0f77e30780c88d8bdb5e",
+    "resolved_url": "https://cis.arts.ubc.ca/news/alumni-profile-samantha-nock-2014/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/alumni-profile-simon-goldenberg-2012/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T23:51:37Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:51f17950360d297e3931fa2c",
+    "resolved_url": "https://cis.arts.ubc.ca/news/alumni-profile-simon-goldenberg-2012/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/cis-alumni-amber-shilling-featured-in-alumni-ubcs-volunteer-impact-stories/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:26:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:e08db46f3c3dc581910074d5",
+    "resolved_url": "https://cis.arts.ubc.ca/news/cis-alumni-amber-shilling-featured-in-alumni-ubcs-volunteer-impact-stories/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/cis-faculty-highlighted-in-ubc-arts-top-5-stories-of-2024/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-20T22:00:30Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:c0e898330ed7e9998e940cc3",
+    "resolved_url": "https://cis.arts.ubc.ca/news/cis-faculty-highlighted-in-ubc-arts-top-5-stories-of-2024/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/cis-faculty-member-mark-turin-contributes-to-new-open-access-nepali-language-textbook/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-09-01T22:55:51Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:c896adae90d3d10f2813f5dc",
+    "resolved_url": "https://cis.arts.ubc.ca/news/cis-faculty-member-mark-turin-contributes-to-new-open-access-nepali-language-textbook/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/cis-features-asivak-koostachin/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-06T06:08:52Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:f3210678044764c458ba0ae4",
+    "resolved_url": "https://cis.arts.ubc.ca/news/cis-features-asivak-koostachin/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/cis-names-new-director/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-06-12T21:40:58Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:807faf63060ac2376d38e5bb",
+    "resolved_url": "https://cis.arts.ubc.ca/news/cis-names-new-director/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/cis-professor-daniel-heath-justice-appointed-officer-of-the-order-of-canada/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-04-04T22:41:40Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:4206a89cde52a2856cfe1c5c",
+    "resolved_url": "https://cis.arts.ubc.ca/news/cis-professor-daniel-heath-justice-appointed-officer-of-the-order-of-canada/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/cis-welcomes-new-director-dr-bernard-perley/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-06T05:48:22Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:9df0f6dfb3d6d03c67986449",
+    "resolved_url": "https://cis.arts.ubc.ca/news/cis-welcomes-new-director-dr-bernard-perley/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/climate-change-science-policy-society-interface-in-the-high-himalaya-event-recap/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-09-08T19:10:55Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:55c1f070afb6cb847c18833b",
+    "resolved_url": "https://cis.arts.ubc.ca/news/climate-change-science-policy-society-interface-in-the-high-himalaya-event-recap/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/congratulations-dr-daniel-justice/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:28:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:a460f8d30b7e57740d9fd324",
+    "resolved_url": "https://cis.arts.ubc.ca/news/congratulations-dr-daniel-justice/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/congratulations-dr-dory-nason/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:27:57Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:d325de55c7c0f06ddbcf2a40",
+    "resolved_url": "https://cis.arts.ubc.ca/news/congratulations-dr-dory-nason/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/congratulations-dr-mark-turin/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:29:17Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:63dbf80bff22a8c363b9416e",
+    "resolved_url": "https://cis.arts.ubc.ca/news/congratulations-dr-mark-turin/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/congratulations-to-dr-alice-te-punga-sommerville/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-20T00:13:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:7acb2a940803d909cc29cf37",
+    "resolved_url": "https://cis.arts.ubc.ca/news/congratulations-to-dr-alice-te-punga-sommerville/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/congratulations-to-dr-candis-callison-on-her-promotion-to-professor/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-06-12T21:41:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:ecbc68837bff4b5a02fae3f0",
+    "resolved_url": "https://cis.arts.ubc.ca/news/congratulations-to-dr-candis-callison-on-her-promotion-to-professor/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/congratulations-to-dr-linc-kesler/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:29:36Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:31102f02b0f471bdcd9c315f",
+    "resolved_url": "https://cis.arts.ubc.ca/news/congratulations-to-dr-linc-kesler/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/daniel-justice-appointed-tier-one-canada-research-chair-on-indigenous-textual-sovereignties/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-11-02T17:41:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:37a1e5b23852f6724096bbf4",
+    "resolved_url": "https://cis.arts.ubc.ca/news/daniel-justice-appointed-tier-one-canada-research-chair-on-indigenous-textual-sovereignties/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/david-gaertner-research-on-manufactured-availability/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-11-04T21:48:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:9b98a610cc5da1854bfa4cef",
+    "resolved_url": "https://cis.arts.ubc.ca/news/david-gaertner-research-on-manufactured-availability/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/dr-candace-galla-appointed-unesco-co-chair-to-advance-indigenous-and-non-dominant-language-rights/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-11-20T19:35:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:f73b889f60af2c7c5a9259c1",
+    "resolved_url": "https://cis.arts.ubc.ca/news/dr-candace-galla-appointed-unesco-co-chair-to-advance-indigenous-and-non-dominant-language-rights/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/dr-glen-coulthard-cbc-interview/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-09-01T22:56:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:caf7b9aa5480d839d91104c1",
+    "resolved_url": "https://cis.arts.ubc.ca/news/dr-glen-coulthard-cbc-interview/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/dr-mark-turin-awarded-sshrc-insight-grant/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-20T22:04:18Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:f260cf69bb6539aafc4f141c",
+    "resolved_url": "https://cis.arts.ubc.ca/news/dr-mark-turin-awarded-sshrc-insight-grant/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/dr-tricia-logan-dr-pasang-sherpa-awarded-sshrc-insight-insight-development-grants/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-20T00:00:05Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:6932e24ce117f90d2fd8ac4a",
+    "resolved_url": "https://cis.arts.ubc.ca/news/dr-tricia-logan-dr-pasang-sherpa-awarded-sshrc-insight-insight-development-grants/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/dr-tricia-logan-jointly-appointed-with-sppga/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:26:50Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:c67e83ce0f75ef53901d206e",
+    "resolved_url": "https://cis.arts.ubc.ca/news/dr-tricia-logan-jointly-appointed-with-sppga/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/faculty-research-spotlight-mark-turin-and-collaborators-advance-relational-lexicography-for-indigenous-and-endangered-languages/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-11-09T21:34:10Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:6a17581d80d9a30604d0b207",
+    "resolved_url": "https://cis.arts.ubc.ca/news/faculty-research-spotlight-mark-turin-and-collaborators-advance-relational-lexicography-for-indigenous-and-endangered-languages/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/fnel-associate-prof-dr-galla-awarded-killam-research-fellowship/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-05-26T21:07:29Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:19fdbfe669db0bd3fcc566a5",
+    "resolved_url": "https://cis.arts.ubc.ca/news/fnel-associate-prof-dr-galla-awarded-killam-research-fellowship/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/fnel-celebrates-20-years-of-mib-ubc-fnlg-fnel-partnership/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-06T01:47:28Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:7125940e598f69f46f477d55",
+    "resolved_url": "https://cis.arts.ubc.ca/news/fnel-celebrates-20-years-of-mib-ubc-fnlg-fnel-partnership/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/fnis-associate-professor-dr-lightfoot-appointed-united-nations-representative-on-rights-of-indigenous-peoples/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-04T23:50:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:5346c9ff24e65b0306786d9d",
+    "resolved_url": "https://cis.arts.ubc.ca/news/fnis-associate-professor-dr-lightfoot-appointed-united-nations-representative-on-rights-of-indigenous-peoples/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/how-pasang-yangjee-sherpa-honours-indigenous-wisdom-on-her-quest-for-climate-justice/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-15T00:59:20Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:c5e5b373e57ec89dd8d89449",
+    "resolved_url": "https://cis.arts.ubc.ca/news/how-pasang-yangjee-sherpa-honours-indigenous-wisdom-on-her-quest-for-climate-justice/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/listen-glen-coulthard-on-cbcs-ideas-with-nahlah-ayed/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:27:38Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:7fca9cb08804665e9c7be0c2",
+    "resolved_url": "https://cis.arts.ubc.ca/news/listen-glen-coulthard-on-cbcs-ideas-with-nahlah-ayed/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/mark-turin-awarded-a-de-chastelain-scholarship/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-10-23T20:38:46Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:37b3c849c4af9c5221238549",
+    "resolved_url": "https://cis.arts.ubc.ca/news/mark-turin-awarded-a-de-chastelain-scholarship/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/murray-sinclair-passes-at-73/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:26:00Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:8b2e3cc475c460ed6178b0e9",
+    "resolved_url": "https://cis.arts.ubc.ca/news/murray-sinclair-passes-at-73/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/national-day-for-truth-and-reconciliation-statement/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-09-29T22:45:45Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:2adc07bdf46da773c85927aa",
+    "resolved_url": "https://cis.arts.ubc.ca/news/national-day-for-truth-and-reconciliation-statement/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/new-publication-examines-the-representation-of-indigenous-knowledge-in-the-ipcc-sixth-assessment-report/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-12-10T16:36:54Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:23d8a19c4d720f2d20af28ab",
+    "resolved_url": "https://cis.arts.ubc.ca/news/new-publication-examines-the-representation-of-indigenous-knowledge-in-the-ipcc-sixth-assessment-report/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/out-now-special-issue-of-dictionaries-the-journal-of-the-dictionary-society-of-north-america/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:28:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:2611e25e8a78582105830f6a",
+    "resolved_url": "https://cis.arts.ubc.ca/news/out-now-special-issue-of-dictionaries-the-journal-of-the-dictionary-society-of-north-america/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/pasang-yangjee-sherpa-featured-on-bbc-world-services-the-climate-question/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-09-22T21:36:42Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:57078ba04f9e5471d6f17b3a",
+    "resolved_url": "https://cis.arts.ubc.ca/news/pasang-yangjee-sherpa-featured-on-bbc-world-services-the-climate-question/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/practicum-student-reflection-ben-lickerman-2021/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-05-26T23:13:07Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:55d0be72bcd83fddb88e0dae",
+    "resolved_url": "https://cis.arts.ubc.ca/news/practicum-student-reflection-ben-lickerman-2021/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/practicum-student-reflection-cecilia-raweater-2024/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-04-24T23:42:35Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:e030edec42c6cf1ce68af75c",
+    "resolved_url": "https://cis.arts.ubc.ca/news/practicum-student-reflection-cecilia-raweater-2024/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/practicum-student-reflection-courteney-durand-morin-2021/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-04-24T23:45:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:6e08b7d5f8b864ffe34ebc75",
+    "resolved_url": "https://cis.arts.ubc.ca/news/practicum-student-reflection-courteney-durand-morin-2021/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/practicum-student-reflection-hannah-doyle-2023/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-04-24T23:42:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:603411da768b748a2ae32097",
+    "resolved_url": "https://cis.arts.ubc.ca/news/practicum-student-reflection-hannah-doyle-2023/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/residential-school-mass-burial-statement/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T23:58:03Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:24882e5bb964afba5d1cd71f",
+    "resolved_url": "https://cis.arts.ubc.ca/news/residential-school-mass-burial-statement/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/statement-in-support-of-our-trans-two-spirit-and-indigiqueer-community-members/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-03-05T00:03:25Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:7e5454d5a85625e2dae6200e",
+    "resolved_url": "https://cis.arts.ubc.ca/news/statement-in-support-of-our-trans-two-spirit-and-indigiqueer-community-members/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/statement-on-st-josephs-mission-residential-school-findings/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T23:58:27Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:eea31c5b2013bd7548c092c9",
+    "resolved_url": "https://cis.arts.ubc.ca/news/statement-on-st-josephs-mission-residential-school-findings/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/statement-on-the-kamloops-indian-residential-school-burials/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T23:58:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:7efaa602ec690d253804e131",
+    "resolved_url": "https://cis.arts.ubc.ca/news/statement-on-the-kamloops-indian-residential-school-burials/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/summer-tyance-2022/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-04-24T23:44:08Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:773470fc97f08d05ca754d0c",
+    "resolved_url": "https://cis.arts.ubc.ca/news/summer-tyance-2022/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/tending-a-troubled-flame-why-i-revised-our-fire-survives-the-storm-twenty-years-later/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2026-09-04T17:14:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:6ceba16f60c55e17f142ef34",
+    "resolved_url": "https://cis.arts.ubc.ca/news/tending-a-troubled-flame-why-i-revised-our-fire-survives-the-storm-twenty-years-later/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/welcome-dr-tricia-logan/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T18:29:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:2980d4f252829be84f2cb49e",
+    "resolved_url": "https://cis.arts.ubc.ca/news/welcome-dr-tricia-logan/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/wetsuweten-statement-of-solidarity/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-19T23:58:32Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:413479cba4b971f9dc0d297e",
+    "resolved_url": "https://cis.arts.ubc.ca/news/wetsuweten-statement-of-solidarity/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/news/woli-pecihpon-happy-winter-solstice/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/news"
+    ],
+    "source_modified_at": "2025-02-06T06:13:26Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:08b07f624f42d83a625364b3",
+    "resolved_url": "https://cis.arts.ubc.ca/news/woli-pecihpon-happy-winter-solstice/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/past-initiatives/ancient-spaces/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/post-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-01T00:16:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:be3113c96dc8e5c61c58310f",
+    "resolved_url": "https://cis.arts.ubc.ca/past-initiatives/ancient-spaces/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/past-initiatives/first-nations-unicode-font/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/musqueam-language-program/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:6242a352bbbcaa00a68edf1a",
+    "resolved_url": "https://cis.arts.ubc.ca/community/first-nations-unicode-font/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/past-initiatives/interactive-transcript-video-viewer-ivt/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/post-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-01-31T23:28:12Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:5e9ea2de5d3bb22467dbcd65",
+    "resolved_url": "https://cis.arts.ubc.ca/past-initiatives/interactive-transcript-video-viewer-ivt/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/past-initiatives/klamath-termination-oral-history-project/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/post-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-02-01T00:13:31Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:aa8602aee9278d22d74451eb",
+    "resolved_url": "https://cis.arts.ubc.ca/past-initiatives/klamath-termination-oral-history-project/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-03-17T20:12:12Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/?type=faculty",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/post-sitemap.xml",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2025-07-21T22:40:48Z",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/alumni/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:42:52+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/cis-associates-2/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:43:03+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/cis-students-and-alumni/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:43:17+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/faculty-2/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:44:07+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/faculty/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2019-04-03T20:42:38+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/institute-associates-2/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:44:19+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/musqueam-language-culture-department/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:44:30+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/research-and-teaching-assistants/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:44:41+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/sessional-instructors/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:44:52+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/sessionals-post-doctoral-fellows-visiting-scholars-and-artists/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:14:09+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/people/staff/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:14:04+00:00",
+    "status": "excluded",
+    "reason": "Individual profile or event record rather than a prose article.",
+    "article_id": null
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/practicum/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:13:54+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:d1eb07c9f79e4d8089f00e89",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/practicum/for-students/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:13:49+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:d1eb07c9f79e4d8089f00e89",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/practicum/past-presentations/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:13:44+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:fdf907f7f264421073d47d06",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/past-practicum-projects/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/practicum/timeline/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:13:39+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:d1eb07c9f79e4d8089f00e89",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:13:35+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:9a75022d64797f4069e1b528",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/after-fnis/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:13:30+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:e380386947dd240275454260",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/courses/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:13:25+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:74469f2b712d57dabe407b0e",
+    "resolved_url": "https://cis.arts.ubc.ca/courses/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/involvement-opportunities/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:13:19+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:9a5f1a7979b9fff5f24cff41",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/experiential-learning/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/major-and-minor-requirements/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:12:23+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:d08917bf340fe0af3990cf71",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/major-minor-requirements/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/program-options/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:47:04+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:e380386947dd240275454260",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/program-requirements/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:11:32+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:4fee11ef30bfff3228c98fcf",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/major-minor-requirements/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/pursuing-an-undergraduate-degree-in-fnis/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:11:25+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:e380386947dd240275454260",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/pursuing-an-undergraduate-degree-with-fnel/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:47:36+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:bae425f389b06e6f891a5135",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/registration-advising/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:11:13+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:6c2e2de8a3c0cf523c84deff",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/advising-registration/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/what-can-you-do-with-an-fnel-degree-2/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:11:07+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:bae425f389b06e6f891a5135",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/program/why-study-with-the-first-nations-and-endangered-languages-program/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:11:02+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:bae425f389b06e6f891a5135",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/post-sitemap.xml",
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/posts",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-06-10T15:27:46Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:9a75022d64797f4069e1b528",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/advising-registration/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-06-08T21:30:25Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:6c2e2de8a3c0cf523c84deff",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/advising-registration/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/courses",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/post-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/posts"
+    ],
+    "source_modified_at": "2026-12-02T23:28:02Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:74469f2b712d57dabe407b0e",
+    "resolved_url": "https://cis.arts.ubc.ca/courses/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/dechinta-centre-for-research-and-learning/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-06-13T19:45:02Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:309dc43e6de5b331872323c3",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/dechinta-centre-for-research-and-learning/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/experiential-learning/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T22:19:42Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:9a5f1a7979b9fff5f24cff41",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/experiential-learning/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/experiential-learning/practicum/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/news/practicum-student-reflection-ben-lickerman-2021/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:d1eb07c9f79e4d8089f00e89",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/experiential-learning/practicum/past-practicum-projects/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:fdf907f7f264421073d47d06",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/past-practicum-projects/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/experiential-learning/practicum/practicum-partners/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:6d1acfe317b356cc9193212d",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/practicum-partners/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/experiential-learning/practicum/practicum-partners/practicum-ethics-process/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/practicum-partners/"
+    ],
+    "source_modified_at": null,
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:bc7ec97d093b4400f0014e85",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/practicum-partners/practicum-ethics-process/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T22:10:15Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:bae425f389b06e6f891a5135",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/major-minor-requirements/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-01-14T19:19:50Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:4fee11ef30bfff3228c98fcf",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/major-minor-requirements/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/musqueam-language-program/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-04-28T21:06:48Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:c417dab3b400cf32033d6418",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/musqueam-language-program/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-12-02T16:51:55Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:e380386947dd240275454260",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/major-minor-requirements/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-01-14T19:19:39Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:d08917bf340fe0af3990cf71",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/major-minor-requirements/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-09-09T15:53:50Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:d1eb07c9f79e4d8089f00e89",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/past-practicum-projects/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T21:50:31Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:fdf907f7f264421073d47d06",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/past-practicum-projects/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/practicum-partners/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-09-09T15:49:39Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:6d1acfe317b356cc9193212d",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/practicum-partners/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/practicum-partners/practicum-ethics-process/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-26T22:06:09Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:bc7ec97d093b4400f0014e85",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-indigenous-studies/practicum/practicum-partners/practicum-ethics-process/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/fnel/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:10:49+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:bae425f389b06e6f891a5135",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/first-nations-and-endangered-languages/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/fnis/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:10:44+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:e380386947dd240275454260",
+    "resolved_url": "https://cis.cms.arts.ubc.ca/programs/first-nations-and-indigenous-studies/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/programs/funding/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-01-18T01:09:13Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:e5391c1b1400f20e140a6690",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/funding/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/projects-initiatives/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:10:32+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:85d5e2c5d129fc6b2eb6127a",
+    "resolved_url": "https://cis.arts.ubc.ca/research-initiatives/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/projects-initiatives/indigenous-foundations/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-12T20:49:02+00:00",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:2e05912d2697bb5a619562d5",
+    "resolved_url": "https://cis.arts.ubc.ca/research-initiatives/teaching-learning/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/projects/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:10:38+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:85d5e2c5d129fc6b2eb6127a",
+    "resolved_url": "https://cis.arts.ubc.ca/research-initiatives/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/research-area/fnel/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-08T17:43:40+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://cis.arts.ubc.ca/research-area/fnel/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/research-area/fnel/page/2/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/research-area/fnel/"
+    ],
+    "source_modified_at": null,
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://cis.arts.ubc.ca/research-area/fnel/page/2/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/research-area/fnis/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/research-area-sitemap.xml"
+    ],
+    "source_modified_at": "2026-10-13T16:45:44+00:00",
+    "status": "no_prose",
+    "reason": "No article text remains after removing executable/interactive content.",
+    "article_id": null,
+    "resolved_url": "https://cis.arts.ubc.ca/research-area/fnis/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/research-initiatives/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T17:52:03Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:85d5e2c5d129fc6b2eb6127a",
+    "resolved_url": "https://cis.arts.ubc.ca/research-initiatives/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/research-initiatives/cedar/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2026-03-19T20:57:24Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:dd698d146e5abdd4cf65f4dd",
+    "resolved_url": "https://cis.arts.ubc.ca/research-initiatives/cedar/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/research-initiatives/past-initiatives/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-05-01T22:42:33Z",
+    "status": "collected",
+    "reason": null,
+    "article_id": "documents:cis.arts.ubc.ca:1a5b07553ea80de98f22d4ad",
+    "resolved_url": "https://cis.arts.ubc.ca/research-initiatives/past-initiatives/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/research-initiatives/teaching-learning/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/page-sitemap.xml",
+      "https://cis.arts.ubc.ca/",
+      "https://cis.arts.ubc.ca/wp-json/wp/v2/pages"
+    ],
+    "source_modified_at": "2025-01-31T22:50:31Z",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:2e05912d2697bb5a619562d5",
+    "resolved_url": "https://cis.arts.ubc.ca/research-initiatives/teaching-learning/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/resources/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:10:21+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:6a5f12d2502723529bd0b0f7",
+    "resolved_url": "https://cis.arts.ubc.ca/community/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/resources/font/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:10:16+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:6242a352bbbcaa00a68edf1a",
+    "resolved_url": "https://cis.arts.ubc.ca/community/first-nations-unicode-font/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/resources/indigenous-language-organizations-and-initiatives/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:10:10+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:7973ccd6c761fb47c885d6a4",
+    "resolved_url": "https://cis.arts.ubc.ca/community/indigenous-language-organizations/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/resources/learning-teaching-resources/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:10:02+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:2e05912d2697bb5a619562d5",
+    "resolved_url": "https://cis.arts.ubc.ca/research-initiatives/teaching-learning/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/students/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:09:57+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:9a75022d64797f4069e1b528",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/students/cis-approved-course-list-acl/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:09:51+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:74469f2b712d57dabe407b0e",
+    "resolved_url": "https://cis.arts.ubc.ca/courses/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/students/cis-registration-and-advising-faq/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:09:45+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:6c2e2de8a3c0cf523c84deff",
+    "resolved_url": "https://cis.arts.ubc.ca/programs/advising-registration/"
+  },
+  {
+    "url": "https://cis.arts.ubc.ca/students/wellness-resources/",
+    "discovered_by": [
+      "https://cis.arts.ubc.ca/redirect_rule-sitemap.xml"
+    ],
+    "source_modified_at": "2025-05-13T18:09:13+00:00",
+    "status": "duplicate",
+    "reason": "Same canonical URL or publisher record identifier as another article.",
+    "article_id": "documents:cis.arts.ubc.ca:ad566df8ca98856531dec511",
+    "resolved_url": "https://cis.arts.ubc.ca/community/wellness-resources/"
+  }
+]

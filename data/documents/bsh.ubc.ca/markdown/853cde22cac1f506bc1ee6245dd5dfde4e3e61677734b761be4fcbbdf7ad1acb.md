@@ -1,0 +1,3 @@
+This report examines how Canadian Community Land Trusts \(CLTs\) resist gentrification by decommodifying land, promoting community ownership, and ensuring long\-term affordability, countering the displacement and transformation caused by profit\-driven development\.[https://bsh\.ubc\.ca/wp\-content/uploads/2025/02/Bunce\-Ezvan\-Digital\-Report\.pdf](https://bsh.ubc.ca/wp-content/uploads/2025/02/Bunce-Ezvan-Digital-Report.pdf)
+
+[Read more](https://bsh.ubc.ca/wp-content/uploads/2025/03/Bunce-Ezvan-Digital-Report.pdf)

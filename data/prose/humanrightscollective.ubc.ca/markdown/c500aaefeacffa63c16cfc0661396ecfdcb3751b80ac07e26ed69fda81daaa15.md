@@ -1,1 +1,0 @@
-The HRC hosted Canada’s first [Scholars at Risk \(SAR\)](https://www.scholarsatrisk.org/) Student Advocacy Day and engaged with students, faculty, and community of activists working to promote and protect academic freedom and human rights\.

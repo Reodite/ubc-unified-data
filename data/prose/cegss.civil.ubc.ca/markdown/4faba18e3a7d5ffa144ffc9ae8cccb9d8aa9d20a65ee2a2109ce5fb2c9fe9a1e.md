@@ -1,1 +1,0 @@
-Check out our Research related events:  [Research Events \| Civil Engineering Graduate Student Society](https://cegss.civil.ubc.ca/research-events/)

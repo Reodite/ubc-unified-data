@@ -1,0 +1,1 @@
+Please refer to UBC [online](http://www.calendar.ubc.ca/vancouver/index.cfm?page=deadlines) for a comprehensive list of term start and end dates\.

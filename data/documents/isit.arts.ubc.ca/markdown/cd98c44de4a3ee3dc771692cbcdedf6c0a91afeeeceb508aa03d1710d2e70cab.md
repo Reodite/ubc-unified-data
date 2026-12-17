@@ -1,0 +1,1 @@
+UBC is experiencing intermittent network connectivity issues affecting various UBC services\. Technicians are currently investigating\. There is no estimated time of recovery at this time – please check [https://status\.it\.ubc\.ca/](https://status.it.ubc.ca/) for the latest updates\.

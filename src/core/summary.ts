@@ -33,46 +33,12 @@ function label(value: string): string {
   return value.charAt(0).toUpperCase() + value.slice(1);
 }
 
-/** Render host counts as one sentence; `categorized` states the flag the validator enforced. */
-export function hostsSummary(result: Row, categorized: boolean): string {
-  const hosts = number(result, "hosts");
-  const hostLabel = `${categorized ? "categorized " : ""}${hosts === 1 ? "host" : "hosts"}`;
-  return `## Host documents\n\n${plural(number(result, "documents"), "document")} across ${count(hosts)} ${hostLabel}.\n`;
-}
-
-/**
- * Render article and inventory counts for every prose source. `titles` maps subcategory keys
- * to manifest titles; a missing title falls back to the key.
- */
-export function proseSummary(result: Row, titles: Readonly<Record<string, string>> = {}): string {
-  const sources = rows(result, "subcategories");
-  return [
-    "## Prose articles",
-    "",
-    `${plural(number(result, "articles"), "article")} from ${plural(sources.length, "source")}.`,
-    "",
-    "<details>",
-    "<summary>Articles by source</summary>",
-    "",
-    ...sources.map((source) => {
-      const key = text(source, "subcategory");
-      return `- ${titles[key] ?? key}: ${plural(number(source, "articles"), "article")} across ${plural(
-        number(source, "inventory_urls"),
-        "URL",
-      )}, ${count(number(source, "unavailable"))} unavailable`;
-    }),
-    "",
-    "</details>",
-    "",
-  ].join("\n");
-}
-
-/** Render fact and table counts per validated undergraduate group. */
-export function undergradSummary(result: Row): string {
+/** Render fact and table counts per validated fact group. */
+export function factsSummary(result: Row): string {
   const groups = rows(result, "groups");
   const tables = groups.reduce((sum, group) => sum + number(group, "tables"), 0);
   return [
-    "## Undergraduate facts",
+    "## Public facts",
     "",
     `${plural(number(result, "records"), "record")} across ${plural(tables, "table")} in ${plural(
       groups.length,
