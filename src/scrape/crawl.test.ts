@@ -385,6 +385,33 @@ describe("exhaustive article collection", () => {
     expect(result.inventory.every((entry) => entry.status === "collected")).toBe(true);
   });
 
+  it("records failed browser escalations for shell pages as unavailable", async () => {
+    const rendered = vi.fn(async (_url: string) => {
+      throw new Error("render timed out");
+    });
+    const base = client((url) =>
+      url.pathname === "/sitemap.xml"
+        ? new Response(
+            `<urlset>${[1, 2, 3, 4, 5].map((id) => `<url><loc>https://example.ubc.ca/app${id}</loc></url>`).join("")}</urlset>`,
+          )
+        : new Response("<html><body><div id=root></div><script>app()</script></body></html>"),
+    );
+    const result = await collectHost(
+      source,
+      new FetchClient({
+        minInterval: 0,
+        retries: 0,
+        renderer: rendered,
+        fetcher: (base as unknown as { options: { fetcher: typeof fetch } }).options.fetcher,
+      }),
+    );
+    expect(rendered).toHaveBeenCalledTimes(5);
+    expect(result.articles).toEqual([]);
+    expect(result.inventory).toHaveLength(5);
+    expect(result.inventory.map((entry) => entry.status)).toEqual(Array(5).fill("unavailable"));
+    expect(result.inventory[0]!.reason).toContain("render timed out");
+  });
+
   it("records a page without a prose container as no_prose and keeps processing", async () => {
     const result = await collectHost(
       source,

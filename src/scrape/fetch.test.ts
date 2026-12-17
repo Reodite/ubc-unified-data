@@ -2,7 +2,7 @@ import { mkdtemp, readdir, rm, stat } from "node:fs/promises";
 import path from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { ROOT } from "../core/output.ts";
-import { FetchClient, publicUbcUrl } from "./fetch.ts";
+import { FetchClient, fetchDisposition, publicUbcUrl, type FetchError } from "./fetch.ts";
 import { EXTERNAL_BOUNDARY } from "./paths.ts";
 
 const temporary: string[] = [];
@@ -105,6 +105,30 @@ describe("public UBC prose requests", () => {
     expect(calls).toHaveLength(2);
   });
 
+  it("uses one plain request for a forbidden page before browser escalation", async () => {
+    let plain = 0;
+    const rendered = vi.fn(async (url: string) => ({
+      url,
+      status: 200,
+      html: "<html><body><main><p>Rendered guidance.</p></main></body></html>",
+    }));
+    const client = new FetchClient({
+      minInterval: 0,
+      retries: 2,
+      sleep: async () => {},
+      renderer: rendered,
+      fetcher: fetcher((url) => {
+        if (url.endsWith("robots.txt")) return new Response("");
+        plain++;
+        return new Response(null, { status: 403 });
+      }),
+    });
+    const page = await client.getPage("https://science.ubc.ca/blocked");
+    expect(plain).toBe(1);
+    expect(rendered).toHaveBeenCalledTimes(1);
+    expect(page.body).toContain("Rendered guidance.");
+  });
+
   it("escalates a failed plain request to the browser and serves the rendered page", async () => {
     const rendered = vi.fn(async (url: string) => ({
       url,
@@ -145,7 +169,7 @@ describe("public UBC prose requests", () => {
     expect(page.body).toContain("rendered");
   });
 
-  it("sends later pages of a timing-out origin straight to the browser", async () => {
+  it("keeps trying plain HTTP on later pages after a timeout", async () => {
     let plain = 0;
     const rendered = vi.fn(async (url: string) => ({
       url,
@@ -162,7 +186,7 @@ describe("public UBC prose requests", () => {
       }),
     });
     for (const name of ["a", "b", "c", "d"]) await client.getPage(`https://commons.allard.ubc.ca/${name}`);
-    expect(plain).toBe(3);
+    expect(plain).toBe(4);
     expect(rendered).toHaveBeenCalledTimes(4);
   });
 
@@ -299,6 +323,81 @@ describe("public UBC prose requests", () => {
     });
     expect((await client.get("https://science.ubc.ca/guide")).body).toBe("article");
     expect(starts).toEqual([8000, 16000]);
+  });
+
+  it("caches a permanent browser failure and replays it without another request", async () => {
+    const directory = await mkdtemp(path.join(EXTERNAL_BOUNDARY, "prose-failure-cache-"));
+    temporary.push(directory);
+    const page = "https://science.ubc.ca/blocked";
+    let plain = 0;
+    const first = new FetchClient({
+      cacheDir: directory,
+      minInterval: 0,
+      retries: 0,
+      now: () => 1000,
+      renderer: async (url) => ({ url, status: 403, html: "" }),
+      fetcher: fetcher((url) => {
+        if (url.endsWith("robots.txt")) return new Response("");
+        plain++;
+        return new Response(null, { status: 403 });
+      }),
+    });
+    await expect(first.getPage(page)).rejects.toMatchObject({ status: 403 });
+    expect(plain).toBe(1);
+    let network = 0;
+    let renders = 0;
+    const second = new FetchClient({
+      cacheDir: directory,
+      minInterval: 0,
+      now: () => 5000,
+      renderer: async (url) => {
+        renders++;
+        return { url, status: 200, html: "unexpected" };
+      },
+      fetcher: fetcher(() => {
+        network++;
+        throw new Error("No network expected");
+      }),
+    });
+    await expect(second.getPage(page)).rejects.toMatchObject({ status: 403, terminal: true });
+    expect(network).toBe(0);
+    expect(renders).toBe(0);
+  });
+
+  it("caches a render timeout as unavailable and does not render it again", async () => {
+    const directory = await mkdtemp(path.join(EXTERNAL_BOUNDARY, "prose-timeout-cache-"));
+    temporary.push(directory);
+    const page = "https://science.ubc.ca/slow";
+    const first = new FetchClient({
+      cacheDir: directory,
+      minInterval: 0,
+      retries: 0,
+      timeout: 15,
+      now: () => 1000,
+      renderer: () => new Promise(() => {}),
+      fetcher: fetcher((url) => (url.endsWith("robots.txt") ? new Response("") : new Response(""))),
+    });
+    const failure = await first.getRendered(page).catch((error: unknown) => error);
+    expect(failure).toMatchObject({ kind: "network" });
+    expect(fetchDisposition(failure as FetchError)).toBe("unavailable");
+    let requests = 0;
+    let renders = 0;
+    const second = new FetchClient({
+      cacheDir: directory,
+      minInterval: 0,
+      now: () => 5000,
+      renderer: async (url) => {
+        renders++;
+        return { url, status: 200, html: "unexpected" };
+      },
+      fetcher: fetcher(() => {
+        requests++;
+        throw new Error("No network expected");
+      }),
+    });
+    await expect(second.getPage(page)).rejects.toMatchObject({ kind: "network", terminal: true });
+    expect(requests).toBe(0);
+    expect(renders).toBe(0);
   });
 
   it("keeps the original retrieval timestamp when resuming from private cache", async () => {

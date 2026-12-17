@@ -19,9 +19,6 @@ export const MAX_CRAWL_DELAY_SECONDS = 8;
 /** A server asking for a longer wait than this is refused service, not retried inside a run. */
 const MAX_RETRY_AFTER_MS = MAX_CRAWL_DELAY_SECONDS * 1000;
 
-/** Plain-fetch timeouts an origin may serve before its pages go straight to the browser. */
-const PLAIN_FAILURE_LIMIT = 3;
-
 /** Settle a promise or reject with a timeout, so a stuck render cannot stall a source. */
 async function withTimeout<T>(promise: Promise<T>, milliseconds: number): Promise<T> {
   let timer: ReturnType<typeof setTimeout> | undefined;
@@ -77,12 +74,41 @@ export interface FetchResponse {
   retrieved_at: string;
 }
 
+interface CachedFailure {
+  requested_url: string;
+  url: string;
+  status: number | null;
+  retrieved_at: string;
+  failure: {
+    kind: FetchError["kind"];
+    status: number | null;
+    message: string;
+  };
+}
+
+const PERMANENT_HTTP_STATUSES: ReadonlySet<number> = new Set([401, 403, 404, 410, 451]);
+const FAILURE_KINDS: ReadonlySet<string> = new Set(["http", "access", "network", "invalid", "nonarticle", "signin"]);
+
+function isCachedFailure(value: FetchResponse | CachedFailure): value is CachedFailure {
+  return "failure" in value;
+}
+
+function renderTimedOut(error: unknown): boolean {
+  if (!(error instanceof Error)) return false;
+  return (
+    error.name === "TimeoutError" ||
+    error.name === "AbortError" ||
+    /render timed out|timed out after|ERR_TIMED_OUT|ETIMEDOUT/i.test(error.message)
+  );
+}
+
 export class FetchError extends Error {
   constructor(
     message: string,
     readonly url: string,
     readonly status: number | null = null,
     readonly kind: "http" | "access" | "network" | "invalid" | "nonarticle" | "signin" = "http",
+    readonly terminal = false,
   ) {
     super(message);
     this.name = "FetchError";
@@ -135,8 +161,6 @@ export class FetchClient {
   private tails = new Map<string, Promise<void>>();
   private lastStart = new Map<string, number>();
   private requests = new Map<string, Promise<FetchResponse>>();
-  private plainFailures = new Map<string, number>();
-  private browserOnly = new Set<string>();
   private renderFailures = new Map<string, number>();
   private renderBlocked = new Set<string>();
   readonly journal: Array<{ url: string; status: number | null; retrieved_at: string; cached: boolean }> = [];
@@ -263,29 +287,19 @@ export class FetchClient {
 
   private async page(url: string): Promise<FetchResponse> {
     const origin = new URL(url).origin;
-    // An origin that keeps timing out would spend the whole budget on plain timeouts, so its
-    // remaining pages go to the browser directly: one attempt per URL either way.
-    if (this.renders && this.browserOnly.has(origin)) {
-      try {
-        return await this.getRendered(url);
-      } catch (rendered) {
-        throw new FetchError(`Browser escalation failed with ${(rendered as Error).message}`, url, null, "network");
-      }
-    }
     try {
-      const response = await this.request(url, false);
-      this.plainFailures.delete(origin);
-      return response;
+      // With a browser available, a 403 gets one plain attempt and then browser escalation.
+      return await this.request(url, false, true, !this.renders);
     } catch (error) {
-      if (error instanceof FetchError && error.kind === "network") {
-        const failures = (this.plainFailures.get(origin) ?? 0) + 1;
-        this.plainFailures.set(origin, failures);
-        if (this.renders && failures >= PLAIN_FAILURE_LIMIT) this.browserOnly.add(origin);
-      }
+      if (error instanceof FetchError && error.terminal) throw error;
       if (!this.renders || !escalates(error)) throw error;
       // A host that keeps answering the browser with the same failure is down for this run; each
       // later page keeps its plain outcome instead of paying another render.
-      if (this.renderBlocked.has(origin)) throw error;
+      if (this.renderBlocked.has(origin)) {
+        if (error instanceof FetchError && PERMANENT_HTTP_STATUSES.has(error.status ?? 0))
+          await this.storeFailure(url, error);
+        throw error;
+      }
       try {
         return await this.getRendered(url);
       } catch (rendered) {
@@ -310,22 +324,50 @@ export class FetchClient {
     }
   }
 
-  private async cached(url: string): Promise<FetchResponse | null> {
+  private async cached(url: string): Promise<FetchResponse | CachedFailure | null> {
     if (!this.options.cacheDir || this.options.refresh) return null;
     try {
-      const data = JSON.parse(await readFile(this.cachePath(url), "utf8")) as FetchResponse;
-      const age = this.now() - Date.parse(data.retrieved_at);
+      const data = JSON.parse(await readFile(this.cachePath(url), "utf8")) as Record<string, unknown>;
+      const age = this.now() - Date.parse(typeof data.retrieved_at === "string" ? data.retrieved_at : "");
       if (
         data.requested_url !== url ||
-        (data.status !== 200 && data.status !== 404) ||
-        typeof data.body !== "string" ||
+        typeof data.url !== "string" ||
         !Number.isFinite(age) ||
         age < 0 ||
         age > (this.options.cacheMaxAge ?? 86_400_000)
       )
         return null;
-      if (typeof data.url !== "string") return null;
-      return data;
+      if (data.failure !== undefined) {
+        if (typeof data.failure !== "object" || data.failure === null) return null;
+        const failure = data.failure as Record<string, unknown>;
+        if (
+          typeof failure.message !== "string" ||
+          typeof failure.kind !== "string" ||
+          !FAILURE_KINDS.has(failure.kind) ||
+          (failure.status !== null && (typeof failure.status !== "number" || !Number.isInteger(failure.status)))
+        )
+          return null;
+        return {
+          requested_url: url,
+          url: data.url,
+          status: typeof data.status === "number" ? data.status : null,
+          retrieved_at: String(data.retrieved_at),
+          failure: {
+            kind: failure.kind as FetchError["kind"],
+            status: failure.status as number | null,
+            message: failure.message,
+          },
+        };
+      }
+      if ((data.status !== 200 && data.status !== 404) || typeof data.body !== "string") return null;
+      return {
+        url: data.url,
+        requested_url: url,
+        status: data.status,
+        headers: data.headers as Record<string, string>,
+        body: data.body,
+        retrieved_at: String(data.retrieved_at),
+      };
     } catch {
       return null;
     }
@@ -338,7 +380,12 @@ export class FetchClient {
     );
   }
 
-  private async request(initial: string, render: boolean, loadPolicy = true): Promise<FetchResponse> {
+  private async request(
+    initial: string,
+    render: boolean,
+    loadPolicy = true,
+    retryForbidden = true,
+  ): Promise<FetchResponse> {
     let url = initial;
     const visited = new Set<string>();
     for (;;) {
@@ -355,8 +402,12 @@ export class FetchClient {
       const origin = new URL(url).origin;
       const policy = loadPolicy ? await this.policy(origin) : null;
       // A rendering request must reach the browser; a cached plain response cannot satisfy it.
-      const cache = render ? null : await this.cached(url);
-      if (cache) {
+      const cache = await this.cached(url);
+      if (cache && isCachedFailure(cache)) {
+        this.journal.push({ url, status: cache.failure.status, retrieved_at: cache.retrieved_at, cached: true });
+        throw new FetchError(cache.failure.message, cache.url, cache.failure.status, cache.failure.kind, true);
+      }
+      if (!render && cache) {
         publicUbcUrl(cache.url);
         if (this.options.blockedHosts?.includes(new URL(cache.url).hostname))
           throw new FetchError(
@@ -406,7 +457,7 @@ export class FetchClient {
           retrieved_at: new Date(this.now()).toISOString(),
           cached: false,
         });
-        const retryable = RETRYABLE_HTTP_STATUSES.has(response.status) || response.status === 403;
+        const retryable = RETRYABLE_HTTP_STATUSES.has(response.status) || (response.status === 403 && retryForbidden);
         if (!retryable || attempt >= (this.options.retries ?? 2)) break;
         const header = response.headers.get("retry-after");
         const numeric = header === null ? NaN : Number(header);
@@ -475,7 +526,7 @@ export class FetchClient {
     }
   }
 
-  private async store(result: FetchResponse, initial: string): Promise<void> {
+  private async writeCache(initial: string, result: FetchResponse | CachedFailure): Promise<void> {
     if (!this.options.cacheDir) return;
     await mkdir(assertExternalPath(this.options.cacheDir), { recursive: true, mode: 0o700 });
     await writeFile(this.cachePath(initial), JSON.stringify(result), { mode: 0o600 });
@@ -486,7 +537,24 @@ export class FetchClient {
     }
   }
 
-  /** Render a page on a browser-scraped host; renderer failures stay processing failures. */
+  private async store(result: FetchResponse, initial: string): Promise<void> {
+    await this.writeCache(initial, result);
+  }
+
+  private async storeFailure(initial: string, error: FetchError): Promise<void> {
+    if (!this.options.cacheDir) return;
+    if (!PERMANENT_HTTP_STATUSES.has(error.status ?? 0) && error.kind !== "network") return;
+    const result: CachedFailure = {
+      requested_url: initial,
+      url: error.url,
+      status: error.status,
+      retrieved_at: new Date(this.now()).toISOString(),
+      failure: { kind: error.kind, status: error.status, message: error.message },
+    };
+    await this.writeCache(initial, result);
+  }
+
+  /** Render a page in the browser; page-specific timeouts and permanent HTTP failures are cached. */
   private async render(url: string, initial: string): Promise<FetchResponse> {
     let rendered: { url: string; status: number; html: string };
     try {
@@ -494,16 +562,21 @@ export class FetchClient {
       // gets the same timeout as a plain request.
       rendered = await withTimeout(this.options.renderer!(url), this.options.timeout ?? 30_000);
     } catch (error) {
-      throw new FetchError(
+      const failure = new FetchError(
         `Rendered fetch failed: ${error instanceof Error ? error.message : String(error)}`,
         url,
         null,
-        "invalid",
+        renderTimedOut(error) ? "network" : "invalid",
       );
+      if (failure.kind === "network") await this.storeFailure(initial, failure);
+      throw failure;
     }
     const finalUrl = publicUbcUrl(rendered.url);
-    if (rendered.status !== 200)
-      throw new FetchError(`Rendered HTTP ${rendered.status}: ${finalUrl}`, finalUrl, rendered.status);
+    if (rendered.status !== 200) {
+      const failure = new FetchError(`Rendered HTTP ${rendered.status}: ${finalUrl}`, finalUrl, rendered.status);
+      if (PERMANENT_HTTP_STATUSES.has(rendered.status)) await this.storeFailure(initial, failure);
+      throw failure;
+    }
     if (nonArticleResponse(finalUrl, "text/html"))
       throw new FetchError(`Rendered destination is not prose: ${finalUrl}`, finalUrl, 200, "nonarticle");
     const retrievedAt = new Date(this.now()).toISOString();
