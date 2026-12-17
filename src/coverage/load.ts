@@ -102,17 +102,18 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
   const articleKeys = new Set<string>();
   let graduateArticles: Array<{ source_url: string; links: Array<{ url: string }>; markdown_id?: string }> = [];
   for (const key of hostsFound) {
-    const articleFile = path.join(documents, key, "articles.json");
-    const articles = await readRows<{
+    const articles = (await readChunkedArray(root, `documents/${key}/articles.json`).catch(
+      (error: NodeJS.ErrnoException) => {
+        if (error.code === "ENOENT") return [];
+        throw error;
+      },
+    )) as Array<{
       source_url?: unknown;
       title?: unknown;
       campus?: unknown;
       links?: Array<{ url: string }>;
       markdown_id?: string;
-    }>(articleFile).catch((error: NodeJS.ErrnoException) => {
-      if (error.code === "ENOENT") return [];
-      throw error;
-    });
+    }>;
     // A page fetched under its canonical URL is in the corpus at that URL, not at the alias that
     // served it, so coverage counts the inventoried URL as well as the stored canonical one.
     const inventory = await readChunkedArray(root, `documents/${key}/_inventory.json`).catch(
@@ -151,10 +152,11 @@ export async function loadVancouverCoverage(root = DATA_DIR): Promise<CoverageIn
   }
 
   const registry = new Set(registeredHostnames());
-  const hostTotals = new Map<string, { registered: boolean; articles: number }>();
-  for (const host of registry) hostTotals.set(host, { registered: true, articles: 0 });
+  const stored = new Set(hostsFound);
+  const hostTotals = new Map<string, { registered: boolean; stored: boolean; articles: number }>();
+  for (const host of registry) hostTotals.set(host, { registered: true, stored: stored.has(host), articles: 0 });
   for (const host of articlesByKey.keys()) {
-    const row = hostTotals.get(host) ?? { registered: registry.has(host), articles: 0 };
+    const row = hostTotals.get(host) ?? { registered: registry.has(host), stored: true, articles: 0 };
     row.articles += articlesByKey.get(host) ?? 0;
     hostTotals.set(host, row);
   }

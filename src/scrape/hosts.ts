@@ -12,6 +12,25 @@ import { pathSectionScope, publicPageScope } from "./scope.ts";
 export const RETIRED_HOSTS: Record<string, string> = {
   "athletics.ubc.ca": "No public website remains; the host redirects to the CMS website-request form.",
   "barber.library.ubc.ca": "Site relocated to https://maa.library.ubc.ca/; content is collected under that host.",
+  "coaching.hr.ubc.ca": "Site redirects to https://hr.ubc.ca/; content is collected under that host.",
+  "distancelearning.ubc.ca": "Site redirects to https://students.ubc.ca/; content is collected under that host.",
+  "facilities.lsi.ubc.ca": "Site redirects to https://lsi.ubc.ca/; content is collected under that host.",
+  "hss.library.ubc.ca": "Site redirects to https://koerner.library.ubc.ca/; content is collected under that host.",
+  "pcpe.health.ubc.ca": "Site redirects to https://health.ubc.ca/; content is collected under that host.",
+  "talent.hr.ubc.ca": "Site redirects to https://hr.ubc.ca/; content is collected under that host.",
+  "tbc.health.ubc.ca": "Site redirects to https://health.ubc.ca/; content is collected under that host.",
+  "www.brc.ubc.ca": "Site redirects to https://bme.ubc.ca/; content is collected under that host.",
+  "www.cmdr.ubc.ca": "Site redirects to https://cmdr.ubc.ca/; content is collected under that host.",
+  "www.greencollege.ubc.ca": "Site redirects to https://greencollege.ubc.ca/; content is collected under that host.",
+  "www.hr.ubc.ca": "Site redirects to https://hr.ubc.ca/; content is collected under that host.",
+  "www.mel.ubc.ca": "Site redirects to https://mhlp.ubc.ca/; content is collected under that host.",
+  "www.microbiology.ubc.ca": "Site redirects to https://mbim.ubc.ca/; content is collected under that host.",
+  "www.ors.ubc.ca": "Site redirects to https://ors.ubc.ca/; content is collected under that host.",
+  "www.physics.ubc.ca": "Site redirects to https://phas.ubc.ca/; content is collected under that host.",
+  "www.research.ubc.ca": "Site redirects to https://research.ubc.ca/; content is collected under that host.",
+  "www.science.ubc.ca": "Site redirects to https://science.ubc.ca/; content is collected under that host.",
+  "www.sciencecoop.ubc.ca": "Site redirects to https://sciencecoop.ubc.ca/; content is collected under that host.",
+  "www.sustain.ubc.ca": "Site redirects to https://sustain.ubc.ca/; content is collected under that host.",
   "cr.med.ubc.ca":
     "Site redirects to https://mdprogram.med.ubc.ca/about/curriculum/; content is collected under that host.",
   "enterpriseriskassurance.ubc.ca": "Site relocated to https://era.ubc.ca/; content is collected under that host.",
@@ -805,7 +824,10 @@ export function normalizeHost(value: string): string {
 }
 
 export function registeredHostnames(): string[] {
-  return [...hostList.hosts];
+  const curated = [...LIVE_HOST_SOURCES, ...MIRROR_HOST_SOURCES.map((definition) => definition.source)].map(
+    (source) => source.host,
+  );
+  return [...new Set([...curated, ...hostList.hosts])].sort();
 }
 
 export function inactiveHostReasons(): Readonly<Record<string, string>> {

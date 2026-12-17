@@ -1,5 +1,7 @@
+import { execFile } from "node:child_process";
 import path from "node:path";
-import { DATA_DIR } from "../core/output.ts";
+import { promisify } from "node:util";
+import { DATA_DIR, ROOT } from "../core/output.ts";
 import { Stealthpanda } from "../core/stealthpanda.ts";
 import { sourceBudgetFromEnv } from "./budget.ts";
 import { checkDocuments } from "./check.ts";
@@ -7,6 +9,7 @@ import { FetchClient } from "./fetch.ts";
 import { activeHostSources } from "./hosts.ts";
 import { narrowToHosts, pendingHostSources, prepareScrapeCache, scrapeHosts, writeRequestJournal } from "./run.ts";
 
+const execute = promisify(execFile);
 const WORKERS = 36;
 const MAX_WORKERS = 64;
 const TIMEOUT_MS = 30_000;
@@ -64,9 +67,29 @@ async function runScrape(args: string[]): Promise<number> {
   return failures ? 1 : 0;
 }
 
+async function changedDocumentHosts(): Promise<string[]> {
+  const [diff, untracked] = await Promise.all([
+    execute("git", ["diff", "--name-only", "-z", "HEAD", "--", "data/documents"], { cwd: ROOT }),
+    execute("git", ["ls-files", "--others", "--exclude-standard", "-z", "--", "data/documents"], { cwd: ROOT }),
+  ]);
+  const hosts = new Set<string>();
+  for (const file of `${diff.stdout}\0${untracked.stdout}`.split("\0")) {
+    const parts = file.split("/");
+    if (parts[0] === "data" && parts[1] === "documents" && parts[2]) hosts.add(parts[2]);
+  }
+  return [...hosts].sort();
+}
+
 async function runCheck(args: string[]): Promise<number> {
   const summary = args.includes("--summary");
-  const selected = args.filter((arg) => !arg.startsWith("--"));
+  const changed = args.includes("--changed");
+  const named = args.filter((arg) => !arg.startsWith("--"));
+  if (changed && named.length) throw new Error("Use --changed or host names, not both.");
+  const selected = changed ? await changedDocumentHosts() : named;
+  if (changed && selected.length === 0) {
+    console.log("No changed document hosts.");
+    return 0;
+  }
   const result = await checkDocuments(DATA_DIR, selected.length ? selected : undefined);
   if (!summary) {
     console.log(JSON.stringify(result, null, 2));

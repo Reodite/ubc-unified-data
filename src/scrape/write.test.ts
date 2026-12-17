@@ -5,6 +5,7 @@ import path from "node:path";
 import { promisify } from "node:util";
 import { afterEach, describe, expect, it } from "vitest";
 import { checkDocuments } from "./check.ts";
+import { writeDocumentsIndex } from "./documents-index.ts";
 import { documentId, markdownId, type CollectionResult, type HostSource } from "./model.ts";
 import { readHostIndex, writeHost } from "./write.ts";
 
@@ -173,6 +174,7 @@ describe("host document export", () => {
       "Confirm enrolment",
     );
     expect(await readdir(path.join(root, "documents/example.ubc.ca"))).not.toContain("articles.csv");
+    await writeDocumentsIndex(root);
     await expect(checkDocuments(root)).resolves.toMatchObject({ hosts: 1, documents: 1 });
   });
 

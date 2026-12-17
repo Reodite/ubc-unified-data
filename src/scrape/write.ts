@@ -100,7 +100,12 @@ export async function writeHost(source: HostSource, result: CollectionResult, ro
       source: article.source_url,
     });
   }
-  await out.json("articles.json", result.articles.map(articleRow), { source: `https://${source.host}/` });
+  await out.chunkedJson(
+    planChunkedArray("articles.json", result.articles.map(articleRow), {
+      indent: result.articles.length > PRETTY_LIMIT ? null : 2,
+    }),
+    { source: `https://${source.host}/` },
+  );
   await out.chunkedJson(
     planChunkedArray("_inventory.json", result.inventory, {
       indent: result.inventory.length > PRETTY_LIMIT ? null : 2,
@@ -179,13 +184,13 @@ export async function writeHost(source: HostSource, result: CollectionResult, ro
 export async function readHostIndex(host: string, root = DATA_DIR): Promise<Record<string, unknown>> {
   const folder = path.join(root, "documents", host);
   const [articles, inventory, coverage] = await Promise.all([
-    readFile(path.join(folder, "articles.json"), "utf8"),
+    readChunkedArray(root, `documents/${host}/articles.json`),
     readChunkedArray(root, `documents/${host}/_inventory.json`),
     readFile(path.join(folder, "_coverage.json"), "utf8"),
   ]);
   return {
     host,
-    articles: JSON.parse(articles),
+    articles,
     inventory,
     coverage: JSON.parse(coverage),
   };

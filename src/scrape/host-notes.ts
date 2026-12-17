@@ -465,8 +465,27 @@ const DUPLICATES: Record<string, string> = {
 
 /** Registered hosts that redirect to the canonical host holding their content. */
 const REDIRECTED: Record<string, string> = {
+  "coaching.hr.ubc.ca": "hr.ubc.ca",
+  "distancelearning.ubc.ca": "students.ubc.ca",
+  "facilities.lsi.ubc.ca": "lsi.ubc.ca",
+  "hss.library.ubc.ca": "koerner.library.ubc.ca",
   "ies.ubc.ca": "ces.ubc.ca",
+  "pcpe.health.ubc.ca": "health.ubc.ca",
   "soci.ubc.ca": "sociology.ubc.ca",
+  "talent.hr.ubc.ca": "hr.ubc.ca",
+  "tbc.health.ubc.ca": "health.ubc.ca",
+  "www.brc.ubc.ca": "bme.ubc.ca",
+  "www.cmdr.ubc.ca": "cmdr.ubc.ca",
+  "www.greencollege.ubc.ca": "greencollege.ubc.ca",
+  "www.hr.ubc.ca": "hr.ubc.ca",
+  "www.mel.ubc.ca": "mhlp.ubc.ca",
+  "www.microbiology.ubc.ca": "mbim.ubc.ca",
+  "www.ors.ubc.ca": "ors.ubc.ca",
+  "www.physics.ubc.ca": "phas.ubc.ca",
+  "www.research.ubc.ca": "research.ubc.ca",
+  "www.science.ubc.ca": "science.ubc.ca",
+  "www.sciencecoop.ubc.ca": "sciencecoop.ubc.ca",
+  "www.sustain.ubc.ca": "sustain.ubc.ca",
   "www.zoology.ubc.ca": "zoology.ubc.ca",
 };
 

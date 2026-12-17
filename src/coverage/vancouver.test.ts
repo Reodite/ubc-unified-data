@@ -325,8 +325,29 @@ describe("Vancouver coverage report", () => {
   });
 
   it("reports an unexplained registered host with no prose", () => {
-    const report = coverageReport(inputs({ hosts: [{ host: "english.ubc.ca", registered: true, articles: 0 }] }));
+    const report = coverageReport(
+      inputs({ hosts: [{ host: "english.ubc.ca", registered: true, stored: false, articles: 0 }] }),
+    );
     expect(report.gaps).toContain("Registered host has no crawled prose and no recorded explanation: english.ubc.ca");
+  });
+
+  it("reports a stored host folder that is not a known source", () => {
+    const report = coverageReport(
+      inputs({ hosts: [{ host: "unknown.ubc.ca", registered: false, stored: true, articles: 0 }] }),
+    );
+    expect(report.gaps).toContain("Stored host folder is not a known source: unknown.ubc.ca");
+  });
+
+  it("accepts a stored host folder for a documented dropped source", () => {
+    const report = coverageReport(
+      inputs({
+        hosts: [{ host: "aquatics.ubc.ca", registered: false, stored: true, articles: 0 }],
+        hostExplanations: {
+          "aquatics.ubc.ca": { reason: "defunct", evidence: "https://aquatics.ubc.ca/", dropped: true },
+        },
+      }),
+    );
+    expect(report.gaps).toEqual([]);
   });
 
   it("accepts a dropped host with a recorded explanation", () => {
@@ -344,7 +365,7 @@ describe("Vancouver coverage report", () => {
   it("reports a dropped host that is still registered", () => {
     const report = coverageReport(
       inputs({
-        hosts: [{ host: "aquatics.ubc.ca", registered: true, articles: 0 }],
+        hosts: [{ host: "aquatics.ubc.ca", registered: true, stored: false, articles: 0 }],
         hostExplanations: {
           "aquatics.ubc.ca": { reason: "defunct", evidence: "https://aquatics.ubc.ca/", dropped: true },
         },
@@ -357,8 +378,8 @@ describe("Vancouver coverage report", () => {
     const report = coverageReport(
       inputs({
         hosts: [
-          { host: "sbme.ubc.ca", registered: false, articles: 0 },
-          { host: "bme.ubc.ca", registered: false, articles: 0 },
+          { host: "sbme.ubc.ca", registered: false, stored: false, articles: 0 },
+          { host: "bme.ubc.ca", registered: false, stored: false, articles: 0 },
         ],
         hostExplanations: {
           "sbme.ubc.ca": {

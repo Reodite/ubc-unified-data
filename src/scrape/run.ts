@@ -3,6 +3,7 @@ import path from "node:path";
 import { DATA_DIR } from "../core/output.ts";
 import { DEFAULT_SOURCE_BUDGET, type SourceBudget } from "./budget.ts";
 import { collectHost } from "./crawl.ts";
+import { writeDocumentsIndex } from "./documents-index.ts";
 import type { FetchClient } from "./fetch.ts";
 import { collectMirroredSource, MIRROR_HOST_SOURCES } from "./mirrors.ts";
 import type { CollectionResult, HostSource } from "./model.ts";
@@ -114,6 +115,7 @@ export async function scrapeHosts(
     }
   };
   await Promise.all(Array.from({ length: Math.min(options.workers ?? 3, selected.length) }, worker));
+  if (summaries.size > 0) await writeDocumentsIndex();
   return { summaries, failures };
 }
 

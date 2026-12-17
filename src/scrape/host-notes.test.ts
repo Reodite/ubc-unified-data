@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { HOST_ZERO_EXPLANATIONS } from "./host-notes.ts";
-import { registeredHostnames } from "./hosts.ts";
+import { LIVE_HOST_SOURCES, registeredHostnames } from "./hosts.ts";
+import { MIRROR_HOST_SOURCES } from "./mirrors.ts";
 
 describe("host zero explanations", () => {
   it("records URL evidence for every host", () => {
@@ -25,5 +26,11 @@ describe("host zero explanations", () => {
 
   it("keeps only UBC Vancouver hosts in the registry", () => {
     for (const host of registeredHostnames()) expect(host === "ubc.ca" || host.endsWith(".ubc.ca")).toBe(true);
+  });
+
+  it("includes every curated source host in the registry", () => {
+    const registry = new Set(registeredHostnames());
+    for (const source of [...LIVE_HOST_SOURCES, ...MIRROR_HOST_SOURCES.map((definition) => definition.source)])
+      expect(registry.has(source.host), source.host).toBe(true);
   });
 });

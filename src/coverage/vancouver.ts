@@ -45,6 +45,7 @@ export interface ArticleRef {
 export interface HostCoverage {
   host: string;
   registered: boolean;
+  stored: boolean;
   articles: number;
 }
 
@@ -318,8 +319,12 @@ export function coverageReport(inputs: CoverageInputs): CoverageReport {
   let hostsExplained = 0;
   const hostsByReason: Record<string, number> = {};
   for (const row of inputs.hosts) {
-    if (!row.registered) continue;
     const host = row.host.toLowerCase();
+    if (!row.registered) {
+      if (row.stored && !inputs.hostExplanations[host]?.dropped)
+        gaps.push(`Stored host folder is not a known source: ${host}`);
+      continue;
+    }
     if (isOkanaganHost(host)) gaps.push(`Okanagan registered host admitted: ${host}`);
     else if (!isOfficialUbcHost(host)) gaps.push(`Non-UBC registered host admitted: ${host}`);
     if (row.articles > 0) {

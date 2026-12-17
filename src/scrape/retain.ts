@@ -1,5 +1,3 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { readChunkedArray } from "../core/chunked-json.ts";
 import { DATA_DIR } from "../core/output.ts";
 import { compareStrings } from "../core/utils.ts";
@@ -28,7 +26,7 @@ export async function retainEarlierSource(
   let articles: unknown;
   let inventory: unknown;
   try {
-    articles = JSON.parse(await readFile(path.join(root, "documents", source.host, "articles.json"), "utf8"));
+    articles = await readChunkedArray(root, `documents/${source.host}/articles.json`);
     inventory = await readChunkedArray(root, `documents/${source.host}/_inventory.json`);
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return 0;
