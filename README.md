@@ -31,6 +31,7 @@ npm run check:documents
 | ------------------- | ------------------------------------------------------------------------------------ |
 | Structured datasets | [`data/catalog.json`](data/catalog.json), [`data/manifest.json`](data/manifest.json) |
 | Host documents      | `data/documents/<host>/articles.json`, `_inventory.json` and `_coverage.json`        |
+| Documents index     | [`data/documents-index.json`](data/documents-index.json)                             |
 | Markdown bodies     | `data/documents/<host>/markdown/<document-id-hash>.md`                               |
 
 Check source URLs and retrieval dates before using fees, rules or availability.

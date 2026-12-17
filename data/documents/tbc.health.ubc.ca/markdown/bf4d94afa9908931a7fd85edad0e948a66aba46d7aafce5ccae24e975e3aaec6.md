@@ -1,1 +1,0 @@
-[Image](https://health.ubc.ca/sites/default/files/documents/e296e26e-cc90-4f62-90a8-f16aa1425d81.png)

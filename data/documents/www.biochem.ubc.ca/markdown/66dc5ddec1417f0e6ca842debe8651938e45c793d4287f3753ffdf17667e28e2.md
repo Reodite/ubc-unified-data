@@ -1,1 +1,0 @@
-[Image](https://biochem.ubc.ca/files/2014/04/george.mackie.560.2.jpg)

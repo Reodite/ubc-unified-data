@@ -2,8 +2,10 @@
 
 Use this map to find the public source for a UBC Vancouver faculty, school,
 program or study level. Every host below is registered in
-[`src/scrape/host-list.json`](../src/scrape/host-list.json). Hosts with crawled
-documents also appear in [`data/documents/`](../data/documents/).
+[`src/scrape/host-list.json`](../src/scrape/host-list.json) or a curated source.
+Hosts with crawled documents also appear in
+[`data/documents/`](../data/documents/) and
+[`data/documents-index.json`](../data/documents-index.json).
 
 Discovery starts from the official
 [UBC Vancouver A-Z directory](https://www.ubc.ca/our-campuses/vancouver/directories/a-to-z.html).

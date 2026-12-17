@@ -5,17 +5,18 @@ for sources and refresh commands and [hosts](hosts.md) for host-document coverag
 
 ## Catalogs and formats
 
-| Index                                  | Use                                                                       |
-| -------------------------------------- | ------------------------------------------------------------------------- |
-| [catalog.json](../data/catalog.json)   | Table paths, grain, columns and declared joins                            |
-| [manifest.json](../data/manifest.json) | File sizes, counts, sources, refresh times and status                     |
-| [documents/](../data/documents/)       | Host folders with `articles.json`, `_inventory.json` and `_coverage.json` |
+| Index                                                | Use                                                                       |
+| ---------------------------------------------------- | ------------------------------------------------------------------------- |
+| [catalog.json](../data/catalog.json)                 | Table paths, grain, columns and declared joins                            |
+| [manifest.json](../data/manifest.json)               | File sizes, counts, sources, refresh times and status                     |
+| [documents-index.json](../data/documents-index.json) | Compact host list with titles, counts, status, sizes and paths            |
+| [documents/](../data/documents/)                     | Host folders with `articles.json`, `_inventory.json` and `_coverage.json` |
 
-Indexes that would exceed 10 MB (10,000,000 bytes) are split like the document
-indexes: `manifest.001.json`, `catalog.001.json` or `_inventory.001.json` chunks
-hold the entries and the canonical path holds a small `{ "parts", "chunks" }`
-pointer. Readers must merge the chunks in order. Today every index is below the
-limit, so each canonical path holds the full payload.
+Indexes that would exceed 10 MB (10,000,000 bytes) are split: `manifest.001.json`,
+`catalog.001.json`, `articles.001.json` or `_inventory.001.json` chunks hold the
+entries and the canonical path holds a small `{ "parts", "chunks" }` pointer.
+Readers must merge the chunks in order. `articles.json` and `_inventory.json` use
+this split when needed; the other indexes are below the limit today.
 
 Paths below are relative to `data/`. Read `_source.json`, `_sources.json`,
 `_sites.json`, `_snapshot.json` and `_unmatched.json` where present for provenance,
@@ -140,9 +141,12 @@ Vancouver-only coverage.
 ## Document contract
 
 Under `documents/<host>/`, read `articles.json`, `_inventory.json`,
-`_coverage.json` and `markdown/<sha256>.md`. Each row's `markdown_id` names
+`_coverage.json` and `markdown/<sha256>.md`. `articles.json` and `_inventory.json`
+may be chunked pointers; merge their chunks in order. Each row's `markdown_id` names
 its body file; the body text is not repeated in the row. Use the row for its plain
-`title` and provenance. Markdown bodies are plain Markdown with no header.
+`title` and provenance. Markdown bodies are plain Markdown with no header. The root
+`documents-index.json` lists every host with its title, counts, status, sizes and
+paths.
 
 Preserve these fields:
 
@@ -154,7 +158,9 @@ Preserve these fields:
 - `source_records`: `{path, id}` links back to structured tables.
 - `markdown_id`: file name under `documents/<host>/markdown/`.
 - `campus`, `links`, `warnings` and `alternate_urls`: scope, destinations,
-  conversion limits and other public addresses for the same document.
+  conversion limits and other public addresses for the same document. Alternate
+  URLs are canonical public UBC addresses and do not collide with any stored
+  source or alternate URL. A source URL is stored once across the corpus.
 
 Housing and Learning Commons relationships use canonical source URLs. Inventory
 entries record discovery provenance and `collected`, `duplicate`, `excluded`,

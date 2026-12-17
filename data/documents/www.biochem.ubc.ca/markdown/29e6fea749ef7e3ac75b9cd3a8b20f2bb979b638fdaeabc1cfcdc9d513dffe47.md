@@ -1,1 +1,0 @@
-[Image](https://biochem.ubc.ca/files/2013/01/hugh.kim_.jpg)

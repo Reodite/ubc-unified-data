@@ -110,8 +110,10 @@ Do not disable certificate checks.
 
 All scraped Markdown lives under `data/documents/<host>/`: `articles.json`,
 `_inventory.json`, `_coverage.json` and `markdown/<sha256>.md`. Every folder under
-`data/documents/` is a hostname. See [hosts](hosts.md) for the layout, id rule and
-source rules.
+`data/documents/` is a hostname. `articles.json` and `_inventory.json` split into
+numbered chunks when they would exceed 10 MB. `data/documents-index.json` is the
+compact root index of hosts, counts, status, sizes and paths. See
+[hosts](hosts.md) for the layout, id rule and source rules.
 
 ```sh
 npm run scrape -- --list
@@ -122,6 +124,7 @@ npm run scrape -- workday.students.ubc.ca
 npm run check:documents
 npm run check:documents -- --summary
 npm run check:documents -- workday.students.ubc.ca
+npm run check:documents -- --changed
 ```
 
 With no hosts, `scrape` selects sources whose coverage does not yet carry the
@@ -201,8 +204,10 @@ Add `--summary` to a validator to print a Markdown summary instead of JSON. GitH
 CI appends that output to the workflow run summary.
 
 `check:documents` validates folder layout, hostnames, row fields, URL-based ids,
-safe Markdown bodies, hashes, links, source references, inventory accounting and
-coverage counts.
+safe Markdown bodies, hashes, links, source references, alternate URLs, global URL
+uniqueness, inventory field types and accounting, coverage metadata and counts,
+and the root documents index. `--changed` checks hosts with uncommitted changes
+under `data/documents/`.
 
 `validate:coverage` reads the Vancouver calendar, every host article index and
 [`src/scrape/host-notes.ts`](../src/scrape/host-notes.ts). It requires a crawled
@@ -210,7 +215,8 @@ calendar program or a mapped host source for each faculty and school, crawled
 references for each department, body content for each program, content for every
 study level it declares, and a crawled article for every program linked from the
 graduate degree directory. Every registered host must have articles or an
-evidence-backed disposition; a dropped host must be absent from the registry, and a
+evidence-backed disposition; a dropped host must be absent from the registry, a
+stored host folder must be registered or a documented dropped source, and a
 duplicate's canonical host must have articles. It exits non-zero when any of those
 is missing or when an Okanagan host is admitted. See
 [the coverage census](coverage-census.md#verification).

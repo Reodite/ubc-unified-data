@@ -1,6 +1,6 @@
 # UBC Vancouver coverage census
 
-Last audited: 2026-12-10. Scope is UBC Vancouver plus UBC-wide sources shared with
+Last audited: 2026-12-17. Scope is UBC Vancouver plus UBC-wide sources shared with
 Vancouver. UBC Okanagan material is out of scope at every level: Okanagan hosts
 (`ok.ubc.ca`, `ubco.ca`, `okanagan.ubc.ca`, `smp.med.ubc.ca`), Okanagan paths and
 titles, and `okanagan` campus rows. The ingest scope rejects all of them and the
@@ -15,7 +15,8 @@ host notes live in [`src/scrape/host-list.json`](../src/scrape/host-list.json),
 `data/documents/<host>/_coverage.json`.
 
 Host-level findings below record the 2026-12-10 audit; article counts in its
-tables are audit-time counts.
+tables are audit-time counts. The collected-document totals above reflect the
+2026-12-17 deduplication and host updates.
 
 ## Method
 
@@ -26,10 +27,11 @@ Three independent censuses are cross-referenced:
   lists 13 faculties, 11 schools, 83 departments, 595 program pages, 264 subjects,
   9,491 courses and 1,453 calendar pages.
 - **Official hosts**: the [UBC Vancouver A-Z directory](https://www.ubc.ca/our-campuses/vancouver/directories/a-to-z.html)
-  links 353 distinct `ubc.ca` hostnames. `src/scrape/host-list.json` holds 1,739
-  registered hostnames, 24 rejected hostnames and 119 inactive hostnames.
-- **Collected documents**: 1,393 host folders holding 282,260 Markdown documents
-  and 454,002 inventory rows, each folder with its own `articles.json`,
+  links 353 distinct `ubc.ca` hostnames. The registry has 1,742 hostnames:
+  `src/scrape/host-list.json` holds 1,739 hostnames plus three curated hosts
+  absent from the list; the file also holds 24 rejected and 119 inactive hostnames.
+- **Collected documents**: 1,393 host folders holding 269,578 Markdown documents
+  and 440,363 inventory rows, each folder with its own `articles.json`,
   `_inventory.json`, `_coverage.json` and `markdown/` bodies. Hosts without
   articles keep a recorded, evidence-backed disposition in
   [`src/scrape/host-notes.ts`](../src/scrape/host-notes.ts).
@@ -884,8 +886,9 @@ CI. It reads `data/academic-calendar/vancouver/`, every host article index and
 - a department term is not referenced by crawled calendar prose, course or subject text;
 - a declared study level has no crawled calendar programs or named source articles;
 - a registered host has no articles and no recorded disposition, a duplicate
-  disposition names a canonical host with no articles, or a dropped host is still
-  registered;
+  disposition names a canonical host with no articles, a dropped host is still
+  registered, or a stored host folder is neither registered nor a documented
+  dropped source;
 - a program linked from the graduate degree directory has no crawled article or sits
   outside `www.grad.ubc.ca`;
 - a residency program or AFC fellowship linked from its PGME directory has no
@@ -933,6 +936,8 @@ sha256sum data/documents/<host>/markdown/*
 
 `generated_at` in the index files and the per-source `updated_at` change on every
 run; article files, `_inventory.json`, `_coverage.json` and `articles.json` do not.
+Large `articles.json` and `_inventory.json` files use numbered chunks with a
+canonical pointer; the root `documents-index.json` records sizes and paths.
 
 ## Limits
 

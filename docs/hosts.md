@@ -3,15 +3,18 @@
 Every scraped Markdown document lives under the host folder for its source:
 
 ```text
+data/documents-index.json   compact host list, counts, status, sizes and paths
 data/documents/<host>/
-  articles.json       one row per stored document
-  _inventory.json     every discovered URL and its outcome
+  articles.json       one row per stored document, or a chunk pointer
+  _inventory.json     every discovered URL and its outcome, or a chunk pointer
   _coverage.json      host counts, status and crawl notes
   markdown/
     <sha256>.md       plain Markdown body, no header
 ```
 
-Every folder directly under `data/documents/` is a hostname.
+Every folder directly under `data/documents/` is a hostname. `articles.json` and
+`_inventory.json` split into numbered chunks when they would exceed 10 MB; the
+canonical path then holds a small pointer.
 
 ## Identity and rows
 
@@ -27,8 +30,9 @@ Each row keeps `id`, `host`, `source_url`, `title`, `content_sha256`,
 `links`, `warnings` and `alternate_urls`. The Markdown body is stored only in
 `markdown/`. `content_sha256` covers `title + "\n" + body`.
 
-One URL is stored once in a host. When two sources have the same canonical URL,
-one row and body stay.
+One source URL is stored once across the corpus. When two sources have the same
+canonical URL, one row and body stay. Alternate URLs are canonical public UBC
+addresses and do not collide with any stored source or alternate URL.
 
 ## Source rules
 
@@ -68,7 +72,8 @@ Keep response caches outside the repository at
 
 Each host writes its own folder. Markdown bodies are written first, then
 `articles.json`, `_inventory.json` and `_coverage.json`. A settled host prunes
-files that are no longer listed.
+files that are no longer listed. After a scrape run, `data/documents-index.json`
+is rebuilt from the host folders.
 
 ## Checks
 
@@ -76,8 +81,12 @@ files that are no longer listed.
 npm run check:documents
 npm run check:documents -- --summary
 npm run check:documents -- workday.students.ubc.ca
+npm run check:documents -- --changed
 ```
 
 The checker verifies folder layout, hostnames, row fields, URL-based ids, safe
-Markdown bodies, hashes, links, source references, inventory accounting and
-coverage counts. It does not confirm source accuracy, freshness or eligibility.
+Markdown bodies, hashes, links, source references, alternate URLs, global URL
+uniqueness, inventory field types and accounting, coverage metadata and counts,
+and the root documents index. `--changed` checks hosts with uncommitted changes
+under `data/documents/`. It does not confirm source accuracy, freshness or
+eligibility.
