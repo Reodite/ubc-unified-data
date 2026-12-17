@@ -56,12 +56,13 @@ const BROWSER_HEADERS = {
   "Sec-Fetch-Site": "none",
   "Upgrade-Insecure-Requests": "1",
 };
-const BINARY_PATH = /\.(?:pdf|docx?|xlsx?|pptx?|zip|gz|png|jpe?g|gif|webp|svg|ico|mp[34]|mov|avi|woff2?|ttf)$/i;
+const BINARY_PATH =
+  /\.(?:pdf|docx?|xlsx?|pptx?|key|odp|dvi|ps|eps|saveme|twb|twbx|zip|gz|tgz|bz2|xz|7z|rar|jar|class|png|jpe?g|gif|webp|bmp|ppm|pgm|pbm|pfm|exr|heic|tiff?|svg|ico|mp[34]|mpg|mpeg|mov|avi|m4a|wav|ogg|flac|webm|woff2?|ttf)$/i;
 
 function nonArticleResponse(url: string, type = ""): boolean {
   return (
     BINARY_PATH.test(new URL(url).pathname) ||
-    /^(?:image\/|audio\/|video\/|font\/|application\/(?:pdf|zip|octet-stream|vnd\.ms-|vnd\.openxmlformats-))/i.test(
+    /^(?:image\/|audio\/|video\/|font\/|application\/(?:pdf|postscript|zip|octet-stream|vnd\.ms-|vnd\.openxmlformats-))/i.test(
       type,
     )
   );

@@ -14,6 +14,11 @@ const PAGE_REJECTIONS: readonly { hostname: string; path_pattern: string; reason
     path_pattern: "^/the-belkin-website-style-guide/?$",
     reason: "Internal website style guide rather than public gallery prose.",
   },
+  {
+    hostname: "lddi.educ.ubc.ca",
+    path_pattern: "^/calendar(?:/|$)",
+    reason: "Event calendar archive or taxonomy route rather than a prose article.",
+  },
 ];
 
 const COMPILED_REJECTIONS = PAGE_REJECTIONS.map((entry) => ({
@@ -41,7 +46,7 @@ export function rejectedPage(value: string): string | null {
 }
 
 const ASSET =
-  /\.(?:pdf|docx?|xlsx?|pptx?|zip|gz|png|jpe?g|gif|webp|svg|ico|mp[34]|mov|avi|ics|xml|json|csv|txt|nc|vdc|woff2?|ttf)$/i;
+  /\.(?:pdf|docx?|xlsx?|pptx?|key|odp|dvi|ps|eps|saveme|twb|twbx|zip|gz|tgz|bz2|xz|7z|rar|jar|class|png|jpe?g|gif|webp|bmp|ppm|pgm|pbm|pfm|exr|heic|tiff?|svg|ico|mp[34]|mpg|mpeg|mov|avi|m4a|wav|ogg|flac|webm|ics|xml|json|csv|tsv|txt|pdsi|nc|vdc|mat|npy|h5|bin|woff2?|ttf)$/i;
 const PRIVATE_ROUTE =
   /^\/(?:wp-json|wp-admin|wp-login\.php|admin|user|login|login_required|signin|logout|saml|idp|auth|search|feed|tag|category|author|taxonomy)(?:\/|$)/i;
 const FEED_SUFFIX = /\/(?:feed|rss|atom)\/?$/i;

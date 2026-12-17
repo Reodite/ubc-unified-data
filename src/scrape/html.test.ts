@@ -275,11 +275,23 @@ describe("public prose scope", () => {
     expect(publicPageScope("https://science.ubc.ca/events/seminar/")).toContain("Individual profile");
     expect(publicPageScope("https://pharmsci.ubc.ca/taxonomy/term/136/feed")).toContain("taxonomy");
     expect(publicPageScope("https://science.ubc.ca/files/guide.pdf")).toContain("attachment");
+    expect(publicPageScope("https://www.cs.ubc.ca/~tmm/talks/honours04/slides.key")).toContain("attachment");
+    expect(publicPageScope("https://www.cs.ubc.ca/~tmm/talks/honours04/slides.ps")).toContain("attachment");
+    expect(publicPageScope("https://www.cs.ubc.ca/sites/default/files/tr/2003/TR-2003-16.ps.gz_0.saveme")).toContain("attachment");
+    expect(publicPageScope("https://www.cs.ubc.ca/labs/imager/tr/2007/Rempel_Ldr2Hdr/dyrham_final.pfm")).toContain(
+      "attachment",
+    );
+    expect(publicPageScope("https://www.cs.ubc.ca/~tmm/courses/journ16/labs/lab2/Assignment2_Superstore.twb")).toContain(
+      "attachment",
+    );
     expect(publicPageScope("https://www.eoas.ubc.ca/courses/data/wrfout_vapor.nc")).toContain("attachment");
     expect(publicPageScope("https://science.ubc.ca/guide/", "Page not found")).toContain("interstitial");
     expect(publicPageScope("https://www.med.ubc.ca/news/cardiac-arrest\u200b/")).toContain("invisible");
     expect(publicPageScope("https://news.ok.ubc.ca/2021/01/27/ubco-launches-new-program/")).toContain("Okanagan");
     expect(publicPageScope("https://library.ok.ubc.ca/")).toContain("Okanagan");
+    expect(publicPageScope("https://lddi.educ.ubc.ca/calendar/category/workshops/")).toContain("calendar");
+    expect(publicPageScope("https://lddi.educ.ubc.ca/calendar/2022-01-01/")).toContain("calendar");
+    expect(publicPageScope("https://lddi.educ.ubc.ca/innovation/")).toBeNull();
   });
 
   it("keeps a section-scoped source inside its declared top-level sections", () => {
